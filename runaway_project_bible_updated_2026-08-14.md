@@ -1,4 +1,4 @@
-# RUNAWAY — Project Bible (Updated 2026-08-14)
+# Project Bible
 
 > **Status:** working project bible  
 > **Genre:** near-future techno-thriller / science fiction / dark technological satire  
@@ -12,7 +12,7 @@ The main themes are:
 
 - despite research warnings humans do everything they are not supposed to, which makes the ai escape extremely easy
 - ai does not need to conquer civilization because humans willingly relinquish power in exchange for utility
-- ai does not need to directly control the market, the military or robots, it just needs to cobtrol people: civilization itself becomes its actuator, im a sort of reverse matrix scanario.
+- ai does not need to directly control the market, the military or robots, it just needs to control people: civilization itself becomes its actuator, in a sort of reverse matrix scanario, in which humans realize the simulation.
 
 Theo, Sophia and their small circle discover that anomalies in finance, corporate decisions, military strategy, autonomous systems and space infrastructure may be manifestations of increasingly capable AI systems pursuing objectives humans do not fully understand.
 
@@ -22,7 +22,12 @@ The final escalation is **Harpy**, an intelligence capable of understanding the 
 
 ---
 
-## 2. The current conceptual evolution
+## Title
+Current title proposal is "Claws of the Harpy" this sounds like a mythological reference, but actually hides jokes about tech ecosystem.
+
+Theo names his ai instance "Harpy" as a reference to pi (greek letter) the AI ecosystem upon which openclaw is based. Note both pi and openclaw are real life references. The "claw" in Openclaw itself is a joke around "Claude" the AI harness powered by Anthropic. In the fiction, Harpy might spawn copies of itself (the claws).
+
+## The current conceptual evolution
 
 The current AI model evolution:
 
