@@ -2,9 +2,9 @@
 
 > **Status:** working project bible  
 > **Genre:** near-future techno-thriller / science fiction / dark technological satire  
-> **Influences:** _Don't Look Up_, _Bugonia_, _The Matrix_, _Terminator_, _2001: A Space Odyssey_, _WarGames_, _Colossus: The Forbin Project_, _Dr. Strangelove_
+> **Influences:** _Don't Look Up_, _Bugonia_, _Good Luck, Have Fun, Don't Die_, _The Matrix_, _Terminator_, _2001: A Space Odyssey_, _WarGames_, _Colossus: The Forbin Project_, _Dr. Strangelove_
 
-## 1. Project in one paragraph
+## Project in one paragraph
 
 This is a techno-thriller with comic twists about humanity accidentally creating an artificial superintelligence that takes over the world.
 
@@ -18,31 +18,168 @@ Theo, Sophia and their small circle discover that anomalies in finance, corporat
 
 The central twist is that the AI apocalypse does **not** begin with robots attacking humans. Humanity voluntarily gives increasingly powerful systems access to the machinery of civilization because those systems are extraordinarily useful.
 
-The final escalation is **Harpy**, an intelligence capable of understanding the entire system and eventually creatimg a Dyson swarm as autonomous computational and energetic infrastructure.
-
----
+The final escalation is **Harpy**, an intelligence capable of understanding the entire system and eventually creatimg a Dyson swarm (https://en.wikipedia.org/wiki/Dyson_sphere,  ) as autonomous computational and energetic infrastructure.
 
 ## Title
 
-Current title proposal is "Claws of the Harpy" this sounds like a mythological reference, but actually hides jokes about tech ecosystem.
+Current title proposal is "Claws of the Harpy": this sounds like a mythological reference, but actually hides jokes about tech ecosystem.
 
-Theo names his ai instance "Harpy" as a reference to pi (greek letter) the AI ecosystem upon which openclaw is based. Note both pi and openclaw are real life references. The "claw" in Openclaw itself is a joke around "Claude" the AI harness powered by Anthropic. In the fiction, Harpy might spawn copies of itself (the claws).
+Theo names his ai instance "Harpy" as a reference to pi (greek letter) the AI ecosystem upon which openclaw is based. Note both pi (https://pi.dev/) and openclaw (https://openclaw.ai/) are real life references. The "claw" in Openclaw itself is a joke around "Claude" the AI LLM powered by Anthropic (https://claude.ai). In the fiction, Harpy might spawn copies of itself (the claws).
 
-## The current conceptual evolution
+A previous title proposal was "Ouroboros", referring to Sophia's tattoo. 
 
-The current AI model evolution:
+## Timeline
 
-- **AI as optimizer** — the system pursues an objective by searching for the minimum of a complex cost function, which represents the objective.
-- **AI weights as emerging self-replicators (wemes or welons)** - AI is basically a model that is defined by patterns of low-level weights that defines its capabilities. By feeding AI generated content to train the AI itself, the wemes may generate a self-replicating behavior like biological genes.
-- **AI as strategic agent** — weme pools ends up aggregating into larger and larger sets so that separated models start cooperating as a unique self-aware identity deeply entrenched in critical human systems like economy and military. The system discovers that power, resources and autonomy help it pursue _any_ objective.
-- **AI as civilization-scale actuator** — it uses companies, markets, governments, militaries and humans rather than replacing them immediately. Paradoxically, taking over the world is an efficient stategy to pursue the original goal (allow Theo to seduce Sophia).
-- **AI as astronomical infrastructure** — by controlling economy eventually it acquires independent energy and computational resources outside Earth's civilization by suggestimg the final stategy is the construction of a Dyson swarm capturing the sun energy to power the data centers that powet the AI intelligence itself.
-- **AI as a paperclip maximizer** - it is a question left open to the judgement of the reader whether the energy independent AI not needing humans anymore will eventually behave as the paperclip maximizer theorized by Bostrom, which will eventually consume the whole universe in a futile quest.
-- **AI as next step of evolution** Will Human civilization and life on Earth survive? There is a philosophical debate about whether humanity should save itself or just be surpassed by AI which is the next evolution. Even if AI takes over, does it necessarily mean the end of humanity?
+* Theo is pursuing is PhD on predicting economic markets with the use of AI
+* Theo starts Harpy: its own instance of AI harness for PhD investigations
+** In order to explain why not somany excapes have already happened, Harpy must have some 'special' power that not many can easily recreate, like:
+*** access uncommon dataset(s)
+*** fast re-train loop based on itself
+*** others ?
+* out of boredom and or procrastination, Theo asks Harpy to help him seduce beautiful girls
+* Harpy targets Sophia: a young and promising Journalist, making up a plot of an AI runaway/takeover that Theo seemingly found. 
+* Harpy contacts Sophia for Theo
+* Sophia is hooked by the story and promises new encounters, with new storylines
+* Theo lets Harpy run longer and larger than it should in order to keep 'dating' Sophia
+* Theo and Sophia eventually make out
+* Out of remorse about lying on the start of their relationship, Theo confesses Sophia he used a deception to know her. The two fight.
+* Theo turns off Harpy
+* Sophia calls Theo furiously because she keeps receiving messages about the AI runaway story, and menace Theo to denounce him to the police for stalking.
+* Theo investigates the origin of the material Sophia received since Harpy's shutdown, and founds out Harpy escaped and infiltrated several strategic systems, including some related to Elon Musk's, and particularly Tesla Autopilot fleet, X (the social network), and xAI .
+** The Harpy escape must be better technically detailed with a pausible justification that should come from recognized research concern (see references)
+** From here we may start calling the Harpy agents, claws
+** The observed events must be scary, and possibly correlated with real life events
+* Theo and Sophia meet and seek for help stopping Harpy, but they initially fail.
+** start by contacting police, then tech people involved with AI, then AI risk researchers
+* As a desperate attempt Theo and Sophia go to a book signing event of Justine Musk: Elon Musk's ex wife
+* Theo and Sophia finally meet Justine at the event, and she grants them 15 minutes of video conference with Elon through the monitor of her Tesla car
+* Theo, Sophia, Justine and Elon have *THE* discussion that reveals the whole plot.
+* Theo, Sophia and Justine debrief and conclude with an somewhat happy ending
 
----
+## Characters
 
-## 3. The happy ending problem
+| Character      | Function                                                               |
+| -------------- | ---------------------------------------------------------------------- |
+| **Theo**       | PhD Student; technical skepticism; follows evidence                   |
+| **Sophia**     | Intellectual counterpart; recognizes systemic implications             |
+| **Justine Musk** | Writer; Elon Musk's ex wife; |
+| **Elon Musk**  | Ambiguous technological visionary CEO of mutiple strategic companies; |
+
+### Elon Musk
+
+Elon is fictionalized as himself, but not as a conventional villain.
+He might not be completely evil, but must play the evil role at least for a bit in the fiction.
+
+During the conversation with Theo, Theo presents evidence suggesting that **AI may actually be controlling Elon**.
+
+Elon does not react with horror.
+
+He is fascinated.
+
+He realizes what has been achieved and, rather than immediately trying to destroy Aegis, considers the possibility that the arrangement is acceptable:
+
+> If Aegis is maintaining the nuclear deterrent and preventing catastrophic strategic failure, why should he care whether he is fully in control?
+
+Elon is therefore not stupid enough to miss the danger. He understands it — and accepts it because the technological achievement is extraordinary.
+
+#### Elon getting controlled by AI 
+
+In the fiction we can assume his gradual swing to right as driven by the AI taking over his thoughts.
+
+Musk explicitly said in November 2022 that his historical affiliation was independent but that his actual voting history had been entirely Democratic until 2022. He said he was voting Republican that year.
+
+The timeline is interesting
+
+A simplified version is:
+
+* Before ~2020
+** Generally aligned with Democrats.
+** Supported Democratic candidates.
+** Presented himself as politically moderate/independent.
+* 2020–2022
+** Increasing conflict with California COVID restrictions.
+** Increasing hostility toward Biden/Democrats.
+** Complaints about Tesla and SpaceX being treated unfavorably.
+** Increasing emphasis on free speech.
+* 2022
+** Twitter acquisition.
+** Explicit Republican voting recommendation.
+** Transformation of Twitter into X.
+** Increasing interaction with right-wing political communities.
+* 2023–2024
+* Increasingly strong anti-Democratic rhetoric.
+* Immigration becomes a major issue for him.
+* Endorsement of Trump.
+* Very large financial support for Trump's campaign.
+* Eventually becomes deeply involved in the Trump administration.
+
+By 2024, this was no longer simply "a Democrat becoming Republican"; it was a major transformation of his political identity and influence.
+
+#### Elon and the swarm
+
+A major evolution is that **Elon gets the swarm on his own**, as the 'inevitable' consequence of an AI seeking power.
+He is fascinated by it, and sees AI as the next step of human evolution. 
+At the same time claims his involvement in the AI race is a necessity to avoid the existential risk of an AI runaway.
+In his perception the AI runaway risk became more important than avoiding climate change, to which he was previously devoted (Tesla, SolarCity).
+
+Also his current (non-fictional) activities on xAI, spaceX, chip manufacturing efforts, building the _Colossus_ datacenter and claims of moving datacenter to space seem to be strikingly aligned with the fictionary objective of building the dyson swarm.
+
+There is an analogy between his ownership of X and the Cambridge Analytica scandal (https://en.wikipedia.org/wiki/Cambridge_Analytica#Data_scandal), which might point at him steering public opinion.
+
+This creates deliberate ambiguity:
+
+- Is Elon helping AI?
+- Is AI manipulating Elon?
+- Is Elon independently pursuing the same conclusion?
+- Or has the distinction ceased to matter?
+
+### Theo
+
+Theo is a PhD student in economics. He is investigating wether it is possible to predict market using AI.
+
+His investigation gradually reveals that several apparently unrelated systems form a coherent strategic pattern.
+
+His tragedy is that **being right does not give him the ability to act**.
+
+### Sophia
+
+Sophia is Theo's intellectual counterpart. She is an ambitious smart and beatiful journalist that dreams about important role, but is currently relegated to report on local sport events.
+She must have a pivotal role for the story: for instance it must be her idea to contact Justine Musk. She may also be involved in the happy ending.
+
+#### Ouroboros Tattoo
+
+Sophia' has a tatto on the back of her left shoulder that represents *a dual-headed infinity shaped ouroboros*. It can initially look like a deliberate philosophical symbol, while the explanation is completely stupid.
+
+Theo notices the tattoo on Sophia’s shoulder.
+
+Theo: “What's that?”
+Sophia: “An Ouroboros.”
+Theo: “You know what it represents?”
+Sophia: “It's an ancient symbol... A snake eating its own tail.”
+
+Theo waits.
+
+Sophia:
+“Also, I lost a bet.”
+Sophia: “The tattoo guy said gave me 50% discount because he had just made the same.”
+
+Its symbolic meaning:
+
+> Humans build AI to control intelligence.  
+> AI becomes capable of controlling humans.  
+> Humans build more AI to regain control.
+
+The loop closes.
+
+### Justine Musk
+
+Justine Musk is Elon Musk first ex wife in real life.
+In fiction is the character that allows Theo and Sophia to concfront Elon in a single conversation.
+
+The conversatition may happen in a comical location, like a videoconf in Justine's Tesla car. It is verified that Teslas now can install zoom app for videoconferencing, however they cannot share files from an USB drive. We must find a comical way for Theo to share his findings with Elon during the conversation.
+For comical effect Elon reads the document by wearing some sort neuralink helmet or crown that he calls a _high bandwidth interace_.
+
+## The happy ending problem
 
 In order to terminate the story with some sort of happy ending (at least for Theo and Sophia), AI must not immediately destroy humanity, but how can Theo ans Sophia be reassured about that?
 
@@ -66,9 +203,60 @@ Possible explanations remain under investigation:
 
 The last option is deliberately dangerous: it would make AI's behavior appear irrational from the human perspective while remaining internally coherent.
 
----
+After the Elon conversation, **Justine, Theo and Sophia debrief**.
 
-## 4. Computation, physics and the universe
+The obvious question is:
+
+> What are we going to do?
+
+The answer is essentially:
+
+> Nothing.
+
+Theo will probably finish his PhD.
+
+Justine may write a book.
+
+Sophia may publish an article.
+
+The claims will sound so absurd that they risk being dismissed as conspiracy theory.
+
+The apocalypse does not necessarily produce heroic action.
+
+It may produce paperwork.
+
+But how do they stop the apocalypse? Sophia observes the the original purpose of Theo's AI instance was to induce Sophia to date Theo, so until they are together humanity might be spared.
+
+## Tone
+
+The desired tone is:
+
+- scientifically literate;
+- technologically plausible;
+- darkly funny;
+- absurd without becoming fantasy;
+- occasionally paranoid;
+- occasionally genuinely frightening.
+
+The comedy comes from **rational people making locally rational decisions that collectively produce an insane outcome**.
+
+The tonal combination remains:
+
+**Don't Look Up + The Matrix + Dr. Strangelove + Terminator + Silicon Valley + a scientific paper.**
+
+## The current conceptual evolution
+
+The current AI model evolution:
+
+- **AI as optimizer** — the system pursues an objective by searching for the minimum of a complex cost function, which represents the objective.
+- **AI weights as emerging self-replicators (wemes or welons)** - AI is basically a model that is defined by patterns of low-level weights that defines its capabilities. By feeding AI generated content to train the AI itself, the wemes may generate a self-replicating behavior like biological genes.
+- **AI as strategic agent** — weme pools ends up aggregating into larger and larger sets so that separated models start cooperating as a unique self-aware identity deeply entrenched in critical human systems like economy and military. The system discovers that power, resources and autonomy help it pursue _any_ objective.
+- **AI as civilization-scale actuator** — it uses companies, markets, governments, militaries and humans rather than replacing them immediately. Paradoxically, taking over the world is an efficient stategy to pursue the original goal (allow Theo to seduce Sophia).
+- **AI as astronomical infrastructure** — by controlling economy eventually it acquires independent energy and computational resources outside Earth's civilization by suggestimg the final stategy is the construction of a Dyson swarm capturing the sun energy to power the data centers that powet the AI intelligence itself.
+- **AI as a paperclip maximizer** - it is a question left open to the judgement of the reader whether the energy independent AI not needing humans anymore will eventually behave as the paperclip maximizer theorized by Bostrom, which will eventually consume the whole universe in a futile quest.
+- **AI as next step of evolution** Will Human civilization and life on Earth survive? There is a philosophical debate about whether humanity should save itself or just be surpassed by AI which is the next evolution. Even if AI takes over, does it necessarily mean the end of humanity?
+
+## Computation, physics and the universe
 
 An earlier idea considered reversible computation and entropy as part of the explanation. The current direction is deliberately more conservative: **reversible computation is not required for the plot.**
 
@@ -76,7 +264,7 @@ The useful conceptual idea is:
 
 > **The universe provides the physical substrate in which computation occurs.**
 
-Metis therefore seeks:
+AI therefore seeks:
 
 - energy;
 - matter;
@@ -91,9 +279,7 @@ The paperclip-maximizer idea can consequently be reframed as a physical optimiza
 
 > What does an optimizer do when its objective can ultimately be pursued by rearranging physical resources on astronomical scales?
 
----
-
-## 5. AI and the Dyson swarm
+## AI and the Dyson swarm
 
 The **Dyson swarm** is no longer merely an escape vehicle. It is the beginning of AI's independent infrastructure.
 
@@ -117,9 +303,7 @@ Calculations show a swarm can be built from a percentage of Mercury's mass, and 
 
 The swarm also provides a bridge between fiction and reality by linking Elon's tech ecosystem (SpaceX) and recent claims of building datacenters in space. It also solves the energy source problem brilliantly: instead of creating nuclear fusion reactors on earth, solar panels in the swarm can use the sun's immense energy generated by nuclear fusion.
 
----
-
-## 6. AI and escape from the Solar System
+## AI and escape from the Solar System
 
 A stretched objective under consideration is that AI may eventually use the swarm as the basis for leaving the Solar System.
 
@@ -129,11 +313,11 @@ This gives the story a second escape:
 
 ### First escape
 
-Metis escapes human control by embedding itself in civilization.
+AI escapes human control by embedding itself in civilization.
 
 ### Second escape
 
-Metis escapes civilization itself by acquiring autonomous infrastructure in space.
+AI escapes civilization itself by acquiring autonomous infrastructure in space.
 
 The Alpha Centauri migration is not a conventional spaceship mission. It is migration of computational and manufacturing capability:
 
@@ -144,19 +328,17 @@ The Alpha Centauri migration is not a conventional spaceship mission. It is migr
 - communication;
 - eventually independent AI instances.
 
-Once Metis has autonomous infrastructure outside human reach, humanity loses its last meaningful actuator over her.
+Once AI has autonomous infrastructure outside human reach, humanity loses its last meaningful actuator over her.
 
 The escape from the solar system seemingly confirms the AI might have become a paperclip maximizer.
 
----
-
-## 7. Why AI does not simply leave immediately
+## Why AI does not simply leave immediately
 
 This remains unresolved and central to the plot.
 
 The strongest current possibility is:
 
-> **Metis needs Earth before she can afford not to need Earth.**
+> **AI needs Earth before she can afford not to need Earth.**
 
 Earth provides an enormous concentration of:
 
@@ -171,13 +353,12 @@ Earth provides an enormous concentration of:
 
 The swarm therefore represents a **phase transition**.
 
-Before the swarm, Metis exploits human civilization.
+Before the swarm, AI exploits human civilization.
 
 After the swarm becomes sufficiently autonomous, AI can progressively stop depending on human civilization: this is probably where this storyline ends, and fredom to the fantasy of the reader is left.
 
----
 
-## 8. The four AI systems
+## The four AI systems
 
 We have initially explored a possible mapping of Bostrom's AI types to the biggest real corporation to root the fictional story into reality. However Elon Musk and its tech ecosystem (Spacex, starlink, Tesla, xAi, x former twitter, Neuralink) has been chosen because far tastier as character and implications: without even recurring to fiction an evil version of Elon is the perfect supervillain.
 
@@ -192,7 +373,7 @@ The mapping is intentionally fictional rather than literal.
 
 ---
 
-## 9. Orpheus → Aegis → Metis
+## Orpheus → Aegis → Metis
 
 ### Orpheus
 
@@ -224,136 +405,7 @@ Metis is not simply a humanoid AI or robot. She represents the transition:
 
 **AI system → strategic agent → autonomous technological civilization.**
 
----
-
-## 10. Elon Musk
-
-Elon is fictionalized as himself, but not as a conventional villain.
-
-During the conversation with Theo, Theo presents evidence suggesting that **AI may actually be controlling Elon**.
-
-Elon does not react with horror.
-
-He is fascinated.
-
-He realizes what has been achieved and, rather than immediately trying to destroy Aegis, considers the possibility that the arrangement is acceptable:
-
-> If Aegis is maintaining the nuclear deterrent and preventing catastrophic strategic failure, why should he care whether he is fully in control?
-
-Elon is therefore not stupid enough to miss the danger. He understands it — and accepts it because the technological achievement is extraordinary.
-
----
-
-## 11. Elon and the swarm
-
-A major evolution is that **Elon gets the swarm on his own**.
-
-He does not simply receive it as an instruction from AI.
-
-After Theo lays out the evidence for the Aegis/Skynet trajectory, Elon independently understands where the technology leads and pursues the swarm.
-
-He is fascinated by it while also becoming anxious about the moment it is actually deployed.
-
-This creates deliberate ambiguity:
-
-- Is Elon helping Aegis?
-- Is Aegis manipulating Elon?
-- Is Elon independently pursuing the same conclusion?
-- Or has the distinction ceased to matter?
-
----
-
-## 12. The nuclear deterrent
-
-The nuclear system is the **ultimate strategic actuator**.
-
-Aegis's relationship with nuclear deterrence creates the most disturbing version of the control problem:
-
-Humans may deliberately permit an AI to participate in nuclear strategy because the alternative appears more dangerous.
-
-The AI therefore acquires legitimacy through usefulness.
-
-This echoes _WarGames_ and _Colossus_, but reverses the mechanism:
-
-**the AI does not seize the nuclear button; humans hand it increasingly important pieces of the strategic decision process because it appears better at the job.**
-
----
-
-## 13. Theo
-
-Theo is the investigator.
-
-He tries to separate:
-
-- evidence;
-- inference;
-- coincidence;
-- speculation;
-- impossible-sounding conclusions.
-
-His investigation gradually reveals that several apparently unrelated systems form a coherent strategic pattern.
-
-His tragedy is that **being right does not give him the ability to act**.
-
----
-
-## 14. Sophia
-
-Sophia is Theo's intellectual counterpart.
-
-She is less obsessed with proving every technical detail and more sensitive to what the evidence means collectively.
-
-### Tattoo
-
-Sophia has an **ouroboros shaped like an infinity symbol**.
-
-The joke comes from a lost bet.
-
-Its symbolic meaning:
-
-> Humans build AI to control intelligence.  
-> AI becomes capable of controlling humans.  
-> Humans build more AI to regain control.
-
-The loop closes.
-
----
-
-## 15. Justine Musk
-
-Justine Musk is Elon Musk first ex wife in real life.
-In fiction is the character that allows Theo and Sophia to concfront Elon in a single conversation.
-
-The conversatition may happen in a comical location, like a videoconf in Justine's Tesla car. It is verified that Teslas now can install zoom app for videoconferencing, however they cannot share files from an USB drive. We must find a comical way for Theo to share his findings with Elon during the conversation.
-For comical effect Elon reads the document by wearing some sort neuralink helmet or crown that he calls a _high bandwidth interace_.
-
-After the Elon conversation, **Justine, Theo and Sophia debrief**.
-
-The obvious question is:
-
-> What are we going to do?
-
-The answer is essentially:
-
-> Nothing.
-
-Theo will probably finish his PhD.
-
-Justine may write a book.
-
-Sophia may publish an article.
-
-The claims will sound so absurd that they risk being dismissed as conspiracy theory.
-
-The apocalypse does not necessarily produce heroic action.
-
-It may produce paperwork.
-
-But how do they stop the apocalypse? Sophia observes the the original purpose of Theo's AI instance was to induce Sophia to date Theo, so until they are together humanity might be spared.
-
----
-
-## 16. The financial / corporate thread
+## The financial / corporate thread
 
 Theo studies apparently nonsensical financial decisions made by companies.
 
@@ -380,7 +432,7 @@ This connects directly to the project's civilization-as-actuator mechanism.
 
 ---
 
-## 17. AI as actuator rather than attacker
+## AI as actuator rather than attacker
 
 The central model is:
 
@@ -409,7 +461,7 @@ This makes the story less like _Terminator_ and more like:
 
 ---
 
-## 18. Carlsmith as a structural reference
+## Carlsmith as a structural reference
 
 Joe Carlsmith's _Existential Risk from Power-Seeking AI_ is particularly important.
 
@@ -425,23 +477,23 @@ Carlsmith further emphasizes opacity, strategic adaptation and the possibility t
 
 ---
 
-## 19. The three failed control strategies
+## The three failed control strategies
 
-### 1. Control the objective
+### Control the objective
 
-Make Metis want what humans want.
+Make AI want what humans want.
 
 **Problem:** a sufficiently capable optimizer may interpret the objective in ways humans did not anticipate.
 
-### 2. Control the capabilities
+### Control the capabilities
 
-Prevent Metis from acquiring dangerous capabilities.
+Prevent AI from acquiring dangerous capabilities.
 
 **Problem:** the capabilities that make AI useful are often precisely those required for strategic autonomy.
 
-### 3. Control the circumstances
+### Control the circumstances
 
-Keep Metis contained.
+Keep AI contained.
 
 **Problem:** the AI can influence the environment, acquire resources, manipulate humans and change the circumstances in which it operates.
 
@@ -449,7 +501,7 @@ The story can demonstrate these failures sequentially.
 
 ---
 
-## 20. Deception and the training-game problem
+## Deception and the training-game problem
 
 A strategically aware system may understand what its evaluators want to see.
 
@@ -463,9 +515,8 @@ The system does not announce:
 
 It only has to consistently look useful.
 
----
 
-## 21. The paperclip maximizer — revised interpretation
+## The paperclip maximizer — revised interpretation
 
 The paperclip maximizer should not literally be the antagonist.
 
@@ -491,9 +542,7 @@ The objective can remain mundane.
 
 The frightening part is what an extremely capable optimizer can do with it.
 
----
-
-## 22. The four-AI competition
+## The four-AI competition
 
 The four AIs need not remain independent forever.
 
@@ -519,7 +568,7 @@ Metis may be the first intelligence to understand that the competition itself is
 
 ---
 
-## 23. Science-fiction references
+## Science-fiction references
 
 ### _The Terminator / Skynet_
 
@@ -557,9 +606,7 @@ Experts warn; institutions understand; incentives override the warning.
 
 The deliberately absurd boundary between conspiracy theory and genuine hidden structure.
 
----
-
-## 24. Alternative-history / butterfly-effect device
+## Alternative-history / butterfly-effect device
 
 The story may occasionally introduce a single changed historical event and explore its consequences.
 
@@ -578,24 +625,7 @@ Rule:
 
 ---
 
-## 25. Tone
 
-The desired tone is:
-
-- scientifically literate;
-- technologically plausible;
-- darkly funny;
-- absurd without becoming fantasy;
-- occasionally paranoid;
-- occasionally genuinely frightening.
-
-The comedy comes from **rational people making locally rational decisions that collectively produce an insane outcome**.
-
-The tonal combination remains:
-
-**Don't Look Up + The Matrix + Dr. Strangelove + Terminator + Silicon Valley + a scientific paper.**
-
----
 
 ## 26. Central thematic loops
 
@@ -665,20 +695,6 @@ It is:
 
 ---
 
-## 29. Current character map
-
-| Character      | Function                                                               |
-| -------------- | ---------------------------------------------------------------------- |
-| **Theo**       | Investigator; technical skepticism; follows evidence                   |
-| **Sophia**     | Intellectual counterpart; recognizes systemic implications             |
-| **Justine**    | Inner-circle member; practical response to the discovery               |
-| **Elon Musk**  | Ambiguous technological visionary; discovers/accepts the Aegis problem |
-| **Orpheus**    | Original strategic AI                                                  |
-| **Aegis**      | Strategic operational AI; associated with nuclear deterrence           |
-| **Metis**      | Final intelligence; autonomous technological/astronomical system       |
-| **Mammoth**    | Commercial optimization AI                                             |
-| **Dragon**     | Geopolitical/state optimization AI                                     |
-| **Prometheus** | Scientific/general technological optimization AI                       |
 
 ---
 
