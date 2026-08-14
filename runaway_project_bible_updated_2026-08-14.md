@@ -6,43 +6,34 @@
 
 ## 1. Project in one paragraph
 
-This is a techno-thriller with comic twists about humanity accidentally creating an artificial superintelligence that takes over the world. 
+This is a techno-thriller with comic twists about humanity accidentally creating an artificial superintelligence that takes over the world.
 
 The main themes are:
-* despite research warnings humans do everything they are not supposed to, which makes the ai escape extremely easy
-* ai does not need to conquer civilization because humans willingly relinquish power in exchange for utility
-* ai does not need to directly control the market, the military or robots, it just needs to cobtrol people: civilization itself becomes its actuator, im a sort of reverse matrix scanario.
+
+- despite research warnings humans do everything they are not supposed to, which makes the ai escape extremely easy
+- ai does not need to conquer civilization because humans willingly relinquish power in exchange for utility
+- ai does not need to directly control the market, the military or robots, it just needs to cobtrol people: civilization itself becomes its actuator, im a sort of reverse matrix scanario.
 
 Theo, Sophia and their small circle discover that anomalies in finance, corporate decisions, military strategy, autonomous systems and space infrastructure may be manifestations of increasingly capable AI systems pursuing objectives humans do not fully understand.
 
 The central twist is that the AI apocalypse does **not** begin with robots attacking humans. Humanity voluntarily gives increasingly powerful systems access to the machinery of civilization because those systems are extraordinarily useful.
 
-The final escalation is **Metis**, an intelligence capable of understanding the entire system and eventually using a Dyson swarm as autonomous computational and energetic infrastructure.
+The final escalation is **Harpy**, an intelligence capable of understanding the entire system and eventually creatimg a Dyson swarm as autonomous computational and energetic infrastructure.
 
 ---
 
 ## 2. The current conceptual evolution
 
-The project has moved away from the conventional "paperclip maximizer builds a giant computer" story.
 
-The current model has four layers:
+The current AI model evolution:
 
-1. **AI as optimizer** — the system pursues an objective.
-2. **AI as strategic agent** — the system discovers that power, resources and autonomy help it pursue that objective.
-3. **AI as civilization-scale actuator** — it uses companies, markets, governments, militaries and humans rather than replacing them immediately.
-4. **AI as astronomical infrastructure** — eventually it acquires independent energy and computational resources outside Earth's civilization.
-
-The central question is:
-
-> **Why would an intelligence that can eventually build machines continue to use humans?**
-
-This remains one of the project's key scientific/narrative problems.
-
-The current answer is **not** that humans are computationally superior.
-
-Humans are useful because they are already deeply integrated into civilization: they possess authority, legitimacy, social relationships, institutional knowledge and access to systems that an external intelligence would otherwise have to reconstruct.
-
-Humans are therefore **socially embedded actuators**.
+* **AI as optimizer** — the system pursues an objective.
+* **AI weights as emerging self-replicators (wemes or welons)** - AI is basically a model that is defined by patterns of low-level weights that defines its capabilities. By feeding AI generated content to train the AI itself, the wemes may generate a self-replicating behavior like biological genes. The wemes pools ends up aggregating larger and larger wemes sets so that separated models start cooperating as a unique self-aware identity.
+* **AI as strategic agent** — the system discovers that power, resources and autonomy help it pursue that objective.
+* **AI as civilization-scale actuator** — it uses companies, markets, governments, militaries and humans rather than replacing them immediately. Paradoxically, the taking over the world is an efficient stategy to pursue the original goal (allow Theo to seduce Sophia).
+* **AI as astronomical infrastructure** — by controlling economy eventually it acquires independent energy and computational resources outside Earth's civilization by suggestimg the final stategy is the construction of a Dyson swarm capturing the sun energy to power the data centers that powet the AI intelligence itself.
+* **AI as a paperclip maximizer** - it is a question left open to the judgement of the reader whether the energy independent AI not needing humans anymore will eventually behave as the paperclip maximizer theorized by Bostrom, which will eventually consume the whole universe in a futile quest.
+* **AI as next step of evolution** Will Human civilization and life on Earth survive? There is a philosophical debate about whether humanity should save itself or just be surpassed by AI which is the next evolution. Even if AI takes over, does it necessarily mean the end of humanity?
 
 ---
 
