@@ -242,7 +242,7 @@ Elon is therefore not stupid enough to miss the danger. He understands it — an
 
 A major evolution is that **Elon gets the swarm on his own**.
 
-He does not simply receive it as an instruction from Metis.
+He does not simply receive it as an instruction from AI.
 
 After Theo lays out the evidence for the Aegis/Skynet trajectory, Elon independently understands where the technology leads and pursues the swarm.
 
@@ -313,11 +313,14 @@ The loop closes.
 
 ---
 
-## 15. Justine
+## 15. Justine Musk
 
-After the Elon conversation, **Justine, Theo and Sophia return together in the Tesla**.
+Justine Musk is Elon Musk first ex wife in real life.
+In fiction is the character that allows Theo and Sophia to concfront Elon in a single conversation.
 
-They debrief.
+The conversatition may happen in a comical location, like Justine's Tesla car.
+
+After the Elon conversation, **Justine, Theo and Sophia debrief**.
 
 The obvious question is:
 
