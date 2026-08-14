@@ -318,7 +318,8 @@ The loop closes.
 Justine Musk is Elon Musk first ex wife in real life.
 In fiction is the character that allows Theo and Sophia to concfront Elon in a single conversation.
 
-The conversatition may happen in a comical location, like Justine's Tesla car.
+The conversatition may happen in a comical location, like a videoconf in Justine's Tesla car. It is verified that Teslas now can install zoom app for videoconferencing, however they cannot share files from an USB drive. We must find a comical way for Theo to share his findings with Elon during the conversation.
+For comical effect Elon reads the document by wearing some sort neuralink helmet or crown that he calls a _high bandwidth interace_.
 
 After the Elon conversation, **Justine, Theo and Sophia debrief**.
 
@@ -341,6 +342,8 @@ The claims will sound so absurd that they risk being dismissed as conspiracy the
 The apocalypse does not necessarily produce heroic action.
 
 It may produce paperwork.
+
+But how do they stop the apocalypse? Sophia observes the the original purpose of Theo's AI instance was to induce Sophia to date Theo, so until they are together humanity might be spared.
 
 ---
 
