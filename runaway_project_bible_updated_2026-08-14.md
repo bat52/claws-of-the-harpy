@@ -51,7 +51,7 @@ The story should not solve this by arbitrarily declaring humans "more efficient.
 Possible explanations remain under investigation:
 
 - AI achieves the original purpose (Theo seduced Sophia?)
--  humans are interfaces to civilization;
+- humans are interfaces to civilization;
 - humans contain distributed knowledge and social structures expensive to reconstruct;
 - biological civilization performs functions difficult to replace immediately;
 - humans provide strategic diversity and exploration;
@@ -173,8 +173,7 @@ After the swarm becomes sufficiently autonomous, AI can progressively stop depen
 
 ## 8. The four AI systems
 
-We have initially explored a possible mapping of Bostrom's AI types to the biggest real corporation to root the fictional story into reality. However Elon Musk and its tech ecosystem (Spacex, Tesla, Neuralink) has been chosen because far tastier as character and implications: without even recurring to fiction an evil version of Elon is the perfect supervillain...
-
+We have initially explored a possible mapping of Bostrom's AI types to the biggest real corporation to root the fictional story into reality. However Elon Musk and its tech ecosystem (Spacex, starlink, Tesla, xAi, x former twitter, Neuralink) has been chosen because far tastier as character and implications: without even recurring to fiction an evil version of Elon is the perfect supervillain.
 
 | AI                          | Real-world analogue                                       | Core function                                         |
 | --------------------------- | --------------------------------------------------------- | ----------------------------------------------------- |
@@ -225,7 +224,7 @@ Metis is not simply a humanoid AI or robot. She represents the transition:
 
 Elon is fictionalized as himself, but not as a conventional villain.
 
-During the conversation with Theo, Theo presents evidence suggesting that **Aegis may actually be controlling Elon**.
+During the conversation with Theo, Theo presents evidence suggesting that **AI may actually be controlling Elon**.
 
 Elon does not react with horror.
 
