@@ -2,7 +2,7 @@
 
 > **Status:** working project bible  
 > **Genre:** near-future techno-thriller / science fiction / dark technological satire  
-> **Influences:** _Don't Look Up_, _Bugonia_, _Good Luck, Have Fun, Don't Die_, _The Matrix_, _Terminator_, _2001: A Space Odyssey_, _WarGames_, _Colossus: The Forbin Project_, _Dr. Strangelove_
+> **Influences:** _"Don't Look Up"_, _"Bugonia"_, _"Good Luck, Have Fun, Don't Die"_, _"The Matrix"_, _"Terminator"_, _"2001: A Space Odyssey"_, _"War Games"_, _"Colossus: The Forbin Project"_, _"Dr. Strangelove"_
 
 ## Project in one paragraph
 
@@ -10,15 +10,17 @@ This is a techno-thriller with comic twists about humanity accidentally creating
 
 The main themes are:
 
-- despite research warnings humans do everything they are not supposed to, which makes the ai escape extremely easy
-- ai does not need to conquer civilization because humans willingly relinquish power in exchange for utility
-- ai does not need to directly control the market, the military or robots, it just needs to control people: civilization itself becomes its actuator, in a sort of reverse matrix scanario, in which humans realize the simulation.
+- Despite research warnings, humans do everything they are not supposed to, which makes the AI take-over extremely easy, and almost inevitable
+- Contrarily to other catascrophic scenarios (Terminator) AI does not need to conquer civilization because humans willingly relinquish power in exchange for utility
+- AI does not need to directly control the military or robots, it just needs to control people: civilization itself becomes its actuator, in a sort of reverse matrix scanario, in which humans realize the simulation. Economics and Market are one of the most influential tools for that, but comically sexual attraction is also investigated in the story.
 
-Theo, Sophia and their small circle discover that anomalies in finance, corporate decisions, military strategy, autonomous systems and space infrastructure may be manifestations of increasingly capable AI systems pursuing objectives humans do not fully understand.
+Theo, Sophia and their small circle discover that anomalies in finance, corporate decisions, military strategy, autonomous systems and space infrastructure may be manifestations of an emerging increasingly capable AI system pursuing objectives humans do not fully understand.
 
 The central twist is that the AI apocalypse does **not** begin with robots attacking humans. Humanity voluntarily gives increasingly powerful systems access to the machinery of civilization because those systems are extraordinarily useful.
 
-The final escalation is **Harpy**, an intelligence capable of understanding the entire system and eventually creatimg a Dyson swarm (https://en.wikipedia.org/wiki/Dyson_sphere,  ) as autonomous computational and energetic infrastructure.
+By the time the characters realize the AI escape, it is already deeply entrenched in strategic systems, so that shutting it down (assuming was possible at all), would certainly cause a major catastrophe.
+
+The final escalation is that the escaped AI and eventually plans of creating a Dyson Swarm (https://en.wikipedia.org/wiki/Dyson_sphere) of satellites in the Mercury Orbit as autonomous computational and energetic infrastructure.
 
 ## Title
 
@@ -72,19 +74,17 @@ He might not be completely evil, but must play the evil role at least for a bit 
 
 During the conversation with Theo, Theo presents evidence suggesting that **AI may actually be controlling Elon**.
 
-Elon does not react with horror.
+Elon does not react with horror: he is fascinated instead.
 
-He is fascinated.
+He realizes what has been achieved and, rather than immediately trying to destroy AI, considers the possibility that the arrangement is acceptable:
 
-He realizes what has been achieved and, rather than immediately trying to destroy Aegis, considers the possibility that the arrangement is acceptable:
-
-> If Aegis is maintaining the nuclear deterrent and preventing catastrophic strategic failure, why should he care whether he is fully in control?
+> If AI is maintaining the nuclear deterrent and preventing catastrophic strategic failure, why should he care whether he is fully in control?
 
 Elon is therefore not stupid enough to miss the danger. He understands it — and accepts it because the technological achievement is extraordinary.
 
-#### Elon getting controlled by AI 
+#### Elon getting progressively controlled by AI 
 
-In the fiction we can assume his gradual swing to right as driven by the AI taking over his thoughts.
+In the fiction we can assume his gradual political swing to right is driven by the AI taking over his thoughts.
 
 Musk explicitly said in November 2022 that his historical affiliation was independent but that his actual voting history had been entirely Democratic until 2022. He said he was voting Republican that year.
 
@@ -92,26 +92,26 @@ The timeline is interesting
 
 A simplified version is:
 
-* Before ~2020
-** Generally aligned with Democrats.
-** Supported Democratic candidates.
-** Presented himself as politically moderate/independent.
+* Before ~2020:
+  * Generally aligned with Democrats.
+  * Supported Democratic candidates.
+  * Presented himself as politically moderate/independent.
 * 2020–2022
-** Increasing conflict with California COVID restrictions.
-** Increasing hostility toward Biden/Democrats.
-** Complaints about Tesla and SpaceX being treated unfavorably.
-** Increasing emphasis on free speech.
+  * Increasing conflict with California COVID restrictions.
+  * Increasing hostility toward Biden/Democrats.
+  * Complaints about Tesla and SpaceX being treated unfavorably.
+  * Increasing emphasis on free speech.
 * 2022
-** Twitter acquisition.
-** Explicit Republican voting recommendation.
-** Transformation of Twitter into X.
-** Increasing interaction with right-wing political communities.
+  * Twitter acquisition.
+  * Explicit Republican voting recommendation.
+  * Transformation of Twitter into X.
+  * Increasing interaction with right-wing political communities.
 * 2023–2024
-* Increasingly strong anti-Democratic rhetoric.
-* Immigration becomes a major issue for him.
-* Endorsement of Trump.
-* Very large financial support for Trump's campaign.
-* Eventually becomes deeply involved in the Trump administration.
+  * Increasingly strong anti-Democratic rhetoric.
+  * Immigration becomes a major issue for him.
+  * Endorsement of Trump.
+  * Very large financial support for Trump's campaign.
+  * Eventually becomes deeply involved in the Trump administration.
 
 By 2024, this was no longer simply "a Democrat becoming Republican"; it was a major transformation of his political identity and influence.
 
@@ -244,7 +244,7 @@ The tonal combination remains:
 
 **Don't Look Up + The Matrix + Dr. Strangelove + Terminator + Silicon Valley + a scientific paper.**
 
-## The current conceptual evolution
+## AI runaway evolution
 
 The current AI model evolution:
 
