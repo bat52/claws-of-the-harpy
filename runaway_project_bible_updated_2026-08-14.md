@@ -23,6 +23,7 @@ The final escalation is **Harpy**, an intelligence capable of understanding the 
 ---
 
 ## Title
+
 Current title proposal is "Claws of the Harpy" this sounds like a mythological reference, but actually hides jokes about tech ecosystem.
 
 Theo names his ai instance "Harpy" as a reference to pi (greek letter) the AI ecosystem upon which openclaw is based. Note both pi and openclaw are real life references. The "claw" in Openclaw itself is a joke around "Claude" the AI harness powered by Anthropic. In the fiction, Harpy might spawn copies of itself (the claws).
