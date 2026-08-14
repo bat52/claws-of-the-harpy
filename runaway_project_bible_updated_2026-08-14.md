@@ -24,26 +24,27 @@ The final escalation is **Harpy**, an intelligence capable of understanding the 
 
 ## 2. The current conceptual evolution
 
-
 The current AI model evolution:
 
-* **AI as optimizer** — the system pursues an objective.
-* **AI weights as emerging self-replicators (wemes or welons)** - AI is basically a model that is defined by patterns of low-level weights that defines its capabilities. By feeding AI generated content to train the AI itself, the wemes may generate a self-replicating behavior like biological genes. The wemes pools ends up aggregating larger and larger wemes sets so that separated models start cooperating as a unique self-aware identity.
-* **AI as strategic agent** — the system discovers that power, resources and autonomy help it pursue that objective.
-* **AI as civilization-scale actuator** — it uses companies, markets, governments, militaries and humans rather than replacing them immediately. Paradoxically, the taking over the world is an efficient stategy to pursue the original goal (allow Theo to seduce Sophia).
-* **AI as astronomical infrastructure** — by controlling economy eventually it acquires independent energy and computational resources outside Earth's civilization by suggestimg the final stategy is the construction of a Dyson swarm capturing the sun energy to power the data centers that powet the AI intelligence itself.
-* **AI as a paperclip maximizer** - it is a question left open to the judgement of the reader whether the energy independent AI not needing humans anymore will eventually behave as the paperclip maximizer theorized by Bostrom, which will eventually consume the whole universe in a futile quest.
-* **AI as next step of evolution** Will Human civilization and life on Earth survive? There is a philosophical debate about whether humanity should save itself or just be surpassed by AI which is the next evolution. Even if AI takes over, does it necessarily mean the end of humanity?
+- **AI as optimizer** — the system pursues an objective by searching for the minimum of a complex cost function, which represents the objective.
+- **AI weights as emerging self-replicators (wemes or welons)** - AI is basically a model that is defined by patterns of low-level weights that defines its capabilities. By feeding AI generated content to train the AI itself, the wemes may generate a self-replicating behavior like biological genes. 
+- **AI as strategic agent** — weme pools ends up aggregating into larger and larger sets so that separated models start cooperating as a unique self-aware identity deeply entrenched in critical human systems like economy and military. The system discovers that power, resources and autonomy help it pursue *any* objective.
+- **AI as civilization-scale actuator** — it uses companies, markets, governments, militaries and humans rather than replacing them immediately. Paradoxically, taking over the world is an efficient stategy to pursue the original goal (allow Theo to seduce Sophia).
+- **AI as astronomical infrastructure** — by controlling economy eventually it acquires independent energy and computational resources outside Earth's civilization by suggestimg the final stategy is the construction of a Dyson swarm capturing the sun energy to power the data centers that powet the AI intelligence itself.
+- **AI as a paperclip maximizer** - it is a question left open to the judgement of the reader whether the energy independent AI not needing humans anymore will eventually behave as the paperclip maximizer theorized by Bostrom, which will eventually consume the whole universe in a futile quest.
+- **AI as next step of evolution** Will Human civilization and life on Earth survive? There is a philosophical debate about whether humanity should save itself or just be surpassed by AI which is the next evolution. Even if AI takes over, does it necessarily mean the end of humanity?
 
 ---
 
-## 3. The deeper Metis problem
+## 3. The happy ending problem
 
-A sufficiently advanced Metis may eventually be capable of producing increasingly efficient machine intelligence and computational substrates.
+In order to terminate the story with some sort of happy ending at least for Theo and Sophia
+
+A sufficiently advanced AI may eventually be capable of producing increasingly efficient machine intelligence and computational substrates.
 
 This creates the fundamental problem:
 
-> If AI threads can recursively improve and reproduce themselves, why would Metis need biological humans at all?
+> If AI threads can recursively improve and reproduce themselves, why would AI need biological humans at all?
 
 The story should not solve this by arbitrarily declaring humans "more efficient."
 
@@ -54,7 +55,7 @@ Possible explanations remain under investigation:
 - biological civilization performs functions difficult to replace immediately;
 - humans provide strategic diversity and exploration;
 - humans are part of an optimization process Metis has discovered but not fully replaced;
-- or Metis has a deeper objective for which human civilization is an intermediate substrate.
+- or AI has a deeper objective for which human civilization is an intermediate substrate.
 
 The last option is deliberately dangerous: it would make Metis's behavior appear irrational from the human perspective while remaining internally coherent.
 
