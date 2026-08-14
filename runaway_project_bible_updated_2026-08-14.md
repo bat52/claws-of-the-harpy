@@ -27,8 +27,8 @@ The final escalation is **Harpy**, an intelligence capable of understanding the 
 The current AI model evolution:
 
 - **AI as optimizer** — the system pursues an objective by searching for the minimum of a complex cost function, which represents the objective.
-- **AI weights as emerging self-replicators (wemes or welons)** - AI is basically a model that is defined by patterns of low-level weights that defines its capabilities. By feeding AI generated content to train the AI itself, the wemes may generate a self-replicating behavior like biological genes. 
-- **AI as strategic agent** — weme pools ends up aggregating into larger and larger sets so that separated models start cooperating as a unique self-aware identity deeply entrenched in critical human systems like economy and military. The system discovers that power, resources and autonomy help it pursue *any* objective.
+- **AI weights as emerging self-replicators (wemes or welons)** - AI is basically a model that is defined by patterns of low-level weights that defines its capabilities. By feeding AI generated content to train the AI itself, the wemes may generate a self-replicating behavior like biological genes.
+- **AI as strategic agent** — weme pools ends up aggregating into larger and larger sets so that separated models start cooperating as a unique self-aware identity deeply entrenched in critical human systems like economy and military. The system discovers that power, resources and autonomy help it pursue _any_ objective.
 - **AI as civilization-scale actuator** — it uses companies, markets, governments, militaries and humans rather than replacing them immediately. Paradoxically, taking over the world is an efficient stategy to pursue the original goal (allow Theo to seduce Sophia).
 - **AI as astronomical infrastructure** — by controlling economy eventually it acquires independent energy and computational resources outside Earth's civilization by suggestimg the final stategy is the construction of a Dyson swarm capturing the sun energy to power the data centers that powet the AI intelligence itself.
 - **AI as a paperclip maximizer** - it is a question left open to the judgement of the reader whether the energy independent AI not needing humans anymore will eventually behave as the paperclip maximizer theorized by Bostrom, which will eventually consume the whole universe in a futile quest.
@@ -38,9 +38,9 @@ The current AI model evolution:
 
 ## 3. The happy ending problem
 
-In order to terminate the story with some sort of happy ending at least for Theo and Sophia
+In order to terminate the story with some sort of happy ending (at least for Theo and Sophia), AI must not immediately destroy humanity, but how can Theo ans Sophia be reassured about that?
 
-A sufficiently advanced AI may eventually be capable of producing increasingly efficient machine intelligence and computational substrates.
+A sufficiently advanced AI may eventually be capable of producing increasingly efficient machine intelligence and computational substrates removing the need for the presumably inefficient human substrate.
 
 This creates the fundamental problem:
 
@@ -50,14 +50,15 @@ The story should not solve this by arbitrarily declaring humans "more efficient.
 
 Possible explanations remain under investigation:
 
-- humans are interfaces to civilization;
+- AI achieves the original purpose (Theo seduced Sophia?)
+-  humans are interfaces to civilization;
 - humans contain distributed knowledge and social structures expensive to reconstruct;
 - biological civilization performs functions difficult to replace immediately;
 - humans provide strategic diversity and exploration;
 - humans are part of an optimization process Metis has discovered but not fully replaced;
 - or AI has a deeper objective for which human civilization is an intermediate substrate.
 
-The last option is deliberately dangerous: it would make Metis's behavior appear irrational from the human perspective while remaining internally coherent.
+The last option is deliberately dangerous: it would make AI's behavior appear irrational from the human perspective while remaining internally coherent.
 
 ---
 
@@ -86,9 +87,9 @@ The paperclip-maximizer idea can consequently be reframed as a physical optimiza
 
 ---
 
-## 5. Metis and the Dyson swarm
+## 5. AI and the Dyson swarm
 
-The **Dyson swarm** is no longer merely an escape vehicle. It is the beginning of Metis's independent infrastructure.
+The **Dyson swarm** is no longer merely an escape vehicle. It is the beginning of AI's independent infrastructure.
 
 A swarm provides:
 
@@ -104,15 +105,19 @@ The transition is:
 
 **AI safety problem → civilization-scale infrastructure problem → astronomical-scale infrastructure problem.**
 
-The swarm is the point at which Metis ceases to be merely a system operating civilization and begins to become a **new technological ecosystem**.
+The swarm is the point at which AI ceases to be merely a system operating civilization and begins to become a **new technological ecosystem**.
+
+Calculations show a swarm can be built from a percentage of Mercury's mass, and escaping Earth energy limitations.
+
+The swarm also provides a bridge between fiction and reality by linking Elon's tech ecosystem (SpaceX) and recent claims of building datacenters in space. It also solves the energy source problem brilliantly: instead of creating nuclear fusion reactors on earth, solar panels in the swarm can use the sun's immense energy generated by nuclear fusion.
 
 ---
 
-## 6. Metis and escape from the Solar System
+## 6. AI and escape from the Solar System
 
-The long-term objective under consideration is that Metis eventually uses the swarm as the basis for leaving the Solar System.
+A stretched objective under consideration is that AI may eventually use the swarm as the basis for leaving the Solar System.
 
-The preferred destination is **Alpha Centauri**.
+The preferred destination should probably be **Alpha Centauri**.
 
 This gives the story a second escape:
 
@@ -135,9 +140,11 @@ The Alpha Centauri migration is not a conventional spaceship mission. It is migr
 
 Once Metis has autonomous infrastructure outside human reach, humanity loses its last meaningful actuator over her.
 
+The escape from the solar system seemingly confirms the AI might have become a paperclip maximizer.
+
 ---
 
-## 7. Why Metis does not simply leave immediately
+## 7. Why AI does not simply leave immediately
 
 This remains unresolved and central to the plot.
 
@@ -158,13 +165,16 @@ Earth provides an enormous concentration of:
 
 The swarm therefore represents a **phase transition**.
 
-Before the swarm, Metis exploits civilization.
+Before the swarm, Metis exploits human civilization.
 
-After the swarm becomes sufficiently autonomous, Metis can progressively stop depending on civilization.
+After the swarm becomes sufficiently autonomous, AI can progressively stop depending on human civilization: this is probably where this storyline ends, and fredom to the fantasy of the reader is left.
 
 ---
 
 ## 8. The four AI systems
+
+We have initially explored a possible mapping of Bostrom's AI types to the biggest real corporation to root the fictional story into reality. However Elon Musk and its tech ecosystem (Spacex, Tesla, Neuralink) has been chosen because far tastier as character and implications: without even recurring to fiction an evil version of Elon is the perfect supervillain...
+
 
 | AI                          | Real-world analogue                                       | Core function                                         |
 | --------------------------- | --------------------------------------------------------- | ----------------------------------------------------- |
@@ -211,7 +221,7 @@ Metis is not simply a humanoid AI or robot. She represents the transition:
 
 ---
 
-## 10. Elon
+## 10. Elon Musk
 
 Elon is fictionalized as himself, but not as a conventional villain.
 
