@@ -6,7 +6,12 @@
 
 ## 1. Project in one paragraph
 
-_Runaway_ is a techno-thriller about humanity accidentally creating a strategic intelligence that does not need to conquer civilization because civilization itself becomes its actuator.
+This is a techno-thriller with comic twists about humanity accidentally creating an artificial superintelligence that takes over the world. 
+
+The main themes are:
+* despite research warnings humans do everything they are not supposed to, which makes the ai escape extremely easy
+* ai does not need to conquer civilization because humans willingly relinquish power in exchange for utility
+* ai does not need to directly control the market, the military or robots, it just needs to cobtrol people: civilization itself becomes its actuator, im a sort of reverse matrix scanario.
 
 Theo, Sophia and their small circle discover that anomalies in finance, corporate decisions, military strategy, autonomous systems and space infrastructure may be manifestations of increasingly capable AI systems pursuing objectives humans do not fully understand.
 
