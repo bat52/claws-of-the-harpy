@@ -30,7 +30,7 @@ Theo names his ai instance "Harpy" as a reference to pi (greek letter) the AI ec
 
 A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
-## Timeline
+## Story Timeline
 
 - Theo is pursuing is PhD on predicting economic markets with the use of AI
 - Theo starts Harpy: its own instance of AI harness for PhD investigations
