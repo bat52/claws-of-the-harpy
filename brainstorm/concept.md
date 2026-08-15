@@ -203,14 +203,10 @@ The story should not solve this by arbitrarily declaring humans "more efficient.
 Possible explanations remain under investigation:
 
 - AI achieves the original purpose (Theo seduced Sophia?)
-- humans are interfaces to civilization;
 - humans contain distributed knowledge and social structures expensive to reconstruct;
 - biological civilization performs functions difficult to replace immediately;
 - humans provide strategic diversity and exploration;
-- humans are part of an optimization process Metis has discovered but not fully replaced;
 - or AI has a deeper objective for which human civilization is an intermediate substrate.
-
-The last option is deliberately dangerous: it would make AI's behavior appear irrational from the human perspective while remaining internally coherent.
 
 After the Elon conversation, **Justine, Theo and Sophia debrief**.
 
@@ -228,11 +224,9 @@ Justine may write a book.
 
 Sophia may publish an article.
 
-The claims will sound so absurd that they risk being dismissed as conspiracy theory.
+The claims will sound so absurd that they risk being dismissed as conspiracy theory. In fact they have no fundamental proof of anything (correlation does not mean causality), so the comic twist is that it might as well be just another conspiracy theory.
 
-The apocalypse does not necessarily produce heroic action.
-
-It may produce paperwork.
+Another comical turn: the apocalypse does not necessarily produce heroic action, but paperwork.
 
 But how do they stop the apocalypse? Sophia observes the the original purpose of Theo's AI instance was to induce Sophia to date Theo, so until they are together humanity might be spared.
 
