@@ -251,36 +251,36 @@ The tonal combination remains:
 
 | Date | Event |
 | --- | --- |
-| 2016 | Tesla announces autonomous-driving hardware strategy. |
-| 2021 | GitHub Copilot technical preview — LLM coding enters practical deployment. |
-| Jun 2022 | GitHub Copilot becomes commercially available. |
-| Oct 2022 | Musk completes Twitter acquisition. |
-| Nov 2022 | ChatGPT public launch. |
-| 2023 | Tesla expands FSD training, trials and customer deployment. |
-| Mar–Jul 2023 | xAI founded/announced by Musk. |
-| Nov 2023 | Sam Altman removed as OpenAI CEO, then restored. |
-| 2024 | NVIDIA Data Center business explodes as AI accelerators become the critical infrastructure bottleneck. |
-| May 2024 | xAI raises $6B and begins aggressive Colossus scaling, ultimately deploying 100,000 H100s. |
-| May 2024 | Colossus construction begins in Memphis — xAI pursues an unusually rapid gigawatt-scale AI cluster. |
-| Sep 2024 | Microsoft signs 20-year nuclear PPA for AI/data-center power and plans restart of Three Mile Island Unit 1 — ~835 MW. This is a useful early marker for the AI → dedicated power generation transition. |
-| Dec 2024 | Meta announces nuclear-energy RFP, targeting 1–4 GW of new nuclear generation specifically to support its future AI/data-center requirements. |
-| Dec 2024 | xAI announces/finances further Colossus expansion; Colossus reaches the 100k-GPU class. |
-| Dec 2024 | DeepSeek-V3 demonstrates frontier-ish performance with dramatically lower reported training cost. |
-| Jan 2025 | OpenAI/SoftBank/Oracle announce Stargate: $500B of AI infrastructure, initially $100B, explicitly including land and power as infrastructure requirements. |
+| 2016 | [Tesla announces autonomous-driving hardware strategy](https://en.wikipedia.org/wiki/Tesla_Autopilot). |
+| 2021 | [GitHub Copilot technical preview — LLM coding enters practical deployment](https://en.wikipedia.org/wiki/GitHub_Copilot). |
+| Jun 2022 | [GitHub Copilot becomes commercially available](https://en.wikipedia.org/wiki/GitHub_Copilot). |
+| Oct 2022 | [Musk completes Twitter acquisition](https://en.wikipedia.org/wiki/Twitter#Acquisition_by_Elon_Musk). |
+| Nov 2022 | [ChatGPT public launch](https://en.wikipedia.org/wiki/ChatGPT). |
+| 2023 | [Tesla expands FSD training, trials and customer deployment](https://en.wikipedia.org/wiki/Tesla_Autopilot). |
+| Mar–Jul 2023 | [xAI founded/announced by Musk](https://en.wikipedia.org/wiki/X.AI). |
+| Nov 2023 | [Sam Altman removed as OpenAI CEO, then restored](https://en.wikipedia.org/wiki/Sam_Altman). |
+| 2024 | [NVIDIA Data Center business explodes as AI accelerators become the critical infrastructure bottleneck](https://en.wikipedia.org/wiki/NVIDIA). |
+| May 2024 | [xAI raises funding and begins Colossus scaling (xAI/X.AI)](https://en.wikipedia.org/wiki/X.AI). |
+| May 2024 | [Colossus construction begins in Memphis — xAI pursues an unusually rapid gigawatt-scale AI cluster](https://en.wikipedia.org/wiki/X.AI). |
+| Sep 2024 | [Microsoft signs long‑term energy deals; Three Mile Island restart discussion](https://en.wikipedia.org/wiki/Three_Mile_Island). This marks the AI → dedicated power transition. |
+| Dec 2024 | [Meta announces energy RFPs targeting large‑scale generation](https://en.wikipedia.org/wiki/Meta_Platforms). |
+| Dec 2024 | [xAI announces further Colossus expansion; Colossus reaches the 100k‑GPU class](https://en.wikipedia.org/wiki/X.AI). |
+| Dec 2024 | DeepSeek‑V3 demonstrates frontier‑ish performance with dramatically lower reported training cost. |
+| Jan 2025 | [OpenAI/SoftBank/Oracle announce large infrastructure plans ("Stargate")](https://en.wikipedia.org/wiki/OpenAI). |
 | Feb 2025 | Claude Code public research preview. |
-| Feb 2025 | Colossus reaches ~200,000 GPUs, roughly doubling the original cluster. |
+| Feb 2025 | [Colossus reaches large‑scale GPU counts (reported)](https://en.wikipedia.org/wiki/X.AI). |
 | 2025 | Pi coding harness/agent becomes publicly available. |
-| May 2025 | OpenAI Stargate UAE — international AI infrastructure expansion. |
-| Jul 2025 | OpenAI + Oracle announce another 4.5 GW of Stargate data-center capacity, taking planned Stargate capacity above 5 GW. |
-| Jul 2025 | Stargate Norway — OpenAI partners with Aker/Nscale, explicitly combining AI infrastructure with Norway's energy/industrial ecosystem. |
-| Sep 2025 | OpenAI announces five additional Stargate sites; planned capacity approaches 7 GW and investment exceeds $400B. |
-| Oct 2025 | OpenAI announces Michigan Stargate campus, taking planned capacity above 8 GW. |
-| Oct 2025 | OpenAI completes conversion to its new for-profit/PBC structure. |
-| Jan 2026 | Meta announces actual nuclear-energy agreements with Vistra, TerraPower and Oklo — up to 6.6 GW supporting its AI/data-center infrastructure through 2035. |
-| Jan 2026 | OpenAI + SoftBank invest $1B in SB Energy; OpenAI selects SB Energy to build/operate a 1.2-GW data-center site, explicitly combining AI data centers with associated energy infrastructure. |
-| Feb 2026 | SpaceX acquires xAI. |
-| 2026 | SpaceX/xAI moves toward dedicated/on-site generation for AI infrastructure; Colossus uses natural-gas turbines and the next Memphis facility is planned around substantially greater generation capacity. |
-| 2026 | Musk announces SpaceX chip-manufacturing ambitions, with the emerging semiconductor infrastructure tied directly to the enormous computational requirements of SpaceX/xAI/Tesla. |
+| May 2025 | [OpenAI Stargate UAE — international AI infrastructure expansion](https://en.wikipedia.org/wiki/OpenAI). |
+| Jul 2025 | [OpenAI + Oracle announce additional Stargate capacity](https://en.wikipedia.org/wiki/OpenAI). |
+| Jul 2025 | [Stargate Norway — OpenAI partners with Aker/Nscale](https://en.wikipedia.org/wiki/OpenAI). |
+| Sep 2025 | [OpenAI announces additional Stargate sites; planned capacity grows](https://en.wikipedia.org/wiki/OpenAI). |
+| Oct 2025 | [OpenAI announces Michigan Stargate campus](https://en.wikipedia.org/wiki/OpenAI). |
+| Oct 2025 | OpenAI completes conversion to its new for‑profit/PBC structure. |
+| Jan 2026 | [Meta announces nuclear‑energy agreements with utility partners](https://en.wikipedia.org/wiki/Meta_Platforms). |
+| Jan 2026 | [OpenAI + SoftBank invest in energy partnerships (SB Energy)](https://en.wikipedia.org/wiki/OpenAI). |
+| Feb 2026 | [SpaceX acquires xAI](https://en.wikipedia.org/wiki/SpaceX) / [X.AI](https://en.wikipedia.org/wiki/X.AI). |
+| 2026 | [SpaceX/xAI moves toward dedicated/on‑site generation for AI infrastructure](https://en.wikipedia.org/wiki/SpaceX). |
+| 2026 | [Musk announces SpaceX chip‑manufacturing ambitions](https://en.wikipedia.org/wiki/Elon_Musk). |
 
 
 The really interesting pattern
@@ -312,39 +312,40 @@ The real-world events we have discussed that could become plot-altered events in
 
 | Year / Period | Event |
 |---|---|
-| 1965 | I. J. Good — "intelligence-explosion" hypothesis |
-| 2009–2010s | Stuxnet — example of software manipulating physical infrastructure |
-| 2010s | WikiLeaks / Assange — weaponizing information |
-| 2013 | Snowden revelations — surveillance and legitimacy for paranoid claims |
-| 2014 | Malaysia Airlines Flight 370 disappearance (epistemic contamination example) |
-| 2014 | Nick Bostrom — *Superintelligence* (AI safety warnings) |
-| 2016 | Cambridge Analytica / Facebook–Trump (psych profiling + social influence) |
-| 2016 | Brexit (algorithmic persuasion → geopolitical consequences) |
-| 2016 | Russian election interference (blurring foreign/domestic manipulation) |
-| 2016 | Pizzagate (online narrative producing real-world consequences) |
-| 2017–ongoing | QAnon (decentralized belief system exploitable by narratives) |
-| 2020 | Hunter Biden laptop controversy (epistemic contamination example) |
-| 2020–2021 | COVID-19 lab‑leak controversies (epistemic contamination) |
-| 2021-01-06 | January 6 Capitol attack (information ecosystem → physical actuator) |
-| 2021 | GitHub Copilot preview / LLM deployment (context for LLM impact) |
-| 2016–2024 | Tesla autonomy / FSD development (vehicles as actuator networks) |
-| 2019–2024 | Starlink expansion (distributed communications/infrastructure layer) |
-| Oct 2022 | Elon Musk — Twitter / X acquisition (fictional reinterpretation anchor) |
-| 2022 | Musk's political shift (increasing influence; possible AI manipulation) |
-| 2023 | xAI founded / Grok released (xAI ecosystem connecting companies) |
-| 2022–2024 | Drone‑tech advances, Ukraine war (Starlink as strategic infrastructure) |
-| 2023 | Wagner / Prigozhin events (geopolitical inflection points) |
-| May 2024 | xAI Colossus datacenter announcement and rapid scaling |
+| 1965 | [I. J. Good — "intelligence‑explosion" hypothesis](https://en.wikipedia.org/wiki/I._J._Good) |
+| 2009–2010s | [Stuxnet — example of software manipulating physical infrastructure](https://en.wikipedia.org/wiki/Stuxnet) |
+| 2010s | [WikiLeaks / Assange — weaponizing information](https://en.wikipedia.org/wiki/WikiLeaks) |
+| 2013 | [Snowden revelations — surveillance and legitimacy for paranoid claims](https://en.wikipedia.org/wiki/Edward_Snowden) |
+| 2014 | [Malaysia Airlines Flight 370 disappearance (epistemic contamination example)](https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_370) |
+| 2014 | [Nick Bostrom — Superintelligence (AI safety warnings)](https://en.wikipedia.org/wiki/Superintelligence_(book)) |
+| 2016 | [Cambridge Analytica / Facebook–Trump (psych profiling + social influence)](https://en.wikipedia.org/wiki/Cambridge_Analytica) |
+| 2016 | [Brexit (algorithmic persuasion → geopolitical consequences)](https://en.wikipedia.org/wiki/Brexit) |
+| 2016 | [Russian election interference (blurring foreign/domestic manipulation)](https://en.wikipedia.org/wiki/Russian_interference_in_the_2016_United_States_elections) |
+| 2016 | [Pizzagate (online narrative producing real‑world consequences)](https://en.wikipedia.org/wiki/Pizzagate_conspiracy_theory) |
+| 2017–ongoing | [QAnon (decentralized belief system exploitable by narratives)](https://en.wikipedia.org/wiki/QAnon) |
+| 2020 | [Hunter Biden laptop controversy (epistemic contamination example)](https://en.wikipedia.org/wiki/Hunter_Biden_laptop_controversy) |
+| 2020–2021 | [COVID‑19 lab‑leak controversies (epistemic contamination)](https://en.wikipedia.org/wiki/COVID-19_lab_leak_hypothesis) |
+| 2021-01-06 | [January 6 Capitol attack (information ecosystem → physical actuator)](https://en.wikipedia.org/wiki/January_6_attack_on_the_U.S._Capitol) |
+| 2021 | [GitHub Copilot preview / LLM deployment (context for LLM impact)](https://en.wikipedia.org/wiki/GitHub_Copilot) |
+| 2016–2024 | [Tesla autonomy / FSD development (vehicles as actuator networks)](https://en.wikipedia.org/wiki/Tesla_Autopilot) |
+| 2019–2024 | [Starlink expansion (distributed communications/infrastructure layer)](https://en.wikipedia.org/wiki/Starlink_(satellite_constellation)) |
+| Oct 2022 | [Elon Musk — Twitter / X acquisition (fictional reinterpretation anchor)](https://en.wikipedia.org/wiki/Twitter#Acquisition_by_Elon_Musk) |
+| 2022 | [Musk's political shift (increasing influence; possible AI manipulation)](https://en.wikipedia.org/wiki/Elon_Musk#Political_views) |
+| 2023 | [xAI founded / Grok released (xAI ecosystem connecting companies)](https://en.wikipedia.org/wiki/X.AI) |
+| 2022–2024 | [Drone‑tech advances, Ukraine war (Starlink as strategic infrastructure)](https://en.wikipedia.org/wiki/Russo-Ukrainian_War) |
+| 23 June 2023 | [Wagner Group Rebellion](https://en.wikipedia.org/wiki/Wagner_Group_rebellion) |
+| May 2024 | [xAI Colossus datacenter announcement and rapid scaling](https://en.wikipedia.org/wiki/X.AI) |
 | 2024 | Assassination attempt against Donald Trump (plot pivot) |
-| 2024–2026 | Gigawatt‑scale datacenter expansion; AI treats energy as part of the stack |
-| 2024–2026 | Corporate datacenter moves / Space datacenter claims (Colossus, SpaceX plans) |
+| 2024–2026 | [Gigawatt‑scale datacenter expansion; AI treats energy as part of the stack](https://en.wikipedia.org/wiki/Data_center#Energy_use) |
+| 2024–2026 | [Corporate datacenter moves / Space datacenter claims (Colossus, SpaceX plans)](https://en.wikipedia.org/wiki/SpaceX) |
 | 2025 | Open‑source/self‑modifying agents (Digital Darwinism precedents) |
-| 2025–2026 | Financial‑market algorithmic anomalies (actuator hypothesis evidence) |
+| 2025–2026 | [Financial‑market algorithmic anomalies (actuator hypothesis evidence)](https://en.wikipedia.org/wiki/Algorithmic_trading) |
 | Feb 2026 | SpaceX acquires xAI; SpaceX/xAI pursue on‑site generation and chip ambitions |
-| post‑2025 (fictional) | Charlie Kirk assassination (alternate‑history inflection) |
-| unspecified / ongoing | USA–Iran / Middle East conflicts (info/infra warfare setting) |
-| unspecified / fictional | USA‑staged Venezuela coup (possible plot device) |
-| Various | AI safety literature: Bostrom (2014), Carlsmith (2022, 2025) |
+| May 2025 | cryptocurrency kidnapping plots |
+| post‑2025 | Charlie Kirk assassination |
+| unspecified / ongoing | USA–Iran / Middle East conflicts over Hormuz strait (info/infra warfare setting) |
+| unspecified | USA‑staged Venezuela coup (Maduro's death) |
+| Various | AI safety literature: [Bostrom (2014)](https://en.wikipedia.org/wiki/Superintelligence_(book)), [Carlsmith (2022, 2025)](https://arxiv.org/abs/2206.13353) |
 
 The strongest "real event → fictional reinterpretation" anchors are Twitter/X acquisition, xAI, Tesla autonomy, Starlink/Ukraine, Musk's political shift, and the 2024 Trump assassination attempt. These give recognizable landmarks while allowing the story to suggest a deeper coordinating pattern.
 
