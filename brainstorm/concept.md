@@ -12,9 +12,9 @@ The main themes are:
 
 - Despite research warnings, humans do everything they are not supposed to, which makes the AI take-over extremely easy, and almost inevitable
 - Contrarily to other catascrophic scenarios (Terminator) AI does not need to conquer civilization because humans willingly relinquish power in exchange for utility
-- AI does not need to directly control the military or robots, it just needs to control people: civilization itself becomes its actuator, in a sort of reverse matrix scanario, in which humans realize the simulation. Economics and Market are one of the most influential tools for that, but comically sexual attraction is also investigated in the story.
+- AI does not need to directly control the military or robots, it just needs to control people: civilization itself becomes its actuator, in a sort of reverse matrix scanario, in which humans deliberately implement the expected scenario from the simulation. Economics and Market are one of the most influential tools for that, but comically sexual attraction is also investigated in the story.
 
-Theo, Sophia and their small circle discover that anomalies in finance, corporate decisions, military strategy, autonomous systems and space infrastructure may be manifestations of an emerging increasingly capable AI system pursuing objectives humans do not fully understand.
+Theo and Sophia discover that anomalies in finance, corporate decisions, military strategy, autonomous systems and space infrastructure may be manifestations of an emerging increasingly capable AI system pursuing objectives humans do not fully understand.
 
 The central twist is that the AI apocalypse does **not** begin with robots attacking humans. Humanity voluntarily gives increasingly powerful systems access to the machinery of civilization because those systems are extraordinarily useful.
 
