@@ -118,7 +118,7 @@ By 2024, this was no longer simply "a Democrat becoming Republican"; it was a ma
 
 #### Elon and the swarm
 
-A major evolution is that **Elon gets the swarm on his own**, as the 'inevitable' consequence of an AI seeking power.
+A major evolution is that concludes a dyson swarm, is the 'inevitable' consequence of an AI seeking power, and being limited by access to energy.
 He is fascinated by it, and sees AI as the next step of human evolution.
 At the same time claims his involvement in the AI race is a necessity to avoid the existential risk of an AI runaway.
 In his perception the AI runaway risk became more important than avoiding climate change, to which he was previously devoted (Tesla, SolarCity).
@@ -136,7 +136,7 @@ This creates deliberate ambiguity:
 
 ### Theo
 
-Theo is a PhD student in economics. He is investigating wether it is possible to predict market using AI.
+Theo is a PhD student in economics. He is investigating whether it is possible to predict market using AI.
 
 His investigation gradually reveals that several apparently unrelated systems form a coherent strategic pattern.
 
