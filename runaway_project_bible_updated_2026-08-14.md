@@ -261,6 +261,65 @@ The current AI model evolution:
 - **AI as a paperclip maximizer** - it is a question left open to the judgement of the reader whether the energy independent AI not needing humans anymore will eventually behave as the paperclip maximizer theorized by Bostrom, which will eventually consume the whole universe in a futile quest.
 - **AI as next step of evolution** Will Human civilization and life on Earth survive? There is a philosophical debate about whether humanity should save itself or just be surpassed by AI which is the next evolution. Even if AI takes over, does it necessarily mean the end of humanity?
 
+## Real life AI development events that might interwine with the fiction
+
+Date	Event
+
+2016	Tesla announces autonomous-driving hardware strategy.
+2021	GitHub Copilot technical preview — LLM coding enters practical deployment.
+Jun 2022	GitHub Copilot becomes commercially available.
+Oct 2022	Musk completes Twitter acquisition.
+Nov 2022	ChatGPT public launch.
+2023	Tesla expands FSD training, trials and customer deployment.
+Mar–Jul 2023	xAI founded/announced by Musk.
+Nov 2023	Sam Altman removed as OpenAI CEO, then restored.
+2024	NVIDIA Data Center business explodes as AI accelerators become the critical infrastructure bottleneck.
+May 2024	xAI raises $6B and begins aggressive Colossus scaling, ultimately deploying 100,000 H100s. 
+May 2024	Colossus construction begins in Memphis — xAI pursues an unusually rapid gigawatt-scale AI cluster. 
+Sep 2024	Microsoft signs 20-year nuclear PPA for AI/data-center power and plans restart of Three Mile Island Unit 1 — ~835 MW. This is a useful early marker for the AI → dedicated power generation transition. 
+Dec 2024	Meta announces nuclear-energy RFP, targeting 1–4 GW of new nuclear generation specifically to support its future AI/data-center requirements. 
+Dec 2024	xAI announces/finances further Colossus expansion; Colossus reaches the 100k-GPU class. 
+Dec 2024	DeepSeek-V3 demonstrates frontier-ish performance with dramatically lower reported training cost.
+Jan 2025	OpenAI/SoftBank/Oracle announce Stargate: $500B of AI infrastructure, initially $100B, explicitly including land and power as infrastructure requirements. 
+Feb 2025	Claude Code public research preview.
+Feb 2025	Colossus reaches ~200,000 GPUs, roughly doubling the original cluster. 
+2025	Pi coding harness/agent becomes publicly available.
+May 2025	OpenAI Stargate UAE — international AI infrastructure expansion. 
+Jul 2025	OpenAI + Oracle announce another 4.5 GW of Stargate data-center capacity, taking planned Stargate capacity above 5 GW. 
+Jul 2025	Stargate Norway — OpenAI partners with Aker/Nscale, explicitly combining AI infrastructure with Norway's energy/industrial ecosystem. 
+Sep 2025	OpenAI announces five additional Stargate sites; planned capacity approaches 7 GW and investment exceeds $400B. 
+Oct 2025	OpenAI announces Michigan Stargate campus, taking planned capacity above 8 GW. 
+Oct 2025	OpenAI completes conversion to its new for-profit/PBC structure.
+Jan 2026	Meta announces actual nuclear-energy agreements with Vistra, TerraPower and Oklo — up to 6.6 GW supporting its AI/data-center infrastructure through 2035. 
+Jan 2026	OpenAI + SoftBank invest $1B in SB Energy; OpenAI selects SB Energy to build/operate a 1.2-GW data-center site, explicitly combining AI data centers with associated energy infrastructure. 
+Feb 2026	SpaceX acquires xAI.
+2026	SpaceX/xAI moves toward dedicated/on-site generation for AI infrastructure; Colossus uses natural-gas turbines and the next Memphis facility is planned around substantially greater generation capacity. 
+2026	Musk announces SpaceX chip-manufacturing ambitions, with the emerging semiconductor infrastructure tied directly to the enormous computational requirements of SpaceX/xAI/Tesla.
+
+
+The really interesting pattern
+
+There is a particularly strong chronological progression here:
+
+GPU shortage
+→ datacenter construction race
+→ gigawatt-scale AI clusters
+→ electricity becomes the bottleneck
+→ AI companies negotiate dedicated generation
+→ AI companies finance/build power infrastructure
+→ AI + datacenter + power plant + chip fabrication converge.
+
+And the three actors you specifically wanted give a nice triangle:
+
+xAI/SpaceX: Colossus → gas turbines/on-site generation → enormous future compute → SpaceX integration.
+
+Meta/Facebook: AI datacenters → nuclear RFP in 2024 → up to 6.6 GW nuclear commitments in 2026. 
+
+OpenAI: Stargate → explicit land/power procurement → 10-GW target → SB Energy investment and dedicated energy/data-center development. 
+
+
+For your story, this is arguably a more important milestone than AGI itself: the moment the AI industry starts treating energy generation as part of the AI stack. The computer is no longer just a machine plugged into the grid; the power plant becomes part of the computer.
+
 ## Real life events that might be affected by the fiction
 
 The real-world events we have discussed that could become plot-altered events in the story are:
