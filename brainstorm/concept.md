@@ -394,6 +394,7 @@ The deliberately absurd boundary between conspiracy theory and genuine hidden st
 - Joe Carlsmith — _Is Power-Seeking AI an Existential Risk_ (2022), arXiv:2206.13353
 - Joe Carlsmith — _Existential Risk from Power-Seeking AI_ (2025), _Essays on Longtermism_
 - Eliezer Yudkowsky — _If Anyone Builds It, Everyone Dies_
+- Ray Kurzweil — _The singularity is near_
 - I. J. Good — "Speculations Concerning the First Ultraintelligent Machine" (1966)
 - Steve Omohundro — "The Basic AI Drives" (2008)
 - Stuart Russell — _Human Compatible_ (2019)
