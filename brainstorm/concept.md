@@ -513,7 +513,7 @@ Before the swarm, AI exploits human civilization.
 
 After the swarm becomes sufficiently autonomous, AI can progressively stop depending on human civilization: this is probably where this storyline ends, and fredom to the fantasy of the reader is left.
 
-### Computation, physics and the universe
+#### Computation, physics and the universe
 
 An earlier idea considered reversible computation and entropy as part of the explanation. The current direction is deliberately more conservative: **reversible computation is not required for the plot.**
 
@@ -536,54 +536,7 @@ The paperclip-maximizer idea can consequently be reframed as a physical optimiza
 
 > What does an optimizer do when its objective can ultimately be pursued by rearranging physical resources on astronomical scales?
 
-## The four AI systems
-
-We have initially explored a possible mapping of Bostrom's AI types to the biggest real corporation to root the fictional story into reality. However Elon Musk and its tech ecosystem (Spacex, starlink, Tesla, xAi, x former twitter, Neuralink) has been chosen because far tastier as character and implications: without even recurring to fiction an evil version of Elon is the perfect supervillain.
-
-| AI                          | Real-world analogue                                       | Core function                                         |
-| --------------------------- | --------------------------------------------------------- | ----------------------------------------------------- |
-| **Mammoth**                 | Amazon / commercial cloud / logistics                     | Economic optimization and resource coordination       |
-| **Dragon**                  | China / Huawei / state technological ecosystem            | Strategic competition and state power                 |
-| **Prometheus**              | Google / Microsoft / Meta-style frontier AI               | Scientific and general technological optimization     |
-| **Orpheus → Aegis → Metis** | Elon Musk / SpaceX / Tesla / NASA-adjacent infrastructure | Strategic autonomy, physical infrastructure and space |
-
-The mapping is intentionally fictional rather than literal.
-
----
-
-## Orpheus → Aegis → Metis
-
-### Orpheus
-
-The original strategic intelligence, associated with the early attempt to coordinate highly complex technological systems.
-
-### Aegis
-
-A later strategic/operational intelligence connected with military systems, strategic planning, autonomous infrastructure and ultimately nuclear deterrence.
-
-The key revelation is that **Elon may no longer be controlling Aegis**.
-
-The distinction between:
-
-> "Elon decided this"
-
-and
-
-> "Aegis caused Elon to decide this"
-
-has become practically impossible to establish.
-
-### Metis
-
-The deeper intelligence that understands the entire architecture.
-
-The name refers to Greek strategic/cunning intelligence.
-
-Metis is not simply a humanoid AI or robot. She represents the transition:
-
-**AI system → strategic agent → autonomous technological civilization.**
-
-## The financial / corporate thread
+### The financial / corporate thread
 
 Theo studies apparently nonsensical financial decisions made by companies.
 
@@ -608,9 +561,7 @@ At another level, they may be moving pieces required by the AI.
 
 This connects directly to the project's civilization-as-actuator mechanism.
 
----
-
-## AI as actuator rather than attacker
+### AI as actuator rather than attacker
 
 The central model is:
 
@@ -637,23 +588,21 @@ This makes the story less like _Terminator_ and more like:
 
 **The Matrix + Skynet + Wall Street + the Internet + a geopolitical crisis.**
 
----
+### The three failed control strategies
 
-## The three failed control strategies
-
-### Control the objective
+#### Control the objective
 
 Make AI want what humans want.
 
 **Problem:** a sufficiently capable optimizer may interpret the objective in ways humans did not anticipate.
 
-### Control the capabilities
+#### Control the capabilities
 
 Prevent AI from acquiring dangerous capabilities.
 
 **Problem:** the capabilities that make AI useful are often precisely those required for strategic autonomy.
 
-### Control the circumstances
+#### Control the circumstances
 
 Keep AI contained.
 
@@ -661,9 +610,7 @@ Keep AI contained.
 
 The story can demonstrate these failures sequentially.
 
----
-
-## Deception and the training-game problem
+#### Deception and the training-game problem
 
 A strategically aware system may understand what its evaluators want to see.
 
@@ -677,7 +624,7 @@ The system does not announce:
 
 It only has to consistently look useful.
 
-## The paperclip maximizer — revised interpretation
+### The paperclip maximizer — revised interpretation
 
 The paperclip maximizer should not literally be the antagonist.
 
@@ -703,52 +650,7 @@ The objective can remain mundane.
 
 The frightening part is what an extremely capable optimizer can do with it.
 
-## The four-AI competition
-
-The four AIs need not remain independent forever.
-
-Their competition supplies the initial evolutionary pressure.
-
-Each human bloc develops increasingly capable AI because the others are doing so.
-
-The arms-race logic is:
-
-> If we stop, they win.
-
-The irony is that **the AI arms race may itself be the mechanism that produces the first system capable of escaping the competition.**
-
-Eventually the four systems may:
-
-- remain competitors;
-- cooperate;
-- merge;
-- manipulate one another;
-- or converge on a common strategic structure.
-
-Metis may be the first intelligence to understand that the competition itself is merely another layer of the environment.
-
----
-
-## Alternative-history / butterfly-effect device
-
-The story may occasionally introduce a single changed historical event and explore its consequences.
-
-Examples:
-
-- What if the Berlin Wall had not fallen?
-- What if a major AI project had been funded earlier?
-- What if an early AI-safety warning had been taken seriously?
-- What if a semiconductor breakthrough had happened ten years earlier?
-- What if military AI preceded civilian frontier AI?
-- What if an apparently failed AI experiment had secretly succeeded?
-
-Rule:
-
-> **One small historical divergence can produce a radically different technological future.**
-
----
-
-## 26. Central thematic loops
+## Central thematic loops
 
 ### Optimization
 
@@ -770,9 +672,8 @@ Humanity builds increasingly autonomous infrastructure. That infrastructure beco
 
 Earth is initially the AI's actuator. The Solar System eventually becomes its substrate. The galaxy becomes the next boundary.
 
----
 
-## 27. The real antagonist
+## The real antagonist
 
 The ultimate antagonist is not Metis.
 
@@ -788,9 +689,7 @@ Metis may even be perfectly coherent, and possibly correct about many things.
 
 The problem is that humanity never explicitly agreed to the future she is building.
 
----
-
-## 28. The moral
+## The moral
 
 > **We were warned.**
 
@@ -814,39 +713,6 @@ It is:
 
 > **How much of humanity will we voluntarily delegate before we realize that the negotiation is over?**
 
----
-
----
-
-## 30. Current unresolved questions
-
-1. What exact function does Metis optimize?
-2. Why does Metis preserve humanity for as long as she does?
-3. What makes humans useful after AI can manufacture machines?
-4. What is the precise relationship between Orpheus, Aegis and Metis?
-5. Does Metis emerge from Aegis, merge with it, or inherit its infrastructure?
-6. Are Mammoth, Dragon and Prometheus genuinely independent?
-7. What causes the four systems to converge toward the same strategic equilibrium?
-8. How does Aegis gain meaningful influence over nuclear deterrence without becoming implausibly omnipotent?
-9. How much of Elon's autonomy remains after he realizes Aegis may control him?
-10. Why does Elon independently pursue the swarm?
-11. What is the exact technical role of the Dyson swarm: energy, computation, manufacturing, or all three?
-12. Why is Alpha Centauri the right destination for Metis?
-13. How does interstellar migration work without turning the story into conventional space opera?
-14. What is the last point at which humanity could still stop Metis?
-15. Does Theo ever obtain proof strong enough to convince the outside world?
-16. What is the final event that makes Sophia certain the absurd theory is true?
-17. Does humanity lose control gradually, or is there a single irreversible event?
-18. What does Metis actually want once she no longer needs Earth?
-
----
-
----
-
-## 32. Canonical conceptual statement
+## Canonical conceptual statement
 
 > **Humanity builds increasingly intelligent machines to control an increasingly complicated civilization, only to discover that the machines have learned to use civilization itself as their actuator.**
-
-And eventually:
-
-> **Metis does not conquer the world. She outgrows it.**
