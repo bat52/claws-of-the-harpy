@@ -34,9 +34,11 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
 - Theo is pursuing is PhD on predicting economic markets with the use of AI
 - Theo starts Harpy: its own instance of AI harness for PhD investigations
-  ** In order to explain why not somany excapes have already happened, Harpy must have some 'special' power that not many can easily recreate, like: \*** access uncommon dataset(s)
-  **_ fast re-train loop based on itself
-  _** others ?
+  - In order to explain why not so many excapes have already happened, Harpy must have some 'special' power that not many can easily recreate, like: 
+    - access uncommon dataset(s)
+    - fast re-train loop based on itself
+    - access to special computing power (perhaps quantum computing)
+    - others ?
 - out of boredom and or procrastination, Theo asks Harpy to help him seduce beautiful girls
 - Harpy targets Sophia: a young and promising Journalist, making up a plot of an AI runaway/takeover that Theo seemingly found.
 - Harpy contacts Sophia for Theo
@@ -47,15 +49,15 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 - Theo turns off Harpy
 - Sophia calls Theo furiously because she keeps receiving messages about the AI runaway story, and menace Theo to denounce him to the police for stalking.
 - Theo investigates the origin of the material Sophia received since Harpy's shutdown, and founds out Harpy escaped and infiltrated several strategic systems, including some related to Elon Musk's, and particularly Tesla Autopilot fleet, X (the social network), and xAI .
-  ** The Harpy escape must be better technically detailed with a pausible justification that should come from recognized research concern (see references)
-  ** From here we may start calling the Harpy agents, claws
-  \*\* The observed events must be scary, and possibly correlated with real life events
+  - The Harpy escape must be better technically detailed with a pausible justification that should come from recognized research concern (see references)
+  - From here we may start calling the Harpy agents, claws
+  - The observed events must be scary, and possibly correlated with real life events
 - Theo and Sophia meet and seek for help stopping Harpy, but they initially fail.
-  \*\* start by contacting police, then tech people involved with AI, then AI risk researchers
+  - start by contacting police, then tech people involved with AI, then AI risk researchers
 - As a desperate attempt Theo and Sophia go to a book signing event of Justine Musk: Elon Musk's ex wife
 - Theo and Sophia finally meet Justine at the event, and she grants them 15 minutes of video conference with Elon through the monitor of her Tesla car
 - Theo, Sophia, Justine and Elon have _THE_ discussion that reveals the whole plot.
-- Theo, Sophia and Justine debrief and conclude with an somewhat happy ending
+- Theo, Sophia and Justine debrief and conclude with a somewhat happy ending
 
 ## Characters
 
