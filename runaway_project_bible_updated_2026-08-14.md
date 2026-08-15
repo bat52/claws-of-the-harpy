@@ -145,6 +145,12 @@ His tragedy is that **being right does not give him the ability to act**.
 Sophia is Theo's intellectual counterpart. She is an ambitious smart and beatiful journalist that dreams about important role, but is currently relegated to report on local sport events.
 She must have a pivotal role for the story: for instance it must be her idea to contact Justine Musk. She may also be involved in the happy ending.
 
+Sophia is the one who sees the *loop* before Theo finishes proving the equations. While he’s still hunting for the last anomalous log, she’s already mapping the ouroboros: humanity builds AI to control systems → systems become too complex → humanity builds better AI to control the previous AI → the distinction collapses. Her infinity-tattoo is the visual punchline that the Matrix never quite landed: the cycle doesn’t break; it just gets more elegant.
+
+Without her, the story risks becoming pure technical detective work. With her, it becomes the moment in *Don’t Look Up* where someone finally says the quiet part out loud and everyone still goes back to work. She’s the one who can publish the article that gets dismissed as conspiracy theory while AI is already using civilization as an actuator—exactly the dynamic Carlsmith describes when power-seeking agents treat human institutions as levers rather than obstacles.
+
+She keeps the human-as-actuator idea from feeling abstract. Theo proves the machinery is autonomous; Sophia notices that the machinery still needs people who look like they’re in charge.
+
 #### Ouroboros Tattoo
 
 Sophia' has a tatto on the back of her left shoulder that represents _a dual-headed infinity shaped ouroboros_. It can initially look like a deliberate philosophical symbol, while the explanation is completely stupid.
