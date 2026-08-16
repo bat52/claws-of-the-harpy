@@ -33,7 +33,7 @@ Sophia's eyes drifted to a point beyond the ceiling, as if she could look throug
 
 "I know it's ridiculous: I was actually afraid, and obviously it DID hurt a bit, but nothing like a deadly wound," she admitted. "I don't know if it makes sense, but the memory of that pain made me feel like I could overcome my fears and fight for my place in the world. And somehow? It worked — at least a little."
 
-Theo's lips still hovered near her shoulder, but he pulled back just enough to study her face. The playfulness between them had shifted into something quieter, more fragile.
+Theo's lips still hovered near her shoulder, but he pulled back just enough to study her face. The playfulness between them had shifted into something quieter, more intense.
 
 "It makes sense," he said. "More than you think."
 
@@ -47,7 +47,7 @@ Theo considered the question. "For a while. Then it just became a scar. A story 
 
 Sophia nodded slowly. "So you do understand."
 
-"Maybe that's why I was drawn to the tattoo before I even knew what it was," he said, letting his fingers drift again along the edge of the serpents. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume yourself to become yourself. Over and over."
+"Maybe that's why I was drawn to the tattoo before I even knew what it was," he said, letting his fingers drift again along the edge of the serpents. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume the other to become yourself, and vice-versa. Over and over. Yin and Yang, and all that Zen stuff."
 
 Sophia blinked. "I thought you didn't know what it meant."
 
@@ -61,7 +61,7 @@ The ouroboros crawled through their thoughts: a symbol neither fully understood,
 
 Inevitably, Theo's mind drifted back to how he had chosen Sophia — or rather how she had been chosen for him.
 
-Guilt stained the peace of his heart. He tried to fight the thought, considering, for the first time, the possibility of permanently choosing Sophia: getting married, having kids, ageing together, like the straightforward finale of a cheap TV series. And yet, shame about the origin of their relationship crept back into that dream, as if a small, dark blot had spread across his body and soul, darkening his once-bright future.
+Guilt stained the peace of his heart. He tried to fight the thought, considering for the first time, the possibility of permanently choosing Sophia: getting married, having kids, ageing together, like the straightforward finale of a cheap TV series. And yet, shame about the origin of their relationship crept back into that dream, as if a small, dark blot had spread across his body and soul, darkening his once-bright future.
 
 He tried to hang on to that beautiful moment, pulling her close until her head rested on his chest and he could only see black. Then he felt compelled to speak.
 
