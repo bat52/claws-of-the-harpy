@@ -59,6 +59,17 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 - Theo, Sophia, Justine and Elon have _THE_ discussion that reveals the whole plot.
 - Theo, Sophia and Justine debrief and conclude with a somewhat happy ending
 
+## Chapters
+
+- Ouroboros: Theo and Sophia are dating, until Theo shares that he has something to confess
+- Harpy: Theo speaks in first person about how it started Harpy, and finally led to their encounters
+- Real: Sophia quit Theo due to his deception, but Theo reach her back trying to convince her somehow Harpy's will is still active
+- Claws: Sophia reads extracts from Theo's research about the AI runaway
+- Help: Sophia and Theo search for help, and after all logical ways fails, she comes up with an absurd idea
+- Justine: Sophia and Theo unpredictablhy reach Justine Musk at her book signing event
+- Elon: Justine, Sophia and Theo have THE conversation
+- End:
+
 ## Characters
 
 | Character        | Function                                                              |
