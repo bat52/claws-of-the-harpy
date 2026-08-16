@@ -39,7 +39,7 @@ Theo's lips still hovered near her shoulder, but he pulled back just enough to s
 
 Sophia raised an eyebrow. "Don't tell me you've got a mystical tattoo hidden somewhere too."
 
-"No. But I've got scars I chose." He traced a faint line along his forearm, barely visible in the low light. "A bicycle accident when I was twelve. I was trying to impress a group of kids I didn't even like. The scar healed ugly, but I remember lying on the asphalt thinking: this is proof I did something real."
+"No. But I've got scars I chose." He traced a faint line along his forearm, barely visible in the low light. "A bicycle accident when I was fourteen. I was trying to learn a trick by copying the older kids: obviously I had no clue. The scar healed ugly, but I remember lying on the asphalt thinking: this is proof I did something real."
 
 Sophia turned to face him fully, tucking her legs beneath her. "And did it work? The feeling, I mean. Did it last?"
 
@@ -57,4 +57,6 @@ She laughed, soft and unguarded. "It sounds like the kind of mojo I wanted."
 
 "Maybe you didn't need a scar," he murmured. "Maybe you just needed to choose something permanent, and the choosing was the point."
 
-Theo leaned back, pulling her with him until her head rested against his chest. The ouroboros pressed against his forearm, warm and still between them — a symbol neither fully understood, but both seemed to circle, tentatively, like two people learning how to hold something infinite without being devoured by it.
+Theo leaned back, pulling her against him until her head rested over his chest. 
+
+The ouroboros crawled through their thoughts: a symbol neither fully understood, but both seemed to circle, tentatively, like two people learning how to hold something infinite without being devoured by it.
