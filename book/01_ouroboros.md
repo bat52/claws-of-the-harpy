@@ -17,21 +17,21 @@ Sophia slept curled against Theo, squeezing him against the backrest of the couc
 "I don't remember exactly. Some old magic shit about infinity and such." 
 She paused, then smiled sheepishly. 
 
-"Also — I lost a bet." She said, as if she'd answered a question he hadn't voiced. 
+"Also — I lost a bet," she said, as if she'd answered a question he hadn't voiced. 
 
 "The tattooist gave me a half‑price discount because he'd just finished tattooing another girl."
 
-Theo smiled back, a bit deceived. "So you got a cheap tattoo because of a lost bet? That doesn't sound very clever of you."
+Theo smiled back, a bit let down. "So you got a cheap tattoo because of a lost bet? That doesn't sound very clever of you."
 
-"What the hell do you think you know about me, mister know-it-all?" She shot back, miming a slap with exaggerated indignation.
+"What the hell do you think you know about me, mister know-it-all?" she shot back, miming a slap with exaggerated indignation.
 
-Sophia's eyes drifted to a point beyond the ceiling, as if she could look through the roof and out into the milky way. "It sounds silly, but I was on vacation in Greece with my friends. We were so young and so pleasantly tipsy... I had this craving for a bigger purpose, and that little bit of Greek mojo felt —" She paused, then concluded solemnly, "— meaningful."
+Sophia's eyes drifted to a point beyond the ceiling, as if she could look through the roof and out into the Milky Way. "It sounds silly, but I was on vacation in Greece with my friends. We were so young and so pleasantly tipsy... I had this craving for a bigger purpose, and that little bit of Greek mojo felt —" she paused, then concluded solemnly, "— meaningful."
 
 "It's strange. I thought I wanted to lose that bet, to come back with— I don't know — a scar, something that felt earned."
 
-"A scar?" Theo said. "Fortunately it doesn't look that bad! It would have been a shame to ruin your tasty skin." He said, leaning in to nibble her shoulder softly, while mimicking a vampire's bite.
+"A scar?" Theo said. "Fortunately it doesn't look that bad — it would have been a shame to ruin your tasty skin," he said, leaning in to nibble her shoulder softly while mimicking a vampire's bite.
 
-"I know it's ridiculous: I was actually afraid, and obviously it DID hurt a bit, but nothing like a deadly wound" she admitted. "I don't know if it makes sense, but the memory of that pain made me feel like I could overcome my fears and fight for my place in the world. And somehow? It worked — at least a little."
+"I know it's ridiculous: I was actually afraid, and obviously it DID hurt a bit, but nothing like a deadly wound," she admitted. "I don't know if it makes sense, but the memory of that pain made me feel like I could overcome my fears and fight for my place in the world. And somehow? It worked — at least a little."
 
 Theo's lips still hovered near her shoulder, but he pulled back just enough to study her face. The playfulness between them had shifted into something quieter, more fragile.
 
@@ -39,15 +39,15 @@ Theo's lips still hovered near her shoulder, but he pulled back just enough to s
 
 Sophia raised an eyebrow. "Don't tell me you've got a mystical tattoo hidden somewhere too."
 
-"No. But I've got scars I chose." He traced a faint line along his forearm, barely visible in the low light. "A bicycle accident when I was fourteen. I was trying to learn a trick by copying the older kids: obviously I had no clue. The scar healed ugly, but I remember lying on the asphalt thinking: this is proof I did something real."
+"No. But I've got scars," he said, tracing a faint line along his forearm, barely visible in the low light. "A bicycle accident when I was fourteen. I was trying to learn a trick by copying the older kids: obviously I had no clue. The scar healed ugly, but I remember lying on the asphalt thinking: this is proof I did something real."
 
 Sophia turned to face him fully, tucking her legs beneath her. "And did it work? The feeling, I mean. Did it last?"
 
-Theo considered the question. "For a while. Then it just became a scar. A story I told at parties." He paused. "But the impulse behind it — wanting evidence that you exist, that you can take a risk and survive — that never really goes away."
+Theo considered the question. "For a while. Then it just became a scar. A story I told at parties," he paused. "But the impulse behind it — wanting evidence that you exist, that you can take a risk and survive — that never really goes away."
 
 Sophia nodded slowly. "So you do understand."
 
-"Maybe that's why I was drawn to the tattoo before I even knew what it was." He let his fingers drift again, feather-light, along the edge of the serpents. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume yourself to become yourself. Over and over."
+"Maybe that's why I was drawn to the tattoo before I even knew what it was," he said, letting his fingers drift again along the edge of the serpents. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume yourself to become yourself. Over and over."
 
 Sophia blinked. "I thought you didn't know what it meant."
 
@@ -55,8 +55,14 @@ Sophia blinked. "I thought you didn't know what it meant."
 
 She laughed, soft and unguarded. "It sounds like the kind of mojo I wanted."
 
+The ouroboros crawled through their thoughts: a symbol neither fully understood, but both seemed to circle, tentatively, like two people learning how to hold something infinite without being devoured by it.
+
 "Maybe you didn't need a scar," he murmured. "Maybe you just needed to choose something permanent, and the choosing was the point."
 
-Theo leaned back, pulling her against him until her head rested over his chest. 
+Inevitably, Theo's mind drifted back to how he had chosen Sophia — or rather how she had been chosen for him.
 
-The ouroboros crawled through their thoughts: a symbol neither fully understood, but both seemed to circle, tentatively, like two people learning how to hold something infinite without being devoured by it.
+Guilt stained the peace of his heart. He tried to fight the thought, considering, for the first time, the possibility of permanently choosing Sophia: getting married, having kids, ageing together, like the straightforward finale of a cheap TV series. And yet, shame about the origin of their relationship crept back into that dream, as if a small, dark blot had spread across his body and soul, darkening his once-bright future.
+
+He tried to hang on to that beautiful moment, pulling her close until her head rested on his chest and he could only see black. Then he felt compelled to speak.
+
+"I need to tell you something."
