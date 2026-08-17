@@ -26,6 +26,6 @@ When everyone sat down, a seatbelt clicked in the back and both women turned the
 "I... I think so. No, wait! I need two more minutes." 
 She gathered her hair into a ponytail, put on her glasses, and started tapping ferociously at her phone.
 
-Justine reached the large monitor at the center of the control panel, and the video started.
+Justine reached for the large monitor at the center of the control panel. The screen lit up, and the video began.
 
 
