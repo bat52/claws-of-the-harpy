@@ -11,9 +11,9 @@ Justine walked them to the parking lot, and pointed her keychain at a solitary r
 
 When everyone sat down, a seatbelt clicked in the back and both women turned their heads.
 
-"What? I thought you were the clever one" Justine scoffed, first surprised, then amused.
+"What are you...? I thought you were the clever one." Justine scoffed, first surprised, then amused.
 
-"You are free to release your seatbelt, Einstein. This plane has landed." She raised an eyebrow.
+"You are free to release your seatbelt, Einstein. This plane has landed." She said, and raised an eyebrow.
 
 "You're the journalist, right?" Justine said, as the seatbelt clicked again and rolled back into place.
 
