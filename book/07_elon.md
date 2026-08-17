@@ -9,15 +9,15 @@ Justine walked them to the parking lot, and pointed her keychain at a solitary r
 "WE are going nowhere," she replied, "and YOU are sitting in the back."
 "She's doing the talking and you'll back up with the geeky stuff". Justine index finger addressed them one by one.
 
-When everyone sat down, a seatbelt clicked in the back. Both women turned their heads.
+When everyone sat down, a seatbelt clicked in the back and both women turned their heads.
 
-"What? So you are the genius, right?" Justine scoffed, first surprised, then amused.
+"What? I thought you were the clever one" Justine scoffed, first surprised, then amused.
 
 "You are free to release your seatbelt, Einstein. This plane has landed." She raised an eyebrow.
 
-"You're a journalist, right?" Justine said, as the seatbelt clicked again and rolled back into place.
+"You're the journalist, right?" Justine said, as the seatbelt clicked again and rolled back into place.
 
-"Y.. yes" replied shy Sophia
+"Yes" stuttered Sophia
 
 "This is your moment: you have 15 minutes to interview the richest man in the world. Make each one of them count." continued Justine, looking straight into Sophia's eyes.
 
