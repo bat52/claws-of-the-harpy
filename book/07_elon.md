@@ -9,7 +9,7 @@ Justine walked them to the parking lot, and pointed her keychain at a solitary r
 "WE are going nowhere," she replied, "and YOU are sitting in the back."
 "She's doing the talking and you'll back up with the geeky stuff". Justine index finger addressed them one by one.
 
-WWhen everyone sat down, a seatbelt clicked in the back. Both women turned their heads.
+When everyone sat down, a seatbelt clicked in the back. Both women turned their heads.
 
 "What? So you are the genius, right?" Justine scoffed, first surprised, then amused.
 
