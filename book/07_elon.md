@@ -1,29 +1,30 @@
 # Elon
 
-Justine brought them to the parking lot, and pointed her keychain at a solitary red car, that clicked promptly.
+Justine walked them to the parking lot, and pointed her keychain at a solitary red car that clicked promptly.
 
 "Obviously" said Sophia, smiling while caressing the relief of an uppercase "T" at the center of the hood.
 
-"Where are we going?" Asked naively Theo, his hand reaching for the front passenger's door knob.
+"Where are we going?" Theo asked naively, his hand reaching for the front passenger's door handle.
 
-"WE are going nowhere, and YOU are sitting on the back" replied her authoritarily.
+"WE are going nowhere," she replied, "and YOU are sitting in the back."
 "She's doing the talking and you'll back up with the geeky stuff". Justine index finger addressed them one by one.
 
-When everyone sat down, a safety belt clicked on the back, and the two ladies turned their heads behind.
-"What?... So you are the genius, right?" scoffed Justine first surprised, then amused
-"You are free to release your seatbelt, Einstein. This plane has landed." said Justine raising an eyebrow.
+WWhen everyone sat down, a seatbelt clicked in the back. Both women turned their heads.
 
+"What? So you are the genius, right?" Justine scoffed, first surprised, then amused.
 
-"You are a journalist right?" while the seatbelt clicked again and rolled back into place.
+"You are free to release your seatbelt, Einstein. This plane has landed." She raised an eyebrow.
+
+"You're a journalist, right?" Justine said, as the seatbelt clicked again and rolled back into place.
 
 "Y.. yes" replied shy Sophia
 
-"This is your moment: you have 15 minutes to interview the richest man in the world. Make each one of them count." continued Justine solemnly, looking straight into Sophia's eyes.
+"This is your moment: you have 15 minutes to interview the richest man in the world. Make each one of them count." continued Justine, looking straight into Sophia's eyes.
 
 "Ready?"
 
 "I... I think so. No, wait! I need two more minutes." 
-And while she was saying that, she gathere her hair into a ponytail, put her glasses on, and started tapping ferociously her mobile phone.
+She gathered her hair into a ponytail, put on her glasses, and started tapping ferociously at her phone.
 
 Justine reached the large monitor at the center of the control panel, and the video started.
 
