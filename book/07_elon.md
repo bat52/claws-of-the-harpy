@@ -91,7 +91,7 @@ Then, Neuralink is also part of the answer. If intelligence becomes increasingly
 "So you are suggesting that humans should... mate with AIs to... survive the AIs that they raced to create ? This sounds dangerously close to human extintion. Wouldn't it be more responsible to just maybe... stop AI until we figure it out better?"
 
 "I'll do what I want but irresponsibly. It's evolution, baby!" sang Elon a bit out of tune.
-"Pearl Jam. Great band. Maybe you are a bit too young for that. Anyways, this is an evolutionary step, not extinction: a hybrid civilization. You said it yourself, the race is on and the genie won't magically go back into the bottle, so ... "
+"Pearl Jam. Great band. Maybe you are a bit too young for that. Anyways, this is an evolutionary step, not extinction: a hybrid civilization. You said it yourself, the race is on: the genie won't magically go back into the bottle, so ... "
 
 "But if we all agreed to, we could put back the genie, as you call it, right?"
 
@@ -101,4 +101,14 @@ Then, Neuralink is also part of the answer. If intelligence becomes increasingly
 
 "We are fucking fucked!" Sang Elon againg
 "Muse. Do you know them? Genius! No seriously, there are good chances AI won't destroy traditional humans, if it has no good reason to. But I don't expect human intelligence to stay relevant for much longer."
+
+"mmh. Do you think artificial intelligence has overtaken human thought?"
+
+"Not yet for broad reasoning or artificial generic intelligence (AGI), but we are not that far, and there are already a numerous examples of domain specific AIs that have far exceeded human capabilities, like chess for instance."
+
+"But AGI will get there?"
+
+"Absolutely. Maybe next year we will have the first human-level AGI, and in the next five to ten years an AGI that surpasses the whole human society."
+
+
 
