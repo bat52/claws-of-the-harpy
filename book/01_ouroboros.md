@@ -2,7 +2,7 @@
 
 Theo lingered in a long‑sought complacency, marveling at the absurd, unlikely sequence of events that had brought him there. How was that even possible? He couldn't say.
 
-Sophia slept curled against Theo, squeezing him against the backrest. Her breathing was even and punctuated by a soft snore. A strand of her hair slipped aside, revealing an intricate, mystical tattoo on the back of her left shoulder: two intertwined snakes devouring each other's tails and forming a tilted figure eight. Without thinking, he followed the pattern of the snakes with the tip of his index finger. The contact with her skin gave him a small, guilty thrill.
+Sophia slept, squeezing him against the backrest of the couch. Her breathing was even and punctuated by a soft snore. A strand of her hair slipped aside, revealing an intricate, mystical tattoo on the back of her left shoulder: two intertwined snakes devouring each other's tails and forming a tilted figure eight. Without thinking, he followed the pattern of the snakes with the tip of his index finger. The contact with her skin gave him a small, guilty thrill.
 
 "What are you doing?" Sophia said, feigning annoyance before she opened her eyes.
 
@@ -25,9 +25,9 @@ Theo smiled back, a bit let down. "So you got a cheap tattoo because of a lost b
 
 "What the hell do you think you know about me, mister know-it-all?" she shot back, miming a slap with exaggerated indignation.
 
-Sophia's eyes drifted to a point beyond the ceiling, as if she could look through the roof and out into the Milky Way. "It sounds silly now, but back then, on vacation in Greece with my friends, we were so careless, dumb and young and... tipsy... and... I had this hunger growing in me. A craving for... purpose, I think. And that little bit of Greek mojo felt..." she paused, then concluded solemnly, "... meaningful."
+Sophia's eyes drifted to a point beyond the ceiling, as if she could look through the roof and out into the Milky Way. "We were on holidays in Greece: careless and tipsy as young do." She remembered with a smile. "It sounds silly now, but back then, I had this hunger growing in me. A craving for... purpose, I think. And that little bit of Greek mojo felt..." she paused, then concluded solemnly, "... meaningful."
 
-"It's strange. I thought I wanted to lose that bet, to come back with — I don't know — a scar, something that felt earned."
+"It's strange. I thought I wanted to lose that bet, to come back — I don't know — a scar, something that felt earned."
 
 "A scar?" Theo said. "Fortunately it doesn't look that bad! It would have been a shame to ruin your tasty skin," he said, leaning in to nibble her shoulder softly while mimicking a vampire's bite.
 
@@ -43,7 +43,7 @@ Sophia raised an eyebrow. "Don't tell me you've got a tattoo hidden somewhere to
 
 Sophia turned to face him fully, tucking her legs beneath her. "And did it work? The feeling, I mean. Did it last?"
 
-Theo considered the question. "For a while. Then it just became a scar. A story I told." he paused. "But the impulse behind it — wanting evidence that you exist, that you can take a risk and survive — that never really goes away."
+Theo considered the question. "For a while. Then it just became a scar. A story I tell girls to seduce them." he paused, wathing Sophia maliciously. "But the impulse behind it — wanting evidence that you exist, that you can take a risk and survive — that never really goes away."
 
 Sophia nodded slowly. "So you do understand."
 
