@@ -2,7 +2,7 @@
 
 Theo lingered in a long‑sought complacency, marveling at the absurd, unlikely sequence of events that had brought him there. How was that even possible? He couldn't say.
 
-Sophia slept, squeezing him against the backrest of the couch. Her breathing was even and punctuated by a soft snore. A strand of her hair slipped aside, revealing an intricate, mystical tattoo on the back of her left shoulder: two intertwined snakes devouring each other's tails and forming a tilted figure eight. Without thinking, he followed the pattern of the snakes with the tip of his index finger. The contact with her skin gave him a small, guilty thrill.
+Sophia slept, squeezing him against the backrest of the couch. Her breathing was even and punctuated by a soft snore. A strand of her hair slipped aside, revealing an intricate tattoo on the back of her left shoulder: two intertwined snakes devouring each other's tails and forming an infinite sign. Without thinking, he followed the pattern of the snakes with the tip of his index finger. The contact with her skin gave him a small, guilty thrill.
 
 "What are you doing?" Sophia said, feigning annoyance before she opened her eyes.
 
@@ -31,7 +31,7 @@ Sophia's eyes drifted to a point beyond the ceiling, as if she could look throug
 
 "A scar?" Theo said. "Fortunately it doesn't look that bad! It would have been a shame to permanently disfigure your tasty skin," he said, leaning in to nibble her shoulder softly while mimicking a vampire's bite.
 
-"I know it's ridiculous: I was actually afraid, and obviously it DID hurt a bit, but nothing like a deadly wound," she admitted. "I don't know if it makes sense, but the memory of that pain made me feel like I could overcome my fears and fight for my place in the world. And somehow it worked, at least a little."
+"I know it's ridiculous: I was actually afraid, and obviously it DID hurt a bit, but not so badly in afterthought." she admitted. "I don't know if it makes sense, but the memory of that pain made me feel like I could overcome my fears and fight for my place in the world. And somehow it worked, at least a little."
 
 Theo's lips still hovered near her shoulder, but he pulled back just enough to study her face. The playfulness between them had shifted into something more thoughtful and intense.
 
