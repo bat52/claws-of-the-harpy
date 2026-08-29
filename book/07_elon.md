@@ -15,11 +15,7 @@ When everyone sat down, a seatbelt clicked in the back and both women turned the
 "What are you...? I thought you were the clever one." Justine scoffed, first surprised, then amused.
 "You are free to release your seatbelt, Einstein. This plane has landed." She said, while raising an eyebrow.
 
-"You're a journalist, right?" Justine said, as the seatbelt clicked again and rolled back into place.
-
-"Yes" stuttered Sophia
-
-"We'll make this be an interview. Be professional, be inquisitive, be bold. Don't let him ramble about his stuff, or he will confuse you. You have to lead the conversation. This is your moment: you have 15 minutes, make each one of them count." continued Justine, looking straight into Sophia's eyes.
+"You're a journalist — act like one. Be professional, be inquisitive, be bold. He will talk over you, he will wander off into Mars and his own greatness. Don't let him. You lead; he follows. Fifteen minutes, Sophia. Make every one of them count." Justine said to Sophia, as the seatbelt clicked again and rolled back into place.
 
 "Ready?"
 
