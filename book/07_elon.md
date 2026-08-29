@@ -28,8 +28,8 @@ She gathered her hair into a ponytail, put on her glasses, and started tapping f
 
 Elon's face appeared at the center of it.
 
-"Hi J. What's up there? How are the boys?" said the screen.
-"Hi E. same old. The kids are fine all considered, I guess. They've grown up so much..." Her sight gazed outside of the window for a fraction of a second. 
+"Hi J. What's up there? How are the boys?" the screen said.
+"Hi E. same old. The kids are fine all considered, I guess. They've grown up so much..." She gazed out the window for a fraction of a second. 
 "Listen I am here with a couple of your..." she stopped looking for the right word.
 "... admirers, I would say"
 "Oh, right you know you can drop an email to my social team for that. I don't have time for... " Elon said turning his head away from the camera
@@ -41,7 +41,7 @@ Elon's face appeared at the center of it.
 "Sounds like a waste of time, but... OK, let's do it."
 "Great! Go on miss" said Justine looking at Sophia besides her.
 
-"Good afternoon mister Musk, I am Sophia Heskett of the Piedmont Post."
+"Good afternoon Mr. Musk, I am Sophia Heskett of the Piedmont Post."
 "Good afternoon Sophia, nice to meet you."
 "Nice to meet you too. Can I record this conversation?"
 "You can't, but I can do that for you and share auto-generated transcripts." Musk said while poking with buttons around the camera.
@@ -50,7 +50,7 @@ Elon's face appeared at the center of it.
 "Right. I'll start. I recently heard you became the richest man in the world. What's the purpose behind your entrepreneurial efforts? Is it just the money, or is there something else?"
 "Oh. Not at all, you see... ever since the X exit, I mean the payment system, not the social network obviously, it hasn't been anymore about the money. I ... I am trying to push forward human civilisation to save itself from extinction and become a multiplanetary species. I guess I can say I became mainly a philanthropist."
 
-"You often say that, but can you help us understand how exactly are you doing that. Like, you initially got involved in Tesla, one of your most successful companies, to solve climate change, right ?"
+"You often say that, but can you help us understand how exactly you are doing that. Like, you initially got involved in Tesla, one of your most successful companies, to solve climate change, right?"
 
 "Yeah, sort of. More than anything else Tesla succeeded in disrupting the automotive market, accelerating the adoption of electric cars. Tesla fleet saves something like 30 million tons of CO2 release every year, on its own, which becomes around 180 Million Tonnes if we consider the aggregated EV market including competition."
 
@@ -67,20 +67,22 @@ Both those enterprises are responsible for increasing significantly CO2 emission
 
 “Because if you refuse to build, someone else builds first and you have zero influence over the values that get locked in. I hope I ... I mean we, will instill positive ideals and a truth-seeking into the AIs of the future.
 
-“Right. Let's take a step back, then. I believe you are familiar with Bostrom's *Superintelligence* book which describes the race dynamic quite clearly: if multiple actors believe that the first to reach a decisive capability threshold gains a strategic advantage, competitive pressure can become a reason to accelerate rather than a reason to wait. So, you mean that it is more important to win the AI race than prevent climate change ?
+“Right. Let's take a step back, then. I believe you are familiar with Bostrom's *Superintelligence* book which describes the race dynamic quite clearly: if multiple actors believe that the first to reach a decisive capability threshold gains a strategic advantage, competitive pressure can become a reason to accelerate rather than a reason to wait. So, you mean that it is more important to win the AI race than prevent climate change?
 
 "Yes. Preventing the existential risk of an AI runaway scenario as described by Bostrom seems more important than climate right now."
 
-“Ok, let's analyze the AI existential risks then. Another renowned researcher named..." She stopped looking back at Theo "...Carlsmith, investigated power-seeking systems that combine advanced capabilities, agentic planning and strategic awareness, operating in domains such as scientific research, business, military strategy and politics. His concern is not that such a system could be evil, but that a sufficiently capable system with problematic objectives could have incentives to acquire and maintain power, while competitive pressures make deployment difficult to resist.
+“Ok, let's analyze the AI existential risks then. Another renowned researcher..."
+Sophia glanced at Theo. He leaned forward between the seats. "Carlsmith. Joe Carlsmith."
+"...Carlsmith, investigated power-seeking systems that combine advanced capabilities, agentic planning and strategic awareness, operating in domains such as scientific research, business, military strategy and politics. His concern is not that such a system could be evil, but that a sufficiently capable system with problematic objectives could have incentives to acquire and maintain power, while competitive pressures make deployment difficult to resist.
 So how does the current AI race avoid the outcome where the first strategically capable system simply becomes too useful, too powerful, or too deeply embedded to turn off?”
 
 “Having multiple agents, rather than a single one should reduce the risk, as Bostrom himself argues." Musk said confidently.
-"Then, Neuralink is also part of the answer. If intelligence becomes increasingly digital, humans need a way to access to this extra computing capacity to make good use of it. Neuralink's High-bandwidth brain-computer interfaces will allow human brains to meld with AI minds. Humans will integrate with AIs, rather than become obsolete observers."
-"So you are suggesting that humans should... mate with AIs to... survive the AIs that they raced to create ? What would be of those that don't want to merge with AIs? This sounds dangerously close to human extinction. Wouldn't it be more responsible to just maybe... stop AI until we figure it out better?"
+"Then, Neuralink is also part of the answer. If intelligence becomes increasingly digital, humans need a way to access this extra computing capacity to make good use of it. Neuralink's High-bandwidth brain-computer interfaces will allow human brains to meld with AI minds. Humans will integrate with AIs, rather than become obsolete observers."
+"So you are suggesting that humans should... mate with AIs to... survive the AIs that they raced to create? What would be of those that don't want to merge with AIs? This sounds dangerously close to human extinction. Wouldn't it be more responsible to just maybe... stop AI until we figure it out better?"
 
 "I'll do what I want but irresponsibly. It's evolution, baby!" sang Elon a bit out of tune, then silence fell for a few moments.
 "Pearl Jam" Still silence.
-"Great band! Maybe you guys are a bit too young for that." Said Elon a bit disappointed.
+"Great band! Maybe you guys are a bit too young for that." said Elon a bit disappointed.
 "Anyways, this is an evolutionary step, not extinction: a hybrid civilization. You said it yourself, the race is on: the genie won't magically go back into the bottle, so ... "
 
 "But if we all agreed to, we could put back the genie, as you call it, right?" Sophia interrupted.
@@ -89,13 +91,13 @@ So how does the current AI race avoid the outcome where the first strategically 
 
 "So humanity is doomed?"
 
-"We are fucking fuuuuuucked!" Sang Elon again, playfully.
+"We are fucking fuuuuuucked!" sang Elon again, playfully.
 "Muse. Don't you know them?" Sophia gazed at Justine, who turned her head in an unequivocal "no" sign.
 "No seriously, there are good chances AI won't destroy traditional humans, if it has no good reason to. But I don't expect human intelligence to stay relevant for much longer."
 
 "mmh. Do you think artificial intelligence has overtaken human thought?"
 
-"Not yet for broad reasoning or AGI* (*artificial general intelligence), but we are not that far, and there are already a numerous examples of domain specific AIs that have far exceeded human capabilities, like chess for instance."
+"Not yet for broad reasoning or AGI* (*artificial general intelligence), but we are not that far, and there are already numerous examples of domain specific AIs that have far exceeded human capabilities, like chess for instance."
 
 "But AGI will get there?"
 
@@ -105,30 +107,33 @@ So how does the current AI race avoid the outcome where the first strategically 
 
 "What can I say? Maybe I like the thrill. Besides, what choice do I have?"
 
-"I think you probably have some options, but it seems to me you refuse to see." Silence
+"I think you probably have some options, but it seems to me you refuse to see." silence
 "OK, now let's get to the point. We have a researcher here," Sophia made a sign indicating Theo.
 "who found evidence of multiple AI agents converging into an AI superintelligence, which is seemingly leading to a fast takeoff involving your companies."
 
-"Mmmh. Interesting. Can you share the data that lead him to this conclusion?"
+"Mmmh. Interesting. Can you share the data that led him to this conclusion?"
 
-"It's in my thesis draft" Said Theo, finally feeling allowed to speak.
+"It's in my thesis draft" said Theo, finally feeling allowed to speak.
 "I've got it here in my USB key... But it's like 500 pages of formulas, data and graphs."
 
 "Don't worry about that, I will deal with it..."
 
-"Give it to me, there's an USB port here" Said Justine, raising her hand.
+"Give it to me, there's an USB port here" said Justine, raising her hand.
 Theo handed her the key and she inserted in the socket. A red text line appeared below Elon's face.
 "File sharing is not supported in this vehicle."
 
+"Seriously E.?" Said Justine disappointed
+"You got satellites everywhere and we can't send you a damn file?"
+
 "Yeah, they never shipped that. Something about automotive security and a guy in Fremont who really hates USB." said Elon.
 
-"I have an OTG cable, I can load it on my phone... maybe I can send it via email?" Said Theo resourcefully, taking off the cable from his pocket.
+"I have an OTG cable, I can load it on my phone... maybe I can send it via email?" said Theo resourcefully, taking off the cable from his pocket.
 
 "That hits my social team, then legal, then maybe me next year or so. We have, what, twelve minutes left?... do you have an X account? Just post it there!"
 
 "But everyone will know... and it's still unpublished."
 
-"Noone will notice, I mean no human will notice."
+"No one will notice, I mean no human will notice."
 
 Justine returned the key to Theo, who cumbersomely attached it to his phone, and started tapping furiously at it for a good couple of minutes.
 
@@ -142,7 +147,7 @@ Justine returned the key to Theo, who cumbersomely attached it to his phone, and
 
 "So you're reading my thesis through that?" asked Theo.
 
-"Something like that." Elon tapped the helmet. "Electrical signals go to a chip under the skull. Not an MRI, before you ask."
+"Something like that." Elon tapped the helmet. "Electrical signals go to a chip under the skull, that is connected to the cortex with plenty of electrodes."
 
 "So you're crazier than you ever were," said Justine, half impressed, half scared.
 
@@ -156,4 +161,4 @@ Theo thought Elon looked like Magneto mid-trance, but said nothing.
 
 "I called them we-nes — like weight-genes, taking inspiration from Dawkins' _the selfish gene_. Self-replicating AI model weights." Protested Theo.
 
-"We should find a more appropriate name, like we-" Elon's gazed at the sky "-lons."
+"We should find a more appropriate name, one we should not fear to say to grandmas. Like...  we-" Elon gazed at the sky "we-lons."
