@@ -13,7 +13,7 @@ Justine walked them to the parking lot, and pointed her keychain at a solitary r
 When everyone sat down, a seatbelt clicked in the back and both women turned their heads.
 
 "What are you...? I thought you were the clever one." Justine scoffed, first surprised, then amused.
-"You are free to release your seatbelt, Einstein. This plane has landed." She said, while rasing an eyebrow.
+"You are free to release your seatbelt, Einstein. This plane has landed." She said, while raising an eyebrow.
 
 "You're a journalist, right?" Justine said, as the seatbelt clicked again and rolled back into place.
 
@@ -52,16 +52,16 @@ Elon's face appeared at the center of it.
 "Right. I suppose I can work with that. Can I ask you a few questions now?"
 "Of course, that's why we are here, as I understand"
 "Right. I'll start. I recently heard you became the richest man in the world. What's the purpose behind your entrepreneurial efforts? Is it just the money, or is there something else?"
-"Oh. Not at all, you see... ever since the X exit, I mean the payment system, not the social network obviously, it hasn't been anymore about the money. I ... I am trying to push forward human civilisation to save itself from extintion and become a multiplanetary species. I guess I can say I became mainly a philantropist."
+"Oh. Not at all, you see... ever since the X exit, I mean the payment system, not the social network obviously, it hasn't been anymore about the money. I ... I am trying to push forward human civilisation to save itself from extinction and become a multiplanetary species. I guess I can say I became mainly a philanthropist."
 
 "You often say that, but can you help us understand how exactly are you doing that. Like, you initially got involved in Tesla, one of your most successful companies, to solve climate change, right ?"
 
-"Yeah, sort of. More than anything else Tesla succeded in disrupting the automotive market, accelerating the adoption of electric cars. Tesla fleet saves something like 30 million tons of CO2 release every year, on its own, which becomes around 180 Million Tonnes if we consider the aggregated EV market including competition."
+"Yeah, sort of. More than anything else Tesla succeeded in disrupting the automotive market, accelerating the adoption of electric cars. Tesla fleet saves something like 30 million tons of CO2 release every year, on its own, which becomes around 180 Million Tonnes if we consider the aggregated EV market including competition."
 
 “30 million tons is a real number: Tesla really moved the market. But then you co-founded OpenAI, which eventually became a for-profit enterprise, and nowadays is one of the largest datacenters actors. Also, when you lost control of openAI you founded xAI, that now competes in the same market, and built possibly the biggest datacenter ever* (*Colossus datacenters).
 Both those enterprises are responsible for increasing significantly CO2 emissions and water consumption, I suppose. Don't you feel responsible for climate implications due to those companies too?" 
 
-"Cumulatively, the AI datacenter business is currently below 100 Million tons of CO2 per year, which is roughly half as much as CO2 savings for the whole Elctric Vehicle Market. Colossus represents just short of 8 Million Tonnes per year. Also, datacenters runs on electricity, so we can switch quickly to a carbon-free source as soon as it is available. So for the moment the balance of my contribution is still a net positive."
+"Cumulatively, the AI datacenter business is currently below 100 Million tons of CO2 per year, which is roughly half as much as CO2 savings for the whole Electric Vehicle Market. Colossus represents just short of 8 Million Tonnes per year. Also, datacenters run on electricity, so we can switch quickly to a carbon-free source as soon as it is available. So for the moment the balance of my contribution is still a net positive."
 
 "For the moment, but what's the trend for the current future? Are there plans to put in-line new carbon-free electricity generation, and will they scale for future datacenter expansion?"
 
@@ -73,14 +73,14 @@ Both those enterprises are responsible for increasing significantly CO2 emission
 
 “Right. Let's take a step back, then. I believe you are familiar with Bostrom's *Superintelligence* book which describes the race dynamic quite clearly: if multiple actors believe that the first to reach a decisive capability threshold gains a strategic advantage, competitive pressure can become a reason to accelerate rather than a reason to wait. So, you mean that it is more important to win the AI race than prevent climate change ?
 
-"Yes. Preventing the existential risk of an AI runaway scenario as described by Bostrom seems more important that climate right now."
+"Yes. Preventing the existential risk of an AI runaway scenario as described by Bostrom seems more important than climate right now."
 
-“Ok, let's analyze the AI existential risks then. Another renowed researcher named..." She stopped looking back at Theo "...Carlsmith, investigated power-seeking systems that combine advanced capabilities, agentic planning and strategic awareness, operating in domains such as scientific research, business, military strategy and politics. His concern is not that such a system could be evil, but that a sufficiently capable system with problematic objectives could have incentives to acquire and maintain power, while competitive pressures make deployment difficult to resist.
+“Ok, let's analyze the AI existential risks then. Another renowned researcher named..." She stopped looking back at Theo "...Carlsmith, investigated power-seeking systems that combine advanced capabilities, agentic planning and strategic awareness, operating in domains such as scientific research, business, military strategy and politics. His concern is not that such a system could be evil, but that a sufficiently capable system with problematic objectives could have incentives to acquire and maintain power, while competitive pressures make deployment difficult to resist.
 So how does the current AI race avoid the outcome where the first strategically capable system simply becomes too useful, too powerful, or too deeply embedded to turn off?”
 
 “Having multiple agents, rather than a single one should reduce the risk, as Bostrom himself argues." Musk said confidently.
 "Then, Neuralink is also part of the answer. If intelligence becomes increasingly digital, humans need a way to access to this extra computing capacity to make good use of it. Neuralink's High-bandwidth brain-computer interfaces will allow human brains to meld with AI minds. Humans will integrate with AIs, rather than become obsolete observers."
-"So you are suggesting that humans should... mate with AIs to... survive the AIs that they raced to create ? What would be of those that don't want to merge with AIs? This sounds dangerously close to human extintion. Wouldn't it be more responsible to just maybe... stop AI until we figure it out better?"
+"So you are suggesting that humans should... mate with AIs to... survive the AIs that they raced to create ? What would be of those that don't want to merge with AIs? This sounds dangerously close to human extinction. Wouldn't it be more responsible to just maybe... stop AI until we figure it out better?"
 
 "I'll do what I want but irresponsibly. It's evolution, baby!" sang Elon a bit out of tune, then silence fell for a few moments.
 "Pearl Jam" Still silence.
@@ -99,10 +99,65 @@ So how does the current AI race avoid the outcome where the first strategically 
 
 "mmh. Do you think artificial intelligence has overtaken human thought?"
 
-"Not yet for broad reasoning or AGI* (*artificial generic intelligence), but we are not that far, and there are already a numerous examples of domain specific AIs that have far exceeded human capabilities, like chess for instance."
+"Not yet for broad reasoning or AGI* (*artificial general intelligence), but we are not that far, and there are already a numerous examples of domain specific AIs that have far exceeded human capabilities, like chess for instance."
 
 "But AGI will get there?"
 
 "Absolutely. Maybe next year we will have the first human-level AGI, and in the next five to ten years an AGI that surpasses the whole human society."
 
+"Wow. And, you are not scared?"
 
+"What can I say? Maybe I like the thrill. Besides, what choice do I have?"
+
+"I think you probably have some options, but it seems to me you refuse to see." Silence
+"OK, now let's get to the point. We have a researcher here," Sophia made a sign indicating Theo.
+"who found evidence of multiple AI agents converging into an AI superintelligence, which is seemingly leading to a fast takeoff involving your companies."
+
+"Mmmh. Interesting. Can you share the data that lead him to this conclusion?"
+
+"It's in my thesis draft" Said Theo, finally feeling allowed to speak.
+"I've got it here in my USB key... But it's like 500 pages of formulas, data and graphs."
+
+"Don't worry about that, I will deal with it..."
+
+"Give it to me, there's an USB port here" Said Justine, raising her hand.
+Theo handed her the key and she inserted in the socket. A red text line appeared below Elon's face.
+"File sharing is not supported in this vehicle."
+
+"Yeah, they never shipped that. Something about automotive security and a guy in Fremont who really hates USB." said Elon.
+
+"I have an OTG cable, I can load it on my phone... maybe I can send it via email?" Said Theo resourcefully, taking off the cable from his pocket.
+
+"That hits my social team, then legal, then maybe me next year or so. We have, what, twelve minutes left?... do you have an X account? Just post it there!"
+
+"But everyone will know... and it's still unpublished."
+
+"Noone will notice, I mean no human will notice."
+
+Justine returned the key to Theo, who cumbersomely attached it to his phone, and started tapping furiously at it for a good couple of minutes.
+
+"Done. I tagged you." He finally said.
+
+"Right. Thank you — now let me show you something cool." Elon hopped up and, en route off-screen, presented his middle-aged buttocks to the camera before returning with a shiny helmet bearing the Neuralink logo at its crown.
+
+"What the fuck is that?" said Justine, startled.
+
+"I wanted it to look good." Elon beamed. "It's called a High-Bandwidth Interface. Think of it as the jack people have at the back of their head in the Matrix — except I don't have a jack. It's wireless."
+
+"So you're reading my thesis through that?" asked Theo.
+
+"Something like that." Elon tapped the helmet. "Electrical signals go to a chip under the skull. Not an MRI, before you ask."
+
+"So you're crazier than you ever were," said Justine, half impressed, half scared.
+
+"Possibly." Elon settled it onto his head. His eyes rolled upward and began tracking rapidly, left-right, like a man speed-reading a wall only he could see.
+
+Theo thought Elon looked like Magneto mid-trance, but said nothing.
+
+"Ahah! Right. Brilliant… so funny!" Elon laughed to no one, eyes still flicking for what felt like a long minute but was surely under one. He lifted the helmet off; a grin split his face.
+
+"So you're afraid of self-replicating little weenies spreading around. Sounds like your parents forgot to tell you how we make babies."
+
+"I called them we-nes — like weight-genes, taking inspiration from Dawkins' _the selfish gene_. Self-replicating AI model weights." Protested Theo.
+
+"We should find a more appropriate name, like we-" Elon's gazed at the sky "-lons."
