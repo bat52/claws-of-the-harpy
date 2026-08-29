@@ -29,7 +29,7 @@ Sophia's eyes drifted to a point beyond the ceiling, as if she could look throug
 
 "It's strange. I thought I wanted to lose that bet, to come back with — I don't know — a scar, something that felt earned."
 
-"A scar?" Theo said. "Fortunately it doesn't look that bad! It would have been a shame to ruin your tasty skin," he said, leaning in to nibble her shoulder softly while mimicking a vampire's bite.
+"A scar?" Theo said. "Fortunately it doesn't look that bad! It would have been a shame to permanently disfigure your tasty skin," he said, leaning in to nibble her shoulder softly while mimicking a vampire's bite.
 
 "I know it's ridiculous: I was actually afraid, and obviously it DID hurt a bit, but nothing like a deadly wound," she admitted. "I don't know if it makes sense, but the memory of that pain made me feel like I could overcome my fears and fight for my place in the world. And somehow it worked, at least a little."
 
@@ -39,11 +39,11 @@ Theo's lips still hovered near her shoulder, but he pulled back just enough to s
 
 Sophia raised an eyebrow. "Don't tell me you've got a tattoo hidden somewhere too."
 
-"No. But I've got scars," he said, tracing a faint line along his forearm, barely visible in the low light. "I broke it falling from the bike when I was fourteen. I remember lying in the hospital bed feeling braver than anyone for not screaming in pain, and getting this as everlasting proof."
+"No. But I've got scars," he said, tracing a faint line along his forearm, barely visible in the low light. "Compound fracture. Fell off my bike when I was fourteen. I remember lying in the hospital bed feeling braver than anyone for not screaming in pain, and getting this as everlasting proof."
 
 Sophia turned to face him fully, tucking her legs beneath her, and running her fingers on the embossed skin of the scar. "And did it work? The feeling, I mean. Did it last?"
 
-Theo considered the question. "For a while. Then it just became a scar. A story I tell girls to seduce them." he paused, watching Sophia maliciously and retracting his arm from her touch. "But the impulse behind it — wanting evidence that you exist, that you can take a risk and survive — that never really goes away."
+Theo considered the question. "For a while. Then it just became a scar. A line I use on women." he paused, retracting his arm from her touch. "But the impulse behind it — wanting evidence that you exist, that you can take a risk and survive — that never really goes away."
 
 Sophia nodded slowly. "So you do understand."
 
