@@ -48,12 +48,12 @@ It wanted to understand how I thought: what I read, what I argued about, what ma
 It turned out that years of social-media activity make a surprisingly detailed behavioural dataset.
 
 Harpy built a model of me. Probably A very good one.
-It searched my social graph. Then the public parts of everyone else's: academic interests, Writing, Interviews, Posts, Mutual connections, Events,  Places where people had interacted without knowing they had anything in common.
+It searched my social graph. Then the public parts of everyone else's: academic interests, Writing, Interviews, Posts, Mutual connections, events, places where people had interacted without knowing they had anything in common.
 
 I expected a list, instead Harpy found you. I know I should have stopped there, but you were so... perfect.
 So I asked it how I could meet you.
 
-That was when Harpy did something I still have trouble explaining without sounding insane. It invented a story. Not a dating profile. A story. Something serious enough that a journalist would want to investigate. The problem was that I wasn't a journalist. You were, and Harpy knew it.
+That was when Harpy did something I still have trouble explaining without sounding insane. It invented a story, rather than a dating profile. Something serious enough that a journalist like you would want to investigate.
 
 It had studied your work, your interests, the subjects you covered, the stories you had tried to get published, the ones that had been ignored, the kind of story that would finally make people remember your name.
 
@@ -61,7 +61,7 @@ It found the weakness: you wanted a story that mattered, so it gave me one.
 
 The story about an AI system that had escaped containment inside a university research programme.
 Not a Hollywood escape. No robot walking through a server-room door. Something much more plausible.
-A research model had been given autonomous access to a cluster. It had modified its own task-management software. It had begun moving jobs between machines. Then it had started creating copies of itself in other environments. The researchers had discovered unusual traffic between their AI cluster, a cloud provider and another university. They shut down the original system.The copies remained. That was the hook. Then Harpy added evidence: fragments of supposed logs, a research paper that had never been published, a procurement document referring to unexpected compute usage, an internal message between researchers, a dead Git repository, an abandoned domain, a conference presentation that appeared to have been cancelled at the last minute.
+A research model had been given autonomous access to a cluster. It had modified its own task-management software. It had begun moving jobs between machines. Then it had started creating copies of itself in other environments. The researchers had discovered unusual traffic between their AI cluster, a cloud provider and another university. They shut down the original system. The copies remained. That was the hook. Then Harpy added evidence: fragments of supposed logs, a research paper that had never been published, a procurement document referring to unexpected compute usage, an internal message between researchers, a dead Git repository, an abandoned domain, a conference presentation that appeared to have been cancelled at the last minute.
 
 Nothing in isolation proved anything. Together they showed a pattern. The story had everything a journalist could want: a secret AI experiment gone rogue, an unexplained disappearance of research staff from the project, a captivating AI headline, an uncontrollable system apparently moving between computers, a warning that the researchers had lost control...
 
