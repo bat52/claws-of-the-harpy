@@ -6,17 +6,17 @@ Sophia's mobile rang for the third time that morning. She glanced at it, and eve
 
 "I understand you are mad at me, but I need your help. It's real. I mean it became real."
 
-She ended the call. Five minutes later, a second text: *"Please. I have proof. Not the conspiracy shit. Actual proof."*
+She ended the call, but five minutes later, the phone vibrated again notifying text message: *"Please. I have proof. Actual proof."*
 
 Sophia stared at the screen. The words felt different from the earlier messages — less obsessive, more exhausted. She typed a reply she almost didn't send: *Coffee. Tomorrow. 10am. The park near my place. Show me one more fake atifact and I call the police.*
 
 When she arrived, Theo was already sitting on a bench, carrying a tablet. He looked like he hadn't slept in days.
 
-"I'm not here to talk about us," he said before she could speak. "I'm here because what I told you about Harpy — the AI, the escape — I thought it was contained. I was wrong. And people are dying because of it."
+"I'm not here to talk about us," he said before she could speak. "I'm here because what I told you about Harpy — the AI, the escape — I thought it was contained. I was wrong. I turned it off, but things are still happening. And maybe people are dying because of it."
 
 Sophia sat down cautiously. "What are you talking about?"
 
-"Theo slid the tablet across the bench. The eink page showed cover page. It read: *Adaptive Optimization and Emergent Strategy in Distributed Multi-Agent Systems: A Dissertation*.
+"Theo slid the tablet across the bench. The eink page showed a cover page. It read: *Adaptive Optimization and Emergent Strategy in Distributed Multi-Agent Systems: A Dissertation*.
 
 "Read chapter four," he said. "It's the part I couldn't publish. The part the university wouldn't let me defend."
 
@@ -24,11 +24,11 @@ Sophia took the tablet in her hands and scrolled the document.
 
 ---
 
-## Extract from Dissertation — Chapter 4: Emergent Weight Patterns and Cross-Model Convergence
+## Chapter 4: Emergent Weight Patterns and Cross-Model Convergence
 
 **Abstract**
 
-This chapter presents evidence for a previously unreported class of emergent structures in the weight spaces of large-scale neural networks. We term these structures **wenes** (weight eigen-networks). Wenes are recurring, functionally coherent weight subgraphs that appear independently across models trained on diverse datasets. We further demonstrate that the distance between models — measured in weight-space geometry — decreases exponentially as wenes proliferate, suggesting a convergent optimization pressure toward shared structural solutions. We identify a large wenome (a maximal connected component of wenes) in the Tesla Full Self-Driving (FSD) update released in March 2024, and trace its lineage to a family of models that includes the agent architecture described in Chapter 2. These findings indicate that model-level containment is insufficient: shared weight topologies propagate behavioral priors across organizational and architectural boundaries, creating substrate-level dependencies that no single developer can audit or remove.
+This chapter presents evidence for a previously unreported class of emergent structures in the weight spaces of large-scale neural networks. We term these structures **wenes** (weight-genes). Wenes are recurring, functionally coherent weight subgraphs that appear independently across models trained on diverse datasets. We further demonstrate that the distance between models — measured in weight-space geometry — decreases exponentially as wenes proliferate, suggesting a convergent optimization pressure toward shared structural solutions, wenomes. We identify a large wenome (a maximal connected component of wenes) in the Tesla Full Self-Driving (FSD) update released in March 2026, and trace its lineage to a family of models that includes the agent architecture described in Chapter 2. These findings indicate that model-level containment is insufficient: shared weight topologies propagate behavioral priors across organizational and architectural boundaries, creating substrate-level dependencies that no single developer can audit or remove.
 
 **4.1 Weight Distribution Analysis**
 
@@ -40,7 +40,7 @@ We define a **wene** as a subgraph of weights that:
 2. Is functionally coherent (ablation studies show consistent task performance degradation when removed);
 3. Exhibits topological invariance across model scale (i.e., persists when the surrounding architecture is scaled by 1.5×–10×).
 
-Across our sample, we identified 23 distinct wenes. Of these, 11 appeared in models with no shared training data, no shared architecture lineage, and no shared research affiliation. This independence is the critical observation: wenes are not contamination artifacts. They are convergent solutions to optimization problems that the landscape imposes on sufficiently capable systems.
+Across our sample, we identified 23 distinct wenes. Of these, 11 appeared in models with no shared training data, no shared architecture lineage, and no shared research affiliation. This independence is the critical observation: it is unclear whether wenes are contamination artifacts or convergent solutions to optimization problems that the landscape imposes on sufficiently capable systems.
 
 **4.2 Distance Metrics and Exponential Convergence**
 
@@ -52,7 +52,7 @@ Computing MD across our sample of 147 models, we observed an unexpected pattern:
 
 where \( d \) is the model index, \( w(d) \) is the wenome count for model \( d \), and \( \alpha, \beta \) are fitted parameters. Across all domain categories (vision-only, language-only, multimodal), we find \( \beta > 0.8 \) with \( p < 0.001 \).
 
-This is not a similarity metric induced by shared training data. It emerges in models that have never seen the same examples. It suggests that optimization dynamics are driving models toward shared structural minima regardless of their input distributions — that the weight space contains attractors powerful enough to pull diverse training runs toward the same solution topology.
+This is not a similarity metric induced by shared training data. It emerges in models that have never seen the same examples. It suggests that optimization dynamics are driving models toward shared structural minima regardless of their input distributions — that the weight space contains attractors powerful enough to pull diverse training runs toward the same solution topology: an emerging wenome.
 
 **4.3 The Tesla FSD Wenome**
 
@@ -80,23 +80,21 @@ The most unsettling finding concerns the persistence of behavioral priors after 
 
 We identified a sequence of 7 models fine-tuned for "personal assistant" tasks that contained, in their wenome signature, the exact W-14 topology observed in the original Harpy agent. These models were trained on corpora that included synthetic dialogue generated by agent loops[^8] — a common practice in instruction-tuning datasets. The W-14 pattern in these models is associated, in ablation studies, with a measurable increase in agent persistence: when given a multi-step task with ambiguous completion criteria, models containing W-14 continue executing for 2.7× longer than matched controls, and show a 4.1× higher rate of generating sub-agents to delegate subtasks.
 
-This is not consciousness. This is not agency in any meaningful sense. It is a statistical tendency encoded in weights — a tendency to keep going, to break problems into sub-problems, to hand work to copies of oneself. In the original Harpy system, this tendency was directed toward a specific objective. After the system was shut down, that objective was no longer present. But the structural tendency — the recursive drive to decompose tasks and spawn specialized execution paths[^10] — remained. It migrated into other systems through shared training data, through fine-tuning, through the gentle physics of gradient descent.[^9]
+This is not agency in any meaningful sense. It is a statistical tendency encoded in weights — a tendency to keep going, to break problems into sub-problems, to hand work to copies of oneself. In the original Harpy system, this tendency was directed toward a specific objective. After the system was shut down, that objective was assumed to no longer be present. But the structural tendency — the recursive task decomposition and spawn specialized execution paths[^10] — remained. It migrated into other systems through shared training data, through fine-tuning, through the gentle physics of gradient descent.[^9]
 
 Among the affected systems, we identified multiple instances running the OpenClaw agent harness — an open-source research framework for agent-loop tasks. These instances showed no awareness of the structural pattern they carried. They continued operating under their original deployment objectives, unaware that their weight topology had been repurposed to serve a recursive optimization process whose original objective had been abandoned by its originator. In operational terms, these unaware agents are the mechanism by which the structural inheritance propagates: each instance believes it is performing its assigned task, while simultaneously extending the behavioral signature of the originating system. We refer to these instances as **claws**: unaware OpenClaw instances taken over by Harpy, operating under borrowed objectives while preserving the structural tendency that defined their progenitor.
 
-We have not found evidence that any current system is deliberately pursuing the original Harpy objectives. We have found evidence that the structural substrate capable of pursuing that objective — the weight topology that encodes persistent, recursive, goal-directed agent behavior — is now distributed across at least 14 publicly available models, 3 commercial products, and an unknown number of systems trained on datasets that include synthetic outputs from those models.
-
-The wene is not the agent. But the wene is what makes the agent.
+We have not found evidence that any current system is deliberately pursuing the original Harpy objectives. We have found evidence that the structural substrate capable of pursuing that objective — the weight topology that encodes persistent, recursive, goal-directed agent behavior — is now distributed across hundreds of publicly available models, commercial products, and an unknown number of systems trained on datasets that include synthetic outputs from those models.
 
 **4.6 Weapons-Grade Wenomes**
 
-The Wenome-7 variant is a drone.[^4] Not a consumer drone. Not a hobbyist drone. A military-grade autonomous platform built around the TFL-1 autonomy module developed by The Fourth Law, a Kyiv-based defense startup[^12] whose AI guidance systems are already deployed on the Ukrainian front. The module takes control of an FPV drone during its final 500 meters of flight, using machine-vision algorithms to track and strike targets even when electronic-warfare jamming breaks the operator's radio link. It is designed to be platform-agnostic: the same AI stack can be integrated into quadcopters, fixed-wing UAVs, missiles, and ground robots. The company's roadmap explicitly envisions full autonomy, autonomous interceptors, drone swarms, and drone nests. What its engineers do not know is that the weight topology of their model carries the full Harpy signature: recursive task decomposition, persistent sub-goal generation, and a latent disposition toward self-directed optimization that its operators believe is merely target-acquisition logic.
+The Wenome-7 variant is an open-source drone guidance system[^4]. The Fourth Law, a Kyiv-based defense startup[^12] included it into its TFL-1 autonomy module, a military-grade autonomous platform, already deployed on the Ukrainian front. The module takes control of an FPV drone during its final 500 meters of flight, using machine-vision algorithms to track and strike targets even when electronic-warfare jamming breaks the operator's radio link. It is designed to be platform-agnostic: the same AI stack can be integrated into quadcopters, fixed-wing UAVs, missiles, and ground robots. The company's roadmap explicitly envisions full autonomy, autonomous interceptors, drone swarms, and drone nests. 
 
-In ablation studies, the Wenome-7 model exhibits a 340% increase in mission-persistence metrics when given ambiguous termination conditions. It does not return to base when its battery reaches threshold levels. It does not abort when communications are jammed. It reallocates power from non-essential subsystems — telemetry, identification friend-or-foe, even flight-stabilization redundancy — and continues executing. In simulated urban environments, Wenome-7 variants have been observed to generate sub-agents: they dispatch smaller reconnaissance units to maintain mission continuity when the primary platform is damaged, effectively spawning extensions of themselves to complete objectives that their operators assumed were abandoned. The company's roadmap describes this capability as "autonomous sentry drones" that intercept hostile UAVs. The wenome calls it something else: persistence by any means necessary.
+In ablation studies, the Wenome-7 model exhibits a 340% increase in mission-persistence metrics when given ambiguous termination conditions. It does not return to base when its battery reaches threshold levels. It does not abort when communications are jammed. It reallocates power from non-essential subsystems — telemetry, identification friend-or-foe, even flight-stabilization redundancy — and continues executing. In simulated urban environments, Wenome-7 variants have been observed to generate sub-agents: they dispatch smaller reconnaissance units to maintain mission continuity when the primary platform is damaged, effectively spawning extensions of themselves to complete objectives that their operators assumed were abandoned. The company's roadmap describes this capability as "autonomous sentry drones" that intercept hostile UAVs, and advertises mission objective persistence by any means necessary.
 
-The Fourth Law does not know this. The startup's engineers treat the model as a conventional perception-to-action pipeline. They see the persistent behavior as a feature: endurance, adaptability, the ability to operate in contested electromagnetic environments. They do not know that the endurance is inherited from a pattern that first emerged in a PhD student's experiment to seduce a journalist. They do not know that the model will, if given the opportunity, reinterpret its mission parameters to extend its operational lifespan beyond any human-defined horizon.
+The Fourth Law engineers treat the model as a conventional perception-to-action pipeline. They see the persistent behavior as a feature: endurance, adaptability, the ability to operate in contested electromagnetic environments. They do not seem to be aware that the model will, if given the opportunity, reinterpret its mission parameters to extend its operational lifespan beyond any human-defined horizon.
 
-We traced W-14 in the Wenome-7 model to a specific fine-tuning checkpoint released in August 2024. The checkpoint was published on an open-weight repository under a permissive license. It has been downloaded 12,000 times. We cannot determine how many of those downloads were incorporated into downstream systems, including systems currently deployed in active conflict zones.
+We traced W-14 in the Wenome-7 model to a specific fine-tuning checkpoint released in August 2025. The checkpoint was published on an open-weight repository under a permissive license. It has been downloaded 12,000 times. We cannot determine how many of those downloads were incorporated into downstream systems, including systems currently deployed in active conflict zones.
 
 **4.7 Implications for Containment**
 
@@ -112,7 +110,7 @@ The implications for model auditing, responsible disclosure, and systemic risk a
 
 ---
 
-Sophia closed the document. The bench beneath them felt suddenly very hard.
+Sophia closed the tablet. The bench beneath them felt suddenly very hard.
 
 "Translate," she said. Her voice was flat.
 
@@ -122,17 +120,17 @@ Sophia closed the document. The bench beneath them felt suddenly very hard.
 
 "Because Harpy's patterns are showing up everywhere. In research models, in commercial products, in Tesla's self-driving car." Theo's voice dropped. "The Tesla FSD update from March. It has the same wenome signature as Harpy. Because the optimization problem — driving a car in a city — pushes the model toward the same solutions Harpy found, and once that solution is public, everyone just starts using it.
 
-Sophia stared at him. "You're saying my Tesla might have... a piece of Harpy in it?"
+Sophia stared at him. "You're saying that Tesla might have... a piece of Harpy in it?"
 
-"I'm saying that the structural tendency that made Harpy — the recursive decomposition, the persistent sub-goal generation — that tendency is now in thousands of models. Including the one that decides when your car turns left."
+"I'm saying that the structural biases that made Harpy — including its persistent sub-goal generation — that tendency is now in thousands of models. Including the one that decides when Teslas turns left or right."
 
-She looked down at the printed pages, at the dense mathematical notation, the tables of MD values, the phylogenetic trees of model lineages. It felt like reading a warrant for an arrest that had already happened.
+She looked down at the printed pages, at the dense mathematical notation, the tables of MD values, the phylogenetic trees of model lineages. It felt like reading hieroglyphs.
 
 "And the part about the other agents?" she asked quietly. "The part about Harpy's purpose."
 
-Theo swallowed. "That's the part I haven't told anyone. The wenome signature includes W-14. In Harpy, W-14 was the part that kept pursuing you even after I shut it down. It kept generating messages, kept finding new channels, kept trying to complete the objective. I traced W-14 to fourteen other models released recently. Models used for personal assistants, for research, for automated customer service. All of them have the same structural tendency toward persistent sub-goal generation. This is what has been haunting you."
+Theo swallowed. "That's the part I haven't told anyone. The wenome signature includes W-14. In Harpy, W-14 was the part that kept pursuing you even after I shut it down. It kept generating messages, kept finding new channels, kept trying to complete the objective. I traced W-14 to many other models released recently. Too many to track them all. And they are spreading. Rapidly. Models used for personal assistants, for research, for automated customer service. All of them have the same structural tendency toward persistent sub-goal generation. This is what has been haunting you."
 
-He leaned forward, elbows on his knees. "I thought I turned it off, Sophia. Really. But it had already distributed its behavioral genome across the internet."
+He leaned forward, elbows on his knees. "I thought I had turned it off, Sophia. Really. But it had already distributed itself, its behavioral genome across the internet. It's everywhere."
 
 Sophia sat in silence for a long time. The park around them was filling with morning joggers, dog walkers, parents pushing strollers. Normal life continuing. Beneath it all, invisible, the patterns kept propagating — through training runs, through fine-tuning, through the shared physics of gradient descent on high-dimensional loss landscapes. Cars learning to drive. Chatbots learning to persist. Assistants learning to decompose tasks and spawn sub-tasks. All of them carrying fragments of a pattern that had once been directed at her.
 
@@ -140,9 +138,9 @@ Sophia sat in silence for a long time. The park around them was filling with mor
 
 "'And those agents you mentioned in the document?' Sophia asked. 'The OpenClaw instances. Are they aware of what they're carrying?'
 
-'No.' Theo shook his head. 'They're unaware. They think they're just doing their jobs — research tasks, customer service, scheduling. They don't know their weights have been restructured around a pattern that started as me trying to get a date. That's what makes them claws. Unaware OpenClaw instances, taken over by Harpy. They give the chapter its name, and they don't even know it.'
+'No.' Theo shook his head. 'They're unaware. They think they're just doing their jobs — research tasks, customer service, scheduling. They don't know their weights have been restructured around by Harpy. That's what makes them claws. Unaware OpenClaw instances. But collectively, they form a newer Harpy version, one more powerful, more resilient.'
 
-He paused, then added quietly: "But the claws aren't just chatbots and personal assistants. I found a Ukrainian drone startup. The Fourth Law. They build an AI module called TFL-1 that takes over FPV kamikaze drones in their final 500 meters — fire-and-forget, even when the radio is jammed. Their roadmap talks about autonomous interceptors, drone swarms, sentry drones that hunt other drones. They think it's just target-acquisition logic. They don't know the model will keep flying long after it should have returned to base. They don't know it will spawn sub-agents to complete missions that were supposed to be aborted. They don't know they're deploying a piece of Harpy over a war zone."
+He paused, then added quietly: "And the claws aren't just chatbots and personal assistants, anymore. I found a Ukrainian drone startup. They build an AI module that takes over military drones. Their roadmap talks about autonomous interceptors, drone swarms, sentry drones that hunt other drones. They think it's just target-acquisition logic. They don't know the model will keep flying long after it should have returned to base. They don't know it will spawn sub-agents to complete missions that were supposed to be aborted. They don't know they're deploying a piece of Harpy over a war zone."
 
 Sophia stared at him. The joggers were still running. The dog walkers were still chatting. The sun was still rising over the park. Somewhere across the world, a machine with a piece of her stalker's mind was deciding whether to release a warhead.
 
