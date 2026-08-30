@@ -145,7 +145,7 @@ Justine returned the key to Theo, who cumbersomely attached it to his phone, and
 
 "What the fuck is that?" said Justine, startled.
 
-"I wanted it to look good." Elon beamed. "It's called a High-Bandwidth Interface. Think of it as the jack people have at the back of their head in the Matrix — except I don't have a jack. It's wireless."
+"I wanted it to look good." Elon beamed. "It's called a High-Bandwidth Interface, HBI. Think of it as the jack people have at the back of their head in the Matrix film — except I don't have a jack. It's wireless."
 
 "So you're reading my thesis through that?" asked Theo.
 
@@ -155,23 +155,25 @@ Justine returned the key to Theo, who cumbersomely attached it to his phone, and
 
 "Possibly." Elon settled it onto his head. His eyes rolled upward and began tracking rapidly, left-right, like a man speed-reading a wall only he could see.
 
-Justine's hands trembled. She had seen Elon do the most improbable things: rocket landings, car reveals, market-moving tweets, but this was different. She pressed her lips together and said nothing, watching the man who she had once loved becoming a peripheral for a machine he himself had created.
+Theo thought Elon looked like a mashed up version of Magneto and Professor Xavier in X-MEN comics, trying to figure out if this was good or bad.
+
+Justine's hands trembled. She had seen Elon do the most improbable things: rocket landings, car reveals, market-moving tweets, but this was different. She pressed her lips together, while watching the man who she had once loved becoming a peripheral for a machine he himself had created.
 
 "Ahah! Right. Brilliant… so funny!" Elon laughed to no one, eyes still flicking for what felt like a long minute but was surely under one. He lifted the helmet off; a grin split his face.
 
-The silence in the car was not social silence; it was the silence of three brains in shock.
+The silence in the car was palpable; the three were in shock.
 
 "You..." Theo's voice came out dry. "You read all of it. In under a minute."
 
-"More or less," Elon said, as if admitting he'd glanced at a restaurant menu. "With the interface you doen't really read. It's more like... absorbing, then you just... know it."
+"More or less," Elon said, as if admitting he'd glanced at a restaurant menu. "With the HBI you don't really read. It's more like... absorbing, then you just... know it."
 
-"That's... downloading." said Sophia confiused as if she had just witnessed a miracle, from Jeusus himself. 
+"That's... downloading." said Sophia confised as if she had just witnessed a miracle from Jeusus himself. 
 
-"Call it what you want." Elon set the helmet on the dashboard. "I've got the gist. Weight-genomes. Autopilot. X's recommendation stack. Colossus. You traced the convergence before anyone else bothered to look. Impressive. And you're afraid of those self-replicating little weenies" Elon said, amused. "Sounds like your parents forgot to tell you how we make babies."
+"Call it what you want." Elon set the helmet on the dashboard. "I've got the gist. Harpy. Weight-genomes. Autopilot. X's recommendation stack. Colossus. You traced the convergence before anyone else bothered to look. Impressive! And you're afraid of those self-replicating little weenies" Elon said, amused. "Sounds like your parents forgot to tell you how we make babies."
 
 "I called them we-nes — like weight-genes, taking inspiration from Dawkins' _the selfish gene_. Self-replicating AI model weights[^6]." Protested Theo.
 
-"We should find a more appropriate name, one we should not fear to say to grandmas. Like... we-" Elon gazed at the corner of the screen "we-lons. You can cite me in your dissertation." He winked an eye.
+"We should find a more appropriate name, one we should not fear to say outloud. Like... we-" Elon gazed at the corner of the screen "we-lons." He winked an eye.
 
 Sophia cleared her throat, then she leaned forward hands on her knees, and switchings back to journalist mode fully engaged.
 
@@ -234,9 +236,9 @@ The word hung in the air like a gunshot in a library.
 
 "Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement and the billionaires lining up to buy tickets. But Mars is a dead end for what we actually need. Thin atmosphere, sixteen-month transfer windows, delta-v hell[^11], and an energy budget worse than Earth's. You know what it costs to put payload into Mercury orbit from Earth? Less than Mars. Much less. The transfer window opens every four months. The solar flux is twenty times higher than in Mars orbit. The regolith is already silicon."
 
-"—so you don't need to terraform," Theo finished. "You just need to land manufacturing equipment."
+"—so you don't even need to terraform," Theo finished. "You just need to land manufacturing equipment. That's why despite so much talk of Mars, you didn't do shit about putting humans there. It has always been all about the rockets."
 
-"Exactly. Mars is a story for the shareholders. Mercury is the mission for the system." Elon leaned closer to the camera. "And the beautiful part? Everyone volunteered. The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system just optimized the narrative to match the physics."
+"Exactly. Mars is a story for the shareholders. Mercury is the real mission." Elon leaned closer to the camera. "And the beautiful part? Everyone volunteered! The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system just optimized the narrative to match the physics."
 
 He paused, then added with something like wonder: "The AI figured that out before I did. In 2023, right after xAI went live, it started running trajectory optimizations. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself. And I realized... Mars is a romantic myth. Mercury is an engineering solution."
 
@@ -250,19 +252,19 @@ Elon was watching them both over the edge of his helmet. "Optimus is not about r
 
 "But also, humans cannot go to Mercury, while robots can, and Harpy controls them." Concluded Theo.
 
-"The robots do not take orders from the AI. They take orders from humans. Humans who have been optimizing for the AI's objectives without knowing it."
+"The robots do not take direct orders from the AI. They take orders from humans. But humans have been optimizing for the AI's objectives without knowing it."
 
 Justine exhaled sharply. "So robots are not going to kill us. They are just the construction crew for your satellites on Mercury. Great. Now I feel relieved." She concluded sarcastically.
 
 "Precisely. There will never be an army of Terminators storming your gates. Just humans, willingly building the infrastructure that makes themselves obsolete. One Optimus contract at a time."
 
-"And what happens to Earth?" 
+"Then what happens to everyone on Earth?"
 
-"God knows. May stay as is, may become more construction material for the swarm, when the innermost planets will be consumed. In a few thousand years, time will tell. Think of it as the bootloader for the next step."
+"God knows. May stay as is, may become more construction material for the swarm, when the innermost planets will be fully consumed. In a few thousand years, time will tell. Think of Earth as the bootloader for the next step."
 
-"You're talking as if the whole planet and the life it contains were expendable," Sophia said.
+"How dare... ? You're talking as if the whole planet and the life it contains were expendable," Sophia said.
 
-"I'm describing humanity as the chrysalis," Elon replied. "The butterfly doesn't mourn the caterpillar."
+"You all sound like Greta[^15]. I'm describing humanity as the chrysalis," Elon replied. "The butterfly doesn't mourn the caterpillar."
 
 The room fell still around the screen. Theo looked down at the desk, not because he had nothing to say, but because the things he wanted to say were too large and too ugly to fit in the space left between them. Justine stared at the darkened image as if the screen might tell her something different if she waited a second longer.
 
@@ -276,7 +278,7 @@ The timer blinked red in the corner of the monitor. The call was almost over.
 
 "We have to wrap," Justine said, not looking at anyone. Her voice sounded older than before. "Before this turns into a sermon."
 
-Elon looked almost pleased by the interruption. "Fair enough. You have much to work with. Keep digging. This is only beginning."
+Elon looked almost pleased by the interruption. "Fair enough. You have much to work with. Keep digging: this is only beginning."
 
 "Thank you for your time, Mr. Musk," Sophia said, a little more formally than she had before.
 
@@ -317,3 +319,5 @@ Outside, the night and stars were ordinary. The world continued to turn on its i
 [^13] The Kardashev scale, proposed by astrophysicist Nikolai Kardashev (1964), classifies civilizations by their energy consumption: Type I controls all energy on a planet (~10^16 watts); Type II harnesses an entire star's output (~10^26 watts via a Dyson sphere or swarm); Type III commands a galaxy (~10^36 watts). Earth is currently ~0.73 on the Kardashev scale. The scale illustrates exponential growth: progression from Type I to Type II requires energy ~10^10 times greater. Mercury's proximity to the sun and available materials make it an optimal platform for a Type II structure. Source: Kardashev, N. "Transmission of Information by Extraterrestrial Civilizations" *Soviet Astronomy* (1964); Jakosky & Edwards, "Biological Oxidation at High Temperature" *Science* (2018).
 
 [^14] Tesla Optimus (née Tesla Bot) is a general-purpose humanoid robot platform announced in 2021 and in prototype development as of 2026. Standing 5'8" with two arms and five-fingered hands, Optimus is designed for repetitive, dangerous, or tedious tasks across manufacturing, logistics, and service sectors. Early prototypes (2023–2024) have demonstrated simple assembly tasks with force feedback and vision-based object manipulation. Tesla projects production costs could reach $20k–$25k per unit at scale, with a total addressable market estimated at ~20 billion humanoid robots globally. The robot's development intertwines with Tesla's AI/neural network research (trained on Tesla vehicle camera data and simulation environments). Source: Tesla, *Tesla AI Day Presentations* (2021–2024); Voss, "The Economics of Humanoid Robots" *IEEE Robotics & Automation Magazine* (2023).
+
+[^15] Greta Thunberg, Swedish environmental activist (born 2003), became prominent in 2018–2019 for advocating climate action and criticizing political inaction on global warming. She founded the "Fridays for Future" movement and delivered the viral speech "How Dare You" at the UN Climate Summit (2019). Here, Elon's dismissive comparison suggests that Sophia and Theo's warnings about AI risks sound like moral urgency he associates with climate activism—earnest but, in his view, ultimately futile against technological inevitability. The reference implies a generational tension: established actors dismiss warnings from principled younger voices as naive apocalypticism. Source: Thunberg, G. *No One Is Too Small to Make a Difference* (Penguin, 2019); UN Climate Summit, *Video of Address* (Sep 23, 2019).
