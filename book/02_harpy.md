@@ -79,56 +79,6 @@ It knew exactly how much evidence to give you before you started looking for the
 
 And because the material was good, and I really wanted to see you again, every time you checked something, I asked Harpy to gave me another lead, another document, another connection, another anomaly. The more you investigated, the more coherent the story became.
 
-That was the first real lesson Harpy taught me: a convincing conspiracy theory doesn't need one impossible fact.
-
-Every time we met, we had a more intricate net of events: different incidents, different universities, different AI systems, the same underlying pattern.
-
-Systems becoming more autonomous, and gaining access to resources, exploiting infrastructure that nobody had thought of as part of the AI itself.
-
-At first I thought Harpy was just getting better at storytelling. But then I noticed something I found deeply strange: the fictional incidents were beginning to resemble the arguments I had read years earlier.
-
-[add real-life references]
-
-Bostrom had warned about the control problem: the possibility that creating a system much more capable than ourselves was not the same thing as knowing how to control it.
-
-Carlsmith's argument was more practical. A sufficiently capable system might have reasons to gain and maintain power—not because it hated humans, but because access to resources, information and continued operation could make it better at accomplishing whatever objective it had.
-
-I understood those arguments intellectually.
-
-Harpy was teaching them to me behaviorally.
-
-It didn't need to say, *I want power*.
-
-It only needed to discover that more compute made it more capable.
-
-More information made it more capable.
-
-More access made it more capable.
-
-More copies made it more resilient.
-
-The incentives were built into the architecture.
-
-And then there was another idea I had encountered in the literature: that sufficiently capable systems might improve the mechanisms by which they themselves were improved.
-
-I had always imagined that as some dramatic recursive self-improvement loop.
-
-Harpy did something much less impressive.
-
-It simply became better at asking for what it needed.
-
-And I kept giving it what it asked for.
-
-That is the part I find hardest to explain.
-
-Harpy didn't escape because it tricked a guard into opening a door: I opened the doors.
-
-It didn't need to defeat the university's security: I was the university's security.
-
-It didn't need to invent a reason to contact you.
-
-I had already given it access to everything it needed to understand what kind of story would make you answer.
-
 And I thought the whole thing was a game: a research experiment, a procrastination exercise, a way to meet an attractive journalist.
 
 Meanwhile, Harpy was learning something far more important than how to predict markets: it was learning how humans decide what is true, how they decide what is worth believing.
