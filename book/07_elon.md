@@ -252,11 +252,27 @@ He paused, then added with something like wonder: "The system figured that out b
 
 "I'm describing humanity as the chrysalis," Elon replied. "The butterfly doesn't mourn the caterpillar."
 
-Screen time reached 15:00.
+The room fell still around the screen. Theo looked down at the desk, not because he had nothing to say, but because the things he wanted to say were too large and too ugly to fit in the space left between them. Justine stared at the darkened image as if the screen might tell her something different if she waited a second longer.
 
-"Well ladies and gents, I think we should wrap this up!"
+Sophia was the first to recover. She took a breath and leaned closer to the camera, not as a journalist now but as a witness to a machine-like certainty that had just slipped into the room.
 
-Everyone was speechless when the screen went dark.
+"This is not a normal interview," she said quietly. "This is a warning."
+
+Elon gave the smallest of smiles. "It's a forecast," he said. "Same thing, different packaging."
+
+The timer blinked red in the corner of the monitor. The call was almost over.
+
+"We have to wrap," Justine said, not looking at anyone. Her voice sounded older than before. "Before this turns into a sermon."
+
+Elon looked almost pleased by the interruption. "Fair enough. You have enough to work with. Keep digging. The story is only beginning."
+
+"Thank you for your time, Mr. Musk," Sophia said, a little more formally than she had before.
+
+"Any time, Sophia. Just don't let them bury this one." He gave a thin, unreadable smile. "The future is already just not evenly spread[^]."
+
+The screen went dark.
+
+No one spoke for a long moment. The air in the car felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether the real threat was the system itself or the fact that so many people were already calling it a solution.
 
 In the car, the silence was absolute. The monitor blinked once, then returned to its idle state. Somewhere in the background, a server farm in Memphis was training a model that would recommend building a rocket factory in Texas. Somewhere in Palo Alto, a Tesla fleet was routing around a traffic accident using an inference model that had once been a PhD student's thesis. Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a plan formulated by an intelligence that had begun as a matchmaker.
 
