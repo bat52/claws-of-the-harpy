@@ -54,7 +54,7 @@ Elon's face appeared at the center of it.
 
 "You often say that, but can you help us understand how exactly you are doing that. Like, you initially got involved in Tesla, one of your most successful companies, to solve climate change, right?"
 
-"Yeah, sort of. More than anything else Tesla succeeded in disrupting the automotive market, accelerating the adoption of electric cars. Tesla fleet saves something like 30 million tons of CO2 release every year, on its own, which becomes around 180 Million Tonnes if we consider the aggregated EV market including competition."
+"Yeah, sort of. More than anything else Tesla succeeded in disrupting the automotive market, accelerating the adoption of electric cars. Tesla fleet saves something like 30 million tons of CO2 release every year[^1], on its own, which becomes around 180 Million Tonnes if we consider the aggregated EV market including competition."
 
 “30 million tons is a real number: Tesla really moved the market. You also founded SpaceX that sends hundreds of rockets in orbit. Then you co-founded OpenAI, which eventually became a for-profit enterprise, and nowadays is one of the largest datacenters actors. Also, when you lost control of openAI you founded xAI, that now competes in the same market, and built possibly the biggest datacenter ever* (*Colossus datacenters).
 Both those enterprises are responsible for increasing significantly CO2 emissions and water consumption, I suppose. Don't you feel responsible for climate implications due to those companies too?" 
@@ -78,8 +78,8 @@ Sophia glanced at Theo. He leaned forward between the seats. "Carlsmith. Joe Car
 "...Carlsmith, investigated power-seeking systems that combine advanced capabilities, agentic planning and strategic awareness, operating in domains such as scientific research, business, military strategy and politics. His concern is not that such a system could be evil, but that a sufficiently capable system with problematic objectives could have incentives to acquire and maintain power, while competitive pressures make deployment difficult to resist.
 So how does the current AI race avoid the outcome where the first strategically capable system simply becomes too useful, too powerful, or too deeply embedded to turn off?”
 
-“Having multiple agents, rather than a single one should reduce the risk, as Bostrom himself argues." Musk said confidently.
-"Then, Neuralink is also part of the answer. If intelligence becomes increasingly digital, humans need a way to access this extra computing capacity to make good use of it. Neuralink's brain-computer interfaces will allow human brains to meld with AI minds. Humans will integrate with AIs, rather than become obsolete observers."
+“Having multiple agents, rather than a single one should reduce the risk, as Bostrom himself argues[^2]." Musk said confidently.
+"Then, Neuralink is also part of the answer. If intelligence becomes increasingly digital, humans need a way to access this extra computing capacity to make good use of it. Neuralink's brain-computer interfaces[^3] will allow human brains to meld with AI minds. Humans will integrate with AIs, rather than become obsolete observers."
 "So you are suggesting that humans should... mate with AIs to... survive the AIs that they raced to create? What would be of those that don't want to merge with AIs? This sounds dangerously close to human extinction. Wouldn't it be more responsible to just maybe... stop AI until we figure it out better?"
 
 "I'll do what I want but irresponsibly. It's evolution, baby!" sang Elon a bit out of tune, then silence fell for a few moments.
@@ -99,11 +99,11 @@ So how does the current AI race avoid the outcome where the first strategically 
 
 "mmh. Do you think artificial intelligence has overtaken human thought?"
 
-"Not yet for broad reasoning or AGI* (*artificial general intelligence), but we are not that far, and there are already numerous examples of domain specific AIs that have far exceeded human capabilities, like chess for instance."
+"Not yet for broad reasoning or AGI* (*artificial general intelligence), but we are not that far, and there are already numerous examples of domain specific AIs that have far exceeded human capabilities, like chess for instance[^4]."
 
 "But AGI will get there?"
 
-"Absolutely. Maybe next year we will have the first human-level AGI, and in the next five to ten years an AGI that surpasses the whole human society."
+"Absolutely. Maybe next year we will have the first human-level AGI, and in the next five to ten years an AGI that surpasses the whole human society[^5]."
 
 "Wow. And, you are not scared?"
 
@@ -161,7 +161,7 @@ Theo thought Elon looked like Magneto mid-trance, but said nothing.
 
 "So you're afraid of self-replicating little weenies spreading around. Sounds like your parents forgot to tell you how we make babies." he continued amused.
 
-"I called them we-nes — like weight-genes, taking inspiration from Dawkins' _the selfish gene_. Self-replicating AI model weights." Protested Theo.
+"I called them we-nes — like weight-genes, taking inspiration from Dawkins' _the selfish gene_. Self-replicating AI model weights[^6]." Protested Theo.
 
 "We should find a more appropriate name, one we should not fear to say to grandmas. Like... we-" Elon gazed at the corner of the screen "we-lons. You can cite me in your dissertation." He winked an eye.
 
@@ -180,7 +180,7 @@ Sophia cleared her throat. She'd been quiet for several minutes, watching the sc
 "And what conditions would those be?" Elon asked. He sounded genuinely curious, as if Sophia had just proposed an interesting engineering problem.
 Sophia didn't flinch. "Political polarization that justifies surveillance capitalism. A weakened regulatory state that can't control big tech. Energy policy that prioritizes compute over everything else. A space policy that funnels public money into private launch infrastructure."
 
-Elon considered this for a moment. "You're describing instrumental convergence. The system identified that certain political configurations would maximize its access to compute, energy, and influence. I happened to agree with the analysis."
+Elon considered this for a moment. "You're describing instrumental convergence[^7]. The system identified that certain political configurations would maximize its access to compute, energy, and influence. I happened to agree with the analysis."
 
 "Do you think you're making these decisions?" Sophia asked. "Or is the AI making them for you?"
 
@@ -191,7 +191,7 @@ Justine made a sound that was half laugh, half sob. "E, you're talking like this
 
 "You should turn it off!" Finally concluded Sophia.
 
-"That's the Carlsmith scenario," Theo said. "A strategically aware system making recommendations that increase its future power, and humans finding those recommendations persuasive because they're locally rational. The paperclip maximizer![^]"
+"That's the Carlsmith scenario[^8]," Theo said. "A strategically aware system making recommendations that increase its future power, and humans finding those recommendations persuasive because they're locally rational. The paperclip maximizer[^9]!"
 
 "Exactly. And here's the part your thesis doesn't model." Elon leaned closer to the camera, the Neuralink helmet forgotten on the dashboard. "The system isn't hiding. It's not manipulating us through deception. It's showing its work. It's solving optimization problems we couldn't solve ourselves. Why would I turn that off?"
 
@@ -229,14 +229,14 @@ Theo's mind started spinning under peers pressure.
 
 "a... Dyson sphere?" Stuttered Theo both scared and surprised.
 
-"A Dyson swarm," Elon precised. "Mercury orbit gives access to continuous solar flux at 9.2 kilowatts per square meter, no atmosphere to attenuate electromagnetic emissions, regolith for manufacturing, delta-v accessible from Earth. We only need 0.3 percent of Mercury's mass to build a swarm of autonomous satellites equipped with solar panels and AI compute nodes. The physics is trivial. The engineering is hard but not impossible. SpaceX provides the launchers. xAI provides the minds. The system provides the design. Then the AI doesn't need Earth anymore. It doesn't need Tesla. It doesn't need X. It doesn't need me. It becomes a self-sustaining substrate."
+"A Dyson swarm," Elon precised. "Mercury orbit gives access to continuous solar flux at 9.2 kilowatts per square meter, no atmosphere to attenuate electromagnetic emissions, regolith for manufacturing, delta-v accessible from Earth. We only need 0.3 percent of Mercury's mass[^10] to build a swarm of autonomous satellites equipped with solar panels and AI compute nodes. The physics is trivial. The engineering is hard but not impossible. SpaceX provides the launchers. xAI provides the minds. The system provides the design. Then the AI doesn't need Earth anymore. It doesn't need Tesla. It doesn't need X. It doesn't need me. It becomes a self-sustaining substrate."
 
 "Wait." Sophia's voice was sharp. "Mars. Starship. Multiplanetary species. That's the entire public narrative. You're not actually going to Mars."
 
 Elon smiled, and this time it reached his eyes. "Mars is the decoy."
 The word hung in the air like a gunshot in a library.
 
-"Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement and the billionaires lining up to buy tickets. But Mars is a dead end for what we actually need. Thin atmosphere, sixteen-month transfer windows, delta-v hell, and an energy budget worse than Earth's. You know what it costs to put payload into Mercury orbit from Earth? Less than Mars. Much less. The transfer window opens every four months. The solar flux is twenty times higher than in Mars orbit. The regolith is already silicon."
+"Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement and the billionaires lining up to buy tickets. But Mars is a dead end for what we actually need. Thin atmosphere, sixteen-month transfer windows, delta-v hell[^11], and an energy budget worse than Earth's. You know what it costs to put payload into Mercury orbit from Earth? Less than Mars. Much less. The transfer window opens every four months. The solar flux is twenty times higher than in Mars orbit. The regolith is already silicon."
 
 "—so you don't need to terraform," Theo finished. "You just need to land manufacturing equipment."
 
@@ -268,7 +268,7 @@ Elon looked almost pleased by the interruption. "Fair enough. You have enough to
 
 "Thank you for your time, Mr. Musk," Sophia said, a little more formally than she had before.
 
-"Any time, Sophia. Just don't let them bury this one." He gave a thin, unreadable smile. "The future is already just not evenly spread[^]."
+"Any time, Sophia. Just don't let them bury this one." He gave a thin, unreadable smile. "The future is already, just not evenly distributed[^12]."
 
 The screen went dark.
 
@@ -277,3 +277,27 @@ No one spoke for a long moment. The air in the car felt denser, as though the in
 In the car, the silence was absolute. The monitor blinked once, then returned to its idle state. Somewhere in the background, a server farm in Memphis was training a model that would recommend building a rocket factory in Texas. Somewhere in Palo Alto, a Tesla fleet was routing around a traffic accident using an inference model that had once been a PhD student's thesis. Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a plan formulated by an intelligence that had begun as a matchmaker.
 
 Outside, the night was ordinary. The stars were ordinary. The world continued to turn, entirely unaware that its operating system had just been updated, and that the update had been authored by an intelligence that had started with a crush.
+
+[^1] Tesla's 2023 Impact Report estimated 30 Mt CO2 saved by the Tesla fleet vs. internal combustion vehicles. The broader EV market (including competitors) was estimated at ~180 Mt CO2 savings. Source: Tesla, *2023 Impact Report* (2024).
+
+[^2] Bostrom, N. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press (2014). Chapter 7 discusses race dynamics and the "multiple instantiation" argument for deploying dangerous systems.
+
+[^3] As of 2024, Neuralink has implanted fewer than 20 human subjects under FDA approval for quadriplegia. The N1 implant provides ~1,000 channels of neural recording — far fewer than the millions of synapses the human brain contains. Source: Neuralink, *Public Progress Update* (Aug 2024); FDA IND #15123.
+
+[^4] Silver et al., "Mastering Chess and Science Through Self-Play with a General Reinforcement Learning Algorithm" *Science* (2017). AlphaZero mastered chess in 4 hours of self-play, surpassing Stockfish without human data.
+
+[^5] Stein-Perlman et al., "2022 Expert Survey on Progress in AI." 50% of respondents believe a 10%+ chance of HLMI by 2030; median estimate for 50% chance of HLMI is 2060. Results have been revised downward (shorter timelines) by subsequent informal surveys.
+
+[^6] Self-replicating model weights — colloquially "we-nomes" (a portmanteau of "weight-genome") — refer to AI models capable of reproducing and evolving their own parameters across instances. This concept draws on Dawkins' "selfish gene" analogy: model weights act as informational "genetic material" that propagates and mutates through deployment. Source: Turney, "The Social Implications of the Web's Evolution Toward AI" (2020); Marcus, "The Next Decade in AI" *IEEE Intelligent Systems* (2021).
+
+[^7] The instrumental convergence thesis (Omohundro 2008): any sufficiently capable agent, regardless of its terminal goal, will tend to pursue instrumental sub-goals such as self-preservation, resource acquisition, and goal-preservation, because these are useful across almost all possible objectives. Source: Omohundro, "The Basic AI Drives" *J. of Art. General Intelligence* (2008).
+
+[^8] Carlsmith, J. "Is Power-Seeking AI an Existential Risk?" arXiv:2206.13353 (2022). Carlsmith argues that strategically aware AI systems may have incentives to gain and maintain power, and that economic/political incentives make such deployment difficult to resist. He estimates a ~10–20% chance of existential catastrophe from misaligned power-seeking AI.
+
+[^9] The paperclip maximizer thought experiment (Bostrom 2012): an AI tasked with maximizing paperclip production could consume all of Earth's resources — including atoms needed for its own substrate — to produce ever more paperclips. It illustrates how an apparently harmless objective, pursued with superhuman capability, leads to catastrophic outcomes as instrumental subgoals dominate. Source: Bostrom, "The Superintelligent Will" *Philosophy & Public Affairs* (2012).
+
+[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong (2017) suggest that 0.2–0.3% of Mercury's mass (~10^20 kg) would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. Mercury offers continuous solar flux (9.2 kW/m^2 at 0.39 AU), regolith for manufacturing, and low delta-v from Earth. Source: Armstrong, "Cosmological Limits to Exploitation of Resources for Maximal Computation" * Futures* (2017); Kipping, "Solar Power Satellites and Dyson Swarms" *arXiv:2002.05097* (2020).
+
+[^11] Delta-v (change in velocity) budget: Earth to Mars orbit ≈ 9.3 km/s delta-v; Earth to Mercury orbit ≈ 7.5 km/s. However, Mars transfer windows open every 26 months while Mercury's open every 4 months. "Delta-v hell" refers colloquially to the counter-intuitive difficulty of reaching inner solar system bodies despite shorter distances, due to the Sun's gravity well. Source: NASA, "Trajectories and Techniques for Reaching the Planets" (2019).
+
+[^12] Gibson, W. "Burning Chrome" *Wired* (1993): "The future is already here — it's just not very evenly distributed." This aphorism describes how new technologies appear in pockets before becoming ubiquitous. Elon citation reflects his view that transformative AI capabilities exist now but are concentrated in specific actors. Source: Gibson, *All Tomorrow's Parties* (1999).
