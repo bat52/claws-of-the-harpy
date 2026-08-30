@@ -31,7 +31,10 @@ Sophia's eyes drifted to a point beyond the ceiling, as if she could look throug
 
 "A scar?" Theo said. "Fortunately it doesn't look that bad! It would have been a shame to permanently disfigure your tasty skin," he said, leaning in to nibble her shoulder softly while mimicking a vampire's bite.
 
-"I know it's ridiculous: I was actually afraid, and obviously it DID hurt a bit, but not so badly in afterthought." she admitted. "I don't know if it makes sense, but the memory of that pain made me feel like I could overcome my fears and fight for my place in the world. And somehow it worked, at least a little."
+"I know it's ridiculous: I was actually afraid, and obviously it DID hurt a bit, but not so badly in afterthought." she admitted. "I don't know if it makes sense, but the memory of that pain made me feel like I could overcome my fears and fight for my place in the world. And somehow it worked"
+
+Her phone vibrated, and she stretched a hand to reach it, to look at the notification.
+"...At least a little." she concluded a bit saddened while turning the screen off.
 
 Theo's lips still hovered near her shoulder, but he pulled back just enough to study her face. The playfulness between them had shifted into something more thoughtful and intense.
 
@@ -43,11 +46,11 @@ Sophia raised an eyebrow. "Don't tell me you've got a tattoo hidden somewhere to
 
 Sophia turned to face him fully, tucking her legs beneath her, and running her fingers on the embossed skin of the scar. "And did it work? The feeling, I mean. Did it last?"
 
-Theo considered the question. "For a while. Then it just became a scar. A line I use on women." he paused, retracting his arm from her touch. "But the impulse behind it — wanting evidence that you exist, that you can take a risk and survive — that never really goes away."
+Theo considered the question. "For a while. Then it just became a scar. A line I use on women." he paused, smiling and retracting his arm from her touch. "But the impulse behind it — wanting evidence that you exist, that you can take a risk and survive — that never really goes away."
 
 Sophia nodded slowly. "So you do understand."
 
-"Maybe that's why I was drawn to the tattoo before I even knew what it was," he said, letting his fingers drift again along the edge of the serpents. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume the other to become yourself. Over and over. A sort of marriage, I think."
+"Maybe that's why I was drawn to the tattoo before I even knew what it was," he said, letting his fingers drift again along the edge of the serpents. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume the other to become yourself. Over and over. A sort of haunted marriage, I think."
 
 Theo's mind drifted, exploring the possibility of settling with Sophia: sharing a house, getting married, having kids, ageing together, like the straightforward finale of a cheap TV series. He watched that show in his mind back and forth, multiple times with more and more details. Rewind. Fast Forward. Play. Pause. Again. Infinitely.
 
