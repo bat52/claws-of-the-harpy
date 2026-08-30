@@ -1,4 +1,4 @@
-# 2. Harpy
+# Harpy
 
 “I need to tell you how we met.
 
