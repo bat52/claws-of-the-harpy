@@ -16,8 +16,8 @@ REQUIRED_PACKAGES = [
 ]
 
 DEFAULT_TITLE = "claws of the harpy"
-DEFAULT_AUTHOR = "Sophia Heskett"
-DEFAULT_AUTHOR_CREDENTIALS = "Journalist • Essayist • Researcher"
+DEFAULT_AUTHOR = "Marco Merlin"
+DEFAULT_AUTHOR_CREDENTIALS = "Electronics and Telecommunications Engineer"
 
 
 def ensure_dependencies() -> None:
