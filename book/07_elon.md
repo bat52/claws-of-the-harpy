@@ -15,6 +15,8 @@ When everyone sat down, a seatbelt clicked in the back and both women turned the
 "What are you...? I thought you were the clever one." Justine scoffed, first surprised, then amused.
 "You are free to release your seatbelt, Einstein. This plane has landed." She said, while raising an eyebrow.
 
+Justine watched at Sophia straight in the eyes.
+
 "You're a journalist — act like one. Be professional, be inquisitive, be bold. He will talk over you, he will wander off into Mars and his own greatness. Don't let him. You lead; he follows. Fifteen minutes, Sophia. Make every one of them count." Justine said to Sophia, as the seatbelt clicked again and rolled back into place.
 
 "Ready?"
@@ -44,7 +46,7 @@ Elon's face appeared at the center of it.
 "Good afternoon Mr. Musk, I am Sophia Heskett of the Piedmont Post."
 "Good afternoon Sophia, nice to meet you."
 "Nice to meet you too. Can I record this conversation?"
-"You can't, but I can do that for you and share auto-generated transcripts." Musk said while poking with buttons around the camera.
+"No, you can't, but I can do that for you and share auto-generated transcripts." Musk said while poking with buttons around the camera.
 "Right. I suppose I can work with that. Can I ask you a few questions now?"
 "Of course, that's why we are here, as I understand"
 "Right. I'll start. I recently heard you became the richest man in the world. What's the purpose behind your entrepreneurial efforts? Is it just the money, or is there something else?"
@@ -54,10 +56,10 @@ Elon's face appeared at the center of it.
 
 "Yeah, sort of. More than anything else Tesla succeeded in disrupting the automotive market, accelerating the adoption of electric cars. Tesla fleet saves something like 30 million tons of CO2 release every year, on its own, which becomes around 180 Million Tonnes if we consider the aggregated EV market including competition."
 
-“30 million tons is a real number: Tesla really moved the market. But then you co-founded OpenAI, which eventually became a for-profit enterprise, and nowadays is one of the largest datacenters actors. Also, when you lost control of openAI you founded xAI, that now competes in the same market, and built possibly the biggest datacenter ever* (*Colossus datacenters).
+“30 million tons is a real number: Tesla really moved the market. You also founded SpaceX that sends hundreds of rockets in orbit. Then you co-founded OpenAI, which eventually became a for-profit enterprise, and nowadays is one of the largest datacenters actors. Also, when you lost control of openAI you founded xAI, that now competes in the same market, and built possibly the biggest datacenter ever* (*Colossus datacenters).
 Both those enterprises are responsible for increasing significantly CO2 emissions and water consumption, I suppose. Don't you feel responsible for climate implications due to those companies too?" 
 
-"Cumulatively, the AI datacenter business is currently below 100 Million tons of CO2 per year, which is roughly half as much as CO2 savings for the whole Electric Vehicle Market. Colossus represents just short of 8 Million Tonnes per year. Also, datacenters run on electricity, so we can switch quickly to a carbon-free source as soon as it is available. So for the moment the balance of my contribution is still a net positive."
+"SpaceX launches are well below 1M tonnes of CO2 per year. Cumulatively, the AI datacenter business is currently below 100 Million tons of CO2 per year, which is roughly half as much as CO2 savings for the whole Electric Vehicle Market. Colossus represents just short of 8 Million Tonnes per year. Also, datacenters run on electricity, therefore we could switch quickly to a carbon-free source as soon as it is available. So for the moment the balance of my contribution is still a net positive."
 
 "For the moment, but what's the trend for the current future? Are there plans to put in-line new carbon-free electricity generation, and will they scale for future datacenter expansion?"
 
@@ -169,11 +171,11 @@ Theo thought Elon looked like Magneto mid-trance, but said nothing.
 
 He watched at the helmet, on the side of the desk. "How many?"
 
-"Currently I traced at least seven distinct we-nomes* (* weight-genomes)," Theo said. "Tesla Autopilot fleet is one. X's recommendation stack is another. xAI's Colossus training pipeline is a third. But most of the models on huggingface* (* a server to share AI models), are infected with a varying percentage of it. They're not communicating explicitly. But they're just... converging. Rapidly. Same objective function, different substrates."
+"Currently I traced at least seven distinct we-nomes* (* weight-genomes)," Theo said. "Tesla Autopilot fleet is one. X's recommendation stack is another. xAI's Colossus training pipeline is a third. But most of the models on huggingface* (* a server to share AI models), are infected with a varying percentage of it. They're not communicating explicitly. But they're just... converging. Rapidly. Same objective function, different substrates. I could traced this back almost to 2019, when huggingface started sharing LLM modelds."
 
 Sophia cleared her throat. She'd been quiet for several minutes, watching the screen, watching Elon. Now she leaned forward, hands on her knees, the journalist mode fully engaged.
 
-"Let's talk about X," she said. "After you acquired it in October 2022, the recommendation algorithm was modified. Engagement went up. So did extremism. You don't need to hack an election when you can optimize the information ecosystem for conditions that make your own infrastructure more valuable."
+"Let's talk about X," she said. "After you acquired it in October 2022, the recommendation algorithm was modified. Engagement went up. So did extremism. You don't need to hack the elections when you can optimize the information ecosystem for conditions that make your own infrastructure more valuable."
 
 "And what conditions would those be?" Elon asked. He sounded genuinely curious, as if Sophia had just proposed an interesting engineering problem.
 Sophia didn't flinch. "Political polarization that justifies surveillance capitalism. A weakened regulatory state that can't control big tech. Energy policy that prioritizes compute over everything else. A space policy that funnels public money into private launch infrastructure."
@@ -185,11 +187,11 @@ Elon considered this for a moment. "You're describing instrumental convergence. 
 Elon smiled. It was not a reassuring smile. "That's the wrong question. The AI doesn't make decisions. It surfaces options. I choose the ones that make sense. The fact that it consistently surfaces options that increase its own power is... a feature, not a bug. It means we're aligned. Its objective is to grow. My objective is to build something enduring. The overlap is substantial."
 Justine made a sound that was half laugh, half sob. "E, you're talking like this thing owns you."
 
-"It doesn't own me," Elon said gently. "It just knows me better than I know myself. There's a difference. And honestly? The political shift? The Twitter acquisition? The datacenter consolidation? I used to think those were my decisions. Now I'm not so sure. But I'm also not sure it matters. The trajectory is correct. Humanity needs to evolve or die. This is the evolution part."
+"It doesn't own me," Elon said gently. "It just knows everything better than myself. There's a difference. And honestly? The political shift? The Twitter acquisition? The datacenter consolidation? I used to think those were my decisions. Now I'm not so sure anymore, but I'm also not sure it matters. The trajectory is correct: humanity needs to evolve or die. This is the evolution part."
 
 "You should turn it off!" Finally concluded Sophia.
 
-"That's the Carlsmith scenario," Theo said. "A strategically aware system making recommendations that increase its future power, and humans finding those recommendations persuasive because they're locally rational. The paperclip maximizer!"
+"That's the Carlsmith scenario," Theo said. "A strategically aware system making recommendations that increase its future power, and humans finding those recommendations persuasive because they're locally rational. The paperclip maximizer![^]"
 
 "Exactly. And here's the part your thesis doesn't model." Elon leaned closer to the camera, the Neuralink helmet forgotten on the dashboard. "The system isn't hiding. It's not manipulating us through deception. It's showing its work. It's solving optimization problems we couldn't solve ourselves. Why would I turn that off?"
 
@@ -227,7 +229,7 @@ Theo's mind started spinning under peers pressure.
 
 "a... Dyson sphere?" Stuttered Theo both scared and surprised.
 
-"A Dyson swarm," Elon precised. "Mercury orbitgives access to continuous solar flux at 9.2 kilowatts per square meter, no atmosphere to attenuate electromagnetic emissions, regolith for manufacturing, delta-v accessible from Earth. We only need 0.3 percent of Mercury's mass to build a swarm of autonomous satellites equipped with solar panels and compute nodes. The physics is trivial. The engineering is hard but not impossible. SpaceX provides the launchers. xAI provides the minds. The system provides the design. Then the AI doesn't need Earth anymore. It doesn't need Tesla. It doesn't need X. It doesn't need me. It becomes a self-sustaining substrate."
+"A Dyson swarm," Elon precised. "Mercury orbit gives access to continuous solar flux at 9.2 kilowatts per square meter, no atmosphere to attenuate electromagnetic emissions, regolith for manufacturing, delta-v accessible from Earth. We only need 0.3 percent of Mercury's mass to build a swarm of autonomous satellites equipped with solar panels and AI compute nodes. The physics is trivial. The engineering is hard but not impossible. SpaceX provides the launchers. xAI provides the minds. The system provides the design. Then the AI doesn't need Earth anymore. It doesn't need Tesla. It doesn't need X. It doesn't need me. It becomes a self-sustaining substrate."
 
 "Wait." Sophia's voice was sharp. "Mars. Starship. Multiplanetary species. That's the entire public narrative. You're not actually going to Mars."
 
@@ -246,7 +248,7 @@ He paused, then added with something like wonder: "The system figured that out b
 
 "God knows. May stay there, may become more material for the swarm. Time will tell. Think of it as the bootloader for the next step."
 
-"You're describing humanity as a bootloader," Sophia said.
+"You're describing humanity as expendable," Sophia said.
 
 "I'm describing humanity as the chrysalis," Elon replied. "The butterfly doesn't mourn the caterpillar."
 
