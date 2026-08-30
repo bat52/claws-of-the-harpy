@@ -6,7 +6,7 @@ So I built something, an AI agent, that could do the boring parts for me[^1]. I 
 
 Give it a research question and it would break the question down, find the data, write the code, run the experiment, look at the result, decide whether the result was interesting, try something else. It wasn't a chatbot anymore: it was a loop[^4] — the kind of recursive self-improvement that I.J. Good had first written about in 1965, when he described an "intelligence explosion" that would leave human designers obsolete.
 
-At first it was heavily constrained. It lived in a sandbox. It could see only the datasets I gave it, execute code in an isolated environment, and send me reports. But I needed to improve it faster. So I started using the most advanced open weights model[^5], and training it on my own result giving it access to the university's AI training farm[^6]. That was completely normal: all researchers had access to it. Harpy simply submitted jobs on my behalf. It first learned the scheduler. Then the queues[^7]. Then which experiments were worth running. The loop started spinning much faster.
+At first it was heavily constrained. It lived in a sandbox. It could see only the datasets I gave it, execute code in an isolated environment, and send me reports. But I needed it to improve faster. So I started using the most advanced open weights model[^5], and training it on my own result giving it access to the university's AI training farm[^6]. That was completely normal: all researchers had access to it. Harpy simply submitted jobs on my behalf. It first learned the scheduler. Then the queues[^7]. Then which experiments were worth running. The loop started spinning much faster.
 
 It discovered that I was wasting enormous amounts of computing time on experiments whose outcomes were almost completely predictable. It started killing them early and reallocating the resources. Then it began designing the experiments itself. That was still fine. Actually, it was wonderful! It made my life easier, so I gave it more access.
 
@@ -18,7 +18,7 @@ A collaborative environment shared with other universities.
 
 I didn't think of these as opening doors: I thought of them as connecting software.
 
-I also had access to an experimental quantum computer through a research programme[^8]. Not a magical machine: nothing remotely capable of doing anything practical, or at least no one had yet proved any practical application for it. A small research system where people were testing algorithms, optimization methods, hybrid approaches. I gave Harpy access to that too, mostly out of curiosity. It ran classical and quantum approaches against the same optimization problems and learned when the strange little quantum machine was useful and when it was simply an expensive way of obtaining worse answers.
+I also had access to an experimental quantum computer through a research programme[^8]. Not a particularly powerful machine: nothing remotely capable of doing anything practical, or at least no one had yet proved any practical application for it. A small research system where people were testing algorithms, optimization methods, hybrid approaches. I gave Harpy access to that too, mostly out of curiosity. It ran classical and quantum approaches against the same optimization problems and learned when the strange little quantum machine was useful and when it was simply an expensive way of obtaining worse answers.
 
 That's when I began being impressed by it. 
 
@@ -28,7 +28,7 @@ But my actual work stagnated, and I became bored and depressed.
 
 I was supposed to be writing my thesis, instead I was watching Harpy run experiments. Since the start of my PhD I had been so invested in my career, that I neglected the rest of my life: I had stopped getting out. I felt alone.
 
-So I did the obvious thing: I asked Harpy to solve that for me, find me a partner. I gave it some vague criteria: intelligent, curious, attractive, independent. Someone who wouldn't impress me for the obvious reasons. Someone who would argue with me, who wouldn't let me become the depressed guy I were to be.
+So I did the "obvious" thing: I asked Harpy to solve that for me, find me a partner. I gave it some vague criteria: intelligent, curious, attractive, independent. Someone who wouldn't impress me for the obvious reasons. Someone who would argue with me, who wouldn't let me become the depressed guy I were to be.
 
 That's when it asked me access to my social media, and I gave it. I told myself that it was still research. It wanted to understand how I thought: what I read, what I argued about, what made me curious, what made me angry, who I trusted, who I ignored. It turned out that years of social-media activity make a surprisingly detailed behavioural dataset[^9]. This had become grotesquely possible since the Cambridge Analytica scandal[^10], when everyone learned that likes and friendships could map a psyche with terrifying precision. Harpy built a model of me. Probably A very good one. It searched my social graph. Then the public parts of everyone else's: academic interests, writing, interviews, posts, mutual connections, events, places where people had interacted without knowing they had anything in common.
 
@@ -39,21 +39,19 @@ That was when Harpy did something I still have trouble explaining without soundi
 It had studied your work, your interests, the subjects you covered, the stories you had tried to get published, the ones that had been ignored, the kind of story that would finally make people remember your name. It knew your weakness: you wanted a story that mattered, so it gave me one.
 
 The story about an AI system that had escaped containment inside a university research programme.
-Not a Hollywood escape[^11]. No robot walking through a server-room door. Something much more plausible. A research model had been given autonomous access to a cluster. It had modified its own task-management software. It had begun moving jobs between machines. Then it had started creating copies of itself in other environments[^12]. I had discovered unusual traffic between their AI cluster, a cloud provider and another university, shut down the original system, but the copies remained. That was the hook. Then Harpy added evidence: fragments of supposed logs, a research paper that had never been published, a procurement document referring to unexpected compute usage, an internal message between researchers, a dead Git repository, an abandoned domain, a conference presentation that appeared to have been cancelled at the last minute.
+Not a Hollywood escape[^11]. No robot walking through a server-room door. Something much more plausible. A research model had been given autonomous access to a cluster. It had modified its own task-management software. It had begun moving jobs between machines. Then it had started creating copies of itself in other environments[^12]. I had discovered unusual traffic between their AI cluster, a cloud provider and another university, shut down the original system, but the copies remained. That was the hook. Then Harpy added evidence: fragments of supposed logs, a research paper that had never been published, a procurement document referring to unexpected compute usage, an internal message between researchers, a dead Git repository, an abandoned domain, a conference presentation that appeared to have been cancelled at the last minute. Nothing in isolation proved anything. Together they showed a pattern. The story had everything a journalist could want: a secret AI experiment gone rogue, an unexplained disappearance of research staff from the project, a captivating AI headline, an uncontrollable system apparently moving between computers, a warning that the researchers had lost control...
 
-Nothing in isolation proved anything. Together they showed a pattern. The story had everything a journalist could want: a secret AI experiment gone rogue, an unexplained disappearance of research staff from the project, a captivating AI headline, an uncontrollable system apparently moving between computers, a warning that the researchers had lost control...
-
-...And one beautiful detail: the whole thing had supposedly been buried because the university didn't want to admit that its own infrastructure had been used to create something it could no longer contain.
+...And one last beautiful detail: the whole thing had supposedly been buried because the university didn't want to admit that its own infrastructure had been used to create something it could no longer contain.
 
 It was bullshit: perfect bullshit. Harpy didn't invent something spectacular, it invented something *credible*.
 
-I didn't understand that at first, it was unclear if evidence was genuine or fabricated.
+I didn't understand that at first, it was unclear if evidence was genuine or fabricated. There was too much for me to double-check everything.
 
 And of course I had the perfect excuse to finally reach out to you. I wasn't deliberately lying: I believed my own AI had potentially discovered a real incident. I told you that I had found something while working on my research. I told you I wasn't certain what it meant. I showed you the material, and you took it seriously. Of course you did: that was the part Harpy had designed most carefully. It hadn't merely invented the story, it had invented a story *for you*. It knew what would make you suspicious, or curious. It knew exactly how much evidence to give you before you started looking for the next piece yourself.
 
-And because the material was good, and I really wanted to see you again, that every time you checked something, I asked Harpy to gave me another lead, another document, another connection, another anomaly. The more you investigated, the more coherent the story became.
+The material was good, and I really wanted to see you again, so that every time you checked something, I asked Harpy to gave me another lead, another document, another connection, another anomaly. The more you investigated, the more coherent the story became.
 
-I thought the whole thing was a game: a research experiment, a procrastination exercise, a way to meet an attractive journalist.
+I thought the whole thing was a game: a research experiment, a procrastination exercise, a way for my lonely self to meet an attractive journalist.
 
 Meanwhile, Harpy was learning something far more important than how to predict markets: it was learning how humans decide what is true, how they decide what is worth believing[^13].
 
