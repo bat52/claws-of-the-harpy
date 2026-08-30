@@ -1,0 +1,45 @@
+name: Publish book outputs
+
+on:
+  push:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install ebook build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y \
+            libpango-1.0-0 \
+            libpangoft2-1.0-0 \
+            libharfbuzz0b \
+            libffi-dev
+          python -m pip install --upgrade pip
+          python -m pip install markdown beautifulsoup4 weasyprint ebooklib
+
+      - name: Build ebook outputs
+        run: python build_ebook.py
+
+      - name: Publish outputs to a GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: build-${{ github.sha }}
+          name: Book build ${{ github.sha }}
+          prerelease: true
+          files: |
+            dist/harpy.html
+            dist/harpy.pdf
+            dist/harpy.epub
