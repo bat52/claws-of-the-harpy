@@ -31,7 +31,7 @@ def ensure_dependencies() -> None:
     if missing:
         print(f"Installing missing Python dependencies: {', '.join(missing)}")
         subprocess.run(
-            [sys.executable, "-m", "pip", "install", *missing],
+            [sys.executable, "-m", "pip", "install", "--break-system-packages", *missing],
             check=True,
         )
 
@@ -200,6 +200,51 @@ hr {
   border-top: 1px solid #e5e7eb;
   margin: 2rem 0;
 }
+
+.footnote-ref {
+  font-size: 0.8em;
+  vertical-align: super;
+  line-height: 0;
+}
+
+.footnote {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  color: #4b5563;
+}
+
+.footnote::before {
+  content: "Notes";
+  display: block;
+  margin-bottom: 0.8rem;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.footnote hr {
+  display: none;
+}
+
+.footnote ol {
+  padding-left: 1.2rem;
+  margin: 0.75rem 0 0;
+}
+
+.footnote li {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.footnote li p {
+  display: inline;
+  margin: 0;
+}
 """
 
 EPUB_CSS = """
@@ -277,6 +322,48 @@ pre {
   padding: 0.8em;
   white-space: pre-wrap;
 }
+
+.footnote-ref {
+  font-size: 0.8em;
+  vertical-align: super;
+}
+
+.footnote {
+  margin-top: 2.5em;
+  padding-top: 1em;
+  border-top: 1px solid #e5e7eb;
+  color: #4b5563;
+}
+
+.footnote::before {
+  content: "Notes";
+  display: block;
+  margin-bottom: 0.8em;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-size: 0.72em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.footnote hr {
+  display: none;
+}
+
+.footnote ol {
+  padding-left: 1.2em;
+  margin: 0.75em 0 0;
+}
+
+.footnote li {
+  margin-bottom: 0.5em;
+  font-size: 0.92em;
+}
+
+.footnote li p {
+  display: inline;
+  margin: 0;
+}
 """
 
 
@@ -300,6 +387,18 @@ def slugify_title(title: str) -> str:
     return value or "chapter"
 
 
+def normalize_footnote_definitions(text: str) -> str:
+    pattern = re.compile(r"(?m)^(?P<indent>\s*)\[\^(?P<id>[^\]]+)\]\s+(?P<body>.+)$")
+
+    def repl(match: re.Match[str]) -> str:
+        indent = match.group("indent")
+        footnote_id = match.group("id")
+        body = match.group("body")
+        return f"{indent}[^{footnote_id}]: {body}"
+
+    return pattern.sub(repl, text)
+
+
 def get_chapter_metadata(files: list[Path]) -> list[dict[str, str | int]]:
     metadata: list[dict[str, str | int]] = []
     for index, path in enumerate(files, start=1):
@@ -315,6 +414,7 @@ def build_combined_markdown(files: list[Path]) -> str:
         text = path.read_text(encoding="utf-8").strip()
         if not text:
             continue
+        text = normalize_footnote_definitions(text)
         title = title_from_markdown(text, path.stem)
         if not text.startswith("#"):
             text = f"# {title}\n\n{text}"
@@ -363,19 +463,52 @@ def render_cover_html(title: str, author: str, credentials: str) -> str:
     """
 
 
-def render_html(markdown_text: str, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]]) -> str:
-    content_html = md.markdown(
-        markdown_text,
+def render_chapter_html(chapter_markdown: str, chapter_index: int) -> str:
+    text = normalize_footnote_definitions(chapter_markdown).strip()
+    title = title_from_markdown(text, f"chapter-{chapter_index}")
+    if not text.startswith("#"):
+        text = f"# {title}\n\n{text}"
+    lines = text.splitlines()
+    if lines and lines[0].strip().startswith("#"):
+        lines[0] = f"{lines[0].strip()} {{#chapter-{chapter_index}}}"
+        text = "\n".join(lines)
+
+    body_html = md.markdown(
+        text,
         extensions=[
             "extra",
             "sane_lists",
             "tables",
             "fenced_code",
+            "footnotes",
             "toc",
             "attr_list",
             "md_in_html",
         ],
     )
+    return f'<article class="chapter" id="chapter-{chapter_index}">{body_html}</article>'
+
+
+def render_html(markdown_text: str, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None) -> str:
+    if files is not None:
+        content_html = "".join(
+            render_chapter_html(path.read_text(encoding="utf-8"), index)
+            for index, path in enumerate(files, start=1)
+        )
+    else:
+        content_html = md.markdown(
+            markdown_text,
+            extensions=[
+                "extra",
+                "sane_lists",
+                "tables",
+                "fenced_code",
+                "footnotes",
+                "toc",
+                "attr_list",
+                "md_in_html",
+            ],
+        )
     return f"""<!DOCTYPE html>
 <html lang=\"en\">
 <head>
@@ -393,8 +526,8 @@ def render_html(markdown_text: str, title: str, author: str, credentials: str, c
 """
 
 
-def write_html_output(markdown_text: str, output_path: Path, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]]) -> None:
-    output_path.write_text(render_html(markdown_text, title, author, credentials, chapters), encoding="utf-8")
+def write_html_output(markdown_text: str, output_path: Path, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None) -> None:
+    output_path.write_text(render_html(markdown_text, title, author, credentials, chapters, files=files), encoding="utf-8")
 
 
 def write_pdf_output(html_path: Path, output_path: Path) -> None:
@@ -442,6 +575,7 @@ def render_epub_chapter(chapter_title: str, chapter_markdown: str) -> str:
             "sane_lists",
             "tables",
             "fenced_code",
+            "footnotes",
             "attr_list",
             "md_in_html",
         ],
@@ -490,7 +624,7 @@ def write_epub_output(files: list[Path], output_path: Path, title: str, author: 
 
     chapters: list[epub.EpubHtml] = []
     for index, path in enumerate(files, start=1):
-        chapter_markdown = path.read_text(encoding="utf-8").strip()
+        chapter_markdown = normalize_footnote_definitions(path.read_text(encoding="utf-8").strip())
         chapter_title = title_from_markdown(chapter_markdown, path.stem)
         chapter_html = render_epub_chapter(chapter_title, chapter_markdown)
         chapter = epub.EpubHtml(title=chapter_title, file_name=f"chapter_{index}.xhtml", lang="en")
@@ -527,7 +661,7 @@ def main() -> None:
     pdf_path = output_dir / "harpy.pdf"
     epub_path = output_dir / "harpy.epub"
 
-    write_html_output(combined_text, html_path, args.title, args.author, args.author_credentials, chapters)
+    write_html_output(combined_text, html_path, args.title, args.author, args.author_credentials, chapters, files=files)
     write_pdf_output(html_path, pdf_path)
     write_epub_output(files, epub_path, args.title, args.author, args.author_credentials)
 
