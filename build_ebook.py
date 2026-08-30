@@ -16,8 +16,8 @@ REQUIRED_PACKAGES = [
 ]
 
 DEFAULT_TITLE = "claws of the harpy"
-DEFAULT_AUTHOR = "Marco Merlin"
-DEFAULT_AUTHOR_CREDENTIALS = "Electronics and Embedded Systems Engineer, Author"
+DEFAULT_AUTHOR = "Sophia Heskett"
+DEFAULT_AUTHOR_CREDENTIALS = "Journalist • Essayist • Researcher"
 
 
 def ensure_dependencies() -> None:
@@ -45,8 +45,8 @@ from weasyprint import HTML
 
 HTML_CSS = """
 @page {
-  size: 5.25in 8.5in;
-  margin: 0.55in 0.6in 0.7in;
+  size: 5in 7in;
+  margin: 0.45in 0.5in 0.55in;
 }
 
 body {
@@ -401,6 +401,27 @@ def write_pdf_output(html_path: Path, output_path: Path) -> None:
     HTML(filename=str(html_path)).write_pdf(str(output_path))
 
 
+def convert_epub_to_kindle(epub_path: Path, output_dir: Path, title: str) -> list[Path]:
+    kindle_formats = []
+    for suffix in (".azw3", ".mobi"):
+        output_path = output_dir / f"{title.lower().replace(' ', '-')}{suffix}"
+        try:
+            subprocess.run([
+                "ebook-convert",
+                str(epub_path),
+                str(output_path),
+            ], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+            kindle_formats.append(output_path)
+            print(f"Generated: {output_path}")
+        except FileNotFoundError:
+            print("Skipping Kindle export: ebook-convert is not installed (Calibre is required).")
+            break
+        except subprocess.CalledProcessError:
+            print(f"Skipping Kindle export: conversion to {suffix} failed.")
+            break
+    return kindle_formats
+
+
 def render_epub_toc_page(chapters: list[dict[str, str | int]]) -> epub.EpubHtml:
     items = "".join(
         f"<li><a href='chapter_{chapter['index']}.xhtml'>{chapter['title']}</a></li>"
@@ -491,6 +512,7 @@ def main() -> None:
     parser.add_argument("--title", type=str, default=DEFAULT_TITLE, help="Title for the generated ebook and HTML page.")
     parser.add_argument("--author", type=str, default=DEFAULT_AUTHOR, help="Author displayed on the cover page.")
     parser.add_argument("--author-credentials", type=str, default=DEFAULT_AUTHOR_CREDENTIALS, help="Author credentials displayed under the title.")
+    parser.add_argument("--kindle", action="store_true", help="Attempt to generate a Kindle-friendly AZW3/MOBI file using Calibre's ebook-convert if available.")
     args = parser.parse_args()
 
     book_dir = args.book_dir.resolve()
@@ -512,6 +534,9 @@ def main() -> None:
     print(f"Generated: {html_path}")
     print(f"Generated: {pdf_path}")
     print(f"Generated: {epub_path}")
+
+    if args.kindle:
+        convert_epub_to_kindle(epub_path, output_dir, args.title)
 
 
 if __name__ == "__main__":
