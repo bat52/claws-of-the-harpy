@@ -34,15 +34,18 @@ jobs:
       - name: Build ebook outputs
         run: python build_ebook.py --kindle
 
+      - name: Set release metadata
+        run: echo "RELEASE_ID=$(date -u +%Y.%m.%d-%H%M%S)-${{ github.run_number }}" >> "$GITHUB_ENV"
+
       - name: Publish outputs to a GitHub release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: build-${{ github.sha }}
-          name: Book build ${{ github.sha }}
+          tag_name: build-${{ env.RELEASE_ID }}
+          name: Book build ${{ env.RELEASE_ID }}
           prerelease: true
           files: |
             dist/harpy.html
             dist/harpy.pdf
             dist/harpy.epub
-            dist/*.azw3
-            dist/*.mobi
+            dist/harpy.azw3
+            dist/harpy.mobi

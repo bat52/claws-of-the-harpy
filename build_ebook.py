@@ -134,6 +134,24 @@ body {
   letter-spacing: 0.04em;
 }
 
+.commit-ref {
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: #6b7280;
+  font-family: "Monaco", "Courier New", monospace;
+}
+
+.commit-ref a {
+  color: #6b7280;
+  text-decoration: none;
+  border-bottom: 1px dotted #d1d5db;
+}
+
+.commit-ref a:hover {
+  color: #374151;
+  border-bottom-color: #9ca3af;
+}
+
 h1, h2, h3, h4 {
   font-family: "Segoe UI", Tahoma, sans-serif;
   line-height: 1.2;
@@ -367,6 +385,28 @@ pre {
 """
 
 
+def get_git_info() -> dict[str, str]:
+    """Retrieve GitHub repository URL and commit hash."""
+    try:
+        repo_url = subprocess.run(
+            ["git", "config", "--get", "remote.origin.url"],
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout.strip()
+        
+        commit_hash = subprocess.run(
+            ["git", "rev-parse", "HEAD"],
+            capture_output=True,
+            text=True,
+            check=True,
+        ).stdout.strip()
+        
+        return {"repo_url": repo_url, "commit": commit_hash}
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        return {"repo_url": "", "commit": ""}
+
+
 def collect_markdown_files(book_dir: Path) -> list[Path]:
     files = sorted(book_dir.glob("*.md"))
     if not files:
@@ -440,7 +480,17 @@ def render_toc_html(chapters: list[dict[str, str | int]]) -> str:
     """
 
 
-def render_cover_html(title: str, author: str, credentials: str) -> str:
+def render_cover_html(title: str, author: str, credentials: str, repo_url: str = "", commit: str = "") -> str:
+    commit_display = ""
+    if commit:
+        # Create a GitHub link to the commit if repo URL is available
+        if repo_url and "github.com" in repo_url:
+            github_url = repo_url.replace(".git", "")
+            commit_short = commit[:7]
+            commit_display = f'<div class="commit-ref"><a href="{github_url}/tree/{commit}" title="{commit}">Built from commit {commit_short}</a></div>'
+        else:
+            commit_display = f'<div class="commit-ref">Built from commit {commit[:7]}</div>'
+    
     return f"""
     <section class="cover">
       <div class="cover-inner">
@@ -458,6 +508,7 @@ def render_cover_html(title: str, author: str, credentials: str) -> str:
         <h1>{title}</h1>
         <div class="cover-author">by {author}</div>
         <div class="cover-credentials">{credentials}</div>
+        {commit_display}
       </div>
     </section>
     """
@@ -489,7 +540,7 @@ def render_chapter_html(chapter_markdown: str, chapter_index: int) -> str:
     return f'<article class="chapter" id="chapter-{chapter_index}">{body_html}</article>'
 
 
-def render_html(markdown_text: str, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None) -> str:
+def render_html(markdown_text: str, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "") -> str:
     if files is not None:
         content_html = "".join(
             render_chapter_html(path.read_text(encoding="utf-8"), index)
@@ -509,16 +560,25 @@ def render_html(markdown_text: str, title: str, author: str, credentials: str, c
                 "md_in_html",
             ],
         )
+    
+    metadata_comments = ""
+    if repo_url or commit:
+        metadata_comments = "<!-- Generated from GitHub repository -->\n  "
+        if repo_url:
+            metadata_comments += f'<!-- Repository: {repo_url} -->\n  '
+        if commit:
+            metadata_comments += f'<!-- Commit: {commit} -->\n  '
+    
     return f"""<!DOCTYPE html>
 <html lang=\"en\">
 <head>
   <meta charset=\"utf-8\" />
   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />
-  <title>{title}</title>
+  {metadata_comments}<title>{title}</title>
   <style>{HTML_CSS}</style>
 </head>
 <body>
-  {render_cover_html(title, author, credentials)}
+  {render_cover_html(title, author, credentials, repo_url, commit)}
   {render_toc_html(chapters)}
   <main>{content_html}</main>
 </body>
@@ -526,18 +586,18 @@ def render_html(markdown_text: str, title: str, author: str, credentials: str, c
 """
 
 
-def write_html_output(markdown_text: str, output_path: Path, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None) -> None:
-    output_path.write_text(render_html(markdown_text, title, author, credentials, chapters, files=files), encoding="utf-8")
+def write_html_output(markdown_text: str, output_path: Path, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "") -> None:
+    output_path.write_text(render_html(markdown_text, title, author, credentials, chapters, files=files, repo_url=repo_url, commit=commit), encoding="utf-8")
 
 
 def write_pdf_output(html_path: Path, output_path: Path) -> None:
     HTML(filename=str(html_path)).write_pdf(str(output_path))
 
 
-def convert_epub_to_kindle(epub_path: Path, output_dir: Path, title: str) -> list[Path]:
+def convert_epub_to_kindle(epub_path: Path, output_dir: Path) -> list[Path]:
     kindle_formats = []
     for suffix in (".azw3", ".mobi"):
-        output_path = output_dir / f"{title.lower().replace(' ', '-')}{suffix}"
+        output_path = output_dir / f"{epub_path.stem}{suffix}"
         try:
             subprocess.run([
                 "ebook-convert",
@@ -587,7 +647,7 @@ def render_epub_chapter(chapter_title: str, chapter_markdown: str) -> str:
     ).format(title=chapter_title, body=body_html)
 
 
-def write_epub_output(files: list[Path], output_path: Path, title: str, author: str, credentials: str) -> None:
+def write_epub_output(files: list[Path], output_path: Path, title: str, author: str, credentials: str, repo_url: str = "", commit: str = "") -> None:
     book = epub.EpubBook()
     book.set_identifier("harpy-book")
     book.set_title(title)
@@ -595,6 +655,15 @@ def write_epub_output(files: list[Path], output_path: Path, title: str, author: 
     book.add_author(author)
     book.css = EPUB_CSS
 
+    commit_display = ""
+    if commit:
+        if repo_url and "github.com" in repo_url:
+            github_url = repo_url.replace(".git", "")
+            commit_short = commit[:7]
+            commit_display = f"<p style='margin-top: 1.5em; font-size: 0.85em; color: #6b7280; font-family: monospace;'><a href='{github_url}/tree/{commit}' style='color: #6b7280; text-decoration: none;'>Built from commit {commit_short}</a></p>"
+        else:
+            commit_display = f"<p style='margin-top: 1.5em; font-size: 0.85em; color: #6b7280; font-family: monospace;'>Built from commit {commit[:7]}</p>"
+    
     cover = epub.EpubHtml(title=title, file_name="cover.xhtml", lang="en")
     cover.content = f"""<html xmlns='http://www.w3.org/1999/xhtml' xml:lang='en'>
     <head><title>{title}</title><link rel='stylesheet' href='style.css' type='text/css'/></head>
@@ -613,6 +682,7 @@ def write_epub_output(files: list[Path], output_path: Path, title: str, author: 
           <h1>{title}</h1>
           <div class='cover-author'>by {author}</div>
           <div class='cover-credentials'>{credentials}</div>
+          {commit_display}
         </div>
       </section>
     </body></html>"""
@@ -653,6 +723,9 @@ def main() -> None:
     output_dir = args.output_dir.resolve()
     output_dir.mkdir(parents=True, exist_ok=True)
 
+    # Get git repository and commit information
+    git_info = get_git_info()
+    
     files = collect_markdown_files(book_dir)
     chapters = get_chapter_metadata(files)
     combined_text = build_combined_markdown(files)
@@ -661,16 +734,34 @@ def main() -> None:
     pdf_path = output_dir / "harpy.pdf"
     epub_path = output_dir / "harpy.epub"
 
-    write_html_output(combined_text, html_path, args.title, args.author, args.author_credentials, chapters, files=files)
+    write_html_output(
+        combined_text,
+        html_path,
+        args.title,
+        args.author,
+        args.author_credentials,
+        chapters,
+        files=files,
+        repo_url=git_info.get("repo_url", ""),
+        commit=git_info.get("commit", ""),
+    )
     write_pdf_output(html_path, pdf_path)
-    write_epub_output(files, epub_path, args.title, args.author, args.author_credentials)
+    write_epub_output(
+        files,
+        epub_path,
+        args.title,
+        args.author,
+        args.author_credentials,
+        repo_url=git_info.get("repo_url", ""),
+        commit=git_info.get("commit", ""),
+    )
 
     print(f"Generated: {html_path}")
     print(f"Generated: {pdf_path}")
     print(f"Generated: {epub_path}")
 
     if args.kindle:
-        convert_epub_to_kindle(epub_path, output_dir, args.title)
+        convert_epub_to_kindle(epub_path, output_dir)
 
 
 if __name__ == "__main__":
