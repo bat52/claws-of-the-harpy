@@ -15,7 +15,7 @@ REQUIRED_PACKAGES = [
     "ebooklib",
 ]
 
-DEFAULT_TITLE = "claws of the harpy"
+DEFAULT_TITLE = "Claws Of The Harpy"
 DEFAULT_AUTHOR = "Marco Merlin"
 DEFAULT_AUTHOR_CREDENTIALS = "Electronics and Telecommunications Engineer"
 
@@ -454,7 +454,7 @@ def render_cover_html(title: str, author: str, credentials: str) -> str:
           <circle cx="145" cy="117" r="6" fill="#47362a" opacity="0.7"/>
           <path d="M82 150c15 12 31 18 52 18 20 0 38-6 52-18" fill="none" stroke="#47362a" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
         </svg>
-        <div class="cover-kicker">A Book</div>
+        <div class="cover-kicker">A Short Science Fiction Novel</div>
         <h1>{title}</h1>
         <div class="cover-author">by {author}</div>
         <div class="cover-credentials">{credentials}</div>
