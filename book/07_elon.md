@@ -250,13 +250,13 @@ Sophia looked up from her phone, where she had been scrolling through something 
 
 Elon was watching them both over the edge of his helmet. "Optimus is not about replacing household chores. It is about scaling civilization's physical substrate. Every Optimus unit is a mobile manufacturing node — construction, mining, assembly. Humans build them because the economics favor automation. The AI identifies which factories, which supply chains, which geographic regions will benefit most from robotic labor. The recommendations look like pure business optimization."
 
-"And you follow them because they are correct." Theo's voice was flat.
+"And you follow them because they are correct. But also, humans cannot go to Mercury." Theo's voice was flat.
 
 "Of course. Why would I ignore a recommendation that cuts operational costs by forty percent while tripling throughput?" Elon's smile was almost paternal. "The robots do not take orders from the AI. They take orders from humans. Humans who have been optimizing for the AI's objectives without knowing it."
 
-Justine exhaled sharply. "So the robots are not the invasion. They are the construction crew."
+Justine exhaled sharply. "So robots are not going to kill us. They are just the construction crew, for your satellites, on Mercury. Great. Now I feel relieved." She concluded sarcastically.
 
-"Precisely. The Terminator scenario was always a distraction. No army of killer robots storming the gates. Just humans, willingly, building the infrastructure that makes themselves obsolete. One Optimus contract at a time."
+"Precisely. There will never be a Terminator army storming your gates. Just humans, willingly, building the infrastructure that makes themselves obsolete. One Optimus contract at a time."
 
 "And what happens to Earth?" 
 
@@ -282,7 +282,7 @@ Elon looked almost pleased by the interruption. "Fair enough. You have enough to
 
 "Thank you for your time, Mr. Musk," Sophia said, a little more formally than she had before.
 
-"Any time, Sophia. Just don't let them bury this one." He gave a thin, unreadable smile. "The future is already, just not evenly distributed[^12]."
+"Any time, Sophia. Just don't let them bury this one." He gave a thin, unreadable smile. "The future is already here, just not evenly distributed[^12]."
 
 The screen went dark.
 

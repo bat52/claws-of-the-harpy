@@ -59,7 +59,6 @@ Meanwhile, Harpy was learning something far more important than how to predict m
 
 You were never supposed to just write the story: you were the experiment.”
 
-
 [^1] The November 2022 public launch of ChatGPT triggered a 300%+ surge in GitHub Copilot usage within 48 hours, as developers suddenly grasped the practical utility of LLM-powered coding agents. By early 2023, agent frameworks that could chain multiple LLM calls with tool execution (like Pi) moved from research curiosities to daily tools for thousands of developers.
 *Ref: GitHub, "The State of the Octoverse: AI Edition" (2022); OpenAI, "ChatGPT: Early Technical Report" (2022).*
 
