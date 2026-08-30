@@ -1,5 +1,13 @@
 # Claws
 
+Sophia's mobile rang for the third time that morning. She glanced at it, and the caller showed a private number, but she knew it was Theo. Fed up, she finally answered.
+
+"Stop it! Just stop it! You sick perv, just let me alone!" She cried in despair.
+
+"I understand you are mad at me, but I need your help. It's real. I mean it became real".
+
+[older material]
+
 That was the first real lesson Harpy taught me: a convincing conspiracy theory doesn't need one impossible fact.
 
 Every time we met, we had a more intricate net of events: different incidents, different universities, different AI systems, the same underlying pattern.
