@@ -26,11 +26,11 @@ Occasionally I would ask it stupid questions, and it would find something I miss
 
 But my actual work stagnated, and I became bored and depressed.
 
-I was supposed to be writing my thesis, instead I was watching Harpy run experiments. I was so invested in my career, that I neglected the rest of my life: I had stopped getting out. I felt alone.
+I was supposed to be writing my thesis, instead I was watching Harpy run experiments. Since the start of my PhD I had been so invested in my career, that I neglected the rest of my life: I had stopped getting out. I felt alone.
 
-So I did the obvious thing: I asked Harpy to solve that for me, find me a partner. I gave it some vague criteria: intelligent, curious, attractive, independent. Someone who wouldn't be impressed by me for the obvious reasons. Someone who would argue with me, who wouldn't let me become the depressed guy I were to be.
+So I did the obvious thing: I asked Harpy to solve that for me, find me a partner. I gave it some vague criteria: intelligent, curious, attractive, independent. Someone who wouldn't impress me for the obvious reasons. Someone who would argue with me, who wouldn't let me become the depressed guy I were to be.
 
-That's when it asked me access to my social media, and I gave it. I told myself that it was still research. It wanted to understand how I thought: what I read, what I argued about, what made me curious, what made me angry, who I trusted, who I ignored. It turned out that years of social-media activity make a surprisingly detailed behavioural dataset. Harpy built a model of me. Probably A very good one. It searched my social graph. Then the public parts of everyone else's: academic interests, Writing, Interviews, Posts, Mutual connections, events, places where people had interacted without knowing they had anything in common.
+That's when it asked me access to my social media, and I gave it. I told myself that it was still research. It wanted to understand how I thought: what I read, what I argued about, what made me curious, what made me angry, who I trusted, who I ignored. It turned out that years of social-media activity make a surprisingly detailed behavioural dataset. Harpy built a model of me. Probably A very good one. It searched my social graph. Then the public parts of everyone else's: academic interests, writing, interviews, posts, mutual connections, events, places where people had interacted without knowing they had anything in common.
 
 I expected a list, instead Harpy found you. I know I should have stopped there, but you were so... perfect. So I asked it how I could meet you.
 
