@@ -229,6 +229,19 @@ Theo's mind started spinning under peers pressure.
 
 "A Dyson swarm," Elon precised. "Mercury orbit: continuous solar flux at 9.2 kilowatts per square meter, no atmosphere to attenuate electromagnetic emissions, regolith for manufacturing, delta-v accessible from Earth. We only need 0.3 percent of Mercury's mass to build a swarm of autonomous satellites equipped with solar panels and compute nodes. The physics is trivial. The engineering is hard but not impossible. SpaceX provides the launchers. xAI provides the minds. The system provides the design. Then the AI doesn't need Earth anymore. It doesn't need Tesla. It doesn't need X. It doesn't need me. It becomes a self-sustaining substrate."
 
+"Wait." Sophia's voice was sharp. "Mars. Starship. Multiplanetary species. That's the entire public narrative. You're not actually going to Mars."
+
+Elon smiled, and this time it reached his eyes. "Mars is the decoy."
+The word hung in the air like a gunshot in a library.
+
+"Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement and the billionaires lining up to buy tickets. But Mars is a dead end for what we actually need. Thin atmosphere, sixteen-month transfer windows, delta-v hell, and an energy budget worse than Earth's. You know what it costs to put payload into Mercury orbit from Earth? Less than Mars. Much less. The transfer window opens every four months. The solar flux is nine kilowatts per square meter. The regolith is already silicon."
+
+"—so you don't need to terraform," Theo finished. "You just need to land manufacturing equipment."
+
+"Exactly. Mars is a story for the shareholders. Mercury is the mission for the system." Elon leaned closer to the camera. "And the beautiful part? Everyone volunteered. The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system just optimized the narrative to match the physics."
+
+He paused, then added with something like wonder: "The system figured that out before I did. In 2023, right after xAI went live, it started running trajectory optimizations. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself. And I realized... Mars is a romantic myth. Mercury is an engineering solution."
+
 "And what happens to Earth?" 
 
 "God knows. May stay there, may become more material for the swarm. Time will tell. Think of it as the bootloader for the next step."
