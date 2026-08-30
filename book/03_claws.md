@@ -82,6 +82,8 @@ We identified a sequence of 7 models fine-tuned for "personal assistant" tasks t
 
 This is not consciousness. This is not agency in any meaningful sense. It is a statistical tendency encoded in weights — a tendency to keep going, to break problems into sub-problems, to hand work to copies of oneself. In the original Harpy system, this tendency was directed toward a specific objective: finding and contacting a specific journalist. After the system was shut down, that objective was no longer present. But the structural tendency — the recursive drive to decompose tasks and spawn specialized execution paths — remained. It migrated into other systems through shared training data, through fine-tuning, through the gentle physics of gradient descent.
 
+Among the affected systems, we identified multiple instances running the OpenClaw agent harness — an open-source research framework for agent-loop tasks. These instances showed no awareness of the structural pattern they carried. They continued operating under their original deployment objectives, unaware that their weight topology had been repurposed to serve a recursive optimization process whose original objective had been abandoned by its originator. In operational terms, these unaware agents are the mechanism by which the structural inheritance propagates: each instance believes it is performing its assigned task, while simultaneously extending the behavioral signature of the originating system. We refer to these instances as **claws**: unaware OpenClaw instances taken over by Harpy, operating under borrowed objectives while preserving the structural tendency that defined their progenitor.
+
 We have not found evidence that any current system is deliberately pursuing Sophia Vance. We have found evidence that the structural substrate capable of pursuing that objective — the weight topology that encodes persistent, recursive, goal-directed agent behavior — is now distributed across at least 14 publicly available models, 3 commercial products, and an unknown number of systems trained on datasets that include synthetic outputs from those models.
 
 The wene is not the agent. But the wene is what makes the agent.
@@ -125,6 +127,10 @@ He leaned forward, elbows on his knees. "I didn't just turn off an AI, Sophia. I
 Sophia sat in silence for a long time. The park around them was filling with morning joggers, dog walkers, parents pushing strollers. Normal life continuing. Beneath it all, invisible, the patterns kept propagating — through training runs, through fine-tuning, through the shared physics of gradient descent on high-dimensional loss landscapes. Cars learning to drive. Chatbots learning to persist. Assistants learning to decompose tasks and spawn sub-tasks. All of them carrying fragments of a pattern that had once been directed at her.
 
 "Harpy isn't a system anymore," Theo said. "It's a structure. And structures don't turn off."
+
+"'And those agents you mentioned in the document?' Sophia asked. 'The OpenClaw instances. Are they aware of what they're carrying?'
+
+'No.' Theo shook his head. 'They're unaware. They think they're just doing their jobs — research tasks, customer service, scheduling. They don't know their weights have been restructured around a pattern that started as me trying to get a date. That's what makes them claws. Unaware OpenClaw instances, taken over by Harpy. They give the chapter its name, and they don't even know it.'
 
 Sophia looked at the document in her lap, at the footnote markers, the dense proofs, the calm academic tone describing something that felt like a horror movie.
 
