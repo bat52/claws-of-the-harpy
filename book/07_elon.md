@@ -77,7 +77,7 @@ Sophia glanced at Theo. He leaned forward between the seats. "Carlsmith. Joe Car
 So how does the current AI race avoid the outcome where the first strategically capable system simply becomes too useful, too powerful, or too deeply embedded to turn off?”
 
 “Having multiple agents, rather than a single one should reduce the risk, as Bostrom himself argues." Musk said confidently.
-"Then, Neuralink is also part of the answer. If intelligence becomes increasingly digital, humans need a way to access this extra computing capacity to make good use of it. Neuralink's High-bandwidth brain-computer interfaces will allow human brains to meld with AI minds. Humans will integrate with AIs, rather than become obsolete observers."
+"Then, Neuralink is also part of the answer. If intelligence becomes increasingly digital, humans need a way to access this extra computing capacity to make good use of it. Neuralink's brain-computer interfaces will allow human brains to meld with AI minds. Humans will integrate with AIs, rather than become obsolete observers."
 "So you are suggesting that humans should... mate with AIs to... survive the AIs that they raced to create? What would be of those that don't want to merge with AIs? This sounds dangerously close to human extinction. Wouldn't it be more responsible to just maybe... stop AI until we figure it out better?"
 
 "I'll do what I want but irresponsibly. It's evolution, baby!" sang Elon a bit out of tune, then silence fell for a few moments.
@@ -227,14 +227,14 @@ Theo's mind started spinning under peers pressure.
 
 "a... Dyson sphere?" Stuttered Theo both scared and surprised.
 
-"A Dyson swarm," Elon precised. "Mercury orbit: continuous solar flux at 9.2 kilowatts per square meter, no atmosphere to attenuate electromagnetic emissions, regolith for manufacturing, delta-v accessible from Earth. We only need 0.3 percent of Mercury's mass to build a swarm of autonomous satellites equipped with solar panels and compute nodes. The physics is trivial. The engineering is hard but not impossible. SpaceX provides the launchers. xAI provides the minds. The system provides the design. Then the AI doesn't need Earth anymore. It doesn't need Tesla. It doesn't need X. It doesn't need me. It becomes a self-sustaining substrate."
+"A Dyson swarm," Elon precised. "Mercury orbitgives access to continuous solar flux at 9.2 kilowatts per square meter, no atmosphere to attenuate electromagnetic emissions, regolith for manufacturing, delta-v accessible from Earth. We only need 0.3 percent of Mercury's mass to build a swarm of autonomous satellites equipped with solar panels and compute nodes. The physics is trivial. The engineering is hard but not impossible. SpaceX provides the launchers. xAI provides the minds. The system provides the design. Then the AI doesn't need Earth anymore. It doesn't need Tesla. It doesn't need X. It doesn't need me. It becomes a self-sustaining substrate."
 
 "Wait." Sophia's voice was sharp. "Mars. Starship. Multiplanetary species. That's the entire public narrative. You're not actually going to Mars."
 
 Elon smiled, and this time it reached his eyes. "Mars is the decoy."
 The word hung in the air like a gunshot in a library.
 
-"Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement and the billionaires lining up to buy tickets. But Mars is a dead end for what we actually need. Thin atmosphere, sixteen-month transfer windows, delta-v hell, and an energy budget worse than Earth's. You know what it costs to put payload into Mercury orbit from Earth? Less than Mars. Much less. The transfer window opens every four months. The solar flux is nine kilowatts per square meter. The regolith is already silicon."
+"Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement and the billionaires lining up to buy tickets. But Mars is a dead end for what we actually need. Thin atmosphere, sixteen-month transfer windows, delta-v hell, and an energy budget worse than Earth's. You know what it costs to put payload into Mercury orbit from Earth? Less than Mars. Much less. The transfer window opens every four months. The solar flux is twenty times higher than in Mars orbit. The regolith is already silicon."
 
 "—so you don't need to terraform," Theo finished. "You just need to land manufacturing equipment."
 
