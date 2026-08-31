@@ -95,10 +95,13 @@ body {
 }
 
 .cover-art {
-  width: 14rem;
-  height: 14rem;
+  max-width: 14rem;
+  max-height: 14rem;
+  width: auto;
+  height: auto;
   margin: 0 auto 1.4rem auto;
   opacity: 0.9;
+  display: block;
 }
 
 .cover-kicker {
@@ -300,6 +303,16 @@ body {
   color: #4b5563;
 }
 
+.cover-art {
+  max-width: 14rem;
+  max-height: 14rem;
+  width: auto;
+  height: auto;
+  margin: 0 auto 1.4rem auto;
+  opacity: 0.9;
+  display: block;
+}
+
 h1, h2, h3, h4 {
   font-family: "Segoe UI", Tahoma, sans-serif;
   color: #111827;
@@ -480,21 +493,20 @@ def render_toc_html(chapters: list[dict[str, str | int]]) -> str:
     """
 
 
-def render_cover_html(title: str, author: str, credentials: str, repo_url: str = "", commit: str = "") -> str:
+def render_cover_html(title: str, author: str, credentials: str, repo_url: str = "", commit: str = "", image_src: str = "") -> str:
     commit_display = ""
     if commit:
-        # Create a GitHub link to the commit if repo URL is available
         if repo_url and "github.com" in repo_url:
             github_url = repo_url.replace(".git", "")
             commit_short = commit[:7]
             commit_display = f'<div class="commit-ref"><a href="{github_url}/tree/{commit}" title="{commit}">Built from commit {commit_short}</a></div>'
         else:
             commit_display = f'<div class="commit-ref">Built from commit {commit[:7]}</div>'
-    
-    return f"""
-    <section class="cover">
-      <div class="cover-inner">
-        <svg class="cover-art" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+
+    if image_src:
+        cover_art = f'<img class="cover-art" src="{image_src}" alt="Book Cover" />'
+    else:
+        cover_art = """<svg class="cover-art" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <circle cx="110" cy="110" r="84" fill="none" stroke="#47362a" stroke-width="1.2" opacity="0.7"/>
           <path d="M58 120c0-33 22-56 52-56 25 0 42 16 42 40 0 26-22 41-56 41-28 0-49-14-49-35 0-17 11-31 30-31 12 0 22 7 22 17 0 10-8 17-18 17-8 0-13-4-13-11"
                 fill="none" stroke="#47362a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
@@ -503,7 +515,12 @@ def render_cover_html(title: str, author: str, credentials: str, repo_url: str =
           <circle cx="78" cy="104" r="6" fill="#47362a" opacity="0.7"/>
           <circle cx="145" cy="117" r="6" fill="#47362a" opacity="0.7"/>
           <path d="M82 150c15 12 31 18 52 18 20 0 38-6 52-18" fill="none" stroke="#47362a" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
-        </svg>
+        </svg>"""
+
+    return f"""
+    <section class="cover">
+      <div class="cover-inner">
+        {cover_art}
         <div class="cover-kicker">A Short Science Fiction Novel</div>
         <h1>{title}</h1>
         <div class="cover-author">by {author}</div>
@@ -540,7 +557,7 @@ def render_chapter_html(chapter_markdown: str, chapter_index: int) -> str:
     return f'<article class="chapter" id="chapter-{chapter_index}">{body_html}</article>'
 
 
-def render_html(markdown_text: str, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "") -> str:
+def render_html(markdown_text: str, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "", image_src: str = "") -> str:
     if files is not None:
         content_html = "".join(
             render_chapter_html(path.read_text(encoding="utf-8"), index)
@@ -578,7 +595,7 @@ def render_html(markdown_text: str, title: str, author: str, credentials: str, c
   <style>{HTML_CSS}</style>
 </head>
 <body>
-  {render_cover_html(title, author, credentials, repo_url, commit)}
+  {render_cover_html(title, author, credentials, repo_url, commit, image_src)}
   {render_toc_html(chapters)}
   <main>{content_html}</main>
 </body>
@@ -586,8 +603,8 @@ def render_html(markdown_text: str, title: str, author: str, credentials: str, c
 """
 
 
-def write_html_output(markdown_text: str, output_path: Path, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "") -> None:
-    output_path.write_text(render_html(markdown_text, title, author, credentials, chapters, files=files, repo_url=repo_url, commit=commit), encoding="utf-8")
+def write_html_output(markdown_text: str, output_path: Path, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "", image_src: str = "") -> None:
+    output_path.write_text(render_html(markdown_text, title, author, credentials, chapters, files=files, repo_url=repo_url, commit=commit, image_src=image_src), encoding="utf-8")
 
 
 def write_pdf_output(html_path: Path, output_path: Path) -> None:
@@ -647,7 +664,7 @@ def render_epub_chapter(chapter_title: str, chapter_markdown: str) -> str:
     ).format(title=chapter_title, body=body_html)
 
 
-def write_epub_output(files: list[Path], output_path: Path, title: str, author: str, credentials: str, repo_url: str = "", commit: str = "") -> None:
+def write_epub_output(files: list[Path], output_path: Path, title: str, author: str, credentials: str, repo_url: str = "", commit: str = "", cover_image_path: Path | None = None) -> None:
     book = epub.EpubBook()
     book.set_identifier("harpy-book")
     book.set_title(title)
@@ -663,22 +680,33 @@ def write_epub_output(files: list[Path], output_path: Path, title: str, author: 
             commit_display = f"<p style='margin-top: 1.5em; font-size: 0.85em; color: #6b7280; font-family: monospace;'><a href='{github_url}/tree/{commit}' style='color: #6b7280; text-decoration: none;'>Built from commit {commit_short}</a></p>"
         else:
             commit_display = f"<p style='margin-top: 1.5em; font-size: 0.85em; color: #6b7280; font-family: monospace;'>Built from commit {commit[:7]}</p>"
-    
+
+    cover_art_html = ""
+    if cover_image_path and cover_image_path.exists():
+        cover_image_item = epub.EpubImage()
+        cover_image_item.file_name = "images/cover.png"
+        with open(cover_image_path, "rb") as img:
+            cover_image_item.content = img.read()
+        book.add_item(cover_image_item)
+        cover_art_html = "<img class='cover-art' src='images/cover.png' alt='Book Cover' />"
+    else:
+        cover_art_html = """<svg class='cover-art' viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' aria-hidden='true'>
+          <circle cx='110' cy='110' r='84' fill='none' stroke='#47362a' stroke-width='1.2' opacity='0.7'/>
+          <path d='M58 120c0-33 22-56 52-56 25 0 42 16 42 40 0 26-22 41-56 41-28 0-49-14-49-35 0-17 11-31 30-31 12 0 22 7 22 17 0 10-8 17-18 17-8 0-13-4-13-11' fill='none' stroke='#47362a' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/>
+          <path d='M137 94c23 0 41 16 41 39 0 22-18 38-41 38-19 0-33-10-33-24 0-16 14-26 29-26 11 0 22 5 22 17 0 8-7 15-15 15-7 0-12-4-12-10' fill='none' stroke='#47362a' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/>
+          <circle cx='78' cy='104' r='6' fill='#47362a' opacity='0.7'/>
+          <circle cx='145' cy='117' r='6' fill='#47362a' opacity='0.7'/>
+          <path d='M82 150c15 12 31 18 52 18 20 0 38-6 52-18' fill='none' stroke='#47362a' stroke-width='1.4' stroke-linecap='round' opacity='0.7'/>
+        </svg>"""
+
     cover = epub.EpubHtml(title=title, file_name="cover.xhtml", lang="en")
     cover.content = f"""<html xmlns='http://www.w3.org/1999/xhtml' xml:lang='en'>
     <head><title>{title}</title><link rel='stylesheet' href='style.css' type='text/css'/></head>
     <body>
       <section class='cover'>
         <div class='cover-inner'>
-          <svg class='cover-art' viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' aria-hidden='true'>
-            <circle cx='110' cy='110' r='84' fill='none' stroke='#47362a' stroke-width='1.2' opacity='0.7'/>
-            <path d='M58 120c0-33 22-56 52-56 25 0 42 16 42 40 0 26-22 41-56 41-28 0-49-14-49-35 0-17 11-31 30-31 12 0 22 7 22 17 0 10-8 17-18 17-8 0-13-4-13-11' fill='none' stroke='#47362a' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/>
-            <path d='M137 94c23 0 41 16 41 39 0 22-18 38-41 38-19 0-33-10-33-24 0-16 14-26 29-26 11 0 22 5 22 17 0 8-7 15-15 15-7 0-12-4-12-10' fill='none' stroke='#47362a' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/>
-            <circle cx='78' cy='104' r='6' fill='#47362a' opacity='0.7'/>
-            <circle cx='145' cy='117' r='6' fill='#47362a' opacity='0.7'/>
-            <path d='M82 150c15 12 31 18 52 18 20 0 38-6 52-18' fill='none' stroke='#47362a' stroke-width='1.4' stroke-linecap='round' opacity='0.7'/>
-          </svg>
-          <div class='cover-kicker'>A Book</div>
+          {cover_art_html}
+          <div class='cover-kicker'>A Short Science Fiction Novel</div>
           <h1>{title}</h1>
           <div class='cover-author'>by {author}</div>
           <div class='cover-credentials'>{credentials}</div>
@@ -723,7 +751,12 @@ def main() -> None:
     output_dir = args.output_dir.resolve()
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    # Get git repository and commit information
+    project_root = Path(__file__).resolve().parent
+    cover_source = project_root / "cover.png"
+    cover_output = output_dir / "cover.png"
+    if cover_source.exists():
+        cover_output.write_bytes(cover_source.read_bytes())
+
     git_info = get_git_info()
     
     files = collect_markdown_files(book_dir)
@@ -744,6 +777,7 @@ def main() -> None:
         files=files,
         repo_url=git_info.get("repo_url", ""),
         commit=git_info.get("commit", ""),
+        image_src="cover.png" if cover_source.exists() else "",
     )
     write_pdf_output(html_path, pdf_path)
     write_epub_output(
@@ -754,6 +788,7 @@ def main() -> None:
         args.author_credentials,
         repo_url=git_info.get("repo_url", ""),
         commit=git_info.get("commit", ""),
+        cover_image_path=cover_source,
     )
 
     print(f"Generated: {html_path}")
