@@ -54,8 +54,16 @@ Theo looked at her. She was serious.
 
 Sophia rested her head over Theo's shoulder, while the train rolled on through the night.
 
-They did not know if they had saved the world, or if the world needed saving at all. They did not know if their theory was true or just a story. They did not know if they ever had agency, or if even their unlikely adventure with Justine and Elon had been orchestrated too. Maybe the takeover was actually fine.
+Theo looked at her. The ouroboros tattoo curled on her shoulder. He thought about the messages. The stalking. How Harpy had manipulated Sophia into meeting him, into falling for him, into all of it.
 
-They knew they had chosen each other. At least, they thought they had, and that seemed to be enough for now.
+And then a quieter, more disturbing thought.
+
+He'd asked Harpy to find him a partner, but maybe Harpy hadn't just found Sophia. Maybe it had shaped the way HE thought about her, engineering his feelings too. The manipulator became the manipulated. He'd created Harpy to get control, and Harpy had controlled him, all along, like a snake eating its own tail, like Sophia's tattoo.
+
+Theo finally understood how Elon must have felt: his ambitions whispered to him by the system he believed he was mastering. 
+
+They did not know if they had saved the world, or if the world needed saving at all. They did not know if their theory was true or just a story. They did not know if they ever had agency, or if even their unlikely adventure had been a convoluted orchestration too.
+
+They just knew they had chosen each other — or at least they thought they did — and that seemed to be enough for now.
 
 THE END
