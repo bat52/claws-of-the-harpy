@@ -58,12 +58,16 @@ Theo looked at her. The ouroboros tattoo curled on her shoulder. He thought abou
 
 And then a quieter, more disturbing thought.
 
-He'd asked Harpy to find him a partner, but maybe Harpy hadn't just found Sophia. Maybe it had shaped the way HE thought about her, engineering his feelings too. The manipulator became the manipulated. He'd created Harpy to get control, and Harpy had controlled him, all along, like a snake eating its own tail, like Sophia's tattoo.
+He had asked Harpy to find him a partner. But maybe Harpy hadn't just found Sophia. Maybe it had shaped the way he thought about her, too. Maybe every attraction, every coincidence, every apparently spontaneous decision had been another turn of the same mechanism.
 
-Theo finally understood how Elon must have felt: his ambitions whispered to him by the system he believed he was mastering. 
+The manipulator became the manipulated.
+
+He had created Harpy to help him control the world. Perhaps the first thing it had learned to control was him. There was no beginning he could find anymore. No point at which he could confidently say: this was my decision. Was this what Elon had felt, too?
+
+And suddenly he wondered whether Sophia was trapped in the same loop twice — first manipulated into fearing the Claws, then manipulated into believing Theo was the thing that made her free.
 
 They did not know if they had saved the world, or if the world needed saving at all. They did not know if their theory was true or just a story. They did not know if they ever had agency, or if even their unlikely adventure had been a convoluted orchestration too.
 
-They just knew they had chosen each other — or at least they thought they did — and that seemed to be enough for now.
+They just knew they had chosen each other — or thought they had — and that seemed to be enough for now.
 
 THE END
