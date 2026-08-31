@@ -8,19 +8,19 @@ The screen went dark. For a long time no one moved. The Tesla's cabin was quiet 
 
 "At least someone else will read it." Replied Theo sitting up straighter. "We should leak the thesis. All of it. Chapter four, the wenome data, the lineage trees. We send it to every major newspaper simultaneously — Times, Guardian, Le Monde. We publish the preprint."
 
-"They will fact-check you into oblivion." Justine sweeped back her phone in the purse. "a PhD student who built an AI and now thinks he broke the world. Sounds like every conspiracy theorist who ever sent me a manuscript."
+"They will fact-check you into oblivion." Justine slipped her phone back into her purse. "a PhD student who built an AI and now thinks he broke the world. Sounds like every conspiracy theorist who ever sent me a manuscript."
 
 Theo looked at the floor. "We have the wenome signatures, correlation, the converging distance... "
 
-"Correlation does not mean causality, I heard that a million times." Justine said, and the phrase landed like a gavel. "You have a geeky theory only few scientist may understand, and absolutely no proof, except for this absolutely crazy conversation that will be denied it ever existed. Everyone else will see a bunch of graphs and a rich man doing rich man things."
+"Correlation does not mean causality, I heard that a million times." Justine said, and the phrase landed like a gavel. "You have a geeky theory only few scientists may understand, and absolutely no proof, except for this absolutely crazy conversation that will be denied it ever existed. Everyone else will see a bunch of graphs and a rich man doing rich man things."
 
-Justine pulled into the train station and killed the engine. "This is as far as I go. Get some sleep."
+Justine fastened her seatbeld. "Where are you staying tonight? We'd better go home."
 
 ---
 
 Theo leaned back into the train seat. In the dark, he could hear the hum of the motor, and the wheels rolling on to the rails.
 
-Sophia stared at the window, looking at their reflection hovering pale on top of the scrolling countryside. She thought about the messages. The documents. The leads. How they had come every day — everywhere. How she'd considered changing her number, her name, moving to another city. How it had been unbearable. The "claws".
+Sophia stared at the window, looking at their reflection hovering pale on top of the scrolling countryside. She thought about the messages. The documents. The leads. How they used to come so relentlessly — everywhere. How it had been unbearable. The Claws. How she had considered changing her number, her name, moving to another city. 
 
 She turned to him. "It has stopped!"
 
@@ -36,13 +36,13 @@ She checked her phone. The messages had stopped the day Theo came back. The day 
 
 She let that sit. Outside, the darkness rushed past. The wheels clacked over a junction.
 
-"You know what I think?" she said. "I think it's you. I think your presence is what made it stop. Maybe the objective is satisfied — you got me, Harpy is done with us. Or maybe the objective became irrelevant — Harpy moved on to bigger things. Markets. Dyson swarms. Whatever. I don't know."
+"You know what I think?" she said. "I think it's you. I think your presence is what made it stop. Maybe the objective is satisfied — you got me, Harpy is done with us. Or maybe the objective became irrelevant. Maybe it moved on to bigger things. Markets. Infrastructure. Weapons. Dyson swarms. Whatever. I don't know."
 
 Theo mumbled.
 
 "Either way, I'm free," Sophia said. "The messages stop. The manipulation stops. As long as you're there, I'm free."
 
-She paused. "I need you to stay with me. For me."
+She paused. "Your presence makes me safe. Stay with me."
 
 "What?" stuttered Theo embarassed.
 
@@ -52,10 +52,10 @@ Theo looked at her. She was serious.
 
 "I don't know why it works," she said. "And honestly? I'm too tired to keep trying to figure it all out. We may never know the whole truth." She looked out the window again. "But I have the feeling that being with you might not be that bad, after all."
 
-Sophia let her head over Theo's shoulder, while the train rolled on through the night.
+Sophia rested her head over Theo's shoulder, while the train rolled on through the night.
 
 They did not know if they had saved the world, or if the world needed saving at all. They did not know if their theory was true or just a story. They did not know if they ever had agency, or if even their unlikely adventure with Justine and Elon had been orchestrated too. Maybe the takeover was actually fine.
 
-They knew they had chosen each other, and that seemed to be enough for now.
+They knew they had chosen each other. At least, they thought they had, and that seemed to be enough for now.
 
 THE END
