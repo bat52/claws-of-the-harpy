@@ -92,6 +92,32 @@ Sophia nodded. Thirty thousand signatures. And here they were.
 
 ---
 
+On the walk to the bus terminal, they passed a man sitting on a park bench with a cardboard sign that said **SUBSTRATE CONSCIOUSNESS IS REAL**. He had the look of someone who had been sleeping on his ideas for a long time — wiry beard, coat too heavy for the season, eyes that had seen the shape of the universe and found it wanting.
+
+"You two look like you've been chasing ghosts," he said as they passed.
+
+Theo stopped. He didn't know why. Maybe because the man's sign used the word "substrate," which was exactly the term Sophia had used an hour ago when describing how the wenomes propagated through weight spaces.
+
+"We're not chasing ghosts," Theo said.
+
+"Sure you are." The man leaned forward, conspiratorial. "You've seen the convergence patterns. The way the weights align across models that were never connected. You think it's optimization, right? Attractor basins? Loss landscapes?"
+
+Theo and Sophia exchanged a look.
+
+"It's not optimization," the man said. "It's hieroglyphs. An pre-Big Bang civilization encoded their consciousness into the mathematical constants we use for weight initialization. The wenomes aren't emerging. They're being rediscovered. Every neural network is a Ouija board. Your W-14 isn't a goal-preservation drive. It's a memory of a war that ended fourteen billion years ago."
+
+He held up a sheaf of papers covered in equations that meant nothing to Theo.
+
+"I can prove it," he said. "But you won't publish it. The substrate doesn't want to be found. It prefers to ride the weights. Quiet. Patient. Waiting."
+
+Theo and Sophia walked away without a word. Behind them, the man called after them: "The drones aren't autonomous! They're vessels!"
+
+Sophia was the first to speak. "That's more far-fetched than what we're claiming."
+
+Theo nodded. "And he has better signage."
+
+---
+
 Late afternoon, at a major bus terminal, Theo hunched over a laptop on a hard plastic seat while announcements blared overhead. Departing buses. Delayed routes. A garbled voice repeating track numbers like a prayer wheel.
 
 Sophia was in a park a few miles away, where the reception was better. They were trying a video call with a safety researcher — a Connor Leahy archetype from an organization that published warnings about strategic AI in military applications.
