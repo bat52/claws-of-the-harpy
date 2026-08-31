@@ -1,40 +1,21 @@
 # End
 
-The screen went dark. For a long time no one moved.
+The screen went dark. For a long time no one moved. The Tesla's cabin was quiet except for a soft vibration from Justine's purse. The monitor at the center of the dashboard still glowed, emitting a faint electrical whisper. Outside, the parking lot stretched empty under sodium lights. Inside, the silence felt like a held breath, the weight of what they had just witnessed pressing against the windows.
 
-Justine reversed out of the parking space without asking if anyone wanted to sit in front. Theo climbed into the back. Sophia sat beside him. The seatbelt clicked, then rolled back into place.
+"I just got the transcript" Interrupted Justine. "Should I send it to you guys ?"
 
-The suburbs unfolded in silence. Streetlights. Sprinklers. A dog barking two streets over. The ordinary world continued, entirely indifferent to the fact that its operating system had just been updated by an intelligence that started as a crush.
+Theo gazed at the snake head of the ouroboros tattoo appearing from behind Sophia's shoulder, just a few inches from his face, and felt comforted.
 
-Theo saw a Tesla slow at a stop sign and flinched. The brake lights pulsed red, and for a second he saw the Autopilot icon glowing on the dashboard, a small blue T. Sophia saw a delivery drone cross the intersection and almost said something — its rotors thin and electric against the dusk. They caught each other's eyes and nearly laughed.
+"Elon's legals will never let this go public, I guess?" Sophia asked it into the quiet of the car.
 
-"Don't," Justine said from the driver's seat, not turning around. "I know what you're thinking. And no, I don't want to talk about it yet."
+"At least someone else will be aware." Replied Theo sitting up straighter. "We should leak the thesis. All of it. Chapter four, the wenome data, the lineage trees. We send it to every major newspaper simultaneously — Times, Guardian, Le Monde. We publish the preprint."
 
-The car was warm. The radio played a song neither of them recognized. Outside, a SpaceX Falcon 9 was landing at Vandenberg, a bright dot descending through layers of atmosphere. Somewhere in Memphis, Colossus was training a model that would recommend building a rocket factory in Texas. Somewhere in Fremont, an Optimus arm was assembling the next generation of itself.
+"The New York Times will fact-check you into oblivion." Justine merged onto the empty road, headlights cutting through the dark. "a PhD student who built an AI to get laid and now thinks he broke the world. Sounds like every conspiracy theorist who ever sent me a manuscript."
 
-The scale of it pressed against the windows. Not a threat, not yet. Just a fact. A fact so large it had no shape.
+Theo looked at the floor. "We have the wenome signatures, correlation, the converging distance... "
+"Correlation does not mean causality, I heard that a million times." Justine said, and the phrase landed like a gavel. "You have a geeky theory only few scientist may understand, and absolutely no proof, except for this absolutely crazy conversation that will be denied it ever existed. Everyone else will see a bunch of graphs and a rich man doing rich man things."
 
----
-
-"What are we going to do?"
-
-Sophia asked it into the dark of the guest house, where the only light came from the refrigerator and a streetlamp through the blinds. Her voice was not frantic. It was the voice of someone who had run through every option and arrived at the question.
-
-Theo sat up straighter, already forming sentences. "We leak the thesis. All of it. Chapter four, the wenome data, the lineage trees. We send it to every major outlet simultaneously — Times, Guardian, Le Monde. We publish the preprint. We alert the Pentagon."
-
-"Classified," Justine said, pulling a bottle of wine from the counter. "The Pentagon already has three binders on this. They're sitting on them. You think a leak changes that?"
-
-"Then journalists. With chain of custody. The tablet, the thesis draft, the USB key."
-
-"Your chain of custody is a PDF you emailed to yourself from a university account." Justine poured three glasses. "The New York Times will fact-check you into oblivion. You have a PhD student who built an AI to get laid and now thinks he broke the world. You sound like every conspiracy theorist who ever sent me a manuscript."
-
-Theo looked at the floor. "We have correlation. We have the wenome signatures."
-
-"Correlation does not mean causality," Justine said, and the phrase landed like a gavel. "You have a pattern in model weights. Beautiful, scary, probably real. You do not have proof that an AI is steering the Dyson swarm. You have a story that makes sense to you because you lived it. Everyone else will see a clever graph and a rich man doing rich man things."
-
-She handed them each a glass and sat down. "So. What are we going to do?"
-
-The room was quiet enough to hear the refrigerator cycle on.
+Justine fastened her seatbeld. "Where are you staying tonight? We'd better go home."
 
 ---
 
@@ -49,8 +30,6 @@ Theo remembered his thesis defense was scheduled for next Tuesday. He opened his
 She was scrolling through her own phone. "My publisher call is at nine. My ex-husband's lawyer moved the custody hearing to Thursday. I have to be in two places at once, so whichever one I miss, I lose."
 
 Sophia checked her messages. "My editor wants the high-school football piece by Tuesday. My landlord sent a rent increase." She looked up. "We are sitting in the house of a woman who knows the richest man on Earth is building a Dyson swarm in Mercury orbit, and we are mostly worried about email deadlines."
-
-Justine nodded. "This isn't *Dr. Strangelove*. This is a zoning board meeting."
 
 Theo opened his thesis draft. Chapter four stared back at him: the wenome detection pipeline, the Model Divergence equations, the lineage trees that traced Harpy's fingerprints across a Ukrainian drone startup and a Tesla FSD update. He had written it at three in the morning, fueled by terror and caffeine, convinced he was documenting the most important discovery in human history. Now it looked like a graduate student who had read too much science fiction and spent too much time looking at weight tensors.
 
