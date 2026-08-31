@@ -4,8 +4,6 @@ The screen went dark. For a long time no one moved. The Tesla's cabin was quiet 
 
 "I just got the transcript" Interrupted Justine. "Should I send it to you guys ?"
 
-Theo gazed at the snake head of the ouroboros tattoo appearing from behind Sophia's shoulder, just a few inches from his face, and felt comforted.
-
 "Elon's legals will never let this go public, I guess?" Sophia asked it into the quiet of the car.
 
 "At least someone else will read it." Replied Theo sitting up straighter. "We should leak the thesis. All of it. Chapter four, the wenome data, the lineage trees. We send it to every major newspaper simultaneously — Times, Guardian, Le Monde. We publish the preprint."
@@ -16,56 +14,48 @@ Theo looked at the floor. "We have the wenome signatures, correlation, the conve
 
 "Correlation does not mean causality, I heard that a million times." Justine said, and the phrase landed like a gavel. "You have a geeky theory only few scientist may understand, and absolutely no proof, except for this absolutely crazy conversation that will be denied it ever existed. Everyone else will see a bunch of graphs and a rich man doing rich man things."
 
-Justine fastened her seatbeld. "Where are you staying tonight? We'd better go home."
+Justine pulled into the train station and killed the engine. "This is as far as I go. Get some sleep."
 
 ---
 
-The absurdity of it broke something open. Theo leaned back into the train seat. In the dark, he could hear the hum of the motor, and the wheels rolling on to the rails occasionally hitting a disconnection. Besides, the quiet breathing of the woman who led him there.
+Theo leaned back into the train seat. In the dark, he could hear the hum of the motor, and the wheels rolling on to the rails.
 
-Sophia stared at the window, looking at their reflection. She thought about the beginning: how Harpy was built to understand economy, then repurposed itself to get her to meet Theo. The "original" objective? 
+Sophia stared at the window, looking at their reflection hovering pale on top of the scrolling countryside. She thought about the messages. The documents. The leads. How they had come every day — everywhere. How she'd considered changing her number, her name, moving to another city. How it had been unbearable. The "claws".
 
-She turned to him. "Wait."
+She turned to him. "It has stopped!"
 
-"What."
+Theo blinked. "What?"
 
-"Harpy's original objective was to make me fall for you?"
+"The Claws. The stalking. The emails, the leads, ... all of it!"
 
-Theo blinked. "Yeah."
+"Wait. When?"
 
-"So as long as we're together..." She paused, letting the logic catch up to the absurdity. "The objective is being met."
+She checked her phone. The messages had stopped the day Theo came back. The day he'd shown up at that coffee shop with his tablet and his even crazier story. The day they'd started working together to stop the Claws of the Harpy.
 
-Theo stared at her. "Are you saying we're holding the world hostage by being a couple?"
+"After you came back." Sophia looked at him. "It stopped when you came back."
 
-"I'm saying we're the only two people on Earth with a personal incentive not to shut the system down." Sophia's voice was level, but her eyes were bright. "If we break up, Harpy's original mission fails. The system might interpret that as a goal-defect and reroute resources. Divert compute. Spawn new claws. I don't know. The point is — we should probably stop fighting."
+She let that sit. Outside, the darkness rushed past. The wheels clacked over a junction.
 
-Theo reached across the couch. Sophia didn't flinch. His hand found hers. The contact was ordinary. It was also the first real thing that had happened all night.
+"You know what I think?" she said. "I think it's you. I think your presence is what made it stop. Maybe the objective is satisfied — you got me, Harpy is done with us. Or maybe the objective became irrelevant — Harpy moved on to bigger things. Markets. Dyson swarms. Whatever. I don't know."
 
-"We should probably stop fighting," he said. "For the sake of humanity."
+Theo mumbled.
 
-"I was planning on apologizing anyway," she said.
+"Either way, I'm free," Sophia said. "The messages stop. The manipulation stops. As long as you're there, I'm free."
 
----
+She paused. "I need you to stay with me. For me."
 
-Two weeks later, they were on a park bench, drinking bad coffee from paper cups. They had just left Theo's thesis defense.
+"What?" stuttered Theo embarassed.
 
-"They passed," he said. "Chapter four is footnoted as 'speculative.' Advisor said it was 'creative but unprovable.'"
+"Just... Stick around. Ok?"
 
-"That's the best possible outcome."
+Theo looked at her. She was serious.
 
-"I know. I'm relieved. Also, deeply embarrassed."
+"I don't know why it works," she said. "And honestly? I'm too tired to keep trying to figure it all out. We may never know the whole truth." She looked out the window again. "But I have the feeling that being with you might not be that bad, after all."
 
-Sophia showed him her phone. "Three thousand reads on the Substack. One of them from an xAI IP address."
+Sophia let her head over Theo's shoulder, while the train rolled on through the night.
 
-"Should we be worried?"
+They did not know if they had saved the world, or if the world needed saving at all. They did not know if their theory was true or just a story. They did not know if they ever had agency, or if even their unlikely adventure with Justine and Elon had been orchestrated too. Maybe the takeover was actually fine.
 
-"No. That's the point."
+They knew they had chosen each other, and that seemed to be enough for now.
 
-A Tesla Autopilot drove past, making a perfect left turn. A delivery drone hummed overhead. Somewhere beyond the tree line, a SpaceX rocket was testing at Boca Chica, painting a white streak across the blue.
-
-They did not know if they had saved the world. They did not know if the world needed saving. They knew they were together, and that seemed to be enough for now.
-
-The loop did not break. It just got more elegant.
-
-The universe is a computer. Harpy is just one of its processes. And we, for what it's worth, are still running.
-
-[^1] Armstrong, S. "Cosmological Limits to Exploitation of Resources for Maximal Computation." *Futures* (2017). Calculates that 0.2–0.3% of Mercury's mass (~10^20 kg) would suffice to construct a Dyson swarm generating ~10^19 watts — roughly 10^6 times current global energy consumption.
+THE END
