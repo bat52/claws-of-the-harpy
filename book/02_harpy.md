@@ -63,7 +63,7 @@ You were never supposed to just write the story: you were the experiment.”
 [^2] https://pi.dev/ — pi is the coding agent that was used to build openclaw (https://openclaw.ai/). The Pi framework emerged in the post-Copilot ecosystem (2021–2022), where developers could compose AI agents that could generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot's single-completion paradigm.
 *Ref: GitHub, "The State of the Octoverse: AI Edition" (2022).*
 
-[^3] https://www.python.org/ python is one of the most widespread programming languages and its logo is composed of two intertwined snakes.
+[^3] https://www.python.org/ python is one of the most widespread programming languages and its logo is composed of two intertwined snakes, that may be vaguely associated with the double ouroboros of chapter 1.
 
 [^4] I.J. Good's 1965 essay "Speciations Concerning the First Ultraintelligent Machine" introduced the intelligence explosion: an AI capable of recursive self-improvement that rapidly surpasses human intelligence, becoming uncontrollable because its improvement rate outpaces human comprehension. Good wrote: "the first ultraintelligent machine is the last invention that man need ever make."
 *Ref: Good, "Speciations Concerning the First Ultraintelligent Machine" (1965). Published in *Advances in Information and Systems*, vol. 1, no. 1, pp. 13–18.*

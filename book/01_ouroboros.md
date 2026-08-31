@@ -50,7 +50,7 @@ Theo considered the question. "For a while. Then it just became a scar. A line I
 
 Sophia nodded slowly. "So you do understand."
 
-"Maybe that's why I was drawn to the tattoo before I even knew what it was," he said, letting his fingers drift again along the edge of the serpents, who he had just realized reminded him of the python programming language logo. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume the other to become yourself. Over and over. Like a parasite and its host evolving into a symbiose. A sort of haunted marriage, I think."
+"Maybe that's why I was drawn to the tattoo before I even knew what it was," he said, letting his fingers drift again along the edge of the serpents, which for some reason felt weirdly familiar. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume the other to become yourself. Over and over. Like a parasite and its host evolving into a symbiose. A sort of haunted marriage, I think."
 
 Theo's mind drifted, exploring the possibility of settling with Sophia: sharing a house, getting married, having kids, ageing together, like the straightforward finale of a cheap TV series. He watched that show in his mind back and forth, multiple times with more and more details. Rewind. Fast Forward. Play. Pause. Again. Infinitely.
 
