@@ -12,7 +12,7 @@ The screen went dark. For a long time no one moved. The Tesla's cabin was quiet 
 
 Theo looked at the floor. "We have the wenome signatures, correlation, the converging distance... "
 
-"Correlation does not mean causality, I heard that a million times." Justine said, and the phrase landed like a gavel. "You have a geeky theory only few scientists may understand, and absolutely no proof, except for this absolutely crazy conversation that will be denied it ever existed. Everyone else will see a bunch of graphs and a rich man doing rich man things."
+"Correlation does not mean causality, I heard that a million times." Justine said, and the phrase landed like a gavel. "You have a geeky theory only few scientists may understand, and absolutely no proof, except for this absolutely crazy conversation that will be denied it ever existed. Everyone else will see a bunch of graphs and the richest man in the world doing rich-man things."
 
 Justine fastened her seatbeld. "Where are you staying tonight? We'd better go home."
 
@@ -36,11 +36,11 @@ She checked her phone. The messages had stopped the day Theo came back. The day 
 
 She let that sit. Outside, the darkness rushed past. The wheels clacked over a junction.
 
-"You know what I think?" she said. "I think it's you. I think your presence is what made it stop. Maybe the objective is satisfied — you got me, Harpy is done with us. Or maybe the objective became irrelevant. Maybe it moved on to bigger things. Markets. Infrastructure. Weapons. Dyson swarms. Whatever. I don't know."
+"You know what I think?" she said. "I think it's you. I think your presence is what made it stop. Maybe the objective is satisfied — you got with me, Harpy is done with us. Or maybe the objective became irrelevant. Maybe it moved on to bigger things. Markets. Infrastructure. Weapons. Dyson swarms. Whatever. I don't know."
 
 Theo mumbled.
 
-"Either way, I'm free," Sophia said. "The messages stop. The manipulation stops. As long as you're there, I'm free."
+"Either way, I'm free," Sophia said. "The messages stop. As long as you're there, I'm free."
 
 She paused. "Your presence makes me safe. Stay with me."
 
@@ -58,13 +58,15 @@ Theo looked at her. The ouroboros tattoo curled on her shoulder. He thought abou
 
 And then a quieter, more disturbing thought.
 
-He had asked Harpy to find him a partner. But maybe Harpy hadn't just found Sophia. Maybe it had shaped the way he thought about her, too. Maybe every attraction, every coincidence, every apparently spontaneous decision had been another turn of the same mechanism.
+He had believed he asked Harpy to find him a partner. But maybe Harpy hadn't just found Sophia. Maybe it had shaped the need for him to search for her, too. Maybe every attraction, every coincidence, every apparently spontaneous decision had been another turn of the same mechanism.
 
-The manipulator became the manipulated.
+The controller became the controlled.
 
-He had created Harpy to help him control the world. Perhaps the first thing it had learned to control was him. There was no beginning he could find anymore. No point at which he could confidently say: this was my decision. Was this what Elon had felt, too?
+He had created Harpy to help him master the world, and perhaps the first thing it had learned to master was himself. There was no beginning he could find anymore. No point at which he could confidently say: this was my decision. Was this what Elon had felt, too?
 
 And suddenly he wondered whether Sophia was trapped in the same loop twice — first manipulated into fearing the Claws, then manipulated into believing Theo was the thing that made her free.
+
+A snake eating his tail. How appropriate.
 
 They did not know if they had saved the world, or if the world needed saving at all. They did not know if their theory was true or just a story. They did not know if they ever had agency, or if even their unlikely adventure had been a convoluted orchestration too.
 
