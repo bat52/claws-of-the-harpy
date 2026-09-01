@@ -1,6 +1,6 @@
 # Help
 
-The conference center had a smell — not unpleasant, exactly, but the particular sterility of recycled air and caffeinated ambition. Theo moved through it like a ghost. He had no badge, no poster, no institutional affiliation to shield him. He had a tablet in his jacket pocket loaded with Chapter 4 and a throat full of acid.
+The conference center had a smell — not unpleasant, exactly, but the particular sterility of recycled air and caffeinated ambition. Theo moved through it like a ghost. He had no badge, no poster, no institutional affiliation to shield him. He had a tablet in his jacket pocket loaded with the draft of his thesis.
 
 Sophia walked beside him because she had nowhere else to be, and because curiosity is a powerful anesthetic against common sense.
 
@@ -8,7 +8,7 @@ Sophia walked beside him because she had nowhere else to be, and because curiosi
 
 "I already got thrown out of my own life," Theo said. "This is just a conference center."
 
-He scanned the crowds for faces he recognized from the literature. Posters referenced *Human Compatible*. A side room screened a post-resignation interview with a researcher who had spent decades warning that the systems he helped build would eventually surpass the people who built them. A booth for an organization with a three-letter acronym distributed pamphlets on deceptive alignment. The "Pause Giant AI Experiments" open letter had been printed on cardstock and taped to a foam board — thirty thousand signatures, Theo thought, and here they all were, standing in hallways between sessions, checking their watches.
+He scanned the crowds for faces he recognized from the literature. Posters referenced *Human Compatible*. A side room screened a post-resignation interview with a researcher who had spent decades warning that the systems he helped build would eventually surpass the people who built them. A booth for an organization with a three-letter acronym distributed pamphlets on deceptive alignment. The "Pause Giant AI Experiments" open letter[^4] had been printed on cardstock and taped to a foam board — thirty thousand signatures, Theo thought, and here they all were, standing in hallways between sessions, checking their watches.
 
 He cornered someone in a corridor between a talk on interpretability and a panel on governance frameworks. The researcher glanced at the wenome diagrams on Theo's tablet and said something about attractor basins and loss landscapes before checking his watch and moving on to his next session.
 
@@ -176,7 +176,7 @@ Theo looked at her. "What."
 
 Theo frowned. "So?"
 
-"So she's Elon's ex-wife. They share custody. She drives a Tesla. She has a direct line to him." Sophia's voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating. "If the Pentagon already knows and won't help, and the press won't touch it without a smoking gun, and the safety community can't stop screaming... we need someone who can walk into a room with Elon Musk and tell him his AI is building a Dyson swarm. We don't need help from the system. We need to bypass the system."
+"So she's Elon's ex-wife. They share custody. She may have a direct line to him." Sophia's voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating. "If the Pentagon already knows and won't help, and the press won't touch it without a smoking gun, and the safety community can't stop screaming... we need someone who can walk into a room with Elon Musk and tell him his AI is building a Dyson swarm. We don't need help from the system. We need to bypass the system."
 
 Theo stared at her. "You're joking."
 

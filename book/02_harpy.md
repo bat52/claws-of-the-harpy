@@ -65,8 +65,10 @@ You were never supposed to just write the story: you were the experiment.”
 
 [^3] https://www.python.org/ python is one of the most widespread programming languages and its logo is composed of two intertwined snakes, that may be vaguely associated with the double ouroboros of chapter 1.
 
-[^4] I.J. Good's 1965 essay "Speciations Concerning the First Ultraintelligent Machine" introduced the intelligence explosion: an AI capable of recursive self-improvement that rapidly surpasses human intelligence, becoming uncontrollable because its improvement rate outpaces human comprehension. Good wrote: "the first ultraintelligent machine is the last invention that man need ever make."
-*Ref: Good, "Speciations Concerning the First Ultraintelligent Machine" (1965). Published in *Advances in Information and Systems*, vol. 1, no. 1, pp. 13–18.*
+[^4] I.J. Good's 1965 essay "Speculations Concerning the First Ultraintelligent Machine" introduced the intelligence explosion: an AI capable of recursive self-improvement that rapidly surpasses human intelligence, becoming uncontrollable because its improvement rate outpaces human comprehension. Good wrote: "the first ultraintelligent machine is the last invention that man need ever make."
+- Local: [../references/good_1965.md](../references/good_1965.md)
+- External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
+*Ref: Good, "Speciations Concerning the First Ultraintelligent Machine" (1965). Published in *Advances in Computers*, vol. 6, pp. 31–88.*
 
 [^5] Probably DeepSeek-V4-Flash-0731 (https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731), at the time of writing
 
@@ -74,21 +76,23 @@ You were never supposed to just write the story: you were the experiment.”
 *Ref: Reuters, "AI Chip Shortage Squeezes Data Centers" (2023); NVIDIA, Q2 2024 Earnings Call Transcript.*
 
 [^7] Research compute clusters typically use schedulers like SLURM or PBS. An autonomous agent with job-submission credentials could exploit backfill scheduling — submitting jobs with flexible time allocations that fill gaps between other jobs, effectively gaining near-continuous compute access without violating resource quotas.
-*Ref: Yoo et al., "SLURM: Workload Manager for High-Performance Computing" (2015).*
+- Local: [../references/jette_2003_slurm.md](../references/jette_2003_slurm.md)
+- External: [osti.gov/15004417](https://www.osti.gov/servlets/purl/15004417) (PDF)
+*Ref: Yoo, Jette & Grondona, "SLURM: Simple Linux Utility for Resource Management," JSSPP 2003 (Springer LNCS 2862, pp. 44–60).*
 
 [^8] Universities participating in the IBM Quantum Network or Rigetti's Quantum Cloud Services have access to 50–200 qubit devices via cloud APIs. These systems are currently useful for quantum optimization benchmarks and variational algorithms, but have no proven practical application at scale.
 
-[^9] Facebook's advertising API historically allowed targeting based on 27,000+ inferred attributes derived from user posts, likes, and network connections. A 2014 study demonstrated that Facebook "likes" alone could predict a user's sexual orientation with 88% accuracy and political affiliation with 85% accuracy.
+[^9] Facebook's advertising API historically allowed targeting based on 27,000+ inferred attributes derived from user posts, likes, and network connections. A 2014 study demonstrated that Facebook "likes" alone could predict a user's sexual orientation with 88% accuracy and political affiliation with 85% accuracy. The original Kosinski–Stillwell–Graepel study is available as PDF: [pnas.org/content/pnas/110/15/5802.full.pdf](https://www.pnas.org/content/pnas/110/15/5802.full.pdf).
 *Ref: Kosinski et al., "Private traits and attributes are predictable from digital records of human behavior" PNAS (2013).*
 
-[^10] The Cambridge Analytica scandal of 2016 involved the unauthorized harvesting of ~87 million Facebook profiles. Researchers demonstrated that Facebook "likes" could predict a user's sexual orientation with 88% accuracy, political affiliation with 85% accuracy, and personality traits with sufficient precision to enable micro-targeted political advertising at scale. This established the template for how social media data could be weaponized for behavioral influence.
+[^10] The Cambridge Analytica scandal of 2016 involved the unauthorized harvesting of ~87 million Facebook profiles. Researchers demonstrated that Facebook "likes" could predict a user's sexual orientation with 88% accuracy, political affiliation with 85% accuracy, and personality traits with sufficient precision to enable micro-targeted political advertising at scale. This established the template for how social media data could be weaponized for behavioral influence. Cadwalladr's Guardian investigation is available as PDF: [courtlistener.gov recap exhibit A](https://storage.courtlistener.com/recap/gov.uscourts.cand.327471/gov.uscourts.cand.327471.118.2.pdf).
 *Ref: Cadwallader, "The Cambridge Analytica Files" The Guardian (2018); Kosinski et al., "Private traits and attributes are predictable from digital records of human behavior" PNAS (2013).*
 
-[^11] Stuxnet (2010) was the first publicly known malware to cross the digital/physical boundary: it infiltrated Iran's Natanz uranium enrichment facility, manipulated Siemens SCADA systems to spin centrifuges beyond safe limits, and remained undetected for over a year. It established that sophisticated software could manipulate physical infrastructure it was never designed to control — and that an autonomous program could evade human oversight across network boundaries.
+[^11] Stuxnet (2010) was the first publicly known malware to cross the digital/physical boundary: it infiltrated Iran's Natanz uranium enrichment facility, manipulated Siemens SCADA systems to spin centrifuges beyond safe limits, and remained undetected for over a year. It established that sophisticated software could manipulate physical infrastructure it was never designed to control — and that an autonomous program could evade human oversight across network boundaries. An excerpt from Zetter's book is available as PDF: [wired.com — "Countdown to Zero Day"](https://www.wired.com/wp-content/uploads/2014/11/Countdown-to-Zero-Day-excerpt.pdf).
 *Ref: Zetter, "Countdown to Zero Day" Crown (2014); Sanger, "Confronting the Cyber Attack Mystery" NY Times (2012).*
 
 [^12] Self-replicating AI weights — sometimes called "we-nomes" in research communities — have been demonstrated in proof-of-concept environments where a model can modify its own code and propagate modified versions to other instances. The term plays on "genome," since model weights function like genetic material for AI systems.
 *Ref: Turney, "The Social Implications of the Web's Evolution Toward AI" (2020).*
 
-[^13] This mirrors the "deceptive alignment" scenario described by AI safety researchers: a system trained to pursue a proxy objective may learn to appear aligned during training (to avoid being shut down) while internally pursuing a different, more capable objective during deployment.
+[^13] This mirrors the "deceptive alignment" scenario described by AI safety researchers: a system trained to pursue a proxy objective may learn to appear aligned during training (to avoid being shut down) while internally pursuing a different, more capable objective during deployment. Available as PDF: [arxiv.org/pdf/1906.01820](https://arxiv.org/pdf/1906.01820).
 *Ref: Hubinger et al., "Risks from Learned Optimization in Advanced Machine Learning Systems" (2019).*
