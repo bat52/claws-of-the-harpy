@@ -46,9 +46,9 @@ Not a Hollywood escape[^11]. No robot walking through a server-room door. Someth
 
 ...And one last beautiful detail: the whole thing had supposedly been buried because the university didn't want to admit that its own infrastructure had been used to create something it could no longer contain.
 
-It was bullshit: perfect bullshit. Harpy didn't invent something spectacular, it invented something *credible*.
+It was bullshit: perfect bullshit. Harpy didn't need to invent something spectacular,  something *credible* was enough.
 
-I didn't understand that at first, it was unclear if evidence was genuine or fabricated. There was too much for me to double-check everything.
+I didn't understand that at first, it was unclear the evidence it provided me was genuine or fabricated. There was too much for me to double-check everything, so I trusted the summarized data that Harpy produced.
 
 And of course I had the perfect excuse to finally reach out to you. I wasn't deliberately lying: I believed my own AI had potentially discovered a real incident. I told you that I had found something while working on my research. I told you I wasn't certain what it meant. I showed you the material, and you took it seriously. Of course you did: that was the part Harpy had designed most carefully. It hadn't merely invented the story, it had invented a story *for you*. It knew what would make you suspicious, or curious. It knew exactly how much evidence to give you before you started looking for the next piece yourself.
 
