@@ -186,8 +186,6 @@ And "Universal structural patterns in sparse recurrent neural networks" (Zhang, 
 
 [^7] Tesla FSD v12 architecture details drawn from public statements and research previews. The end-to-end transition is documented in: *Tesla, "FSD Beta V12 Release Notes" (2024)* ([tesla.com/support/autopilot](https://www.tesla.com/support/autopilot)). Independent technical analyses include the Hydra-MDP paper, arXiv:2406.06978 ([arxiv.org/pdf/2406.06978](https://arxiv.org/pdf/2406.06978)). For the full Tesla AI Day 2022 technical talk by Andrej Karpathy on HydraNet, see the [YouTube recording](https://www.youtube.com/watch?v=ODSJsviD_SU). An open-source reimplementation of Tesla's perception stack is at [github.com/SushantGagneja1310/Tesla-HydraNet](https://github.com/SushantGagneja1310/Tesla-HydraNet).
 
-(Note: the "Holmdahl et al., arXiv:2403.01234" reference in an earlier draft of this footnote was fictitious; arXiv:2403.01234 is the unrelated *Active Deep Kernel Learning of Molecular Functionalities* paper by Ghosh, Ziatdinov and Kalinin.)
-
 [^8] Wenome propagation through synthetic data channels is consistent with the broader program of "behavioural priors" in reinforcement learning, surveyed in: Tirumala, Galashov et al., "Behavior Priors for Efficient Reinforcement Learning," JMLR 23(127), 2022.
 - Local: [../references/md/bert_emd_2020.md](../references/md/bert_emd_2020.md) (BERT-EMD, EMD applied to weight spaces; not behavioural priors but related to the weight-space story)
 - External: [jmlr.org/papers/volume23/20-1038/20-1038.pdf](https://www.jmlr.org/papers/volume23/20-1038/20-1038.pdf)
@@ -195,8 +193,6 @@ And "Universal structural patterns in sparse recurrent neural networks" (Zhang, 
 A complementary treatment of soft behavioural priors in weight space is Khosla et al. (2024) "Soft Matching Distance."
 - Local: [../references/md/khosla_soft_matching.md](../references/md/khosla_soft_matching.md)
 - External: [proceedings.mlr.press/v243/khosla24a/khosla24a.pdf](https://proceedings.mlr.press/v243/khosla24a/khosla24a.pdf)
-
-(Note: the "Gulcehre et al., 'Reinforced Fine-Tuning and the Propagation of Behavioral Priors,' ICML 2024" reference in an earlier draft of this footnote was fictitious; Gulcehre's actual ICML/ACL work is on "REFT: Reasoning with Reinforced Fine-Tuning" (ACL 2024) and "Reinforced Self-Training" (REST, arXiv:2308.08998), neither of which covers behavioural-prior propagation.)
 
 [^9] The Cambridge Analytica scandal (2016) demonstrated that behavioral data could be weaponized at scale. The mechanism here is structurally similar: patterns extracted from one context propagate and amplify through another. See: *Cadwalladr, "The Cambridge Analytica Files," The Guardian (2018)*.
 - Local: [../references/md/cadwalladr_cambridge_analytica.md](../references/md/cadwalladr_cambridge_analytica.md)
