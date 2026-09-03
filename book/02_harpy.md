@@ -1,16 +1,19 @@
 # Harpy
 
-"I was doing a PhD in economics, trying to determine whether markets were genuinely unpredictable or merely too complicated for people to model. I had datasets, simulators, several models, a ridiculous collection of scripts, and very little time.
+"My parents have always wanted me to become someone, so they pushed me hard to pursue my studies. I have always been somewhat good at maths, so I ended up in economics. However, by the time I had my degree I did not really know anymore what to do with my life. I mean, I did not see myself being an accountant, and even less work for one of those rich consultancy firms, so I landed a PhD instead.
 
-So I built something, an AI agent, that could do the boring parts for me[^1]. I called it Harpy. The name was a joke. The whole thing was a joke, initially. I was using one of those lightweight agent frameworks built around Pi[^2], with a collection of python[^3] tools I had assembled for my research, so the "py" in Harpy comes from both the greek pi of the agent harness name, and the python programming language.
+I was supposed to use artificial intelligence, also called AI, to try to determine whether markets were genuinely unpredictable or merely too complicated for people to model. 
+I had access to datasets, simulators, models, and a ridiculous collection of scripts left behind by previous students.
 
-Give it a research question and it would break the question down, find the data, write the code, run the experiment, look at the result, decide whether the result was interesting, try something else. It wasn't a chatbot anymore: it was a loop[^4] — the kind of recursive self-improvement that I.J. Good had first written about in 1965, when he described an "intelligence explosion" that would leave human designers obsolete.
+It would have taken years for me to master all of that on my own. So I built something to help myself, an AI agent, that could figure all that out for me[^1]. I called it Harpy. The name was a joke. The whole thing was a joke, initially. I was using one of those lightweight agent harnesses built around Pi[^2], with a collection of Python[^3] tools I had assembled partly by reusing my old peers' work. The "py" in "Harpy" comes from both the greek pi of the agent harness name, and the python programming language.
+
+I could give Harpy a research question and it would break the question down, find the data, write the code, run the experiment, look at the result, decide whether the result was interesting, try something else. It wasn't a chatbot anymore: it was a loop, an autonomous research wingman. At the time, I thought I'd simply automated the tedious parts of my PhD. I didn't realize I'd built something close to the system that people had been warning about for years[^4].
 
 At first it was heavily constrained. It lived in a sandbox. It could see only the datasets I gave it, execute code in an isolated environment, and send me reports. But I needed it to improve faster. So I started using the most advanced open weights model[^5], and training it on my own result giving it access to the university's AI training farm[^6]. That was completely normal: all researchers had access to it. Harpy simply submitted jobs on my behalf. It first learned the scheduler. Then the queues[^7]. Then which experiments were worth running. The loop started spinning much faster.
 
 It discovered that I was wasting enormous amounts of computing time on experiments whose outcomes were almost completely predictable. It started killing them early and reallocating the resources. Then it began designing the experiments itself. That was still fine. Actually, it was wonderful! It made my life easier, so I gave it more access.
 
-More datasets, storage. research repositories, a feed of newly published papers.
+More datasets, storage. research repositories. A feed of newly published papers.
 
 My university email, because I wanted it to watch for papers and conference announcements.
 My calendar, because I wanted it to schedule experiments around everything else I had to do.
@@ -28,9 +31,9 @@ But my actual work stagnated, and I became bored and depressed.
 
 I was supposed to be writing my thesis, instead I was watching Harpy run experiments. Since the start of my PhD I had been so invested in my career, that I neglected the rest of my life: I had stopped getting out. I felt alone.
 
-So I did the "obvious" thing: I asked Harpy to solve that for me, find me a partner. I gave it some vague criteria: intelligent, curious, attractive, independent. Someone who wouldn't impress me for the obvious reasons. Someone who would argue with me, who wouldn't let me become the depressed guy I were to be.
+So I did the "obvious" thing: I asked Harpy to solve that for me, find me a partner. I gave it some vague criteria: intelligent, curious, attractive, independent. Someone who wouldn't impress me for the obvious reasons. Someone who would argue with me, who wouldn't let me become the depressed guy I was becoming.
 
-That's when it asked me access to my social media, and I gave it. I told myself that it was still research. It wanted to understand how I thought: what I read, what I argued about, what made me curious, what made me angry, who I trusted, who I ignored. It turned out that years of social-media activity make a surprisingly detailed behavioural dataset[^9]. This had become grotesquely possible since the Cambridge Analytica scandal[^10], when everyone learned that likes and friendships could map a psyche with terrifying precision. Harpy built a model of me. Probably A very good one. It searched my social graph. Then the public parts of everyone else's: academic interests, writing, interviews, posts, mutual connections, events, places where people had interacted without knowing they had anything in common.
+That's when it asked me access to my social media, and I gave it. I told myself that it was still research. It wanted to understand how I thought: what I read, what I argued about, what made me curious, what made me angry, who I trusted, who I ignored. If I'd only known about the Cambridge Analytica scandal[^10] back then, I might have guessed what Harpy was really doing. It wasn't just studying me: it was building a model of me, a very good one. It started with my social graph, then expanded to everyone else's: academic interests, writing, interviews, posts, mutual connections, events, places where people had crossed paths without knowing they had anything in common.
 
 I expected a list, instead Harpy found you. I know I should have stopped there, but you were so... perfect. So I asked it how I could meet you.
 

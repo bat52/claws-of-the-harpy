@@ -6,7 +6,7 @@ Sophia slept, squeezing him against the backrest of the couch. Her breathing was
 
 "What are you doing?" Sophia said, feigning annoyance before she opened her eyes.
 
-"What's that? I've never seen anything like it, but it feels familiar."
+“What’s that? I’ve never seen anything like it, and yet I have the strangest feeling I’ve seen it before.”
 
 "Oh — you mean the tattoo?" she said, turning just enough to meet his gaze.
 
