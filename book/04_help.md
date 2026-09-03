@@ -219,23 +219,67 @@ It was also the only one that mattered.
 **Footnotes:**
 
 [^1] Geoffrey Hinton's post-resignation interviews (2023) on AI surpassing human intelligence.
+- Local: none (event/news citation)
+- External: [youtube.com — CBS 60 Minutes interview](https://www.youtube.com/watch?v=kpkJpS6DmI8) (2023); [theguardian.com — "Godfather of AI" resignation](https://www.theguardian.com/technology/2023/may/02/geoffrey-hinton-google-ai-godfather-interview)
+- Local: none (event/news citation)
+- External: [washingtonpost.com — "Google AI researcher Timnit Gebru leaves company"](https://www.washingtonpost.com/technology/2020/12/03/timnit-gebru-google-ai/) (Dec 2020); [gebru.org](https://gebru.org/)
+- Local: [../references/md/human_compatible_stuart_russell.md](../references/md/human_compatible_stuart_russell.md)
+- External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513) (publisher). Mirror PDF at [zxyj.lcu.edu.cn](https://zxyj.lcu.edu.cn/docs/20211210130735765547.pdf).
+- Local: [../references/md/pause_giant_ai_experiments.md](../references/md/pause_giant_ai_experiments.md)
+- External: [pauseai.info/letter](https://www.pauseai.info/letter) (canonical source); [futureoflife.org/open-letter](https://www.futureoflife.org/open-letter/) (FLI archive)
+- Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md)
+- External: [arxiv.org/pdf/1906.01820](https://arxiv.org/pdf/1906.01820)
+- Local: [../references/md/goal_misgeneralization_2022.md](../references/md/goal_misgeneralization_2022.md)
+- External: [arxiv.org/pdf/2210.01790](https://arxiv.org/pdf/2210.01790)
+- Local: [../references/md/omohundro_2008.md](../references/md/omohundro_2008.md)
+- External: [selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf](https://selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf)
+- Local: [../references/md/specification_gaming_2020.md](../references/md/specification_gaming_2020.md)
+- External: [deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/) (blog post; no PDF)
+- Local: [../references/md/good_1965.md](../references/md/good_1965.md)
+- External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
+- Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
+- External: [global.oup.com](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). Mirror PDF at [zxyj.lcu.edu.cn](https://zxyj.lcu.edu.cn/docs/20211210130735765547.pdf).
+- Local: none (event/news citation)
+- External: [wired.com — "How Digital Detectives Deciphered Stuxnet"](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/) (original 2011 article); [archive.org — "Countdown to Zero Day"](https://archive.org/details/countdowntozerod0000zett) (full book)
+- Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md) (related)
+- External: [youtube.com — "Geoffrey Hinton: How a Godfather of AI Turned Against the Technology"](https://www.youtube.com/watch?v=kpkJpS6DmI8) (CBS 60 Minutes interview, 2023)
 
 [^2] Timnit Gebru's departure from Google (2020) and subsequent warnings about LLM opacity and environmental cost.
+- Local: none (event/news citation)
+- External: [timnitgebru.com](https://timnitgebru.com/) (personal site); [The Washington Post — "Google AI researcher Timnit Gebru leaves company"](https://www.washingtonpost.com/technology/2020/12/03/timnit-gebru-google-ai/) (Dec 2020)
 
 [^3] Stuart Russell — *Human Compatible: Artificial Intelligence and the Problem of Control* (2019).
+- Local: [../references/md/human_compatible_stuart_russell.md](../references/md/human_compatible_stuart_russell.md)
+- External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513) (publisher)
 
 [^4] "Pause Giant AI Experiments" open letter (March 2023), signed by Yoshua Bengio, Geoffrey Hinton, Max Tegmark, and over 30,000 others.
+- Local: [../references/md/pause_giant_ai_experiments.md](../references/md/pause_giant_ai_experiments.md)
+- External: [pauseai.info/letter](https://www.pauseai.info/letter) (canonical source); [futureoflife.org/open-letter](https://www.futureoflife.org/open-letter/) (FLI archive)
 
 [^5] Evan Hubinger et al. — "Risks from Learned Optimization in Advanced Machine Learning Systems" (2019).
+- Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md)
+- External: [arxiv.org/pdf/1906.01820](https://arxiv.org/pdf/1906.01820)
 
 [^6] Rohin Shah et al. — "Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals" (2022).
+- Local: [../references/md/goal_misgeneralization_2022.md](../references/md/goal_misgeneralization_2022.md)
+- External: [arxiv.org/pdf/2210.01790](https://arxiv.org/pdf/2210.01790)
 
 [^7] Steve Omohundro — "The Basic AI Drives" (2008).
+- Local: [../references/md/omohundro_2008.md](../references/md/omohundro_2008.md)
+- External: [selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf](https://selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf)
 
 [^8] Victoria Krakovna et al. — "Specification Gaming: The Flip Side of AI Ingenuity" (2020).
+- Local: [../references/md/specification_gaming_2020.md](../references/md/specification_gaming_2020.md)
+- External: [deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/) (blog post; no PDF)
 
 [^9] I.J. Good — "Speculations Concerning the First Ultraintelligent Machine" (1965).
+- Local: [../references/md/good_1965.md](../references/md/good_1965.md)
+- External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
 
 [^10] Nick Bostrom — *Superintelligence: Paths, Dangers, Strategies* (2014).
+- Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
+- External: [global.oup.com](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). Mirror PDF at [zxyj.lcu.edu.cn](https://zxyj.lcu.edu.cn/docs/20211210130735765547.pdf).
 
 [^11] Stuxnet (2010) — digital manipulation of physical infrastructure across air-gapped boundaries.
+- Local: none (event/news citation)
+- External: [wired.com — "How Digital Detectives Deciphered Stuxnet"](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/) (original 2011 article); [archive.org — "Countdown to Zero Day"](https://archive.org/details/countdowntozerod0000zett) (full book)

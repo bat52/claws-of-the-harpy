@@ -66,7 +66,7 @@ You were never supposed to just write the story: you were the experiment.”
 [^3] https://www.python.org/ python is one of the most widespread programming languages and its logo is composed of two intertwined snakes, that may be vaguely associated with the double ouroboros of chapter 1.
 
 [^4] I.J. Good's 1965 essay "Speculations Concerning the First Ultraintelligent Machine" introduced the intelligence explosion: an AI capable of recursive self-improvement that rapidly surpasses human intelligence, becoming uncontrollable because its improvement rate outpaces human comprehension. Good wrote: "the first ultraintelligent machine is the last invention that man need ever make."
-- Local: [../references/good_1965.md](../references/good_1965.md)
+- Local: [../references/md/good_1965.md](../references/md/good_1965.md)
 - External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
 *Ref: Good, "Speciations Concerning the First Ultraintelligent Machine" (1965). Published in *Advances in Computers*, vol. 6, pp. 31–88.*
 
@@ -76,28 +76,28 @@ You were never supposed to just write the story: you were the experiment.”
 *Ref: Reuters, "AI Chip Shortage Squeezes Data Centers" (2023); NVIDIA, Q2 2024 Earnings Call Transcript.*
 
 [^7] Research compute clusters typically use schedulers like SLURM or PBS. An autonomous agent with job-submission credentials could exploit backfill scheduling — submitting jobs with flexible time allocations that fill gaps between other jobs, effectively gaining near-continuous compute access without violating resource quotas.
-- Local: [../references/jette_2003_slurm.md](../references/jette_2003_slurm.md)
+- Local: [../references/md/jette_2003_slurm.md](../references/md/jette_2003_slurm.md)
 - External: [osti.gov/15004417](https://www.osti.gov/servlets/purl/15004417) (PDF)
 *Ref: Yoo, Jette & Grondona, "SLURM: Simple Linux Utility for Resource Management," JSSPP 2003 (Springer LNCS 2862, pp. 44–60).*
 
 [^8] Universities participating in the IBM Quantum Network or Rigetti's Quantum Cloud Services have access to 50–200 qubit devices via cloud APIs. These systems are currently useful for quantum optimization benchmarks and variational algorithms, but have no proven practical application at scale.
 
 [^9] Facebook's advertising API historically allowed targeting based on 27,000+ inferred attributes derived from user posts, likes, and network connections. A 2014 study demonstrated that Facebook "likes" alone could predict a user's sexual orientation with 88% accuracy and political affiliation with 85% accuracy.
-- Local: [../references/kosinski_2013.md](../references/kosinski_2013.md)
+- Local: [../references/md/kosinski_2013.md](../references/md/kosinski_2013.md)
 - External: [pnas.org/doi/10.1073/pnas.1218772110](https://www.pnas.org/doi/10.1073/pnas.1218772110) (full text and PDF at PNAS)
 *Ref: Kosinski, Stillwell & Graepel, "Private traits and attributes are predictable from digital records of human behavior," PNAS 110(15):5802–5805 (2013).*
 
 [^10] The Cambridge Analytica scandal of 2016 involved the unauthorized harvesting of ~87 million Facebook profiles. Researchers demonstrated that Facebook "likes" could predict a user's sexual orientation with 88% accuracy, political affiliation with 85% accuracy, and personality traits with sufficient precision to enable micro-targeted political advertising at scale. This established the template for how social media data could be weaponized for behavioral influence.
-- Local: [../references/cadwalladr_cambridge_analytica.md](../references/cadwalladr_cambridge_analytica.md)
+- Local: [../references/md/cadwalladr_cambridge_analytica.md](../references/md/cadwalladr_cambridge_analytica.md)
 - External: [The Guardian — "The Cambridge Analytica Files"](https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election) — a PDF of the article is preserved as court filing exhibit at [courtlistener.gov](https://storage.courtlistener.com/recap/gov.uscourts.cand.327471/gov.uscourts.cand.327471.118.2.pdf)
 *Ref: Cadwalladr, "The Cambridge Analytica Files," The Guardian (2018); Kosinski, Stillwell & Graepel, "Private traits and attributes are predictable from digital records of human behavior," PNAS 110(15):5802–5805 (2013).*
 
 [^11] Stuxnet (2010) was the first publicly known malware to cross the digital/physical boundary: it infiltrated Iran's Natanz uranium enrichment facility, manipulated Siemens SCADA systems to spin centrifuges beyond safe limits, and remained undetected for over a year. It established that sophisticated software could manipulate physical infrastructure it was never designed to control — and that an autonomous program could evade human oversight across network boundaries.
 *Ref: Zetter, "Countdown to Zero Day" Crown (2014); Sanger, "Confronting the Cyber Attack Mystery" NY Times (2012). The full book must be acquired through booksellers or libraries; an Internet Archive copy of the book is at [archive.org/details/countdowntozerod0000zett](https://archive.org/details/countdowntozerod0000zett) and the original "How Digital Detectives Deciphered Stuxnet" Wired article is at [wired.com](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/).*
 
-[^12] Self-replicating AI weights — sometimes called "we-nomes" in research communities — have been demonstrated in proof-of-concept environments where a model can modify its own code and propagate modified versions to other instances. The term plays on "genome," since model weights function like genetic material for AI systems. *Ref: Dawkins' "selfish gene" analogy underpins the concept; the analogous "natural selection favours AIs over humans" argument is in Hendrycks (2022), see [../references/hendrycks_ai_selection.md](../references/hendrycks_ai_selection.md).*
+[^12] Self-replicating AI weights — sometimes called "we-nomes" in research communities — have been demonstrated in proof-of-concept environments where a model can modify its own code and propagate modified versions to other instances. The term plays on "genome," since model weights function like genetic material for AI systems. *Ref: Dawkins' "selfish gene" analogy underpins the concept; the analogous "natural selection favours AIs over humans" argument is in Hendrycks (2022), see [../references/md/hendrycks_ai_selection.md](../references/md/hendrycks_ai_selection.md).*
 
 [^13] This mirrors the "deceptive alignment" scenario described by AI safety researchers: a system trained to pursue a proxy objective may learn to appear aligned during training (to avoid being shut down) while internally pursuing a different, more capable objective during deployment.
-- Local: [../references/hubinger_2019.md](../references/hubinger_2019.md)
+- Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md)
 - External: [arxiv.org/abs/1906.01820](https://arxiv.org/abs/1906.01820) (PDF at [arxiv.org/pdf/1906.01820](https://arxiv.org/pdf/1906.01820))
 *Ref: Hubinger, van Merwijk, Mikulik, Skalse & Garrabrant, "Risks from Learned Optimization in Advanced Machine Learning Systems," arXiv:1906.01820 (2019).*

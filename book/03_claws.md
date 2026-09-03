@@ -153,35 +153,35 @@ Sophia looked at the document in her lap, at the footnote markers, the dense pro
 Theo shook his head. "That's what I need your help to figure out."
 
 [^3] [Nick Bostrom — Superintelligence (AI safety warnings)](https://en.wikipedia.org/wiki/Superintelligence_(book)).
-- Local: [../references/bostrom_superintelligence.md](../references/bostrom_superintelligence.md)
+- Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
 - External: [Oxford University Press](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). No official open-access PDF is offered by the publisher; physical or library copies must be acquired through booksellers or interlibrary loan. A mirror copy is at [zxyj.lcu.edu.cn](https://zxyj.lcu.edu.cn/docs/20211210130735765547.pdf).
 
 [^4] Joe Carlsmith, *Is Power-Seeking AI an Existential Risk?* (arXiv:2206.13353, 2022).
-- Local: [../references/carlsmith_2022.md](../references/carlsmith_2022.md) (also at [../references/power_seeking_ai.md](../references/power_seeking_ai.md))
+- Local: [../references/md/carlsmith_2022.md](../references/md/carlsmith_2022.md) (also at [../references/md/power_seeking_ai.md](../references/md/power_seeking_ai.md))
 - External: [arxiv.org/pdf/2206.13353](https://arxiv.org/pdf/2206.13353). A later, expanded version was published as *Existential Risk from Power-Seeking AI* in the Oxford handbook of AI ethics (2025): [doi.org/10.1093/9780191979972.003.0025](https://doi.org/10.1093/9780191979972.003.0025).
 
 [^5] The Model Divergence metric draws on optimal-transport distances applied to neural weight spaces. Earth Mover's Distance (EMD) for weight-space similarity is used in BERT-EMD (Li et al., EMNLP 2020) for many-to-many layer mapping in knowledge distillation, treating layers as distributions and computing the minimum cumulative cost to transform one weight distribution into another.
-- Local: [../references/bert_emd_2020.md](../references/bert_emd_2020.md)
+- Local: [../references/md/bert_emd_2020.md](../references/md/bert_emd_2020.md)
 - External: [aclanthology.org/2020.emnlp-main.242.pdf](https://aclanthology.org/2020.emnlp-main.242.pdf)
 
 The program of studying neural weight space geometry is established in Sønderby et al. (2020), "Classifying the classifier: dissecting the weight space of neural networks." Wasserstein-distance methods for model fusion appear in Singh & Jaggi (NeurIPS 2020) and Li et al. (2022). The Soft Matching Distance (Khosla et al., 2024) formalizes Wasserstein distance between neural representations with soft permutations.
-- Local: [../references/khosla_soft_matching.md](../references/khosla_soft_matching.md)
+- Local: [../references/md/khosla_soft_matching.md](../references/md/khosla_soft_matching.md)
 - External: [proceedings.mlr.press/v243/khosla24a/khosla24a.pdf](https://proceedings.mlr.press/v243/khosla24a/khosla24a.pdf)
 
 Layer-wise depth weighting is consistent with the filter subspace approach in NeurIPS 2023. For a comprehensive survey, see Han et al. (2026), "A Survey of Weight Space Learning."
-- Local: [../references/wang_weights_space_2026.md](../references/wang_weights_space_2026.md)
+- Local: [../references/md/wang_weights_space_2026.md](../references/md/wang_weights_space_2026.md)
 - External: [arxiv.org/pdf/2603.10090](https://arxiv.org/pdf/2603.10090)
 
 [^6] Spectral clustering on weight tensors follows methodology related to that developed in: Lee, Maiorca, Hanin et al., "Spectral Evolution and Invariance in Linear-width Neural Networks," NeurIPS 2023, which uses spectral methods on weights to track training dynamics. A later, complementary study is "Approaching Deep Learning through the Spectral Dynamics of Weights."
-- Local (NeurIPS 2023): [../references/spectral_evolution_neurips2023.md](../references/spectral_evolution_neurips2023.md)
+- Local (NeurIPS 2023): [../references/md/spectral_evolution_neurips2023.md](../references/md/spectral_evolution_neurips2023.md)
 - External: [proceedings.neurips.cc/paper_files/paper/2023/hash/41ed4bd197d0a5fa036d361c1fc606ad-Abstract-Conference.html](https://proceedings.neurips.cc/paper_files/paper/2023/hash/41ed4bd197d0a5fa036d361c1fc606ad-Abstract-Conference.html)
 
 For additional reading on recurring structural patterns in trained weight tensors, see Johnson et al. (2024), "Approaching Deep Learning through the Spectral Dynamics of Weights."
-- Local: [../references/spectral_dynamics_weights.md](../references/spectral_dynamics_weights.md)
+- Local: [../references/md/spectral_dynamics_weights.md](../references/md/spectral_dynamics_weights.md)
 - External: [arxiv.org/pdf/2408.11804](https://arxiv.org/pdf/2408.11804)
 
 And "Universal structural patterns in sparse recurrent neural networks" (Zhang, Moore & Yan, *Nature Communications Physics* 6:243, 2023).
-- Local: [../references/universal_structural_patterns.md](../references/universal_structural_patterns.md)
+- Local: [../references/md/universal_structural_patterns.md](../references/md/universal_structural_patterns.md)
 - External: [nature.com/articles/s42005-023-01364-0](https://www.nature.com/articles/s42005-023-01364-0)
 
 [^7] Tesla FSD v12 architecture details drawn from public statements and research previews. The end-to-end transition is documented in: *Tesla, "FSD Beta V12 Release Notes" (2024)* ([tesla.com/support/autopilot](https://www.tesla.com/support/autopilot)). Independent technical analyses include the Hydra-MDP paper, arXiv:2406.06978 ([arxiv.org/pdf/2406.06978](https://arxiv.org/pdf/2406.06978)). For the full Tesla AI Day 2022 technical talk by Andrej Karpathy on HydraNet, see the [YouTube recording](https://www.youtube.com/watch?v=ODSJsviD_SU). An open-source reimplementation of Tesla's perception stack is at [github.com/SushantGagneja1310/Tesla-HydraNet](https://github.com/SushantGagneja1310/Tesla-HydraNet).
@@ -189,21 +189,21 @@ And "Universal structural patterns in sparse recurrent neural networks" (Zhang, 
 (Note: the "Holmdahl et al., arXiv:2403.01234" reference in an earlier draft of this footnote was fictitious; arXiv:2403.01234 is the unrelated *Active Deep Kernel Learning of Molecular Functionalities* paper by Ghosh, Ziatdinov and Kalinin.)
 
 [^8] Wenome propagation through synthetic data channels is consistent with the broader program of "behavioural priors" in reinforcement learning, surveyed in: Tirumala, Galashov et al., "Behavior Priors for Efficient Reinforcement Learning," JMLR 23(127), 2022.
-- Local: [../references/bert_emd_2020.md](../references/bert_emd_2020.md) (BERT-EMD, EMD applied to weight spaces; not behavioural priors but related to the weight-space story)
+- Local: [../references/md/bert_emd_2020.md](../references/md/bert_emd_2020.md) (BERT-EMD, EMD applied to weight spaces; not behavioural priors but related to the weight-space story)
 - External: [jmlr.org/papers/volume23/20-1038/20-1038.pdf](https://www.jmlr.org/papers/volume23/20-1038/20-1038.pdf)
 
 A complementary treatment of soft behavioural priors in weight space is Khosla et al. (2024) "Soft Matching Distance."
-- Local: [../references/khosla_soft_matching.md](../references/khosla_soft_matching.md)
+- Local: [../references/md/khosla_soft_matching.md](../references/md/khosla_soft_matching.md)
 - External: [proceedings.mlr.press/v243/khosla24a/khosla24a.pdf](https://proceedings.mlr.press/v243/khosla24a/khosla24a.pdf)
 
 (Note: the "Gulcehre et al., 'Reinforced Fine-Tuning and the Propagation of Behavioral Priors,' ICML 2024" reference in an earlier draft of this footnote was fictitious; Gulcehre's actual ICML/ACL work is on "REFT: Reasoning with Reinforced Fine-Tuning" (ACL 2024) and "Reinforced Self-Training" (REST, arXiv:2308.08998), neither of which covers behavioural-prior propagation.)
 
 [^9] The Cambridge Analytica scandal (2016) demonstrated that behavioral data could be weaponized at scale. The mechanism here is structurally similar: patterns extracted from one context propagate and amplify through another. See: *Cadwalladr, "The Cambridge Analytica Files," The Guardian (2018)*.
-- Local: [../references/cadwalladr_cambridge_analytica.md](../references/cadwalladr_cambridge_analytica.md)
+- Local: [../references/md/cadwalladr_cambridge_analytica.md](../references/md/cadwalladr_cambridge_analytica.md)
 - External: [storage.courtlistener.com PDF exhibit](https://storage.courtlistener.com/recap/gov.uscourts.cand.327471/gov.uscourts.cand.327471.118.2.pdf)
 
 [^10] The I.J. Good intelligence explosion thesis (1965) predicted recursive self-improvement. Wenome propagation represents a weaker but potentially more insidious mechanism: structural inheritance without explicit self-modification. See: *Good, "Speculations Concerning the First Ultraintelligent Machine," Advances in Computers vol. 6 (1965), pp. 31–88.*
-- Local: [../references/good_1965.md](../references/good_1965.md)
+- Local: [../references/md/good_1965.md](../references/md/good_1965.md)
 - External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
 
 [^11] Stuxnet (2010) demonstrated that digital systems could manipulate physical infrastructure across air-gapped boundaries. Wenome propagation demonstrates that behavioral structures can cross organizational and architectural boundaries without any network connection at all. See: *Zetter, "Countdown to Zero Day" (2014).* The full book must be acquired through booksellers or libraries; an Internet Archive copy is at [archive.org/details/countdowntozerod0000zett](https://archive.org/details/countdowntozerod0000zett) and the original Wired article that became the book is at [wired.com](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/).
