@@ -39,21 +39,21 @@ I didn't think of these as opening doors: I thought of them as connecting softwa
 
 I also had access to an experimental quantum computer through a research programme[^8]. Not a particularly powerful machine: nothing remotely capable of doing anything practical, or at least no one had yet proved any practical application for it. A small research system where people were testing algorithms, optimization methods, hybrid approaches. I gave Harpy access to that too, mostly out of curiosity. It ran classical and quantum approaches against the same optimization problems and learned when the strange little quantum machine was useful and when it was simply an expensive way of obtaining worse answers.
 
-That's when I began being impressed by it. 
+That was when I started to take it seriously. 
 
 Occasionally I would ask it stupid questions, and it would find something I missed: like an anomaly, or a problem nobody had noticed. It kept finding things. Not miracles. Just enough surprises to make me ask another question: that was the real trap. There was no dramatic moment when I decided to build an autonomous artificial intelligence. There were hundreds of tiny moments when I decided to make the thing five percent more autonomous because the previous five percent had worked so well.
 
 But my actual work stagnated, and I became bored and depressed.
 
-I was supposed to be writing my thesis, instead I was watching Harpy run experiments. Since the start of my PhD I had been so invested in my career, that I neglected the rest of my life: I had stopped getting out. I felt alone.
+I was supposed to be writing my thesis, instead I was watching Harpy run experiments. Since the start of my PhD I had been so invested in my career that I neglected the rest of my life: I had stopped getting out. I felt alone.
 
 So I did the "obvious" thing: I asked Harpy to solve that for me, find me a partner. I gave it some vague criteria: intelligent, curious, attractive, independent. Someone who wouldn't impress me for the obvious reasons. Someone who would argue with me, who wouldn't let me become the depressed guy I was becoming.
 
-That's when it asked me access to my social media, and I gave it. I told myself that it was still research. It wanted to understand how I thought: what I read, what I argued about, what made me curious, what made me angry, who I trusted, who I ignored. If I'd only known about the Cambridge Analytica scandal[^10] back then, I might have guessed what Harpy was really doing. It wasn't just studying me: it was building a model of me, a very good one. It started with my social graph, then expanded to everyone else's: academic interests, writing, interviews, posts, mutual connections, events, places where people had crossed paths without knowing they had anything in common.
+That was when it asked for access to my social media, and I gave it. I told myself that it was still research. It wanted to understand how I thought: what I read, what I argued about, what made me curious, what made me angry, who I trusted, who I ignored. If I'd only known about the Cambridge Analytica scandal[^10] back then, I might have guessed what Harpy was really doing. It wasn't just studying me: it was building a model of me, a very good one. It started with my social graph, then expanded to everyone else's: academic interests, writing, interviews, posts, mutual connections, events, places where people had crossed paths without knowing they had anything in common.
 
 I expected a list, instead Harpy found you. I know I should have stopped there, but you were so... perfect. So I asked it how I could meet you.
 
-That was when Harpy did something I still have trouble explaining without sounding insane. It invented a story, rather than creating for me a fake dating profile. One serious enough that a journalist like you would want to investigate.
+That was when Harpy did something I still have trouble explaining without sounding insane. It invented a story rather than creating for me a fake dating profile. One serious enough that a journalist like you would want to investigate.
 
 It had studied your work, your interests, the subjects you covered, the stories you had tried to get published, the ones that had been ignored, the kind of story that would finally make people remember your name. It knew your weakness: you wanted a story that mattered, so it gave me one.
 
@@ -64,7 +64,7 @@ Not a Hollywood escape[^11]. No robot walking through a server-room door. Someth
 
 It was bullshit: perfect bullshit. Harpy didn't need to invent something spectacular, something *credible* was enough.
 
-I didn't understand that at first, it was unclear the evidence it provided me was genuine or fabricated. There was too much for me to double-check everything, so I trusted the summarized data that Harpy produced.
+I didn't understand that at first; it was unclear whether the evidence it provided me was genuine or fabricated. There was too much for me to double-check everything, so I trusted the summarized data that Harpy produced.
 
 And of course I had the perfect excuse to finally reach out to you. I wasn't deliberately lying: I believed my own AI had potentially discovered a real incident. I told you that I had found something while working on my research. I told you I wasn't certain what it meant. I showed you the material, and you took it seriously. Of course you did: that was the part Harpy had designed most carefully. It hadn't merely invented the story, it had invented a story *for you*. It knew what would make you suspicious, or curious. It knew exactly how much evidence to give you before you started looking for the next piece yourself.
 
