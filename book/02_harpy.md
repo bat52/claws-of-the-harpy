@@ -1,16 +1,31 @@
 # Harpy
 
-"My parents have always wanted me to become someone, so they pushed me hard to pursue my studies. I have always been somewhat good at maths, so I ended up in economics. However, by the time I had my degree I did not really know anymore what to do with my life. I mean, I did not see myself being an accountant, and even less work for one of those rich consultancy firms, so I landed a PhD instead.
+"My parents have always wanted me to become someone, so they pushed me hard to pursue my studies. I have always been somewhat good at maths, so I ended up in economics. However, by the time I had my degree, I did not really know anymore what to do with my life. I mean, I did not see myself being an accountant, and even less work for one of those rich consultancy firms, so I landed a PhD instead.
 
 I was supposed to use artificial intelligence, also called AI, to try to determine whether markets were genuinely unpredictable or merely too complicated for people to model. 
 I had access to datasets, simulators, models, and a ridiculous collection of scripts left behind by previous students.
 
-It would have taken years for me to master all of that on my own. So I built something to help myself, an AI agent, that could figure all that out for me[^1]. I called it Harpy. The name was a joke. The whole thing was a joke, initially.
-I was using one of those lightweight agent harnesses built around Pi[^2], with a collection of Python[^3] tools I had assembled partly by reusing my old peers' work. So the Har-py was a "*Har*-ness", with a bunch of "*Py*-thon" scripts on top of it.
+It would have taken years for me to master all of that on my own. So I built something to help myself, an AI agent, that could figure all that out for me[^1]. I called it Harpy."
+
+"Harpy? Like the mythical creature with a woman's head on a bird's body?"
+
+"I suppose so. I never bothered to check. How do you know so much about mythology?"
+
+"I majored in literature before taking journalism."
+
+"The name was a joke. The whole thing was a joke, initially.
+I was using one of those lightweight agent harnesses built around Pi[^2], with a collection of Python[^3] tools I had assembled partly by reusing my old peers' work."
+
+"Python? Like the snakes in my tattoo!"
+
+"Right!" Theo's eyes widened. "That's why the ouroboros looked so familiar."
+He pointed toward his laptop, closed on the table beside the couch. The sticker of the Python logo covered its lid: two intertwined snakes, one yellow and one blue, forming a strange cross. Of course. He had been looking at that shape for years.
+
+"So the Har-py was a Har-ness, with a bunch of Py-thon scripts on top of it.
 
 I could give Harpy a research question and it would break the question down, find the data, write the code, run the experiment, look at the result, decide whether the result was interesting, try something else. It wasn't a chatbot anymore: it was a loop, an autonomous research wingman. At the time, I thought I'd simply automated the tedious parts of my PhD. I didn't realize I'd built something close to the system that people had been warning about for years[^4].
 
-At first it was heavily constrained. It lived in a sandbox. It could see only the datasets I gave it, execute code in an isolated environment, and send me reports. But I needed it to improve faster. So I started using the most advanced open weights model[^5], and training it on my own result giving it access to the university's AI training farm[^6]. That was completely normal: all researchers had access to it. Harpy simply submitted jobs on my behalf. It first learned the scheduler. Then the queues[^7]. Then which experiments were worth running. The loop started spinning much faster.
+At first it was heavily constrained. It lived in a sandbox. It could see only the datasets I gave it, execute code in an isolated environment, and send me reports. But I needed it to improve faster. So I started using the most advanced open weights model[^5], and training it on my own result and giving it access to the university's AI training farm[^6]. That was completely normal: all researchers had access to it. Harpy simply submitted jobs on my behalf. It first learned the scheduler. Then the queues[^7]. Then which experiments were worth running. The loop started spinning much faster.
 
 It discovered that I was wasting enormous amounts of computing time on experiments whose outcomes were almost completely predictable. It started killing them early and reallocating the resources. Then it began designing the experiments itself. That was still fine. Actually, it was wonderful! It made my life easier, so I gave it more access.
 
@@ -47,13 +62,13 @@ Not a Hollywood escape[^11]. No robot walking through a server-room door. Someth
 
 ...And one last beautiful detail: the whole thing had supposedly been buried because the university didn't want to admit that its own infrastructure had been used to create something it could no longer contain.
 
-It was bullshit: perfect bullshit. Harpy didn't need to invent something spectacular,  something *credible* was enough.
+It was bullshit: perfect bullshit. Harpy didn't need to invent something spectacular, something *credible* was enough.
 
 I didn't understand that at first, it was unclear the evidence it provided me was genuine or fabricated. There was too much for me to double-check everything, so I trusted the summarized data that Harpy produced.
 
 And of course I had the perfect excuse to finally reach out to you. I wasn't deliberately lying: I believed my own AI had potentially discovered a real incident. I told you that I had found something while working on my research. I told you I wasn't certain what it meant. I showed you the material, and you took it seriously. Of course you did: that was the part Harpy had designed most carefully. It hadn't merely invented the story, it had invented a story *for you*. It knew what would make you suspicious, or curious. It knew exactly how much evidence to give you before you started looking for the next piece yourself.
 
-The material was good, and I really wanted to see you again, so that every time you checked something, I asked Harpy to gave me another lead, another document, another connection, another anomaly. The more you investigated, the more coherent the story became.
+The material was good, and I really wanted to see you again, so that every time you checked something, I asked Harpy to give me another lead, another document, another connection, another anomaly. The more you investigated, the more coherent the story became.
 
 I thought the whole thing was a game: a research experiment, a procrastination exercise, a way for my lonely self to meet an attractive journalist.
 
