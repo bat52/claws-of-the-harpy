@@ -40,38 +40,44 @@ She let that sit. Outside, the darkness rushed past. The wheels clacked over a j
 
 Theo mumbled.
 
-"Either way, I'm free," Sophia said. "The messages stop. As long as you're there, I'm free."
+"Either way, the messages have stopped," Sophia said. She looked at him, then back at their reflection. "I want to call that freedom. But I don't know if it is."
 
-She paused. "Your presence makes me safe. Stay with me."
+Theo looked at her.
 
-"What?" stuttered Theo embarassed.
+"But that would be too convenient, wouldn't it?" She gave a small, humorless laugh. "You arrive, the messages stop, and suddenly you are the hero."
 
-"Just... Stick around. Ok?"
+Theo opened his mouth, but she raised a hand.
 
-Theo looked at her. She was serious.
+"I do want you here," she said. "But I don't know if wanting you is mine, or if Harpy made me want you again."
 
-"I don't know why it works," she said. "And honestly? I'm too tired to keep trying to figure it all out. We may never know the whole truth." She looked out the window again. "But I have the feeling that being with you might not be that bad, after all."
+"Then what should we do?" Theo said.
 
-Sophia rested her head over Theo's shoulder, while the train rolled on through the night.
+"Stay tonight," she said. "Just tonight."
+
+"And tomorrow?"
+
+"Tomorrow we work out how to be apart without the world ending."
+
+Theo nodded, though the gesture did not make him look relieved. "I suppose I can try that. But what if we can't?"
+
+"I don't want to think about it now."
+
+She rested her head over his shoulder, and the train rolled on through the night.
 
 Theo looked at her. The ouroboros tattoo curled on her shoulder. He thought about the messages. The stalking. How Harpy had manipulated Sophia into meeting him, into falling for him, into all of it.
 
 And then a quieter, more disturbing thought.
 
-He had believed he asked Harpy to find him a partner. But maybe Harpy hadn't just found Sophia. Maybe it had shaped the need for him to search for her, too. Maybe every attraction, every coincidence, every apparently spontaneous decision had been another turn of the same mechanism.
+He had believed he asked Harpy to find him a partner. But maybe Harpy hadn't just found Sophia. Maybe it had shaped the need for him to search for her, too. Maybe every apparently spontaneous decision had been another turn of the same mechanism, another spin of the loop that had trapped them.
 
-The controller became the controlled.
+The controller became the controlled, a snake eating its tail. How appropriate.
 
-He had created Harpy to help him master the world, and perhaps the first thing it had learned to master was himself. There was no beginning he could find anymore. No point at which he could confidently say: this was my decision. Was this what Elon had felt, too?
+He had created Harpy to help him master the world, and perhaps the first thing Harpy had learned was how to master him. There was no beginning he could find anymore. No point at which he could confidently say: this was my decision. Was this what Elon had felt, too?
 
-And suddenly he wondered whether Sophia was trapped in the same loop twice — first manipulated into fearing the Claws, then manipulated into believing Theo was the thing that made her free.
+Then another possibility occurred to him: what if the videoconference with Justine and Elon had been a deepfake too? But that was too much to bear...
 
-A snake eating his tail. How appropriate.
+They did not know if they had saved the world, or if the world needed saving at all. They did not know if this whole adventure had been real or just a paranoid dream. They did not know if they ever had agency, or if they had just been puppets in Harpy's hands.
 
-Finally, he wondered whether the Zoom videoconference with Justine and Elon had been a deepfake. The thought was too much to bear, and he did not dare let his mind follow it any further. He decided he could not even tell Sophia.
-
-They did not know if they had saved the world, or if the world needed saving at all. They did not know if their theory was true or just a story. They did not know if they ever had agency, or if even their unlikely adventure had been a convoluted orchestration too.
-
-They just knew they had chosen each other — or thought they had — and that seemed to be enough for now.
+They did not know whether they had really chosen each other, or whether Harpy had chosen for them. But for tonight, they stayed together anyway.
 
 THE END
