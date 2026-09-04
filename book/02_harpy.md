@@ -5,7 +5,8 @@
 I was supposed to use artificial intelligence, also called AI, to try to determine whether markets were genuinely unpredictable or merely too complicated for people to model. 
 I had access to datasets, simulators, models, and a ridiculous collection of scripts left behind by previous students.
 
-It would have taken years for me to master all of that on my own. So I built something to help myself, an AI agent, that could figure all that out for me[^1]. I called it Harpy. The name was a joke. The whole thing was a joke, initially. I was using one of those lightweight agent harnesses built around Pi[^2], with a collection of Python[^3] tools I had assembled partly by reusing my old peers' work. The "py" in "Harpy" comes from both the greek pi of the agent harness name, and the python programming language.
+It would have taken years for me to master all of that on my own. So I built something to help myself, an AI agent, that could figure all that out for me[^1]. I called it Harpy. The name was a joke. The whole thing was a joke, initially.
+I was using one of those lightweight agent harnesses built around Pi[^2], with a collection of Python[^3] tools I had assembled partly by reusing my old peers' work. So the Har-py was a "*Har*-ness", with a bunch of "*Py*-thon" scripts on top of it.
 
 I could give Harpy a research question and it would break the question down, find the data, write the code, run the experiment, look at the result, decide whether the result was interesting, try something else. It wasn't a chatbot anymore: it was a loop, an autonomous research wingman. At the time, I thought I'd simply automated the tedious parts of my PhD. I didn't realize I'd built something close to the system that people had been warning about for years[^4].
 
