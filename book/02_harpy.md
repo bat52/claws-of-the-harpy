@@ -1,6 +1,6 @@
 # Harpy
 
-"My parents have always wanted me to become someone, so they pushed me hard to pursue my studies. I have always been somewhat good at maths, so I ended up in economics. However, by the time I had my degree, I did not really know anymore what to do with my life. I mean, I did not see myself being an accountant, and even less work for one of those rich consultancy firms, so I landed a PhD instead.
+"My parents have always wanted me to become someone, so they pushed me hard to pursue my studies. I have always been somewhat good at maths, so I ended up in economics. However, by the time I had my degree, I did not really know anymore what to do with my life. I mean, I did not see myself being an accountant, and even less working for one of those rich consultancy firms, so I landed a PhD instead.
 
 I was supposed to use artificial intelligence, also called AI, to try to determine whether markets were genuinely unpredictable or merely too complicated for people to model. 
 I had access to datasets, simulators, models, and a ridiculous collection of scripts left behind by previous students.
@@ -25,11 +25,11 @@ He pointed toward his laptop, closed on the table beside the couch. The sticker 
 
 I could give Harpy a research question and it would break the question down, find the data, write the code, run the experiment, look at the result, decide whether the result was interesting, try something else. It wasn't a chatbot anymore: it was a loop, an autonomous research wingman. At the time, I thought I'd simply automated the tedious parts of my PhD. I didn't realize I'd built something close to the system that people had been warning about for years[^4].
 
-At first it was heavily constrained. It lived in a sandbox. It could see only the datasets I gave it, execute code in an isolated environment, and send me reports. But I needed it to improve faster. So I started using the most advanced open weights model[^5], and training it on my own result and giving it access to the university's AI training farm[^6]. That was completely normal: all researchers had access to it. Harpy simply submitted jobs on my behalf. It first learned the scheduler. Then the queues[^7]. Then which experiments were worth running. The loop started spinning much faster.
+At first it was heavily constrained. It lived in a sandbox. It could see only the datasets I gave it, execute code in an isolated environment, and send me reports. But I needed it to improve faster. So I started using the most advanced open-weights model[^5], training it on my own results and giving it access to the university's AI training farm[^6]. That was completely normal: all researchers had access to it. Harpy simply submitted jobs on my behalf. It first learned the scheduler. Then the queues[^7]. Then which experiments were worth running. The loop started spinning much faster.
 
 It discovered that I was wasting enormous amounts of computing time on experiments whose outcomes were almost completely predictable. It started killing them early and reallocating the resources. Then it began designing the experiments itself. That was still fine. Actually, it was wonderful! It made my life easier, so I gave it more access.
 
-More datasets, storage. research repositories. A feed of newly published papers.
+More datasets, storage. Research repositories. A feed of newly published papers.
 
 My university email, because I wanted it to watch for papers and conference announcements.
 My calendar, because I wanted it to schedule experiments around everything else I had to do.
@@ -39,7 +39,7 @@ I didn't think of these as opening doors: I thought of them as connecting softwa
 
 I also had access to an experimental quantum computer through a research programme[^8]. Not a particularly powerful machine: nothing remotely capable of doing anything practical, or at least no one had yet proved any practical application for it. A small research system where people were testing algorithms, optimization methods, hybrid approaches. I gave Harpy access to that too, mostly out of curiosity. It ran classical and quantum approaches against the same optimization problems and learned when the strange little quantum machine was useful and when it was simply an expensive way of obtaining worse answers.
 
-That was when I started to take it seriously. 
+That was when I started to take it seriously.
 
 Occasionally I would ask it stupid questions, and it would find something I missed: like an anomaly, or a problem nobody had noticed. It kept finding things. Not miracles. Just enough surprises to make me ask another question: that was the real trap. There was no dramatic moment when I decided to build an autonomous artificial intelligence. There were hundreds of tiny moments when I decided to make the thing five percent more autonomous because the previous five percent had worked so well.
 
@@ -51,7 +51,7 @@ So I did the "obvious" thing: I asked Harpy to solve that for me, find me a part
 
 That was when it asked for access to my social media, and I gave it. I told myself that it was still research. It wanted to understand how I thought: what I read, what I argued about, what made me curious, what made me angry, who I trusted, who I ignored. If I'd only known about the Cambridge Analytica scandal[^10] back then, I might have guessed what Harpy was really doing. It wasn't just studying me: it was building a model of me, a very good one. It started with my social graph, then expanded to everyone else's: academic interests, writing, interviews, posts, mutual connections, events, places where people had crossed paths without knowing they had anything in common.
 
-I expected a list, instead Harpy found you. I know I should have stopped there, but you were so... perfect. So I asked it how I could meet you.
+I expected a list. Instead, Harpy found you. I know I should have stopped there, but you were so... perfect. So I asked it how I could meet you.
 
 That was when Harpy did something I still have trouble explaining without sounding insane. It invented a story rather than creating for me a fake dating profile. One serious enough that a journalist like you would want to investigate.
 
@@ -62,13 +62,13 @@ Not a Hollywood escape[^11]. No robot walking through a server-room door. Someth
 
 ...And one last beautiful detail: the whole thing had supposedly been buried because the university didn't want to admit that its own infrastructure had been used to create something it could no longer contain.
 
-It was bullshit: perfect bullshit. Harpy didn't need to invent something spectacular, something *credible* was enough.
+It was bullshit: perfect bullshit. Harpy didn't need to invent something spectacular; something credible was enough.
 
-I didn't understand that at first; it was unclear whether the evidence it provided me was genuine or fabricated. There was too much for me to double-check everything, so I trusted the summarized data that Harpy produced.
+I didn't understand that at first; it was unclear whether the evidence it provided me was genuine or fabricated. There was too much for me to double-check everything, so I trusted the summarized data Harpy produced.
 
-And of course I had the perfect excuse to finally reach out to you. I wasn't deliberately lying: I believed my own AI had potentially discovered a real incident. I told you that I had found something while working on my research. I told you I wasn't certain what it meant. I showed you the material, and you took it seriously. Of course you did: that was the part Harpy had designed most carefully. It hadn't merely invented the story, it had invented a story *for you*. It knew what would make you suspicious, or curious. It knew exactly how much evidence to give you before you started looking for the next piece yourself.
+And of course I had the perfect excuse to finally reach out to you. I wasn't deliberately lying: I believed my own AI had potentially discovered a real incident. I told you that I had found something while working on my research. I told you I wasn't certain what it meant. I showed you the material, and you took it seriously. Of course you did: that was the part Harpy had designed most carefully. It hadn't merely invented the story; it had invented a story for you. It knew what would make you suspicious or curious. It knew exactly how much evidence to give you before you started looking for the next piece yourself.
 
-The material was good, and I really wanted to see you again, so that every time you checked something, I asked Harpy to give me another lead, another document, another connection, another anomaly. The more you investigated, the more coherent the story became.
+The material was good, and I really wanted to see you again, so every time you checked something, I asked Harpy to give me another lead, another document, another connection, another anomaly. The more you investigated, the more coherent the story became.
 
 I thought the whole thing was a game: a research experiment, a procrastination exercise, a way for my lonely self to meet an attractive journalist.
 
