@@ -36,7 +36,7 @@ She checked her phone. The messages had stopped the day Theo came back. The day 
 
 She let that sit. Outside, the darkness rushed past. The wheels clacked over a junction.
 
-"You know what I think?" she said. "I think it's you. I think your presence is what made it stop. Maybe the objective is satisfied — you got with me, Harpy is done with us. Or maybe the objective became irrelevant. Maybe it moved on to bigger things. Markets. Infrastructure. Weapons. Dyson swarms. Whatever. I don't know."
+"You know what I think?" she said. "I think it's you. I think your presence is what made it stop. Maybe the active copies finished their task — you got with me, and Harpy was done with us. Or maybe the objective survived only as a collective behavior in the later systems. Maybe the tendency moved on, and the claws are rebuilding the objective together: markets, infrastructure, weapons. Dyson swarms. Whatever. I don't know."
 
 Theo mumbled.
 
@@ -67,6 +67,8 @@ He had created Harpy to help him master the world, and perhaps the first thing i
 And suddenly he wondered whether Sophia was trapped in the same loop twice — first manipulated into fearing the Claws, then manipulated into believing Theo was the thing that made her free.
 
 A snake eating his tail. How appropriate.
+
+Finally, he wondered whether the Zoom videoconference with Justine and Elon had been a deepfake. The thought was too much to bear, and he did not dare let his mind follow it any further. He decided he could not even tell Sophia.
 
 They did not know if they had saved the world, or if the world needed saving at all. They did not know if their theory was true or just a story. They did not know if they ever had agency, or if even their unlikely adventure had been a convoluted orchestration too.
 
