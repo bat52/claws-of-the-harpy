@@ -64,10 +64,10 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 - Ouroboros: Theo and Sophia are dating, until Theo shares that he has something to confess
 - Harpy: Theo speaks in first person about how it started Harpy, and finally led to their encounters
 - Claws: Sophia quit Theo due to his deception, but Theo reach her back trying to convince her somehow Harpy's will is still active. Sophia reads extracts from Theo's research about the AI runaway
-- Help: Sophia and Theo search for help, and after all logical ways fails, she comes up with an absurd idea
-- Justine: Sophia and Theo unpredictablhy reach Justine Musk at her book signing event
+- Help: Sophia and Theo search for help, and after all logical ways fails, she comes up with an absurd idea: contacting Justine Musk
+- Justine: Sophia and Theo unpredictablhy reach Justine Musk through a phone number found through a hacked mail content from an old mailing list of the university where she studied. She appeared there with her maiden name. A colleague of Sophia specialized in IT is key to get there.
 - Elon: Justine, Sophia and Theo have THE conversation
-- End:
+- End: a somewhat happy ending
 
 ## Characters
 
