@@ -54,10 +54,10 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
   - The observed events must be scary, and possibly correlated with real life events
 - Theo and Sophia meet and seek for help stopping Harpy, but they initially fail.
   - start by contacting police, then tech people involved with AI, then AI risk researchers
-- As a desperate attempt Theo and Sophia go to a book signing event of Justine Musk: Elon Musk's ex wife
-- Theo and Sophia finally meet Justine at the event, and she grants them 15 minutes of video conference with Elon through the monitor of her Tesla car
-- Theo, Sophia, Justine and Elon have _THE_ discussion that reveals the whole plot.
-- Theo, Sophia and Justine debrief and conclude with a somewhat happy ending
+- As a desperate attempt Theo and Sophia try to reach Justine Musk: Elon Musk's ex wife
+- Theo and Sophia finally manage through a phone number found through a hacked mail content from an old mailing list of the university where she studied. She appeared there with her maiden name. A colleague of Sophia specialized in IT is key to get there.
+- Theo, Sophia, Justine and Elon have _THE_ discussion that reveals the whole plot through a zoom videoconf inside a tesla cybercab.
+- Theo and Sophia debrief and conclude with a somewhat happy ending
 
 ## Chapters
 
@@ -65,7 +65,7 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 - Harpy: Theo speaks in first person about how it started Harpy, and finally led to their encounters
 - Claws: Sophia quit Theo due to his deception, but Theo reach her back trying to convince her somehow Harpy's will is still active. Sophia reads extracts from Theo's research about the AI runaway
 - Help: Sophia and Theo search for help, and after all logical ways fails, she comes up with an absurd idea: contacting Justine Musk
-- Justine: Sophia and Theo unpredictablhy reach Justine Musk through a phone number found through a hacked mail content from an old mailing list of the university where she studied. She appeared there with her maiden name. A colleague of Sophia specialized in IT is key to get there.
+- Justine: Sophia and Theo unpredictablhy reach Justine Musk 
 - Elon: Justine sends a Tesla cybercab, and Sophia and Theo have THE conversation with Elon and Justine through a zoom meeting while the car is cruising
 - End: a somewhat happy ending
 
