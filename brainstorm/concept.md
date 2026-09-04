@@ -66,7 +66,7 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 - Claws: Sophia quit Theo due to his deception, but Theo reach her back trying to convince her somehow Harpy's will is still active. Sophia reads extracts from Theo's research about the AI runaway
 - Help: Sophia and Theo search for help, and after all logical ways fails, she comes up with an absurd idea: contacting Justine Musk
 - Justine: Sophia and Theo unpredictablhy reach Justine Musk through a phone number found through a hacked mail content from an old mailing list of the university where she studied. She appeared there with her maiden name. A colleague of Sophia specialized in IT is key to get there.
-- Elon: Justine, Sophia and Theo have THE conversation
+- Elon: Justine sends a Tesla cybercab, and Sophia and Theo have THE conversation with Elon and Justine through a zoom meeting while the car is cruising
 - End: a somewhat happy ending
 
 ## Characters
