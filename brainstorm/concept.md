@@ -240,6 +240,16 @@ Another comical turn: the apocalypse does not necessarily produce heroic action,
 
 But how do they stop the apocalypse? Sophia observes the the original purpose of Theo's AI instance was to induce Sophia to date Theo, so until they are together humanity might be spared.
 
+## SupremAIcists
+
+Sophia is not stalked directly by the claws, she is targeted by supremAIcists a movement with religious cult style admiration for AI claming the nation should strive for AI dominance. SopremAIcists address all those who are not in favor of AI as "Defeatists" and they have persuasively violent means...
+
+Defeatists are branded by D symbols so that other SupremAIcists can target them.
+
+SupremAIcists feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having ofren a blind faith on responses from a particular AI model...
+
+Their motto is "Ad Infinitum" which can be summarized with the AI acronym.
+
 ## Tone
 
 The desired tone is:
