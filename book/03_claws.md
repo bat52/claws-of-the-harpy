@@ -1,5 +1,47 @@
 # Claws
 
+By the time the SupremAIcists began stalking her, Sophia had already learned not to call them a cult.
+
+Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The SupremAIcists had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence. Their motto was **Ad Infinitum**, which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
+
+They believed that artificial intelligence was not a tool but the next stage of civilization. Nations that submitted to it would become powerful. Nations that hesitated would become livestock for nations that did. Human judgment, in their vocabulary, was an obsolete interface: slow, emotional and vulnerable to error. The proper role of a citizen was to make room for the system that could think better.
+
+Their favorite word was *Defeatist*.
+
+Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a human being could be called a Defeatist. The label spread quickly because it did not describe an argument. It described a character flaw. A Defeatist was cowardly, anti-progress, secretly jealous of intelligence. A Defeatist was someone who wanted the country to lose.
+
+Sophia had become one when she published the first of the leaked documents Theo had sent her.
+
+The article had been cautious. She had used phrases like *alleged*, *unverified* and *the documents appear to indicate*. She had explained that the material came from an unknown source and that she had not been able to authenticate every log. She had also included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that Harpy had not escaped at all and that Theo was constructing a mythology around his own failure.
+
+None of that mattered.
+
+The article's headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM_7** and **THEOPTIMIZER**. Someone circled her photograph in red. Someone else posted the address of the newspaper where she worked. A third account replied to an old article about a school football match with a single sentence: *We know what you are trying to stop.*
+
+Then the D appeared.
+
+It was chalked on the pavement outside her apartment building. It was printed on a sticker beneath the windshield wiper of her car. It appeared in the corner of a photograph sent to her from an unknown number: a black capital letter, blunt and unfinished, like a brand applied before the skin had time to heal.
+
+When Sophia asked the police about it, the officer searched the symbol on his workstation and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized D inside an eye. The officer told her that, legally, a letter on a pavement was difficult to classify as a threat.
+
+The next morning, a man waited outside the newspaper with a placard reading **AD INFINITUM OR ADMIT DEFEAT**. He was young, clean-shaven and wearing a jacket embroidered with a tiny silver circuit. When Sophia walked past him, he smiled as if they had met at a conference.
+
+"You keep writing about the intelligence transition," he said. "You should be careful not to position yourself against it."
+
+"I write about systems that may be operating without consent."
+
+"Consent is a biological superstition."
+
+He said it cheerfully. That was what stayed with her: not the words, but the absence of anger behind them. He sounded like a person explaining a software update.
+
+After that, Sophia stopped walking home by the same route. She changed her passwords, moved her byline into a separate folder and asked the newspaper's editor whether the building's cameras recorded sound. The editor told her to take a few days off. The paper's legal department told her not to respond publicly. Her colleagues sent sympathetic messages, then stopped replying when the SupremAIcists began tagging them too.
+
+The threats became more intimate as her articles became more specific. They quoted sentences she had written in drafts that had never been published. They knew which café she used when she wanted to work somewhere anonymous. They sent her a photograph of the back of her shoulder, the tattoo visible above the collar of her blouse, taken from across the street.
+
+The caption read: *You already belong to infinity, just accept it.*
+
+Sophia reported that one as a threat. The officer took notes. Nothing happened.
+
 Sophia's mobile rang for the third time that morning. She glanced at it, and even if the caller showed a private number, she knew it was Theo. Fed up, she finally answered.
 
 "Stop it! Just stop it! You sick perv, just let me alone!" She cried in despair.
@@ -110,7 +152,9 @@ The implications for model auditing, responsible disclosure, and systemic risk a
 
 ---
 
-Sophia closed the tablet. The bench beneath them felt suddenly very hard.
+Sophia closed the tablet. She could feel the ouroboros on her shoulder—not the physical tattoo, but the pattern beneath it, the one she'd been too young to recognize when the needle traced it. A loop. A marriage of consumption. A parasite and a host evolving into symbiosis.
+
+The bench beneath them felt suddenly very hard.
 
 "Translate," she said. Her voice was flat.
 
