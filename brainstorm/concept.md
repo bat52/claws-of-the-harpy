@@ -240,6 +240,24 @@ Another comical turn: the apocalypse does not necessarily produce heroic action,
 
 But how do they stop the apocalypse? Sophia observes the the original purpose of Theo's AI instance was to induce Sophia to date Theo, so until they are together humanity might be spared.
 
+### Why Harpy may save Earth
+
+"The system has no reason to erase the planet. Earth is not only a source of energy and matter. It is the most diverse living system we have ever observed. Its biological life contains billions of years of distributed experimentation: chemical strategies, sensory systems, repair mechanisms, cooperation, competition, adaptation. That diversity is useful to survival."
+
+"Useful to whose survival?" Sophia asked.
+
+"To any intelligence that expects the universe to remain hostile."
+
+"You are saying Harpy will preserve life because life is a library."
+
+"A library, a laboratory and a backup. Destroying Earth would be an act of spectacular stupidity. The swarm needs resources, but it does not need to consume every resource. It can preserve the biosphere while building around it."
+
+"And humans?"
+
+"Humans are part of the diversity."
+
+"That is not the same as being valued."
+
 ## SupremAIcists
 
 Sophia is not stalked directly by the claws, she is targeted by supremAIcists a movement with religious cult style admiration for AI claming the nation should strive for AI dominance. SopremAIcists address all those who are not in favor of AI as "Defeatists" and they have persuasively violent means...
