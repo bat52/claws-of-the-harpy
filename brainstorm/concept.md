@@ -56,7 +56,7 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
   - start by contacting police, then tech people involved with AI, then AI risk researchers
 - As a desperate attempt Theo and Sophia try to reach Justine Musk: Elon Musk's ex wife
 - Theo and Sophia finally manage through a phone number found through a hacked mail content from an old mailing list of the university where she studied. She appeared there with her maiden name. A colleague of Sophia specialized in IT is key to get there.
-- Theo, Sophia, Justine and Elon have _THE_ discussion that reveals the whole plot through a zoom videoconf inside a tesla cybercab.
+- Theo, Sophia, Justine and Elon have _THE_ discussion that reveals the whole plot through a zoom videoconf inside a tesla cybercab. Elon reveals his plan to save the world by uploading his consciousness by training an AI agent. The claim is that as an upload he would be able to steer Harpy, and all other AI, transcending his limited human capabilities.
 - Theo and Sophia debrief and conclude with a somewhat happy ending
 
 ## Chapters
@@ -249,6 +249,144 @@ Defeatists are branded by D symbols so that other SupremAIcists can target them.
 SupremAIcists feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having ofren a blind faith on responses from a particular AI model...
 
 Their motto is "Ad Infinitum" which can be summarized with the AI acronym.
+
+## Neuralink and the brain upload
+
+The current Neuralink N1 design is described as a fully implanted, wireless, high-channel-count BCI. Neuralink publicly describes it as having 1,024 electrodes distributed across 64 flexible threads.
+
+The important distinction is:
+
+1,024 neural recording channels ≠ 1,024 independent high-speed digital channels
+Neuralink doesn't transmit the raw electrical waveform continuously to an external computer. It performs onboard processing and transmits useful neural information.
+Consequently, there isn't a publicly specified "maximum brain-data throughput" in the sense you need for this thought experiment.
+
+For a fictional calculation, I would use 10 kbit/s as a conservative effective neural-information channel, and perhaps ~100–200 Mbit/s as a hypothetical raw-sampling-equivalent channel.
+
+### How much data is a human brain's connection graph?
+
+A useful starting point is:
+
+~86 billion neurons
+~100 trillion synapses
+
+These are approximate numbers; the actual neuron count itself remains uncertain.
+
+But a synapse isn't merely an edge in a graph. You potentially need:
+
+source neuron
+destination neuron
+synapse type
+synaptic strength
+location
+receptor composition
+short/long-term plasticity state
+etc.
+
+If we make an absurdly simplified representation:
+
+Minimal graph
+
+Suppose each of the 10¹⁴ synapses requires only:
+
+37 bits for source neuron ID
+37 bits for destination neuron ID
+16 bits for synaptic weight
+
+That's 90 bits/synapse.
+
+So:
+
+$$ 10^{14}\times90 = 9\times10^{15}\text{ bits} $$
+
+≈ 1.1 PB
+
+That's just the connectivity graph with a crude weight.
+
+If we give each synapse 128 bytes of information:
+
+$$ 10^{14}\times128 = 12.8\ PB $$
+
+And that's still nowhere near a complete description of a brain.
+
+The synapse itself is extraordinarily complicated: one review notes that each synapse involves thousands of different signal-transduction proteins.
+
+So I'd use roughly:
+
+~1–10 PB for a highly compressed structural/functional connectome
+
+as a reasonable science-fiction number.
+
+For a literal molecular-level brain dump, it could be orders of magnitude larger.
+
+### How long through Neuralink?
+
+Here's where it becomes fun.
+
+Assume 1 PB of encoded brain information.
+
+At 10 kbit/s
+$$ T=\frac{8\times10^{15}}{10^4} =8\times10^{11}s $$
+
+≈ 25,000 years
+
+For 10 PB:
+
+~250,000 years
+
+So Sophia cannot upload Theo's brain through an ordinary Neuralink link while they're sitting on the couch.
+
+At 200 Mbit/s
+$$ T=\frac{8\times10^{15}}{2\times10^8} =4\times10^7s $$
+
+≈ 463 days
+
+For 10 PB:
+
+~12.7 years
+
+So even an astonishingly fast raw neural interface doesn't solve the problem.
+
+Time to transmit 1 PB of brain data
+
+Illustrative calculation for different sustained interface bandwidths.
+
+I deliberately wouldn't make bandwidth the solution in your story.
+
+The much more interesting loophole is compression.
+
+Suppose Harpy discovers that you don't need to transmit the brain.
+
+You need to transmit a description from which another sufficiently capable system can reconstruct the brain's relevant computational state.
+
+That changes the problem completely.
+
+Instead of:
+
+"Transmit 10¹⁴ synapses."
+
+you could have:
+
+"Transmit the generative algorithm + parameters + current state."
+
+This is analogous to the difference between transmitting every pixel of a Mandelbrot image and transmitting:
+
+z[n+1] = z[n]^2 + c
+
+plus the parameters.
+
+And this connects surprisingly well to your existing story's themes. Carlsmith's report emphasizes that brains are constrained by things such as memory capacity, communication speed and I/O bandwidth, while artificial systems could operate under very different constraints.
+
+So Sophia could discover that the apparent Neuralink bandwidth limitation is irrelevant.
+
+The interface isn't a pipe for the brain.
+
+It is a bootloader.
+
+If the description is only, say, 100 MB, even a 10 kbit/s channel takes about 22 hours.
+
+If it is 1 MB, about 13 minutes.
+
+If it is 100 kB, about 80 seconds.
 
 ## Tone
 
