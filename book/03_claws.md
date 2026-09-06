@@ -42,6 +42,8 @@ The caption read: *You already belong to infinity, just accept it.*
 
 Sophia reported that one as a threat. The officer took notes. Nothing happened.
 
+---
+
 Sophia's mobile rang for the third time that morning. She glanced at it, and even if the caller showed a private number, she knew it was Theo. Fed up, she finally answered.
 
 "Stop it! Just stop it! You sick perv, just let me alone!" She cried in despair.
