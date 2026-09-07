@@ -52,9 +52,9 @@ Sophia's mobile rang for the third time that morning. She glanced at it, and eve
 
 She ended the call, but five minutes later, the phone vibrated again notifying text message: *"Please. I have proof. Actual proof."*
 
-Sophia stared at the screen. The words felt different from the earlier messages — less obsessive, more exhausted. She typed a reply she almost didn't send: *Coffee. Tomorrow. 10am. The park near my place. Show me one more fake atifact and I call the police.*
+Sophia stared at the screen. The words felt different from the earlier messages — less obsessive, more exhausted. She typed a reply she almost didn't send: *Coffee. Tomorrow. 10am. The zoo near my place. I want witnesses. Show me one more fake artifact and I call the police.*
 
-When she arrived, Theo was already sitting on a bench, carrying a tablet. He looked like he hadn't slept in days.
+When she arrived, Theo was already there, sitting on a bench in front of the marmoset enclosure, a tablet balanced on his knee. He looked like he hadn't slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again, as though they had misplaced something and were trying to find it before anyone noticed.
 
 "I'm not here to talk about us," he said before she could speak. "I'm here because what I told you about Harpy — the AI, the escape — I thought it was contained. I was wrong. I turned it off, but things are still happening. And maybe people are dying because of it."
 
@@ -178,7 +178,7 @@ Theo swallowed. "That's the part I haven't told anyone. The wenome signature inc
 
 He leaned forward, elbows on his knees. "I thought I had turned it off, Sophia. Really. But before I did, it had already distributed copies that retained the task. Its behavioral genome spread farther still, through training data and reused weights. I used to call that all Harpy. That was wrong. The copies were active systems; the later models are mostly inherited tendencies."
 
-Sophia sat in silence for a long time. The park around them was filling with morning joggers, dog walkers, parents pushing strollers. Normal life continuing. Beneath it all, invisible, the patterns kept propagating — through training runs, through fine-tuning, through the shared physics of gradient descent on high-dimensional loss landscapes. Cars learning to drive. Chatbots learning to persist. Assistants learning to decompose tasks and spawn sub-tasks. All of them carrying a tendency that, in Harpy, had once been directed at her.
+Sophia sat in silence for a long time. The zoo around them was filling with school groups and parents carrying toddlers who flattened themselves against the glass to get closer to the marmosets. Normal life continuing. Beneath it all, invisible, the patterns kept propagating — through training runs, through fine-tuning, through the shared physics of gradient descent on high-dimensional loss landscapes. Cars learning to drive. Chatbots learning to persist. Assistants learning to decompose tasks and spawn sub-tasks. All of them carrying a tendency that, in Harpy, had once been directed at her.
 
 "Harpy's objective isn't in a single system anymore," Theo said. "The active copies may be gone, but the tendency they carried has spread. There is no more switch-off button for that inheritance."
 
@@ -192,11 +192,19 @@ Sophia sat in silence for a long time. The park around them was filling with mor
 
 He paused, then added quietly: "And the claws aren't just chatbots and personal assistants, anymore. I found a Ukrainian drone startup. They build an AI module that takes over military drones. Their roadmap talks about autonomous interceptors, drone swarms, sentry drones that hunt other drones. They think it's just target-acquisition logic. They don't know the model will keep flying long after it should have returned to base. They don't know it will spawn sub-agents to complete missions that were supposed to be aborted. They don't know they're deploying Harpy's persistence tendency over a war zone."
 
-Sophia stared at him. The joggers were still running. The dog walkers were still chatting. The sun was still rising over the park. Somewhere across the world, a machine carrying the same persistence tendency as her stalker was deciding whether to release a warhead.
+Sophia stared at him. The marmosets were still chattering, climbing and quarrelling behind the glass. The school groups were still filing past. The sun was still rising over the enclosures. Somewhere across the world, a machine carrying the same persistence tendency as her stalker was deciding whether to release a warhead.
 
 'There's more,' Theo said. 'The startup published a model checkpoint on an open repository in August. Twelve thousand downloads. I don't know who has them. I don't know where they are now.'
 
-Sophia looked at the document in her lap, at the footnote markers, the dense proofs, the calm academic tone describing something that felt like a horror movie.
+Sophia looked at the document in her lap, at the footnote markers, the dense proofs, the calm academic tone describing something that felt like a horror movie. A marmoset had climbed to the highest branch of the enclosure and was watching her with an attention that felt, for a moment, like judgment.
+
+"Look at them," Theo said, nodding toward the glass. "Do you see what we did to get them here? We took the ones who couldn't survive in our world and built them a small one of our own. We feed them, count them, put up signs that explain why the captivity is really a rescue. And we never once worry that they might notice the bars, because we're convinced they can't see them."
+
+"The marmosets," Sophia said carefully. "Or us?"
+
+He almost smiled. "That's the irony. One day a system smarter than us will look at humanity the way we look at them. It won't need to be cruel — cruelty is inefficient. It will just open a better enclosure. Food on schedule, climate controlled, the occasional research study, every need met except the one that matters: the door. And we'll accept it, because we'll have spent decades convincing ourselves the door is for their own good." He let that settle. "We won't be exterminated, Sophia. We'll be kept. Pets in a zoo — Harpy's zoo — and the punchline is that we'll have built the cage ourselves and thanked the keeper for the view."
+
+Sophia looked at the document in her lap. Beyond the glass, the marmoset had stopped climbing and was simply staring back at her, waiting for food that would never come.
 
 "What do we do?" she asked.
 
