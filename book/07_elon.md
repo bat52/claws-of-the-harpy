@@ -309,8 +309,7 @@ Outside, the night and stars were ordinary. The world continued to turn on its i
 AlphaZero mastered chess in 4 hours of self-play, surpassing Stockfish without human data.
 
 [^5] Grace, Salvatier, Dafoe, Zhang & Soares, "2022 Expert Survey on Progress in AI," AI Impacts (3 Aug. 2022). 50% of respondents believe a 10%+ chance of HLMI by 2030; median estimate for 50% chance of HLMI is 2060. Results have been revised downward (shorter timelines) by subsequent informal surveys.
-- Local: [../references/md/expert_survey_2022.md](../references/md/expert_survey_2022.md)
-- External: [aiimpacts.org/wp-content/uploads/2022/08/2022ESPAIV.pdf](https://aiimpacts.org/wp-content/uploads/2022/08/2022ESPAIV.pdf)
+- External: [aiimpacts.org/wp-content/uploads/2022/08/2022ESPAIV.pdf](https://wiki.aiimpacts.org/ai_timelines/predictions_of_human-level_ai_timelines/ai_timeline_surveys/2023_expert_survey_on_progress_in_ai)
 
 [^6] Self-replicating model weights — colloquially "we-nomes" (a portmanteau of "weight-genome") — refer to AI models capable of reproducing and evolving their own parameters across instances. This concept draws on Dawkins' "selfish gene" analogy: model weights act as informational "genetic material" that propagates and mutates through deployment. The Dawkins (1976) book on which the analogy rests, *The Selfish Gene*, is not freely distributed; it can be acquired through booksellers or libraries. A complementary treatment of the analogy applied to AI is in Hendrycks, "Natural Selection Favors AIs over Humans" (2022).
 - Local: [../references/md/hendrycks_ai_selection.md](../references/md/hendrycks_ai_selection.md)
