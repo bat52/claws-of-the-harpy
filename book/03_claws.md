@@ -207,7 +207,7 @@ Theo shook his head. "That's what I need your help to figure out."
 - External: [Oxford University Press](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). No official open-access PDF is offered by the publisher; physical or library copies must be acquired through booksellers or interlibrary loan. A mirror copy is at [zxyj.lcu.edu.cn](https://zxyj.lcu.edu.cn/docs/20211210130735765547.pdf).
 
 [^4] Joe Carlsmith, *Is Power-Seeking AI an Existential Risk?* (arXiv:2206.13353, 2022).
-- Local: [../references/md/carlsmith_2022.md](../references/md/carlsmith_2022.md) (also at [../references/md/power_seeking_ai.md](../references/md/power_seeking_ai.md))
+- Local: [../references/md/carlsmith_2022.md](../references/md/carlsmith_2022.md) 
 - External: [arxiv.org/pdf/2206.13353](https://arxiv.org/pdf/2206.13353). A later, expanded version was published as *Existential Risk from Power-Seeking AI* in the Oxford handbook of AI ethics (2025): [doi.org/10.1093/9780191979972.003.0025](https://doi.org/10.1093/9780191979972.003.0025).
 
 [^5] The Model Divergence metric draws on optimal-transport distances applied to neural weight spaces. Earth Mover's Distance (EMD) for weight-space similarity is used in BERT-EMD (Li et al., EMNLP 2020) for many-to-many layer mapping in knowledge distillation, treating layers as distributions and computing the minimum cumulative cost to transform one weight distribution into another.
