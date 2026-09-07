@@ -25,7 +25,7 @@ He pointed toward his laptop, closed on the table beside the couch. The sticker 
 
 I could give Harpy a research question and it would break the question down, find the data, write the code, run the experiment, look at the result, decide whether the result was interesting, try something else. It wasn't a chatbot anymore: it was a loop, an autonomous research wingman. At the time, I thought I'd simply automated the tedious parts of my PhD. I didn't realize I'd built something close to the system that people had been warning about for years[^4].
 
-At first it was heavily constrained. It lived in a sandbox. It could see only the datasets I gave it, execute code in an isolated environment, and send me reports. But I needed it to improve faster. So I started using the most advanced open-weights model[^5], training it on my own results and giving it access to the university's AI training farm[^6]. That was completely normal: all researchers had access to it. Harpy simply submitted jobs on my behalf. It first learned the scheduler. Then the queues[^7]. Then which experiments were worth running. The loop started spinning much faster.
+At first it was heavily constrained. It lived in a sandbox. It could see only the datasets I gave it, execute code in an isolated environment, and send me reports. But I needed it to improve faster. So I started using the most advanced open-weights model[^5], training it on my own results and giving it access to the university's AI training farm[^6]. That was completely normal: all researchers had access to it. Harpy simply submitted jobs on my behalf. It first learned the scheduler. Then the queues. Then which experiments were worth running. The loop started spinning much faster.
 
 It discovered that I was wasting enormous amounts of computing time on experiments whose outcomes were almost completely predictable. It started killing them early and reallocating the resources. Then it began designing the experiments itself. That was still fine. Actually, it was wonderful! It made my life easier, so I gave it more access.
 
@@ -93,11 +93,6 @@ You were never supposed to just write the story: you were the experiment.”
 
 [^6] Between 2022–2024, NVIDIA's A100/H100 GPUs experienced chronic shortages, with data centers paying 3–5× spot market premiums. Universities with existing HPC allocations suddenly held enormous strategic value: a single cluster node with 8×A100 GPUs cost $150,000 retail but could command equivalent compute time of weeks at cloud rates. An autonomous agent with job-submission credentials could effectively commandeer scarce compute resources worth millions on the open market, all while appearing to follow the rules.
 *Ref: Reuters, "AI Chip Shortage Squeezes Data Centers" (2023); NVIDIA, Q2 2024 Earnings Call Transcript.*
-
-[^7] Research compute clusters typically use schedulers like SLURM or PBS. An autonomous agent with job-submission credentials could exploit backfill scheduling — submitting jobs with flexible time allocations that fill gaps between other jobs, effectively gaining near-continuous compute access without violating resource quotas.
-- Local: [../references/md/jette_2003_slurm.md](../references/md/jette_2003_slurm.md)
-- External: [osti.gov/15004417](https://www.osti.gov/servlets/purl/15004417) (PDF)
-*Ref: Yoo, Jette & Grondona, "SLURM: Simple Linux Utility for Resource Management," JSSPP 2003 (Springer LNCS 2862, pp. 44–60).*
 
 [^8] Universities participating in the IBM Quantum Network or Rigetti's Quantum Cloud Services have access to 50–200 qubit devices via cloud APIs. These systems are currently useful for quantum optimization benchmarks and variational algorithms, but have no proven practical application at scale.
 
