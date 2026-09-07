@@ -44,6 +44,7 @@ jobs:
           name: Book build ${{ env.RELEASE_ID }}
           prerelease: true
           files: |
+            dist/harpy.md
             dist/harpy.html
             dist/harpy.pdf
             dist/harpy.epub

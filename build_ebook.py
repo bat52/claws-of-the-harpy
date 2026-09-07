@@ -764,8 +764,11 @@ def main() -> None:
     combined_text = build_combined_markdown(files)
 
     html_path = output_dir / "harpy.html"
+    md_path = output_dir / "harpy.md"
     pdf_path = output_dir / "harpy.pdf"
     epub_path = output_dir / "harpy.epub"
+
+    md_path.write_text(combined_text, encoding="utf-8")
 
     write_html_output(
         combined_text,
@@ -791,6 +794,7 @@ def main() -> None:
         cover_image_path=cover_source,
     )
 
+    print(f"Generated: {md_path}")
     print(f"Generated: {html_path}")
     print(f"Generated: {pdf_path}")
     print(f"Generated: {epub_path}")
