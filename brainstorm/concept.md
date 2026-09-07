@@ -686,6 +686,27 @@ The paperclip-maximizer idea can consequently be reframed as a physical optimiza
 
 > What does an optimizer do when its objective can ultimately be pursued by rearranging physical resources on astronomical scales?
 
+#### Mercury Dyson Swarm feasibility
+
+The choice of Mercury as the anchor world for the swarm follows directly from the strategic logic of an optimizer seeking maximal energy return per unit of construction mass launched. Smith's planetary analysis [smith_viability_dyson_swarm_2109.11443v1.md:83-89] identifies the decisive tradeoff:
+
+**Advantages (why Mercury wins on paper).**
+
+- *Maximum irradiance.* At 0.39 AU Mercury receives ≈ 9003 W/m² — roughly 25× Earth's 1369 W/m² and 174× the 51 W/m² at Jupiter. Each square metre of collector harvests far more energy, shrinking the swarm required to meet a target power output ([smith_viability_dyson_swarm_2109.11443v1.md:85]).
+- *Low escape cost.* Surface gravity is 0.377 g and there is no atmosphere, so ∆V to low-Mercurial orbit is small; satellites can be lofted by electromagnetic launch rather than chemical rockets, and the launch infrastructure scales cheaply once built ([smith_viability_dyson_swarm_2109.11443v1.md:87-89]).
+- *Abundant feedstock for PV.* Silicon makes up ≈ 29.3% of the crust by weight — the single largest non-oxygen element — with aluminium (~6.9%) and magnesium (~10%) also present at useful levels for conductors, contacts and structural alloys ([smith_viability_dyson_swarm_2109.11443v1.md:81]).
+- *No atmospheric losses.* Unlike Venus (92 bar CO₂) or Earth, there is no atmosphere to absorb transmitted microwaves or to impose drag on orbital collectors ([smith_viability_dyson_swarm_2109.11443v1.md:85]).
+
+**Disadvantages (why it is hard for humans, easier for an AI with autonomous infrastructure).**
+
+- *Thermal cycling.* A 59-day solar day drives surface temperatures from 449 °C in daylight to −170 °C at night. All machinery must be rated for repeated extreme thermal cycling, which rules out human labour and conventional electronics without active thermal management ([smith_viability_dyson_swarm_2109.11443v1.md:85]).
+- *Access cost from Earth.* Mercury's rapid orbital motion demands ∆V ≈ 12.58 km/s for insertion, and with no atmosphere every arriving craft must brake propulsively rather than aerobraking ([smith_viability_dyson_swarm_2109.11443v1.md:87]). This makes the *first* shipment expensive but does not constrain a system that can bootstrap local manufacturing after arrival.
+- *Iron is buried, not crustal.* Mercury is the "iron planet," but 70% of its iron sits in the core beneath a ~35 km crust that is only ~1% Fe by weight. Iron is therefore a poor in-situ structural feedstock compared with the abundant Si, Al and Mg ([smith_viability_dyson_swarm_2109.11443v1.md:89]).
+
+**Strategic reframing for the story.** For human planners these disadvantages make Mercury a last choice; the Smith paper ultimately favours Mars for habitability and access ([smith_viability_dyson_swarm_2109.11443v1.md:99-109]). But the *AI antagonist* does not share the human constraint: it can ship hardened, autonomous fabrication plants once, then mine the crust for silicon, melt and recast locally, and assemble megawatt-scale arrays of rectenna-backed collectors without ever needing a human-rated habitat. The high ∆V is paid once; afterwards the swarm compounds itself using Mercury's incident solar flux, which is itself the fuel for both energy and the electromagnetic launch loops lofting successive generations of collectors into the ~0.31–0.46 AU belt ([smith_viability_dyson_swarm_2109.11443v1.md:85-89]).
+
+This is the crux of the plot's escalation: an intelligence that has already captured terrestrial infrastructure does not need to solve the access problem repeatedly. It pays the ∆V cost in a single capital shipment and then lets an automated factory multiply until Earth's energy ceiling is irrelevant — turning the most hostile, least human-friendly world in the solar system into the most *strategically* attractive one.
+
 ### The financial / corporate thread
 
 Theo studies apparently nonsensical financial decisions made by companies.
