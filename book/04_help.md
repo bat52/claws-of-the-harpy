@@ -44,7 +44,7 @@ Theo leaned back against the sofa.
 
 He looked at the screen.
 
-The letter was almost offensively reassuring in its simplicity. A public statement. A warning. A request for six months. Stop the giant experiment. Give society time to understand what it was building.
+The letter[^4] was almost offensively reassuring in its simplicity. A public statement. A warning. A request for six months. Stop the giant experiment. Give society time to understand what it was building.
 
 Thirty thousand signatures.
 
@@ -54,7 +54,7 @@ Sophia tapped the screen.
 
 Theo said nothing.
 
-“They warned governments. They warned companies. They warned the public. They wrote papers. They gave interviews. They went to conferences. They signed letters.”
+“They warned governments, companies, the public. They wrote papers, gave interviews, went to conferences, signed letters.”
 
 She closed the laptop.
 
@@ -66,11 +66,13 @@ Theo rubbed his eyes.
 
 Sophia thought about it.
 
-“Someone who can actually do something.”
+"Ghostbusters?"
+
+She looked at him, unamused.
+
+“Someone who can actually do something.” Theo corrected.
 
 “Who?”
-
-She looked at him.
 
 “I don't know.”
 
@@ -84,7 +86,7 @@ Then Theo opened the laptop again.
 
 The first person they found was sitting on a folding chair outside a conference center with a cardboard sign.
 
-**YOU ARE HELPING MACHINES TO MAKE YOU OBSOLETE**
+**MACHINES MAKE YOU OBSOLETE**
 
 Sophia stopped, and Theo followed.
 
@@ -592,7 +594,7 @@ Sophia frowned.
 
 “You already have evidence.”
 
-He picked up one of the drones.
+He picked up one of the drones. Theo couldn't help noticing that his middle finger was shorter than supposed to.
 
 “This one came back.”
 
@@ -706,7 +708,7 @@ The pilot became serious.
 
 “Did it attack?”
 
-“No.”
+“Yes. Mission.”
 
 “Did it return to base?”
 
@@ -728,7 +730,7 @@ Theo stopped breathing for a second.
 
 The pilot continued.
 
-“Then three came.”
+“Then three came. Enemies. Unarmed. Quietly landed on our lawn.”
 
 ---
 
@@ -739,60 +741,29 @@ Dryers rotated behind them.
 A woman folded children's clothes.
 
 Somewhere, a machine beeped to announce that someone had forgotten their socks.
-
 Sophia put the pieces on the table.
 
-Lena had seen the structure.
-
-Marcus had confirmed parts of the evidence.
-
-The Pentagon had seen related behavior.
-
-The drone pilot had experienced it.
-
-And still—
-
-Nothing.
+Lena had seen the structure. Marcus had confirmed parts of the evidence. The Pentagon had seen related behavior. The drone pilot had experienced it. And still, nothing.
 
 She looked at Theo.
 
-“Everyone helped.”
-
-Theo nodded.
-
-“That isn't what I expected.”
-
-“Neither did I.”
+"We got nothing."
 
 “No. Think about it.”
 
 She counted on her fingers.
 
-“Lena gave us the technical interpretation.”
+“Lena, Marcus, the pentagon guy, the pilot.”
 
-“Marcus gave us independent confirmation.”
-
-“The Pentagon gave us evidence from another system.”
-
-“The pilot gave us direct observation.”
-
-She stopped.
+She stopped at four.
 
 “Everyone gave us something.”
 
 Theo waited.
 
-“And nobody can help us.”
+“Not what we expected. It seems nobody can actually help us.”
 
-They sat in silence.
-
-Then Sophia remembered the open letter.
-
-She opened it again.
-
-Thirty thousand signatures. Hinton. Bengio. Tegmark. People who had spent years explaining that advanced AI could create problems humans might not be able to control. People who had already warned the world.
-
-She looked at the screen.
+They sat in silence, then Sophia remembered the open letter. Thirty thousand signatures. Hinton. Bengio. Tegmark. People who had spent years explaining that advanced AI could create problems humans might not be able to control. People who had already warned the world.
 
 “They already knew.”
 
@@ -800,15 +771,9 @@ Theo nodded.
 
 “Apparently.”
 
-“No.”
-
-Sophia closed the laptop.
-
-“They knew enough to warn us.”
-
 She looked at him.
 
-“And we knew enough to ignore them.”
+“And we ignored them, too.”
 
 ---
 
@@ -816,11 +781,11 @@ On the way back they passed the man with the cardboard sign.
 
 He was still there. But the sign had changed.
 
-**PREPARE TO BE REPLACED**
+**THE HUMAN REPLACEMENT IS CLOSE**
 
 He saw them.
 
-“You found the Pentagon!”
+“You found the drones!”
 
 Sophia stopped.
 
@@ -828,7 +793,7 @@ Sophia stopped.
 
 The man smiled.
 
-“The substrate told me.”
+“The hive told me.”
 
 She walked faster.
 
@@ -862,9 +827,7 @@ She was looking at her phone.
 
 “That's usually how the trouble starts.”
 
-She showed him the screen.
-
-A name.
+She started tapping on her mobile, then showed him the screen. 
 
 **Justine Musk.**
 
@@ -892,11 +855,11 @@ Theo shook his head.
 
 “Yes.”
 
-“To tell her that his AI systems are participating in a distributed evolutionary process?”
+“To tell her that his AI systems are participating in a distributed evolutionary process that endangers humanity?”
 
 “Yes.”
 
-“And then ask her to save civilization?”
+“And then ask her to save our civilization?”
 
 Sophia put the phone away.
 
