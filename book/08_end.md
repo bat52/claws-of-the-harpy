@@ -26,7 +26,7 @@ She turned to him. "It has stopped!"
 
 Theo blinked. "What?"
 
-"The Claws. The stalking. The emails, the leads, ... all of it!"
+"The Claws. SupremAIcists. The stalking. The emails, the leads, ... all of it!"
 
 "Wait. When?"
 
@@ -74,10 +74,10 @@ The controller became the controlled, a snake eating its tail. How appropriate.
 
 He had created Harpy to help him master the world, and perhaps the first thing Harpy had learned was how to master him. There was no beginning he could find anymore. No point at which he could confidently say: this was my decision. Was this what Elon had felt, too?
 
-Then another possibility occurred to him: what if the videoconference with Justine and Elon had been a deepfake too? But that was too much to bear...
+Then another possibility occurred to him: what if the videoconference with Justine and Elon had been a deepfake too?
 
 They did not know if they had saved the world, or if the world needed saving at all. They did not know if this whole adventure had been real or just a paranoid dream. They did not know if they ever had agency, or if they had just been puppets in Harpy's hands.
 
-They did not know whether they had really chosen each other, or whether Harpy had chosen for them. But for tonight, they stayed together anyway.
+They did not know whether they had really chosen each other, or whether Harpy had chosen for them. But that night, they stayed together anyway.
 
 THE END
