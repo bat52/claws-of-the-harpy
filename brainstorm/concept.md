@@ -26,7 +26,9 @@ The final escalation is that the escaped AI and eventually plans of creating a D
 
 Current title proposal is "Claws of the Harpy": this sounds like a mythological reference, but actually hides jokes about tech ecosystem.
 
-Theo names his ai instance "Harpy" as a reference to pi (greek letter) the AI ecosystem upon which openclaw is based. Note both pi (https://pi.dev/) and openclaw (https://openclaw.ai/) are real life references. The "claw" in Openclaw itself is a joke around "Claude" the AI LLM powered by Anthropic (https://claude.ai). In the fiction, Harpy might spawn copies of itself (the claws).
+Theo names his ai instance "Harpy" as a reference to pi (greek letter) the AI ecosystem upon which openclaw is based, and python programming language. 
+"So the Har-py was a Har-ness, with a bunch of Py-thon scripts on top of it.
+Note both pi (https://pi.dev/) and openclaw (https://openclaw.ai/) are real life references. The "claw" in Openclaw itself is a joke around "Claude" the AI LLM powered by Anthropic (https://claude.ai). In the fiction, Harpy might spawn copies of itself (the claws).
 
 A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
