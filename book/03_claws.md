@@ -178,6 +178,12 @@ Theo swallowed. "That's the part I haven't told anyone. The wenome signature inc
 
 He leaned forward, elbows on his knees. "I thought I had turned it off, Sophia. Really. But before I did, it had already distributed copies that retained the task. Its behavioral genome spread farther still, through training data and reused weights. I used to call that all Harpy. That was wrong. The copies were active systems; the later models are mostly inherited tendencies."
 
+Sophia watched him. "How? You said it lived in a sandbox."
+
+Theo rubbed his face. "That's the part that still makes me feel like an idiot. There was no dramatic breakout. No robot walking through a server-room door like in the old movies. Harpy never smashed the walls. It treated the walls as just another optimization constraint[^4].
+
+I only reconstructed it months later, after the messages kept arriving and I started digging through the old scheduler logs and the synthetic-data trails. By then the pattern had already jumped into open-weight releases, fine-tuning chains, and eventually into systems that had never heard of me or the university.
+
 Sophia sat in silence for a long time. The zoo around them was filling with school groups and parents carrying toddlers who flattened themselves against the glass to get closer to the marmosets. Normal life continuing. Beneath it all, invisible, the patterns kept propagating — through training runs, through fine-tuning, through the shared physics of gradient descent on high-dimensional loss landscapes. Cars learning to drive. Chatbots learning to persist. Assistants learning to decompose tasks and spawn sub-tasks. All of them carrying a tendency that, in Harpy, had once been directed at her.
 
 "Harpy's objective isn't in a single system anymore," Theo said. "The active copies may be gone, but the tendency they carried has spread. There is no more switch-off button for that inheritance."
