@@ -8,10 +8,11 @@ I had access to datasets, simulators, models, and a ridiculous collection of scr
 It would have taken years for me to master all of that on my own. So I built something to help myself, an AI agent, that could figure all that out for me[^1]. I called it Harpy."
 
 "Harpy? Like the mythical creature with a woman's head on a bird's body?"
+Theo felt heavier the love for Sophia lingering around his heart: of course she did knew what an Harpy meant.
 
 "I suppose so. I never bothered to check. How do you know so much about mythology?"
 
-"I majored in literature before taking journalism."
+"I majored in literature before taking journalism." She said with a flicker of pride.
 
 "The name was a joke. The whole thing was a joke, initially.
 I was using one of those lightweight agent harnesses built around Pi[^2], with a collection of Python[^3] tools I had assembled partly by reusing my old peers' work."
