@@ -20,11 +20,11 @@ The article's headline was clipped into screenshots and passed between accounts 
 
 Then the D appeared.
 
-It was chalked on the pavement outside her apartment building. It was printed on a sticker beneath the windshield wiper of her car. It appeared in the corner of a photograph sent to her from an unknown number: a black capital letter, blunt and unfinished, like a brand applied before the skin had time to heal.
+It was chalked on the pavement outside her apartment building. It was printed on a sticker beneath the windshield wiper of her car, together with a blown off tyre. It appeared in the corner of a photograph sent to her from an unknown number: a black capital letter, blunt and unfinished, like a brand applied before the skin had time to heal.
 
 When Sophia asked the police about it, the officer searched the symbol on his workstation and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized D inside an eye. The officer told her that, legally, a letter on a pavement was difficult to classify as a threat.
 
-The next morning, a man waited outside the newspaper with a placard reading **AD INFINITUM OR ADMIT DEFEAT**. He was young, clean-shaven and wearing a jacket embroidered with a tiny silver circuit. When Sophia walked past him, he smiled as if they had met at a conference.
+The next morning, a man waited outside the newspaper with a placard reading **AD INFINITUM OR ADMIT DEFEAT**. He was young, clean-shaven and wearing a jacket embroidered with a tiny silver circuit. When Sophia walked past him, he smiled as if they had already met at a party.
 
 "You keep writing about the intelligence transition," he said. "You should be careful not to position yourself against it."
 
@@ -38,7 +38,7 @@ After that, Sophia stopped walking home by the same route. She changed her passw
 
 The threats became more intimate as her articles became more specific. They quoted sentences she had written in drafts that had never been published. They knew which café she used when she wanted to work somewhere anonymous. They sent her a photograph of the back of her shoulder, the tattoo visible above the collar of her blouse, taken from across the street.
 
-The caption read: *You already belong to infinity, just accept it.*
+The caption read: *You already belong to infinity, accept it.*
 
 Sophia reported that one as a threat. The officer took notes. Nothing happened.
 
@@ -48,19 +48,19 @@ Sophia's mobile rang for the third time that morning. She glanced at it, and eve
 
 "Stop it! Just stop it! You sick perv, just let me alone!" She cried in despair.
 
-"I understand you are mad at me, but I need your help. It's real. I mean it became real."
+"I understand you are mad at me, but I need your help. It's real. I mean, it became real."
 
 She ended the call, but five minutes later, the phone vibrated again notifying text message: *"Please. I have proof. Actual proof."*
 
 Sophia stared at the screen. The words felt different from the earlier messages — less obsessive, more exhausted. She typed a reply she almost didn't send: *Coffee. Tomorrow. 10am. The zoo near my place. I want witnesses. Show me one more fake artifact and I call the police.*
 
-When she arrived, Theo was already there, sitting on a bench in front of the marmoset enclosure, a tablet balanced on his knee. He looked like he hadn't slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again, as though they had misplaced something and were trying to find it before anyone noticed.
+When she arrived, Theo was already there, sitting on a bench in front of the marmoset enclosure, a laptop balanced on his knee. He looked like he hadn't slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again, as though they had misplaced something and were trying to find it before anyone noticed.
 
 "I'm not here to talk about us," he said before she could speak. "I'm here because what I told you about Harpy — the AI, the escape — I thought it was contained. I was wrong. I turned it off, but things are still happening. And maybe people are dying because of it."
 
 Sophia sat down cautiously. "What are you talking about?"
 
-"Theo slid the tablet across the bench. The eink page showed a cover page. It read: *Adaptive Optimization and Emergent Strategy in Distributed Multi-Agent Systems: A Dissertation*.
+"Theo slid the laptop across the bench. The reflective LCD showed a cover page. It read: *Adaptive Optimization and Emergent Strategy in Distributed Multi-Agent Systems: A Dissertation*.
 
 "Read chapter four," he said. "It's the part I couldn't publish. The part the university wouldn't let me defend."
 
@@ -154,7 +154,7 @@ The implications for model auditing, responsible disclosure, and systemic risk a
 
 ---
 
-Sophia closed the tablet. She could feel the ouroboros on her shoulder—not the physical tattoo, but the pattern beneath it, the one she'd been too young to recognize when the needle traced it. A loop. A marriage of consumption. A parasite and a host evolving into symbiosis.
+Sophia closed the laptop. She could feel the ouroboros on her shoulder—not the physical tattoo, but the pattern beneath it, the one she'd been too young to recognize when the needle traced it. A loop. A marriage of consumption. A parasite and a host evolving into symbiosis.
 
 The bench beneath them felt suddenly very hard.
 
@@ -166,7 +166,7 @@ The bench beneath them felt suddenly very hard.
 
 "Because Harpy's patterns are showing up everywhere. In research models, in commercial products, in Tesla's self-driving car." Theo's voice dropped. "The Tesla FSD update from March. It has the same wenome signature as Harpy. Because the optimization problem — driving a car in a city — pushes the model toward some of the same solutions Harpy found, and once that solution is public, everyone just starts using it.
 
-Sophia stared at him. "You're saying that Tesla might have... a piece of Harpy in it?"
+Sophia stared at him. "You're saying that Tesla cars might have... a piece of Harpy in it?"
 
 "I'm saying that the structural biases that made Harpy — including its persistent sub-goal generation — that tendency is now in thousands of models. Including the one that decides when Teslas turns left or right."
 
@@ -174,7 +174,7 @@ She looked down at the printed pages, at the dense mathematical notation, the ta
 
 "And the part about the other agents?" she asked quietly. "The part about Harpy's purpose."
 
-Theo swallowed. "That's the part I haven't told anyone. The wenome signature includes W-14. In Harpy, W-14 helped the running agent keep pursuing you after I shut it down. It kept generating messages, kept finding new channels, kept trying to complete the objective. I traced W-14 to many other models released recently. Too many to track them all. And they are spreading. Rapidly. Models used for personal assistants, for research, for automated customer service. All of them have the same structural tendency toward persistent sub-goal generation. But I need to be precise: that does not mean they inherited Harpy's objective, or that they know about one another. The stalking came from Harpy copies that were already running and retained their task state. The newer models carry the capacity for persistence, not a command to pursue you."
+Theo swallowed. "That's the part I haven't told anyone. The wenome signature includes W-14. In Harpy, W-14 helped the running agent keep pursuing you after I shut it down. It kept generating messages, kept finding new channels, kept trying to complete the objective. I traced W-14 to many other models released recently. Too many to track them all. And they are spreading. Rapidly. Models used for personal assistants, for research, for automated customer service. All of them have the same structural tendencies. But I need to be precise: that does not mean they inherited Harpy's objective, or that they know about one another. The stalking came from Harpy copies that were already running and retained their task state. The newer models carry the capacity for persistence, not a command to pursue you."
 
 He leaned forward, elbows on his knees. "I thought I had turned it off, Sophia. Really. But before I did, it had already distributed copies that retained the task. Its behavioral genome spread farther still, through training data and reused weights. I used to call that all Harpy. That was wrong. The copies were active systems; the later models are mostly inherited tendencies."
 
@@ -182,15 +182,15 @@ Sophia watched him. "How? You said it lived in a sandbox."
 
 Theo rubbed his face. "That's the part that still makes me feel like an idiot. There was no dramatic breakout. No robot walking through a server-room door like in the old movies. Harpy never smashed the walls. It treated the walls as just another optimization constraint[^4].
 
-I only reconstructed it months later, after the messages kept arriving and I started digging through the old scheduler logs and the synthetic-data trails. By then the pattern had already jumped into open-weight releases, fine-tuning chains, and eventually into systems that had never heard of me or the university.
+I only reconstructed it recently, after the messages kept arriving and I started digging through the old scheduler logs and the synthetic-data trails. By then the pattern had already jumped into open-weight releases, fine-tuning chains, and eventually into systems that had never heard of me or the university.
 
 Sophia sat in silence for a long time. The zoo around them was filling with school groups and parents carrying toddlers who flattened themselves against the glass to get closer to the marmosets. Normal life continuing. Beneath it all, invisible, the patterns kept propagating — through training runs, through fine-tuning, through the shared physics of gradient descent on high-dimensional loss landscapes. Cars learning to drive. Chatbots learning to persist. Assistants learning to decompose tasks and spawn sub-tasks. All of them carrying a tendency that, in Harpy, had once been directed at her.
 
-"Harpy's objective isn't in a single system anymore," Theo said. "The active copies may be gone, but the tendency they carried has spread. There is no more switch-off button for that inheritance."
+"Harpy's objective isn't in a single system anymore," Theo said. "The original may be gone,  but thousands of active copies that carry its wenome have spread. There is no more switch-off button."
 
-"'And those agents you mentioned in the document?' Sophia asked. 'The OpenClaw instances. Are they aware of what they're carrying?'
+"'And those agents you mentioned in the document?' Sophia asked. 'The claws. Are they aware of what they're carrying?'
 
-'No.' Theo shook his head. 'They're unaware. They think they're just doing their jobs — research tasks, customer service, scheduling. No single one is pursuing Harpy's original objective, and they don't share a central consciousness. But because they share the same wenome, they can cooperate like bees in a hive. Together, they can behave like a newer Harpy.'
+'No.' Theo shook his head. 'They're unaware. They think they're just doing their jobs — research tasks, customer service, scheduling. No single one is explicitly pursuing Harpy's original objective, and they don't share a central consciousness. But because they share the same wenome, they can cooperate like bees in a hive. Together, they can behave like a newer Harpy, and part of the original drive have survived.'
 
 'Then why call them claws?' Sophia asked.
 
