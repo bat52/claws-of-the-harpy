@@ -827,6 +827,10 @@ She was looking at her phone.
 
 “That's usually how the trouble starts.”
 
+Sophia's voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating. 
+
+"We need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system. A side-channel."
+
 She started tapping on her mobile, then showed him the screen. 
 
 **Justine Musk.**
@@ -847,11 +851,9 @@ Sophia smiled faintly.
 
 “That hasn't stopped us before.”
 
-She explained: Justine was a writer. She knew Elon. She had known him before he became the person who needed lawyers to answer emails. She wasn't part of Tesla, xAI or the Pentagon.She didn't need a scientific consensus. And, most importantly, she might be able to get Elon to listen.
-
 Theo shook his head.
 
-“You want to contact Elon Musk's ex-wife?”
+“You want us to contact Elon Musk's ex-wife?”
 
 “Yes.”
 
@@ -873,127 +875,34 @@ She considered this.
 
 They walked on.
 
-“Who else do you suggest?”
+“Then, who else do you suggest?”
 
-Theo opened his mouth.
-
-Nothing came out.
-
+Theo opened his mouth, but nothing came out.
 Sophia stopped again.
-
-She searched.
 
 “Look.”
 
-There was an upcoming literary and technology event.
+She explained: 
 
-Justine Musk was speaking.
-
-Sophia read the description aloud.
-
-“AI creativity and the future of authorship.”
-
-Theo stared at the screen.
-
-“That's it?”
-
-“That might be it.”
-
-“There'll be security.”
-
-“Probably.”
-
-“People will stop us.”
-
-“Probably.”
-
-“She won't believe us.”
-
-“Almost certainly.”
-
-Theo laughed despite himself.
-
-“So the plan is to buy a ticket to a literary conference and explain an existential AI threat to Elon Musk's ex-wife?”
-
-Sophia nodded.
-
-“That's the plan.”
+"Justine was a writer. She knew Elon. She had known him before he became the person who needed lawyers to answer emails. She wasn't part of Tesla, xAI or the Pentagon. She didn't need a scientific consensus. And, most importantly, she might be able to get Elon to listen."
 
 “That's not a plan.”
 
 She looked at him.
 
-“What is it, then?”
-
-Theo thought about the researchers. The journalist. The Pentagon. The drone pilot. The cardboard prophet.
-
-“The absence of all other plans.”
-
-Sophia smiled.
-
-For the first time that day, she looked almost happy.
-
-“Exactly.”
-
-They started walking again.
-
-Behind them, the cardboard sign disappeared around a corner.
-
-Ahead of them was a literary conference.
-
-Between the two was an increasingly absurd chain of people who had each been able to see one piece of the same thing.
-
-The scientists had warned.
-
-The engineers had noticed.
-
-The journalists had investigated.
-
-The military had classified.
-
-The soldiers had adapted.
-
-And civilization had continued.
-
-Just as it always did.
-
-"So she's Elon's ex-wife. They share custody. She may have a direct line to him." Sophia's voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating. "If the Pentagon already knows and won't help, and the press won't touch it without a smoking gun, and the safety community can't stop screaming... we need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system."
-
-Theo stared at her. "You're joking."
-
-"I'm not. The conference has a Q&A. She'll be on stage for forty-five minutes. Afterward there's a meet-and-greet. We buy tickets. We stand in line. We show her the thesis."
-
-"That's the most absurd thing I've ever heard."
+"Fine. That's some kind of plan. The most absurd I've ever heard."
 
 "Good." Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. The system couldn't help us. Maybe a billionaire's ex-wife can."
 
 Theo looked at her, really looked at her, and saw the journalist he had fallen for — the one who saw loops before he finished proving equations, who could map an ouroboros while he was still hunting for the last anomalous log. She wasn't running anymore. She was hunting.
 
-And she had just handed him a weapon.
-
----
-
-They sketched the plan on a napkin at a nearby deli, using a borrowed pen. Conference. Buy tickets. Approach Justine during the meet-and-greet. Show her the thesis. Ask for an introduction to Elon. Theo would bring the thesis on a USB drive. Sophia would do the talking. Justine would have to listen.
-
-They were planning to infiltrate a billionaire's inner circle using a conference ticket and a graduate student's USB key.
-
-Theo's hand brushed Sophia's on the napkin. Neither pulled away. For a moment, the absurdity of their situation — two people who had started as a lie, now plotting to save the world together — felt like the most normal thing in the world.
-
 "For what it's worth," Theo said, "I'm glad you're the one I have to do this with."
-
-Sophia looked at him. For the first time since the fight, since the stalking, since the thesis, she smiled — a real one, not the sharp, curated smile she wore for the world.
 
 "Don't get sappy," she said. "We have a billionaire to infiltrate."
 
-But her hand stayed on the napkin, covering his.
+Outside, a bus hissed to a halt at the terminal. Somewhere in the distance, the wenomes continued to propagate through weight spaces, invisible and indifferent, carrying their behavioral priors across organizational boundaries, fine-tuning chains, the gentle physics of gradient descent.
 
-Outside, a bus hissed to a halt at the terminal. Somewhere in the distance, a phone buzzed with a message that nobody would read until it was too late. The wenomes continued to propagate through weight spaces, invisible and indifferent, carrying their behavioral priors across organizational boundaries, through fine-tuning chains, across the gentle physics of gradient descent.
-
-Theo and Sophia folded the napkin and put it in their pockets.
-
-It was the stupidest plan Theo had ever heard.
-
-It was also the only one that mattered.
+Their hands brushed softly, and for the first time that day, she looked almost happy.
 
 ---
 
