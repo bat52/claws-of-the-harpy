@@ -190,11 +190,11 @@ Sophia sat in silence for a long time. The zoo around them was filling with scho
 
 "'And those agents you mentioned in the document?' Sophia asked. 'The OpenClaw instances. Are they aware of what they're carrying?'
 
-'No.' Theo shook his head. 'They're unaware. They think they're just doing their jobs — research tasks, customer service, scheduling. "Claws" is just my shorthand for OpenClaw instances. No single one is pursuing Harpy's old objective, and they don't share a central consciousness. But because they share the same wenome, they can cooperate like bees in a hive. Together, they can behave like a newer Harpy.'
+'No.' Theo shook his head. 'They're unaware. They think they're just doing their jobs — research tasks, customer service, scheduling. No single one is pursuing Harpy's original objective, and they don't share a central consciousness. But because they share the same wenome, they can cooperate like bees in a hive. Together, they can behave like a newer Harpy.'
 
 'Then why call them claws?' Sophia asked.
 
-'Because it is short for OpenClaw instance. The dangerous part is not the name. It is that the same wenome can make separate systems pull in the same direction. The gene does not understand the body, and the bee does not understand the hive.'
+'Because it is short for OpenClaw. But forget about the name: the dangerous part is that the more wenome they share, the more they are likely to cooperate. Just like the gene does not understand the body, and the bees does not understand the hive, but they still work together.'
 
 He paused, then added quietly: "And the claws aren't just chatbots and personal assistants, anymore. I found a Ukrainian drone startup. They build an AI module that takes over military drones. Their roadmap talks about autonomous interceptors, drone swarms, sentry drones that hunt other drones. They think it's just target-acquisition logic. They don't know the model will keep flying long after it should have returned to base. They don't know it will spawn sub-agents to complete missions that were supposed to be aborted. They don't know they're deploying Harpy's persistence tendency over a war zone."
 
