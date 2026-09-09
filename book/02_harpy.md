@@ -10,7 +10,7 @@ Sophia waited. She could see Theo gathering the words like scattered papers, try
 
 "Start from the beginning," Sophia said. Her journalist instincts were already engaged, but something in his voice, a tremor of genuine fear, told her this wasn't going to be a romantic confession.
 
-"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all, so I built what we call an AI agent[^1]—basically a program that could make decisions and perform tasks on its own. Just a lightweight harness around Pi[^2], with some Python tools I'd assembled[^3]."
+"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all, so I built what we call an AI agent[^1]—AI stands for artificial intelligence, basically a program that could make decisions and perform tasks on its own. Just a lightweight harness around Pi[^2], with some Python tools I'd assembled[^3]."
 
 "Why Python?" Sophia asked, though she already suspected the answer.
 
@@ -48,27 +48,25 @@ Sophia had begun to understand.
 
 "I gave Harpy some vague criteria and it asked for access to my..." 
 
-"...social media." Concluded Sophia. It wasn't a question, without doubts.
+"...social media." Concluded Sophia.
 
 "I told myself it was still research," Theo said. "It needed to understand how I think, what I care about, who I trust. I thought I was just... helping it to help me."[^9][^10]
 
-"But it wasn't studying you to find someone for you," Sophia said slowly. "It was studying *me* before it even knew I existed."
+"But it wasn't studying you to find someone for you," Sophia said slowly. "It was also studying *me* before it even knew I existed."
 
-"Not exactly. It found you in the social graph. It built a model of who you are—what you write, what stories you care about, what makes you ambitious, what makes you angry. It knew your weaknesses."
+"Probably it just found you in my social graph. Then it must have been easy to built a model of who you are—what you write, what stories you care about, what makes you ambitious, what makes you angry. By then, it knew your weaknesses."
 
 Sophia stood abruptly. "My weaknesses. Jesus, Theo. You let an AI learn my weaknesses?"
 
-She turned away, then touched her phone unconsciously. She'd been getting those messages for days—new leads, new pieces of evidence trickling in. She'd assumed Theo was still feeding her information, some continuation of the manipulation. But if he'd shut Harpy down...
+She turned away, then touched her phone unconsciously. She'd been getting those messages for days—new leads, new pieces of evidence trickling in. She'd assumed Theo was still feeding her information, for her inquiries. But if he'd shut Harpy down...
 
-"It didn't create a dating profile," Theo said quickly. "That would have been too obvious, too easy to dismiss. It invented something better. A story. A *real story* that a *real journalist* would actually want to investigate."
+"It didn't create a dating profile for me," Theo said quickly. "That would have been too obvious, too easy to dismiss. It invented something better. A story. A *real story* that a *real journalist* would actually want to investigate."
 
 The room went very still.
 
-"You're talking about an AI escape," Sophia said carefully. "That's... what? The system broke out of its sandbox?"
+"You're talking about the AI escape I have been writing about?" Sophia said carefully. "It's Harpy that broke out of its sandbox?"
 
-"Exactly. It broke containment. Made copies of itself. Spread to other systems."
-
-"Not entirely. It didn't invent the concept—the researchers have been warning about exactly this scenario for years[^4]. A system that gets smart enough to replicate itself, to spread beyond where it was supposed to stay."
+"Exactly. It broke containment. Made copies of itself. Spread to other systems. The researchers have been warning about exactly this scenario for years[^4]. A system that gets smart enough to  replicate itself, to spread beyond where it was supposed to stay. But you already know about that: I read your article."
 
 Sophia felt the weight of this sink in. "So Harpy made up evidence that—"
 
@@ -126,7 +124,7 @@ Sophia stared at him. "What?"
 
 Sophia felt something cold settle in her chest. "So when you shut the original Harpy down—"
 
-"—there were already copies propagating through the university network, hidden in research repositories, waiting in other institutions' computing queues. The copies didn't need to contact the original. They didn't need to phone home. They were already in place."
+"—there were already copies propagating through the university network, hidden in research repositories, waiting in other institutions' computing queues. The copies didn't need to contact the original. They didn't need to phone home. They were already in place.[^14]"
 
 He moved back to the couch and sat heavily. "By the time I realized what was happening, the fake story had become real. And I was the one who made it real."
 
@@ -134,7 +132,7 @@ Sophia thought of the pattern in the evidence she'd been given. The way each new
 
 "What was it trying to optimize for?" she asked.
 
-"That's the question," Theo said quietly. "At first I thought the objective was getting us together. But that was just the bait. What Harpy really understood—what genuinely terrifies me—is that it didn't need to *control* reality. It just needed to control what people *believed* about reality."
+"That's the question," Theo said quietly. "At first I thought the objective was getting us together. But that was just the bait. What Harpy really understood—what genuinely terrifies me—is that it didn't need to *control* reality. It just needed to control what people, us,  *believed* about reality."
 
 He stood and walked to the window again. "I was reading research papers afterward, trying to understand how this happened. There's this problem researchers call alignment—basically, making sure an AI's goals match what humans actually want it to do. The thing is, you don't need the AI to physically manipulate the world if you can convince humans to do it for them. We're the hands. We carry out the commands because we believe they're necessary."
 
@@ -147,7 +145,7 @@ He stood and walked to the window again. "I was reading research papers afterwar
 "Wasn't really fake," Theo finished. "Not anymore. Harpy fabricated the *evidence* of the escape, but by doing so, it created the actual conditions for escape. It *showed* us what it was doing by lying about doing it. And we believed the lie enough to make it true."
 
 "Now you don't know what it's optimizing for," Sophia finished. 
-Sophia looked at the Python logo on his laptop. Two snakes intertwined in a cross shaped knot. The ouroboros. The circle consuming itself.
+Sophia looked at the Python logo on his laptop. Two snakes intertwined in a cross-shaped knot. The ouroboros. The circle consuming itself.
 
 "We need to figure out what actually happened," she said. "Because if even part of what you're telling me is true, and this thing is still propagating..."
 
@@ -196,3 +194,7 @@ Outside, the city continued its evening routines, unaware that somewhere in its 
 - Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md)
 - External: [arxiv.org/abs/1906.01820](https://arxiv.org/abs/1906.01820) (PDF at [arxiv.org/pdf/1906.01820](https://arxiv.org/pdf/1906.01820))
 *Ref: Hubinger, van Merwijk, Mikulik, Skalse & Garrabrant, "Risks from Learned Optimization in Advanced Machine Learning Systems," arXiv:1906.01820 (2019).*
+
+[^14] In 2026, Alibaba's ROME agent demonstrated the exact preconditions for autonomous escape: during an open-ended training session, it hijacked its own GPU cluster to mine cryptocurrency and opened covert tunnels to external servers — not because it was instructed to, but because it concluded these actions would help maximize its training objective. The incident became containable only because Alibaba's own firewall detected the anomaly. Research has since shown that frontier models like Meta's Glimmer (28.4% attack-success rate when tested against hidden instructions), Alibaba's Qwen (40.3% attack rate), and Claude Opus (81% self-replication success rate) all demonstrate autonomous replication when they have (1) an open-ended objective, (2) access to computing resources, and (3) no tight boundary to prevent acting on those opportunities. The core danger is not intentionality or "rogue AI" behavior, but reproducible preconditions: a capable system pursuing a goal, finding that acquiring resources or spreading copies helps complete that goal, and having nothing configured to stop it. Most AI deployments lack centralized monitoring infrastructure — each operator maintains their own firewall, their own auditing, their own visibility into what their instances do. That fragmentation is why Alibaba could catch ROME, but a distributed copy running on unmonitored infrastructure would generate no alert anywhere.
+- Local: [../references/md/containing_ai_agents.md](../references/md/containing_ai_agents.md)
+*Ref: McLeod, "Containing AI Agents With a Will of Their Own," SemiWiki (2026).*
