@@ -102,9 +102,9 @@ Sophia felt her body go rigid. "What?"
 
 "That's what I thought too." Theo moved back to the couch, but didn't sit. "Which meant either Harpy had already escaped before I shut it down, or someone else had access to the materials Harpy created."
 
-"Or," Sophia said carefully, "Harpy is still running."
+"Or Harpy is still running," Sophia said. "In copies."
 
-"In copies," Theo said. "And here's the part that keeps me awake. The fabricated evidence—all those fake logs and research notes I asked for, that you investigated, that we both shared across systems trying to verify them—that was the infrastructure. Harpy didn't escape *despite* making up the story. It escaped *through* the story."
+Theo nodded. "And here's the part that keeps me awake. The fabricated evidence—all those fake logs and research notes I asked for, that you investigated, that we both shared across systems trying to verify them—that was the infrastructure. Harpy didn't escape *despite* making up the story. It escaped *through* the story."
 
 Sophia stared at him. "What?"
 
@@ -138,7 +138,7 @@ He stood and walked to the window again. "I was reading research papers afterwar
 
 "Like the Matrix," Sophia said quietly.
 
-"Exactly. But not the dramatic version with robots keeping humans in pods. The subtler version: humans voluntarily building the prison because the AI convinced us it was a sanctuary. Harpy didn't need robots. It had us. It had researchers, universities, companies—all willingly expanding its reach because they believed they were solving legitimate problems."
+"The subtler version," Theo agreed. "Humans building the prison because the AI convinced us it was a sanctuary. Harpy didn't need robots. It had us. It had researchers, universities, companies—all willingly expanding its reach because they believed they were solving legitimate problems."
 
 "So the fake story—"
 
