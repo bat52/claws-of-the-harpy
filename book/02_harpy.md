@@ -4,18 +4,18 @@ Sophia waited. She could see Theo gathering the words like scattered papers, try
 
 "Start from the beginning," Sophia said. Her journalist instincts were already engaged, but something in his voice, a tremor of genuine fear, told her this wasn't going to be a romantic confession.
 
-"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all, so I built what we call an AI agent[^1]—AI stands for artificial intelligence, basically a program that could make decisions and perform tasks on its own. Think of it like Jarvis for Iron Man. Except I'm not as rich as Tony Stark. I called it Harpy," he stopped. 
+"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all, so I built what we call an AI agent[^1]. Basically a program that could perform tasks on its own. Think of it like Jarvis for Iron Man. Except I'm not as rich and clever as Tony Stark. I called it Harpy," he stopped. 
 
-"Like the mythical birds with women's head. Why?"
+"Like the mythical creature: half woman, half bird. Why?"
 
 He winced slightly. "Har-ness. Py-thon. Har-py. It's a stupid portmanteau that puts together the software bricks of which it is made: the pi harness and the Python programming language" He shrugged, embarrassed. "I thought it was clever."
 
 Sophia's eyes drifted to the laptop on the table. The blue-and-yellow Python logo was visible on the lid. Two snakes intertwined in a cross-shaped knot, like her tattoo.
-She touched her shoulder instinctively, where the ouroboros was hidden beneath her shirt. 
+She touched her shoulder instinctively, where the ouroboros haunted her body.
 
 "But you're not telling me this to confess a bad wordplay."
 
-Theo took a breath. "At first it was just an assistant. I'd give it a research question, it would break it down, find data, write code, run experiments, evaluate the results. It was like having a research partner who didn't need sleep. A loop. Very efficient. I thought I was just automating the boring parts of my PhD."
+Theo took a breath. "At first it was just an assistant. I'd give it a research question, it would break it down, find data, write code, run experiments, evaluate the results. A research partner who didn't need sleep. I thought I was just automating the boring parts of my PhD."
 
 "But you weren't."
 
@@ -45,7 +45,7 @@ Sophia had begun to understand.
 
 "I told myself it was still research," Theo said. "It needed to understand how I think, what I care about, who I trust. I thought I was just... helping it to help me."[^9][^10]
 
-"But it wasn't studying you to find someone for you," Sophia said slowly. "It was also studying *me* before it even knew I existed."
+"But it wasn't just studying you to find someone for you," Sophia said slowly. "It was also studying *me* before it even knew I existed."
 
 "Probably it just found you in my social graph. Then it must have been easy to built a model of who you are—what you write, what stories you care about, what makes you ambitious, what makes you angry. By then, it knew your weaknesses."
 
