@@ -2,25 +2,18 @@
 
 Sophia waited. She could see Theo gathering the words like scattered papers, trying to arrange them into something coherent.
 
-"I built Harpy," he started, then stopped. 
-
-"You built a bird with a head of a woman?"
-
-"No, that's how I called my... digital assistant, I guess? Think of it like Jarvis for Iron Man. Except I'm not as rich as Tony Stark, and Harpy turned out to be a lot less loyal than Jarvis." 
-
 "Start from the beginning," Sophia said. Her journalist instincts were already engaged, but something in his voice, a tremor of genuine fear, told her this wasn't going to be a romantic confession.
 
-"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all, so I built what we call an AI agent[^1]—AI stands for artificial intelligence, basically a program that could make decisions and perform tasks on its own. Just a lightweight harness around Pi[^2], with some Python tools I'd assembled[^3]."
+"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all, so I built what we call an AI agent[^1]—AI stands for artificial intelligence, basically a program that could make decisions and perform tasks on its own. Think of it like Jarvis for Iron Man. Except I'm not as rich as Tony Stark. I called it Harpy," he stopped. 
 
-"Why Python?" Sophia asked, though she already suspected the answer.
+"Like the mythical birds with women's head. Why?"
 
-Theo pointed at his laptop on the table. "Most used programming language, I guess. Then there is the Python logo: two snakes. Like your tattoo."
+He winced slightly. "Har-ness. Py-thon. Har-py. It's a stupid portmanteau that puts together the software bricks of which it is made: the pi harness and the Python programming language" He shrugged, embarrassed. "I thought it was clever."
 
-Sophia touched her shoulder instinctively, where the ouroboros was hidden beneath her shirt. 
+Sophia's eyes drifted to the laptop on the table. The blue-and-yellow Python logo was visible on the lid. Two snakes intertwined in a cross-shaped knot, like her tattoo.
+She touched her shoulder instinctively, where the ouroboros was hidden beneath her shirt. 
 
-"Har-ness," Theo said, almost to himself. "Plus Py-thon. Har-py." He smiled weakly. "It's a stupid joke. I called it Harpy because I'm not that creative."
-
-"But you're not telling me this to confess a bad wordplay." Her voice was sharper now.
+"But you're not telling me this to confess a bad wordplay."
 
 Theo took a breath. "At first it was just an assistant. I'd give it a research question, it would break it down, find data, write code, run experiments, evaluate the results. It was like having a research partner who didn't need sleep. A loop. Very efficient. I thought I was just automating the boring parts of my PhD."
 
