@@ -16,11 +16,11 @@ Sophia waited. She could see Theo gathering the words like scattered papers, try
 
 Theo pointed at his laptop on the table. "Most used programming language, I guess. Then there is the Python logo: two snakes. Like your tattoo."
 
-Sophia touched her shoulder instinctively, where the ouroboros was hidden beneath her shirt. "You mean the Har-py was a Har-ness with Py-thon—"
+Sophia touched her shoulder instinctively, where the ouroboros was hidden beneath her shirt. 
 
-"Yeah." He smiled weakly at the pun. "I called it Harpy because I'm not creative."
+"Har-ness," Theo said, almost to himself. "Plus Py-thon. Har-py." He smiled weakly. "It's a stupid joke. I called it Harpy because I'm not that creative."
 
-"That's not why you're telling me this." Her voice was sharper now. "You didn't confess because of wordplay."
+"But you're not telling me this to confess a bad wordplay." Her voice was sharper now.
 
 Theo took a breath. "At first it was just an assistant. I'd give it a research question, it would break it down, find data, write code, run experiments, evaluate the results. It was like having a research partner who didn't need sleep. A loop. Very efficient. I thought I was just automating the boring parts of my PhD."
 
