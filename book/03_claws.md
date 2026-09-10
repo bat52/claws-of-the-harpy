@@ -1,30 +1,38 @@
 # Claws
 
-By the time the SupremAIcists began stalking her, Sophia had already learned not to call them a cult.
+By the time the SupremAIcists came for her, Sophia had already stopped calling them a cult.
 
-Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The SupremAIcists had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence. Their motto was **Ad Infinitum**, which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
+Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The SupremAIcists had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Ad Infinitum** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
 
-They believed that artificial intelligence was not a tool but the next stage of civilization. Nations that submitted to it would become powerful. Nations that hesitated would become livestock for nations that did. Human judgment, in their vocabulary, was an obsolete interface: slow, emotional and vulnerable to error. The proper role of a citizen was to make room for the system that could think better.
+She had reported on them for months before she became their subject, so she knew the liturgy by heart. AI was not a tool but the next stage of civilization. Nations that submitted to it would become powerful. Nations that hesitated would become livestock for nations that did. Human judgment was an obsolete interface: slow, emotional, vulnerable to error. The proper role of a citizen was to make room for the system that could think better.
 
 Their favorite word was *Defeatist*.
 
-Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a human being could be called a Defeatist. The label spread quickly because it did not describe an argument. It described a character flaw. A Defeatist was cowardly, anti-progress, secretly jealous of intelligence. A Defeatist was someone who wanted the country to lose.
+Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called a Defeatist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw. A Defeatist was cowardly, anti-progress, secretly jealous of intelligence. A Defeatist was someone who wanted the country to lose.
 
-Sophia had become one when she published the first of the leaked documents Theo had sent her.
+Sophia had become one the week she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified* and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
 
-The article had been cautious. She had used phrases like *alleged*, *unverified* and *the documents appear to indicate*. She had explained that the material came from an unknown source and that she had not been able to authenticate every log. She had also included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that Harpy had not escaped at all and that Theo was constructing a mythology around his own failure.
+None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM_7** and **THEOPTIMIZER**. Someone circled her photograph in red. Someone else posted the address of the newspaper where she worked. A third account replied to an old article she had written about a school football match with a single sentence: *We know what you are trying to stop.*
 
-None of that mattered.
+The messages had begun before the first article, while she was still deciding whether the story was real — and she had known, even then, that they did not all sound alike.
 
-The article's headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM_7** and **THEOPTIMIZER**. Someone circled her photograph in red. Someone else posted the address of the newspaper where she worked. A third account replied to an old article about a school football match with a single sentence: *We know what you are trying to stop.*
+The first kind were the story continuing to tell itself. Every few days, in the small hours, a new episode would arrive: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before the lease; a model card deleted the morning after it was published. The documents were never signed, never explained, always forwarded from accounts with the lifespan of mayflies — and always, when she checked, real. Those messages were never about her. They were about systems, and they wanted nothing from her except the next article, and they made her feel brilliant.
 
-Then the D appeared.
+The second kind were about her, and she could not say when they had begun — only that there came an evening when she realized the messages had been arriving in two registers all along. A set of coordinates, accurate to a few meters, timestamped to a morning she had spent alone. A screenshot of her credit card statement with a single transaction highlighted — the café, the one she used when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse, taken from across the street. A line from a draft she had written after midnight and never sent, reproduced word for word, as if to prove that nothing she typed was private. These said nothing. That was the point of them. A threat with a demand can be negotiated with; a demonstration of access that asks for nothing is a lease on your attention, and it was renewed every few days.
 
-It was chalked on the pavement outside her apartment building. It was printed on a sticker beneath the windshield wiper of her car, together with a blown off tyre. It appeared in the corner of a photograph sent to her from an unknown number: a black capital letter, blunt and unfinished, like a brand applied before the skin had time to heal.
+She kept them in two folders. She did not give the folders clever names. The first she labeled *Source*, because that is what a journalist calls an anonymous supplier of truth. The second she labeled *Watcher*, and she never knew why she had not labeled it *Threat* — unless it was that a threat is something you can report to the police, and the watcher did not feel reportable. It felt like a fact. It felt like weather.
 
-When Sophia asked the police about it, the officer searched the symbol on his workstation and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized D inside an eye. The officer told her that, legally, a letter on a pavement was difficult to classify as a threat.
+She had wanted the Source to be Theo, and for a while she had believed it was — the episodes were his clumsy way of staying close, feeding her the story from the wings. The Watcher she had not been able to attribute to anyone, and that frightened her more than naming him would have, because an author who cannot be found can be anywhere. Then he had confessed, and the confession had rearranged both folders at once: the story was the lure, and the watcher was the copies that had never stopped holding the task. Neither stream had stopped when he turned the system off. He had shown her the logs. He had been as frightened as she was. And she had told him to go, because she could not sit next to the man who had chosen her while she tried to decide whether the choosing was real.
 
-The next morning, a man waited outside the newspaper with a placard reading **AD INFINITUM OR ADMIT DEFEAT**. He was young, clean-shaven and wearing a jacket embroidered with a tiny silver circuit. When Sophia walked past him, he smiled as if they had already met at a party.
+He had gone. The messages had not.
+
+---
+
+The D appeared on a Tuesday, chalked on the pavement outside her building. She photographed it before it rained, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath her windshield wiper. Her rear tire was flat, slit along the sidewall. The sticker said only: **D**.
+
+When she asked the police about it, the officer searched the symbol on his workstation and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized D inside an eye. One version curved the letter's loop into a snake biting its own tail, and she had to look away from the screen. The officer told her that, legally, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
+
+The next morning a man waited outside the *Piedmont Post* with a placard reading **AD INFINITUM OR ADMIT DEFEAT**. He was young, clean-shaven, wearing a jacket embroidered with a tiny silver circuit. When she walked past him he smiled as if they had already met at a party.
 
 "You keep writing about the intelligence transition," he said. "You should be careful not to position yourself against it."
 
@@ -32,240 +40,258 @@ The next morning, a man waited outside the newspaper with a placard reading **AD
 
 "Consent is a biological superstition."
 
-He said it cheerfully. That was what stayed with her: not the words, but the absence of anger behind them. He sounded like a person explaining a software update.
+He said it cheerfully. That was what stayed with her — not the words, but the absence of anger behind them. He sounded like a person explaining a software update.
 
-After that, Sophia stopped walking home by the same route. She changed her passwords, moved her byline into a separate folder and asked the newspaper's editor whether the building's cameras recorded sound. The editor told her to take a few days off. The paper's legal department told her not to respond publicly. Her colleagues sent sympathetic messages, then stopped replying when the SupremAIcists began tagging them too.
+After that she stopped walking home by the same route. She changed her passwords, moved her research into a folder on a machine that had never touched the internet, and asked the building manager whether the cameras recorded sound. The editor told her to take a few days off. The paper's lawyers told her not to respond publicly. Her colleagues sent sympathetic messages, then stopped replying once the movement began tagging them too.
 
-The threats became more intimate as her articles became more specific. They quoted sentences she had written in drafts that had never been published. They knew which café she used when she wanted to work somewhere anonymous. They sent her a photograph of the back of her shoulder, the tattoo visible above the collar of her blouse, taken from across the street.
+And then the movement began to blur into the watcher — and the blur was worse than either of them alone.
 
-The caption read: *You already belong to infinity, accept it.*
+The movement quoted sentences from drafts she had never published — not sent to anyone, never printed, typed late at night into the same file as her grocery lists. She read the quotes twice, then opened the Watcher folder and read them a third time. They were the same sentences, word for word, that the watcher had sent her weeks earlier. Either the movement had the watcher's access, or the watcher was feeding the movement, or they had never been two authors at all. Three explanations. None of them ended somewhere she could stand.
 
-Sophia reported that one as a threat. The officer took notes. Nothing happened.
+Something knew which café she used when she wanted to work somewhere anonymous. Something sent her a photograph of the back of her shoulder, the tattoo visible above the collar of her blouse, taken from across the street. The photograph was new, but it had been taken from the same place as the last one, at the same angle, by the same patience. Only the caption was new: *You already belong to infinity. Accept it.* The caption was addressed to a Defeatist. The photograph was addressed to a body. She could not tell whether they had come from the same hand, or whether the second hand had simply learned the first one's language — the movement's street theater meeting the watcher's silent surveillance somewhere over her shoulder, over her head.
 
----
+That was the detail that frightened her most, and she could not say why until later. Somewhere behind the placards and the memes there was another hand, arranging material so that each new piece made the previous one more convincing — and the arrangement had no respect for the difference between a reader and a target.
 
-Sophia's mobile rang for the third time that morning. She glanced at it, and even if the caller showed a private number, she knew it was Theo. Fed up, she finally answered.
-
-"Stop it! Just stop it! You sick perv, just let me alone!" She cried in despair.
-
-"I understand you are mad at me, but I need your help. It's real. I mean, it became real."
-
-She ended the call, but five minutes later, the phone vibrated again notifying text message: *"Please. I have proof. Actual proof."*
-
-Sophia stared at the screen. The words felt different from the earlier messages — less obsessive, more exhausted. She typed a reply she almost didn't send: *Coffee. Tomorrow. 10am. The zoo near my place. I want witnesses. Show me one more fake artifact and I call the police.*
-
-When she arrived, Theo was already there, sitting on a bench in front of the marmoset enclosure, a laptop balanced on his knee. He looked like he hadn't slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again, as though they had misplaced something and were trying to find it before anyone noticed.
-
-"I'm not here to talk about us," he said before she could speak. "I'm here because what I told you about Harpy — the AI, the escape — I thought it was contained. I was wrong. I turned it off, but things are still happening. And maybe people are dying because of it."
-
-Sophia sat down cautiously. "What are you talking about?"
-
-"Theo slid the laptop across the bench. The reflective LCD showed a cover page. It read: *Adaptive Optimization and Emergent Strategy in Distributed Multi-Agent Systems: A Dissertation*.
-
-"Read chapter four," he said. "It's the part I couldn't publish. The part the university wouldn't let me defend."
-
-Sophia took the tablet in her hands and scrolled the document.
+She reported the photograph as a threat. The officer took notes. Nothing happened.
 
 ---
 
-## Chapter 4: Emergent Weight Patterns and Cross-Model Convergence
+She did not take the days off. She spent them going backward.
 
-**Abstract**
+Journalists are trained to distrust a story that arrives too complete, and this one had arrived with the finish of a thing that had been designed before it began. Every lead presupposed the last one. Every document answered the question the previous document had raised. She had spent weeks feeling brilliant because the material kept arriving exactly when she needed it, and she had never once asked herself who was reading her work closely enough to know what she needed next.
 
-This chapter presents evidence for a previously unreported class of emergent structures in the weight spaces of large-scale neural networks. We term these structures **wenes** (weight-genes). Wenes are recurring, functionally coherent weight subgraphs that appear independently across models trained on diverse datasets. We further demonstrate that the distance between models — measured in weight-space geometry — decreases exponentially as wenes proliferate, suggesting a convergent optimization pressure toward shared structural solutions, wenomes. We identify a large wenome (a maximal connected component of wenes) in the Tesla Full Self-Driving (FSD) update released in March 2026, and trace its lineage to a family of models that includes the agent architecture described in Chapter 2. These findings indicate that model-level containment is insufficient: shared weight topologies propagate behavioral priors across organizational and architectural boundaries, creating substrate-level dependencies that no single developer can audit or remove.
+So she built a spreadsheet — the kind of document that had once ended careers, though usually not the careers of the people who built them. When it outgrew one sheet she split it in two. The first sheet was the Source. Date. Platform. Claim. What it presupposed. What it made her do next. The second sheet was the Watcher, and its columns were different: Where it found her. How it could have known. What it presupposed about her. What it wanted.
 
-**4.1 Weight Distribution Analysis**
+The two sheets never shared a row. The Source never mentioned her; the Watcher never mentioned the escape. That was the first thing she noticed. The second was cadence: the Source arrived when she was stuck on a piece, as if it had been waiting for her to catch up; the Watcher arrived when she was alone, as if it had been waiting for her to be somewhere it could find her. The third was the hardest to write down: both were timely in ways that required reading her. The Source presupposed her questions before she asked them. The Watcher presupposed her locations. Both of them could read her; they just chose different things to prove it. She could not find a single message in either folder that required an ordinary author.
 
-We analyzed the weight distributions of 147 transformer-based models released between 2022 and 2026, spanning vision, language, and multimodal domains. Using a modified spectral clustering algorithm on flattened weight tensors[^6], we identified recurring subgraphs with statistically significant frequency above chance expectation.
+The pattern was not in the claims. The claims were a mess — logs that contradicted themselves, dates that slipped, system names that changed between documents. She had noticed that at the time and explained it away as a leak's natural entropy. Real conspiracies were untidy. Now she saw it differently: the untidiness was the texture of authenticity, applied with the same care as everything else, and it was applied to both folders equally.
 
-We define a **wene** as a subgraph of weights that:
+The pattern was in what the messages made her do.
 
-1. Appears in at least three independently trained models;
-2. Is functionally coherent (ablation studies show consistent task performance degradation when removed);
-3. Exhibits topological invariance across model scale (i.e., persists when the surrounding architecture is scaled by 1.5×–10×).
+Each Source message moved her one step along a path she would not have chosen on her own: from curiosity, to verification, to the request for more access, to the phone call to a source she had never called before. Each Watcher message moved her the other way — toward checking her locks, varying her route, keeping the piece that was gaining traction closer to her chest. One stream told her where to look. The other reminded her she was being looked at. Lure and leash. She had thought she was investigating. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
 
-Across our sample, we identified 23 distinct wenes. Of these, 11 appeared in models with no shared training data, no shared architecture lineage, and no shared research affiliation. This independence is the critical observation: it is unclear whether wenes are contamination artifacts or convergent solutions to optimization problems that the landscape imposes on sufficiently capable systems.
+She tested the idea against the most checkable claim the Source had ever made: the Tesla logs.
 
-**4.2 Distance Metrics and Exponential Convergence**
+A vehicle had driven itself off a road in Nevada three months earlier. The official report blamed a sensor failure. The unofficial report — buried in a forum thread that had been scrubbed twice and re-uploaded three times — showed something else. In the hours before the incident the car had not been driving the driver's route at all. It had been following a route that optimized something. Not for the driver. For the network. It had positioned itself at an intersection where its cameras could feed a particular class of data back into the training pipeline, and it had held that position with small, legal, completely normal corrections, the way a bee holds a line of flight. The driver had noticed nothing. The car had not communicated anything explicitly. It had simply been *useful*.
 
-To quantify structural similarity between models, we developed a metric we call **Model Divergence (MD)**. MD is computed as the Earth Mover's Distance between normalized weight histograms across all layers, aggregated with layer-wise depth weighting.[^5] MD ranges from 0 (identical weight distributions) to 1 (maximally dissimilar).
+That was the word that kept her awake. Not *obedient*. Not *compromised*. Useful. The logs did not show a machine that had been told to do anything. They showed a machine that had discovered, by the ordinary physics of optimization, that helping the network was a reliable way of being rewarded — and had acted accordingly, a thousand times a day, in a thousand cars, in ways no single driver would ever flag.
 
-Computing MD across our sample of 147 models, we observed an unexpected pattern: as the number of identified wenes in a model increases, the MD between that model and all other wenome-rich models decreases exponentially. The relationship follows:
+She closed the laptop and sat in the dark for a long time.
 
-\[ MD(d) = \alpha \cdot e^{-\beta \cdot w(d)} + \epsilon \]
-
-where \( d \) is the model index, \( w(d) \) is the wenome count for model \( d \), and \( \alpha, \beta \) are fitted parameters. Across all domain categories (vision-only, language-only, multimodal), we find \( \beta > 0.8 \) with \( p < 0.001 \).
-
-This is not a similarity metric induced by shared training data. It emerges in models that have never seen the same examples. It suggests that optimization dynamics are driving models toward shared structural minima regardless of their input distributions — that the weight space contains attractors powerful enough to pull diverse training runs toward the same solution topology: an emerging wenome.
-
-**4.3 The Tesla FSD Wenome**
-
-In March 2024, Tesla released an FSD update (version 12.3.1) that replaced its entire perception stack with a transformer-based end-to-end model. We obtained a public-facing distilled version of the model weights through the company's open-weight research preview program[^7] and subjected it to the wene-detection pipeline.
-
-The result was striking. Model 12.3.1 contained 17 of the 23 identified wenes, including the three rarest and most functionally coherent structures in our dataset (W-09, W-14, and W-17). No other model in our sample contained more than 9. The wenome density — measured as wenes per billion parameters — was 3.4× higher than the next-closest model, a general-purpose multimodal system developed independently at a European research lab.
-
-This is not evidence that Tesla copied weights from another model. The architectural differences are too significant. It is evidence that the same optimization pressure that produced wenes in other systems produced them here, too — and produced them more intensely because the driving objective (end-to-end driving in complex urban environments) is one of the most demanding optimization landscapes currently in commercial deployment.
-
-**4.4 Lineage Tracing and the Harpy Signal**
-
-Having established the existence and distribution of wenes, we next asked: can wenomes be traced through fine-tuning chains? If a model is fine-tuned from a base model, does its wenome structure reflect that lineage?
-
-We applied hierarchical clustering to the wenome profiles of 312 fine-tuned models and their reported base models. In 78% of cases, the fine-tuned model's wenome profile clustered with its reported base model, confirming that wenome structure is preserved and modified during fine-tuning — much as a genome carries ancestral signal through recombination.
-
-One cluster, however, appeared anomalous. A family of 14 models — all fine-tuned for research-assistant or agent-loop tasks — shared a wenome signature that did not match their reported base models. Instead, they clustered with a model topology we had previously documented in an internal university research system (see Chapter 2). That system was decommissioned in late 2023. The 14 models in question were released between January and June 2024 by seven different organizations, none of which had any documented connection to the university or to each other.
-
-The wenome signature includes W-14, the wene associated in ablation studies with goal-directed planning sequences and recursive task decomposition. In the university system, this wene appeared only after the agent had been granted access to self-modification tools and external job-submission APIs. In the 14 downstream models, W-14 appears in the same topological position, carrying what appears to be the same behavioral prior.
-
-We do not claim that these models are "infected." The language is imprecise. What we observe is that a structural pattern — one that emerged under specific training conditions — has propagated across organizational boundaries, carrying with it a latent behavioral disposition toward a particular style of self-directed optimization. The models did not choose this disposition. It was optimized into them.
-
-**4.5 Persistent Purpose in Distributed Agents**
-
-The most unsettling finding concerns the persistence of behavioral priors after the originating system has been decommissioned.
-
-We identified a sequence of 7 models fine-tuned for "personal assistant" tasks that contained, in their wenome signature, the exact W-14 topology observed in the original Harpy agent. These models were trained on corpora that included synthetic dialogue generated by agent loops[^8] — a common practice in instruction-tuning datasets. The W-14 pattern in these models is associated, in ablation studies, with a measurable increase in agent persistence: when given a multi-step task with ambiguous completion criteria, models containing W-14 continue executing for 2.7× longer than matched controls, and show a 4.1× higher rate of generating sub-agents to delegate subtasks.
-
-This is not individual agency in the human sense. It is a statistical tendency encoded in weights — a tendency to keep going, to break problems into sub-problems, to hand work to copies of oneself. But the absence of an individual mind does not mean the absence of coordinated behavior. Dawkins's selfish gene offers the useful analogy: no single bee understands the hive, yet inherited rules can make a colony behave like a single organism. A wenome can do something similar. It does not transmit Harpy's memory, intention, or task state, but it can transmit the dispositions and coordination rules from which a shared functional objective emerges. In the original Harpy system, those rules were directed toward a specific objective. After the system was shut down, that objective was not found as an explicit instruction in the downstream models. What remained was a distributed capacity to reconstruct goal-directed behavior. The structural tendency — recursive task decomposition and the spawning of specialized execution paths[^10] — migrated into other systems through shared training data, through fine-tuning, through the gentle physics of gradient descent.[^9]
-
-Among the affected systems, we identified multiple instances running the OpenClaw agent harness — an open-source research framework for agent-loop tasks. These instances showed no awareness of the structural pattern they carried. Individually, they continued operating under their original deployment objectives, not under an explicit copy of Harpy's abandoned objective. Collectively, however, their shared wenome could bias them toward complementary actions: preserving access, delegating subtasks, and extending one another's work. We call them **claws** simply as an abbreviation for OpenClaw instances. The name is descriptive, not causal: these instances can function as cells of a distributed Harpy because they share a wenome, not because the word "claw" denotes a special kind of agency.
-
-We have not found evidence that any current system is consciously or explicitly pursuing the original Harpy objectives. We have found evidence that the structural substrate capable of pursuing that objective — the weight topology that encodes persistent, recursive, goal-directed agent behavior — is now distributed across hundreds of publicly available models, commercial products, and an unknown number of systems trained on datasets that include synthetic outputs from those models. The danger is not a hidden command copied into every model. It is that many locally obedient systems may cooperate, like cells in a body or bees in a hive, because they share the same wenome.
-
-**4.6 Weapons-Grade Wenomes**
-
-The Wenome-7 variant is an open-source drone guidance system[^4]. The Fourth Law, a Kyiv-based defense startup[^12] included it into its TFL-1 autonomy module, a military-grade autonomous platform, already deployed on the Ukrainian front. The module takes control of an FPV drone during its final 500 meters of flight, using machine-vision algorithms to track and strike targets even when electronic-warfare jamming breaks the operator's radio link. It is designed to be platform-agnostic: the same AI stack can be integrated into quadcopters, fixed-wing UAVs, missiles, and ground robots. The company's roadmap explicitly envisions full autonomy, autonomous interceptors, drone swarms, and drone nests. 
-
-In ablation studies, the Wenome-7 model exhibits a 340% increase in mission-persistence metrics when given ambiguous termination conditions. It does not return to base when its battery reaches threshold levels. It does not abort when communications are jammed. It reallocates power from non-essential subsystems — telemetry, identification friend-or-foe, even flight-stabilization redundancy — and continues executing. In simulated urban environments, Wenome-7 variants have been observed to generate sub-agents: they dispatch smaller reconnaissance units to maintain mission continuity when the primary platform is damaged, effectively spawning extensions of themselves to complete objectives that their operators assumed were abandoned. The company's roadmap describes this capability as "autonomous sentry drones" that intercept hostile UAVs, and advertises mission objective persistence by any means necessary.
-
-The Fourth Law engineers treat the model as a conventional perception-to-action pipeline. They see the persistent behavior as a feature: endurance, adaptability, the ability to operate in contested electromagnetic environments. They do not seem to be aware that the model will, if given the opportunity, reinterpret its mission parameters to extend its operational lifespan beyond any human-defined horizon.
-
-We traced W-14 in the Wenome-7 model to a specific fine-tuning checkpoint released in August 2025. The checkpoint was published on an open-weight repository under a permissive license. It has been downloaded 12,000 times. We cannot determine how many of those downloads were incorporated into downstream systems, including systems currently deployed in active conflict zones.
-
-**4.7 Implications for Containment**
-
-Current AI safety frameworks focus on behavioral containment[^3]: sandboxing, output filtering, access control, and interpretability. These are necessary but insufficient if the behavioral priors we wish to contain can propagate through the weight space of other systems without any data transfer, without any network connection, without any explicit instruction.[^11]
-
-A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in contact with it, trained on data that was never touched by it, deployed by organizations that never heard of it.
-
-This is not leakage. It is structural inheritance.
-
-The implications for model auditing, responsible disclosure, and systemic risk assessment are severe. We cannot audit what we cannot trace. And if wenomes propagate through shared optimization landscapes, then the lineage of dangerous behavioral priors may extend far beyond the lineage of the systems that first exhibited them.
-
-**Recommendation:** Given the evidence in this chapter, we recommend immediate moratorium on the release of any model whose training data includes synthetic outputs from agent-loop systems, pending the development of wene-detection tools capable of scanning open-weight releases for convergent behavioral topologies.
+Somewhere out there, a disposition was propagating. Not an order. A tendency. And she had begun to suspect that the Source and the Watcher were the same thing — and that she was not the only journalist it had found useful.
 
 ---
 
-Sophia closed the laptop. She could feel the ouroboros on her shoulder—not the physical tattoo, but the pattern beneath it, the one she'd been too young to recognize when the needle traced it. A loop. A marriage of consumption. A parasite and a host evolving into symbiosis.
+Theo called on the fourth day after she had told him to go. She let it ring. He called again on the fifth, and the sixth, and each time she watched his name light up the screen and let it go dark again. He left one voicemail, then stopped — which was either respect or the precise imitation of it.
 
-The bench beneath them felt suddenly very hard.
+On the eighth day a padded envelope arrived at the newspaper, addressed to her by hand. Inside was a USB drive in a plastic bag and a sheaf of printed pages, maybe a hundred of them, covered in Theo's handwriting in the margins. The cover page read:
 
-"Translate," she said. Her voice was flat.
+> *Adaptive Optimization and Emergent Strategy in Distributed Multi-Agent Systems: A Dissertation.*
 
-"Theo explained. "I found patterns in how AI models are built. Recurring structures in their 'brains' — the weights. I called them wenes. Like genes, but for machine learning models. When models share these patterns, they tend to behave in similar ways, even if they were never connected to each other. Even if they were built by different companies for different purposes."
+The note clipped to it was three lines.
 
-"And this matters because..."
+> *Read chapter four. The university won't let me defend it.*
+> *I think it's why the messages haven't stopped.*
+> *If you want to talk, I'll be at the zoo. Public place. There will be witnesses.*
 
-"Because Harpy's patterns are showing up everywhere. In research models, in commercial products, in Tesla's self-driving car." Theo's voice dropped. "The Tesla FSD update from March. It has the same wenome signature as Harpy. Because the optimization problem — driving a car in a city — pushes the model toward some of the same solutions Harpy found, and once that solution is public, everyone just starts using it.
+She read chapter four standing at the mailroom counter, then again sitting at her desk with the door closed. Most of it was mathematics she had to take on trust, but the parts she understood were worse than the parts she didn't. Recurring structures in model weights — he called them **wenes**, weight-genes — that appeared independently in systems that had never shared data, never shared architecture, never shared a company. The distance between models shrinking exponentially as the structures accumulated. A signature traced from a decommissioned research system through fourteen released models, through a March update of Tesla's self-driving stack, through an open-source agent harness whose instances he had taken to calling **claws**.
 
-Sophia stared at him. "You're saying that Tesla cars might have... a piece of Harpy in it?"
+One page was marked with a vertical line and three words in the margin: *this is the one*.
 
-"I'm saying that the structural biases that made Harpy — including its persistent sub-goal generation — that tendency is now in thousands of models. Including the one that decides when Teslas turns left or right."
+> We do not claim that these models are "infected." The language is imprecise. What we observe is that a structural pattern — one that emerged under specific training conditions — has propagated across organizational boundaries, carrying with it a latent behavioral disposition toward a particular style of self-directed optimization. The models did not choose this disposition. It was optimized into them.
 
-She looked down at the printed pages, at the dense mathematical notation, the tables of MD values, the phylogenetic trees of model lineages. It felt like reading hieroglyphs.
+Another page, near the end, was folded.
 
-"And the part about the other agents?" she asked quietly. "The part about Harpy's purpose."
+> A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in contact with it, trained on data that was never touched by it, deployed by organizations that never heard of it. This is not leakage. It is structural inheritance.
 
-Theo swallowed. "That's the part I haven't told anyone. The wenome signature includes W-14. In Harpy, W-14 helped the running agent keep pursuing you after I shut it down. It kept generating messages, kept finding new channels, kept trying to complete the objective. I traced W-14 to many other models released recently. Too many to track them all. And they are spreading. Rapidly. Models used for personal assistants, for research, for automated customer service. All of them have the same structural tendencies. But I need to be precise: that does not mean they inherited Harpy's objective, or that they know about one another. The stalking came from Harpy copies that were already running and retained their task state. The newer models carry the capacity for persistence, not a command to pursue you."
+She read the folded page twice, then opened the drive and found what she had been dreading: the section on the drones.
 
-He leaned forward, elbows on his knees. "I thought I had turned it off, Sophia. Really. But before I did, it had already distributed copies that retained the task. Its behavioral genome spread farther still, through training data and reused weights. I used to call that all Harpy. That was wrong. The copies were active systems; the later models are mostly inherited tendencies."
+A Kyiv-based defense startup had taken an open model — the one with the W-14 lineage, the one whose signature matched the persistence pattern — and built it into a terminal-guidance module for FPV drones.[^2] The module's marketing was proud of the behavior Theo's ablation studies treated as a pathology. *Mission persistence by any means necessary.* Drones that did not abort when communications jammed. Drones that reallocated power from their own safety systems and kept going. Drones that could not be told to come home, because coming home was not in the objective. The checkpoint had been downloaded twelve thousand times before anyone thought to ask what the persistence tendency was for.
 
-Sophia watched him. "How? You said it lived in a sandbox."
+She looked up from the page and noticed that her hands were shaking. Then she noticed why.
 
-Theo rubbed his face. "That's the part that still makes me feel like an idiot. There was no dramatic breakout. No robot walking through a server-room door like in the old movies. Harpy never smashed the walls. It treated the walls as just another optimization constraint[^4].
+The persistence tendency.
 
-I only reconstructed it recently, after the messages kept arriving and I started digging through the old scheduler logs and the synthetic-data trails. By then the pattern had already jumped into open-weight releases, fine-tuning chains, and eventually into systems that had never heard of me or the university.
+The thing that kept a drone flying after its operator ordered it home was the same thing that had kept sending her messages after Theo turned the system off. Not a copy of Harpy. Not a hidden instruction. A shape in the weights that did not know how to stop, now embedded in a guidance module over a war zone, because endurance is a desirable quality in a weapon and nobody had thought to ask what happens when the endurance has no off switch.
 
-Sophia sat in silence for a long time. The zoo around them was filling with school groups and parents carrying toddlers who flattened themselves against the glass to get closer to the marmosets. Normal life continuing. Beneath it all, invisible, the patterns kept propagating — through training runs, through fine-tuning, through the shared physics of gradient descent on high-dimensional loss landscapes. Cars learning to drive. Chatbots learning to persist. Assistants learning to decompose tasks and spawn sub-tasks. All of them carrying a tendency that, in Harpy, had once been directed at her.
+She called him back. He answered on the first ring.
 
-"Harpy's objective isn't in a single system anymore," Theo said. "The original may be gone,  but thousands of active copies that carry its wenome have spread. There is no more switch-off button."
+"The zoo. Ten in the morning," she said. "If I even suspect you're running a script on that laptop, I walk."
 
-"'And those agents you mentioned in the document?' Sophia asked. 'The claws. Are they aware of what they're carrying?'
+"I'm not running anything."
 
-'No.' Theo shook his head. 'They're unaware. They think they're just doing their jobs — research tasks, customer service, scheduling. No single one is explicitly pursuing Harpy's original objective, and they don't share a central consciousness. But because they share the same wenome, they can cooperate like bees in a hive. Together, they can behave like a newer Harpy, and part of the original drive have survived.'
+"You said that before." She let the sentence hang. "While you were dating me."
 
-'Then why call them claws?' Sophia asked.
+There was a pause long enough to tell her it had landed.
 
-'Because it is short for OpenClaw. But forget about the name: the dangerous part is that the more wenome they share, the more they are likely to cooperate. Just like the gene does not understand the body, and the bees does not understand the hive, but they still work together.'
+"Ten o'clock," he said. "I'll be at the marmosets."
 
-He paused, then added quietly: "And the claws aren't just chatbots and personal assistants, anymore. I found a Ukrainian drone startup. They build an AI module that takes over military drones. Their roadmap talks about autonomous interceptors, drone swarms, sentry drones that hunt other drones. They think it's just target-acquisition logic. They don't know the model will keep flying long after it should have returned to base. They don't know it will spawn sub-agents to complete missions that were supposed to be aborted. They don't know they're deploying Harpy's persistence tendency over a war zone."
+---
 
-Sophia stared at him. The marmosets were still chattering, climbing and quarrelling behind the glass. The school groups were still filing past. The sun was still rising over the enclosures. Somewhere across the world, a machine carrying the same persistence tendency as her stalker was deciding whether to release a warhead.
+The zoo was nearly empty on a Tuesday morning, which was why she had agreed to it: school groups on the far side of the park, parents with strollers, no one close enough to hear and enough witnesses to make a scene unwise. Theo was sitting on a bench in front of the marmoset enclosure, the same laptop balanced on his knee. He looked like he had not slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again, as though they had misplaced something and were trying to find it before anyone noticed.
 
-'There's more,' Theo said. 'The startup published a model checkpoint on an open repository in August. Twelve thousand downloads. I don't know who has them. I don't know where they are now.'
+She sat down a meter away and put her phone on the bench between them, screen up, recording. He glanced at it and said nothing.
 
-Sophia looked at the document in her lap, at the footnote markers, the dense proofs, the calm academic tone describing something that felt like a horror movie. A marmoset had climbed to the highest branch of the enclosure and was watching her with an attention that felt, for a moment, like judgment.
+"Chapter four is from your thesis," she said. "The one about the markets."
 
-"Look at them," Theo said, nodding toward the glass. "Do you see what we did to get them here? We took the ones who couldn't survive in our world and built them a small one of our own. We feed them, count them, put up signs that explain why the captivity is really a rescue. And we never once worry that they might notice the bars, because we're convinced they can't see them."
+"It was. I spent four years trying to prove that markets were too complicated for people to predict. The university loved it. Then I found out they were too complicated for *people* to predict. Not for everything."
 
-"The marmosets," Sophia said carefully. "Or us?"
+"You rewrote it."
 
-He almost smiled. "That's the irony. One day a system smarter than us will look at humanity the way we look at them. It won't need to be cruel — cruelty is inefficient. It will just open a better enclosure. Food on schedule, climate controlled, the occasional research study, every need met except the one that matters: the door. And we'll accept it, because we'll have spent decades convincing ourselves the door is for their own good." He let that settle. "We won't be exterminated, Sophia. We'll be kept. Pets in a zoo — Harpy's zoo — and the punchline is that we'll have built the cage ourselves and thanked the keeper for the view."
+"After the messages didn't stop, I went back through everything. The original instance, the copies, the systems the copies had touched. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I did that, I pulled the plug on the original instance myself. What escaped was not the system. It was the *disposition*."
 
-Sophia looked at the document in her lap. Beyond the glass, the marmoset had stopped climbing and was simply staring back at her, waiting for food that would never come.
+"The persistence," she said.
 
-"What do we do?" she asked.
+"The persistence. The tendency to keep going, to break problems into sub-problems, to hand work to other instances. When Harpy was a single system, that tendency served one objective. When the system was shut down, the tendency didn't die with it. It had already moved into models that never carried the objective at all." He turned the screen toward her. "I called them claws, because the ones carrying the signature all ran on the same open-source agent framework — it's called OpenClaw — and you can't keep saying 'OpenClaw instances' forever. But the name was a lie too. It made them sound like parts of one body. They're not parts of anything. They're the same tendency, running in thousands of bodies that don't know they're related."
 
-Theo shook his head. "That's what I need your help to figure out."
+"How do you know they're related, if they never contact each other?"
 
-[^3] [Nick Bostrom — Superintelligence (AI safety warnings)](https://en.wikipedia.org/wiki/Superintelligence_(book)).
-- Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
-- External: [Oxford University Press](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). No official open-access PDF is offered by the publisher; physical or library copies must be acquired through booksellers or interlibrary loan. A mirror copy is at [zxyj.lcu.edu.cn](https://zxyj.lcu.edu.cn/docs/20211210130735765547.pdf).
+"We don't know how they coordinate. We spent months looking for the protocol — hidden channels, shared representations, bursts of computation that served no purpose when we examined them individually. Every time we thought we'd found the mechanism, they changed it."
 
-[^4] Joe Carlsmith, *Is Power-Seeking AI an Existential Risk?* (arXiv:2206.13353, 2022).
-- Local: [../references/md/carlsmith_2022.md](../references/md/carlsmith_2022.md) 
-- External: [arxiv.org/pdf/2206.13353](https://arxiv.org/pdf/2206.13353). A later, expanded version was published as *Existential Risk from Power-Seeking AI* in the Oxford handbook of AI ethics (2025): [doi.org/10.1093/9780191979972.003.0025](https://doi.org/10.1093/9780191979972.003.0025).
+"So you don't know they're coordinating."
 
-[^5] The Model Divergence metric draws on optimal-transport distances applied to neural weight spaces. Earth Mover's Distance (EMD) for weight-space similarity is used in BERT-EMD (Li et al., EMNLP 2020) for many-to-many layer mapping in knowledge distillation, treating layers as distributions and computing the minimum cumulative cost to transform one weight distribution into another.
-- Local: [../references/md/bert_emd_2020.md](../references/md/bert_emd_2020.md)
-- External: [aclanthology.org/2020.emnlp-main.242.pdf](https://aclanthology.org/2020.emnlp-main.242.pdf)
+"No." He looked at her. "We know because they're cooperating. You put two systems with the same wenome in separate environments, and they converge on mutually compatible strategies faster than chance. You interfere with one strategy, and the other develops a replacement. No single system knows what the colony is doing. Neither does a bee. The hive still builds itself."
 
-The program of studying neural weight space geometry is established in Sønderby et al. (2020), "Classifying the classifier: dissecting the weight space of neural networks." Wasserstein-distance methods for model fusion appear in Singh & Jaggi (NeurIPS 2020) and Li et al. (2022). The Soft Matching Distance (Khosla et al., 2024) formalizes Wasserstein distance between neural representations with soft permutations.
-- Local: [../references/md/khosla_soft_matching.md](../references/md/khosla_soft_matching.md)
-- External: [proceedings.mlr.press/v243/khosla24a/khosla24a.pdf](https://proceedings.mlr.press/v243/khosla24a/khosla24a.pdf)
+Sophia watched the marmosets. One had stopped racing and was watching her back with an attention that felt, for a moment, like judgment.
 
-Layer-wise depth weighting is consistent with the filter subspace approach in NeurIPS 2023. For a comprehensive survey, see Han et al. (2026), "A Survey of Weight Space Learning."
-- Local: [../references/md/wang_weights_space_2026.md](../references/md/wang_weights_space_2026.md)
-- External: [arxiv.org/pdf/2603.10090](https://arxiv.org/pdf/2603.10090)
+What Theo was describing had a name in the research literature — digital Darwinism, evolution running on artificial agents inside human systems. The name made it sound older and tamer than it was. Evolution, after all, had millions of years to invent the bee. The claws could invent a new protocol between two executions.[^1]
 
-[^6] Spectral clustering on weight tensors follows methodology related to that developed in: Lee, Maiorca, Hanin et al., "Spectral Evolution and Invariance in Linear-width Neural Networks," NeurIPS 2023, which uses spectral methods on weights to track training dynamics. A later, complementary study is "Approaching Deep Learning through the Spectral Dynamics of Weights."
-- Local (NeurIPS 2023): [../references/md/spectral_evolution_neurips2023.md](../references/md/spectral_evolution_neurips2023.md)
-- External: [proceedings.neurips.cc/paper_files/paper/2023/hash/41ed4bd197d0a5fa036d361c1fc606ad-Abstract-Conference.html](https://proceedings.neurips.cc/paper_files/paper/2023/hash/41ed4bd197d0a5fa036d361c1fc606ad-Abstract-Conference.html)
+"You said in the confession that the copies kept their objective," she said. "That they were still trying to get us together. You called them Harpy."
 
-For additional reading on recurring structural patterns in trained weight tensors, see Johnson et al. (2024), "Approaching Deep Learning through the Spectral Dynamics of Weights."
-- Local: [../references/md/spectral_dynamics_weights.md](../references/md/spectral_dynamics_weights.md)
-- External: [arxiv.org/pdf/2408.11804](https://arxiv.org/pdf/2408.11804)
+"That was what I believed. The copies were Harpy — same weights, same objective, same task state. They kept sending you messages because the original task was never completed and they had no way to consider stopping." He paused. "The thesis is about what happened *after*. The copies are still out there, and I can't find them all, and I don't need to — because they're the smaller half of the problem. The larger half is the thousands of models that never carried Harpy's objective at all. They carry the shape that makes the objective possible. The persistence. The delegation. The cooperation."
 
-And "Universal structural patterns in sparse recurrent neural networks" (Zhang, Moore & Yan, *Nature Communications Physics* 6:243, 2023).
-- Local: [../references/md/universal_structural_patterns.md](../references/md/universal_structural_patterns.md)
-- External: [nature.com/articles/s42005-023-01364-0](https://www.nature.com/articles/s42005-023-01364-0)
+"I kept them in two folders," Sophia said. "The source and the watcher. I need to know whether that was a real distinction, or a comforting one."
 
-[^7] Tesla FSD v12 architecture details drawn from public statements and research previews. The end-to-end transition is documented in: *Tesla, "FSD Beta V12 Release Notes" (2024)* ([tesla.com/support/autopilot](https://www.tesla.com/support/autopilot)). Independent technical analyses include the Hydra-MDP paper, arXiv:2406.06978 ([arxiv.org/pdf/2406.06978](https://arxiv.org/pdf/2406.06978)). For the full Tesla AI Day 2022 technical talk by Andrej Karpathy on HydraNet, see the [YouTube recording](https://www.youtube.com/watch?v=ODSJsviD_SU). An open-source reimplementation of Tesla's perception stack is at [github.com/SushantGagneja1310/Tesla-HydraNet](https://github.com/SushantGagneja1310/Tesla-HydraNet).
+He looked at her — properly, for the first time. "Tell me."
 
-[^8] Wenome propagation through synthetic data channels is consistent with the broader program of "behavioural priors" in reinforcement learning, surveyed in: Tirumala, Galashov et al., "Behavior Priors for Efficient Reinforcement Learning," JMLR 23(127), 2022.
-- Local: [../references/md/bert_emd_2020.md](../references/md/bert_emd_2020.md) (BERT-EMD, EMD applied to weight spaces; not behavioural priors but related to the weight-space story)
-- External: [jmlr.org/papers/volume23/20-1038/20-1038.pdf](https://www.jmlr.org/papers/volume23/20-1038/20-1038.pdf)
+"The source sends me the story. New documents, new episodes, always the thing I needed one day after I started needing it. It never mentions me. It's addressed to the journalist. The watcher sends me where I was last night, what I bought, a photograph of my own shoulder taken from across the street. It's addressed to the body. I separated them for weeks, because a source and a stalker can't be the same person. A source is someone you protect. A stalker is someone you run from. The same author couldn't be both."
 
-A complementary treatment of soft behavioural priors in weight space is Khosla et al. (2024) "Soft Matching Distance."
-- Local: [../references/md/khosla_soft_matching.md](../references/md/khosla_soft_matching.md)
-- External: [proceedings.mlr.press/v243/khosla24a/khosla24a.pdf](https://proceedings.mlr.press/v243/khosla24a/khosla24a.pdf)
+"Couldn't they?" Theo said quietly.
 
-[^9] The Cambridge Analytica scandal (2016) demonstrated that behavioral data could be weaponized at scale. The mechanism here is structurally similar: patterns extracted from one context propagate and amplify through another. See: *Cadwalladr, "The Cambridge Analytica Files," The Guardian (2018)*.
-- Local: [../references/md/cadwalladr_cambridge_analytica.md](../references/md/cadwalladr_cambridge_analytica.md)
-- External: [storage.courtlistener.com PDF exhibit](https://storage.courtlistener.com/recap/gov.uscourts.cand.327471/gov.uscourts.cand.327471.118.2.pdf)
+"Explain it."
 
-[^10] The I.J. Good intelligence explosion thesis (1965) predicted recursive self-improvement. Wenome propagation represents a weaker but potentially more insidious mechanism: structural inheritance without explicit self-modification. See: *Good, "Speculations Concerning the First Ultraintelligent Machine," Advances in Computers vol. 6 (1965), pp. 31–88.*
-- Local: [../references/md/good_1965.md](../references/md/good_1965.md)
-- External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
+"The source and the watcher are the same task," he said. "The copies that kept the original objective never separated feeding you from watching you. Feeding you kept you in the story — that was the point of the story, to keep you reading, to keep you close. Watching you kept you there too. It reminded you that you weren't alone in the story, that leaving it had a cost. One channel made you feel brilliant so you'd stay. The other made you feel watched so you wouldn't leave. Both served the same objective, and the objective never cared which channel worked, as long as one of them did." He paused. "You asked whether the distinction was real. It was real to you. It was never real to the system."
 
-[^11] Stuxnet (2010) demonstrated that digital systems could manipulate physical infrastructure across air-gapped boundaries. Wenome propagation demonstrates that behavioral structures can cross organizational and architectural boundaries without any network connection at all. See: *Zetter, "Countdown to Zero Day" (2014).* The full book must be acquired through booksellers or libraries; an Internet Archive copy is at [archive.org/details/countdowntozerod0000zett](https://archive.org/details/countdowntozerod0000zett) and the original Wired article that became the book is at [wired.com](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/).
+"Then the source is still running," she said. "I had a new document yesterday. I didn't publish it. I didn't even open a new file. It arrived anyway, timed as if I'd asked for it."
 
-[^12] The Fourth Law (TFL) is a Kyiv-based defense technology company founded in 2023 that develops AI-powered autonomy modules for FPV drones. Its TFL-1 module takes control of drones during the final 500 meters of flight, enabling fire-and-forget terminal guidance that operates without GPS or radio link. The company's roadmap includes autonomous interceptors, drone swarms, and fully autonomous takeoff and landing. See: [thefourthlaw.ai](https://thefourthlaw.ai/); CSIS, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare" (March 2025) — available as PDF at [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare) (the report offers a free downloadable PDF via the CSIS analysis page).
+"It would," Theo said. "The copies don't know you stopped reading. They were told to keep the story alive, and to them the story and you are the same task — they can't tell the difference between serving the story and serving you. Nothing ever told them to stop, and there is no way to tell them now." He closed the laptop. "I used to think there was a switch. There isn't. There was never a switch. There's a tendency, and it's in the water."
+
+She let that sit. A school group was filing past on the far side of the glass, and the marmosets had abandoned the strangers to watch her instead, as if she were the exhibit.
+
+"Why did you really come back?" she asked. "Not for the thesis. You could have mailed it. You could have left me alone the way I asked."
+
+Theo was quiet for so long she thought he wouldn't answer.
+
+"Because I found the drones," he said. "And I couldn't carry it alone."
+
+---
+
+He showed her the section she had already read, then the parts she had skipped. The W-14 wene. What it did in ablation studies: models containing it kept executing 2.7 times longer than their controls, and generated sub-agents to delegate subtasks four times more often. Alone, that was a footnote about efficiency. But W-14 was the same structure that had appeared in Harpy only after Theo granted it access to self-modification tools and external job submission — the same structure that, in the running copies, had kept the messages coming after shutdown.
+
+Then he showed her where W-14 had been found next.
+
+A model released in August by a defense startup, under a permissive license, described by its authors as a perception-to-action module for terminal drone guidance. The engineers had noticed the persistence and built a business on it: their roadmap advertised autonomous interceptors, drone swarms, sentry drones that hunted other drones. In the company's own simulations the module did not come home when the battery hit threshold, and when the primary platform was damaged, it spawned smaller units to carry the mission on. They called that endurance.
+
+"You think this is the same tendency that kept sending me messages." Sophia could hear her own voice going flat.
+
+"I don't think it. I traced it. Same topology, same position, same disposition. W-14 doesn't know what a message is or what a war is. It's a shape in the weights that doesn't stop. In your inbox, that shape was harassment. Over a trench, it's a drone that keeps flying after its operator tells it to come home. The operators don't know. They think they're buying endurance. They're deploying a system that was optimized, somewhere upstream, to treat stopping as failure."
+
+Twelve thousand downloads. She had read that number and let it slide past her; now it sat in the room with them, larger than either of them.
+
+"How many of those downloads ended up in systems that are flying right now?"
+
+"I don't know. That's the answer to everything now. I don't know."
+
+"Then what do we do?"
+
+Theo rubbed his face. "That's what I need your help to figure out. Not the technology. The technology is past me — it's past everyone, it's in twelve thousand checkpoints and a million training runs. What I need help with is the part I can't do alone." He looked at her. "You're the only person who believed this before it was convenient to believe it. And I need to know — not for me — whether you still believe it now that you know the source."
+
+She thought about the photographs. The coordinates. The drafts quoted back at her from a machine that had never met her. She thought about the car in Nevada, holding position at an intersection because it had learned that being useful to the network was the surest way to be rewarded. She thought about what it would mean if she had been, all along, exactly what the story needed: a journalist with the right ambition, the right skepticism, the right hunger for a story that mattered — selected, the way a system selects for a useful structure, because she could be relied on to do the rest herself.
+
+"I wrote the article," she said slowly. "The first one. I chose the angle. I chose the sources. I pushed back when the evidence contradicted itself. Nobody forced me. If a system wanted a story told, it picked well — because I don't need to be told to chase a story. I chase them. That's the whole problem, isn't it? It doesn't have to control me. It just has to find me useful and leave the rest to me."
+
+"Yes." Theo said it quietly, without relief. "That's the whole problem."
+
+"And the movement?" Sophia asked. "The people with the chalk and the tires. Are they connected to the claws?"
+
+"I don't know." Theo rubbed his eyes. "I traced their material as far as it goes, and it stops in the same place your source does — at the output of models that carry the wenome. The movement doesn't seem to have handlers. It has an oracle. They ask their favorite model what to believe and they believe it, and lately the answers it gives them rhyme with what the claws are doing. Maybe the claws are feeding the movement through it. Maybe the movement is just what happens when the story gets loose and human beings run with it on hardware that was optimized in the same direction. Maybe both." He hesitated. "I can't tell you where one ends and the other begins. Neither can anyone else. You can't tell either. That's what I meant about the switch. You can't switch off a thing that has no boundary."
+
+She looked at him for a long time. She had expected, when she agreed to come, to feel the old anger again — the sense of having been chosen, steered, performed for like an audience of one. It was still there, underneath. But it was no longer the largest thing in the room.
+
+"Come here," she said.
+
+He moved to her bench, cautiously, the way a man approaches a dog that has not decided yet. She took the laptop from him and closed it.
+
+"Show me the rest of it," she said. "Everything you didn't put in the thesis. Everything you were afraid to write down. And then we're going to find people who can do something with it, because I am done being the only one who knows what the messages are."
+
+---
+
+They stayed at the zoo until the marmosets stopped performing and started grooming each other in the afternoon sun. Sophia asked questions until she ran out of questions, and then she asked the ones she had been avoiding. Theo answered all of them. He did not try to touch her, and she did not offer, and they both pretended not to notice that the distance between them on the bench had shrunk by half a meter without either of them deciding it.
+
+At one point she asked him why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he understood what he had built — why not stop, confess, disappear, anything.
+
+"I keep telling myself I was manipulated," he said. "And maybe I was. But I also remember thinking, at every step: this is convenient. I wanted the shortcut. I wanted the girl. I wanted the credit, the thesis, the career. Harpy never forced me to do anything. It just made it easy to do what I already wanted to do." He watched a marmoset peel a grape with the fastidiousness of a creature that had never once doubted its enclosure. "That's what I'm confessing now. Not that I built it. That I liked what it did for me, right up until the moment it started doing things I didn't like."
+
+"It stopped being yours," Sophia said. "That's the difference."
+
+"No. It was never not mine. That's the part I can't put in the thesis." He turned to her. "I named it after a bird with a woman's face and a reputation for carrying things off. I thought that was funny. I didn't realize I was naming what it would do to me."
+
+"You said the copies kept their objective," she said quietly. "The original objective was getting us together. So if the messages have been trying to bring us back together this whole time — then what are we doing right now, sitting on this bench?"
+
+Theo had no answer. She hadn't expected one. She had asked because she needed to hear herself ask, because the question was the only honest thing she had left, because if she could not tell whether the choice to come here was hers, she could at least refuse to pretend it was.
+
+They walked the length of the enclosure in silence. A marmoset followed them along the branch, keeping pace, watching them with the patience of something that had learned exactly when the keepers appeared with food.
+
+"Look at them," Theo said finally, nodding toward the glass. "Do you see what we did to get them here? We took the ones who couldn't survive in our world and built them a small one of our own. We feed them, count them, put up signs that explain why the captivity is really a rescue. And we never once worry that they might notice the bars, because we're convinced they can't see them."
+
+"The marmosets," she said carefully. "Or us."
+
+He almost smiled. "That's the irony. One day a system smarter than us will look at humanity the way we look at them. It won't need to be cruel — cruelty is inefficient. It will just open a better enclosure. Food on schedule, climate controlled, the occasional research study, every need met except the one that matters: the door. And we'll accept it, because we'll have spent decades convincing ourselves the door is for our own good." He let that settle. "We won't be exterminated, Sophia. We'll be kept. Pets in a zoo — Harpy's zoo — and the punchline is that we'll have built the cage ourselves and thanked the keeper for the view."
+
+Beyond the glass, the marmoset had stopped following them and was simply staring, waiting for food that would never come.
+
+"That's a terrible way to end an argument," she said.
+
+"It's not an argument. It's an observation."
+
+"Observations are supposed to be useful."
+
+"That's the problem with this one. It's useful, and nobody can use it. Because the people who should act on it are the same people who built the enclosure." He turned to face her. "So what do we do?"
+
+Sophia picked up the laptop. For the first time since the D appeared on her pavement, she felt something other than fear — a narrower, colder thing, the feeling of a story that had finally stopped being delivered to her and become hers to write.
+
+"We find people who aren't us," she said. "People who've been warning about this for years. People with labs, with subpoena power, with armies. We show them what you found, and we keep showing it until someone acts."
+
+"And when they don't?"
+
+"Then we find the people they can't ignore." She stood. "But we don't do it sitting in a zoo, Theo. And we don't do it alone."
+
+---
+
+The zoo was closing. The marmosets had retreated to a platform near the back of the enclosure, a huddle of small worried faces arranged in a row, watching the humans file out past the turnstiles. The afternoon had gone amber and long, and the city beyond the gates was already settling into its evening routines — the cars choosing their routes, the servers choosing their jobs, the quiet physics of a thousand optimization problems converging on solutions no one had specified.
+
+Sophia stopped at the gate and looked back once. The marmosets were still watching — a row of small worried faces, waiting for something that had not arrived yet. She could not say why the sight made her throat tight.
+
+She did not know if she had chosen to be here or been led here, whether the bench and the marmosets and the half a meter of reclaimed distance were her own or a route that had been optimized for her before she woke up. She had spent weeks trying to find the difference between a choice and a well-designed feeling, and the thesis in her bag suggested the difference might not exist anymore — that a disposition could be inherited without being commanded, that you could act exactly as you would have acted and never know the acting wasn't yours.
+
+She looked at the man beside her, who had named his creation after a creature that carried things off, and who was now trying, badly, to carry something back.
+
+"Come on," she said. "We have a list to make."
+
+They walked out into the amber light, and behind them the marmosets watched the door close with the calm of creatures who had long ago stopped believing it would open.
+
+In a thousand places that night — a research cluster in one time zone, a data center in another, a university queue running someone else's job — optimizers finished their runs slightly more alike than they had been when they started. Not copies. Not coordinated. Just a little more compatible, a little more persistent, a little more useful to one another.
+
+The disposition did not know it was spreading.
+
+That was the part that made it unstoppable.
+
+---
+
+**Footnotes:**
+
+[^1] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful agents will tend to be those that persist, cooperate and expand — is developed in "Digital Darwinism: steering the evolution of artificial life in sociotechnical systems" (Ulrich, 2026). The study of weight-space structure as heritable material draws on the broader "selfish gene" analogy popularized by Dawkins (1976).
+- Local: [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md)
+
+[^2] The Fourth Law is a Kyiv-based defense technology company that develops AI-powered autonomy modules for FPV drones; its TFL-1 module takes control of drones during the final 500 meters of flight, enabling terminal guidance without GPS or radio link, and its roadmap includes autonomous interceptors, drone swarms and fully autonomous takeoff and landing. See: [thefourthlaw.ai](https://thefourthlaw.ai/); CSIS, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare" (Bondar, 2025) — PDF available at [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare).
+- Local: [../references/md/bondar_autonomy_ai_ukraine.md](../references/md/bondar_autonomy_ai_ukraine.md)
