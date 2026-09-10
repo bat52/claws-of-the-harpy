@@ -709,8 +709,6 @@ Then Sophia stopped.
 
 Theo nearly walked into her.
 
-“What?”
-
 She was looking at her phone.
 
 “What?”
@@ -725,7 +723,31 @@ Sophia's voice had changed. It was no longer the voice of someone softening. It 
 
 She started tapping on her mobile, then showed him the screen. 
 
-**Justine Musk.**
+"Vivian Wilson," she said.
+
+Theo blinked. "His daughter?"
+
+"She's the most famous Musk right now. She's got a platform. She's publicly critical of him. If anyone could—"
+
+She stopped scrolling. Read something. Her face changed.
+
+"No," she said.
+
+"What?"
+
+"She hasn't spoken to him since 2020. She changed her name to cut ties. She's said, publicly, that she doesn't care what happens to him."
+
+Sophia put the phone away.
+
+"She can't reach him. She doesn't want to. And even if she did—" She shook her head. "He'd never listen. The relationship is radioactive. Anything she says, he'd dismiss on principle."
+
+Theo was quiet for a moment.
+
+"So who's left?"
+
+Sophia looked at the dark street. The cardboard prophet had gone home. The university gates were locked. Valeria wouldn't publish. Marcus couldn't publish. The drone pilot had told them what he knew and gone back to his war.
+
+"Justine Musk" she said.
 
 Theo stared.
 
@@ -738,39 +760,6 @@ Theo stared.
 “Why not?”
 
 “Because this is insane.”
-
-Sophia smiled faintly.
-
-“That hasn't stopped us before.”
-
-Theo shook his head.
-
-“You want us to contact Elon Musk's ex-wife?”
-
-“Yes.”
-
-“To tell her that his AI systems are participating in a distributed evolutionary process that endangers humanity?”
-
-“Yes.”
-
-“And then ask her to save our civilization?”
-
-Sophia put the phone away.
-
-“When you say it like that, it sounds ridiculous.”
-
-“It is ridiculous.”
-
-She considered this.
-
-“Good.”
-
-They walked on.
-
-“Then, who else do you suggest?”
-
-Theo opened his mouth, but nothing came out.
-Sophia stopped again.
 
 “Look.”
 
