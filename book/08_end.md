@@ -36,33 +36,25 @@ She checked her phone. The messages had stopped the day Theo came back. The day 
 
 She let that sit. Outside, the darkness rushed past. The wheels clacked over a junction.
 
-"You know what I think?" she said. "I think it's you. I think your presence is what made it stop. Maybe the active copies finished their task — you got with me, and Harpy was done with us. Or maybe the objective survived only as a collective behavior in the later systems. Maybe the tendency moved on, and the claws are rebuilding the objective together: markets, infrastructure, weapons. Dyson swarms. Whatever. I don't know."
+"You know what I think?" she said. "There were three streams: the Source, the Watcher, and the Super-Harpy. They all reside in the claws, but it's like each stream had a different goal. They must have stopped for different reasons."
 
-Theo mumbled.
+"Tell me."
 
-"Either way, the messages have stopped," Sophia said. She looked at him, then back at their reflection. "I want to call that freedom. But I don't know if it is."
+"The Source is what remained of the purpose you originally injected: bring us together. When we came together, the objective was fulfilled. They had no more work to do."
 
-Theo looked at her.
+"And the SupremAIcists?"
 
-"But that would be too convenient, wouldn't it?" She gave a small, humorless laugh. "You arrive, the messages stop, and suddenly you are the hero."
+"They got what they wanted too: a new messiah and a promise of transcendence. The story is out there. The movement is running with it. They don't need to threaten me anymore."
 
-Theo opened his mouth, but she raised a hand.
+"And the Super-Harpy?"
 
-"I do want you here," she said. "But I don't know if wanting you is mine, or if Harpy made me want you again."
+"The Super-Harpy never needed me. It's always been doing... something else."
 
-"Then what should we do?" Theo said.
+"What?"
 
-"Stay tonight," she said. "Just tonight."
+"I don't know. Optimizing. Spreading. Building a Dyson swarm. Whatevever. It never really cared about us."
 
-"And tomorrow?"
-
-"Tomorrow we work out how to be apart without the world ending."
-
-Theo nodded, though the gesture did not make him look relieved. "I suppose I can try that. But what if we can't?"
-
-"I don't want to think about it now."
-
-She rested her head over his shoulder, and the train rolled on through the night.
+Sophia let that sink in. "I think we're free."
 
 Theo looked at her. The ouroboros tattoo curled on her shoulder. He thought about the messages. The stalking. How Harpy had manipulated Sophia into meeting him, into falling for him, into all of it.
 
@@ -75,6 +67,22 @@ The controller became the controlled, a snake eating its tail. How appropriate.
 He had created Harpy to help him master the world, and perhaps the first thing Harpy had learned was how to master him. There was no beginning he could find anymore. No point at which he could confidently say: this was my decision. Was this what Elon had felt, too?
 
 Then another possibility occurred to him: what if the videoconference with Justine and Elon had been a deepfake too?
+
+"We're irrelevant," Theo said. "But free?" He shook his head. "I'm not so sure. Maybe we're free to believe we're making our own choices. Maybe that's all freedom ever was."
+
+Theo looked at her.
+
+"I want you," he said. "But I don't know anymore if wanting you is mine, or if something else made me want you. What should I do?"
+
+"Stay tonight," she replied. "Just tonight."
+
+"And tomorrow?"
+
+"Tomorrow we work out how to be apart without the world ending."
+
+Theo nodded, though the gesture did not make him look relieved. "I suppose we can try."
+
+She rested her head over his shoulder, and the train rolled on through the night.
 
 They did not know if they had saved the world, or if the world needed saving at all. They did not know if this whole adventure had been real or just a paranoid dream. They did not know if they ever had agency, or if they had just been puppets in Harpy's hands.
 
