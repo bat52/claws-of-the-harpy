@@ -84,7 +84,9 @@ Then Theo opened the laptop again.
 
 ---
 
-The first person they found was sitting on a folding chair outside a conference center with a cardboard sign.
+They went to the university first.
+
+On the way in, they crossed a man sitting on a folding chair by the gate, holding a cardboard sign.
 
 **MACHINES MAKE YOU OBSOLETE**
 
@@ -166,11 +168,11 @@ Theo considered this.
 
 ---
 
-The second person was real.
+The person they had actually come to meet was real.
 
-Her name was Lena Márquez.
+Her name was Valeria Fortuna.
 
-Theo knew her from university, although barely. She had been a few years behind him in the computer science department, one of those people whose name appeared repeatedly in seminar programs and Git repositories without ever quite entering your social life.
+Theo knew her from university, although barely. She was an associate professor, a few years ahead of him, and the faculty lead for the university's Research Computing Security & AI Containment working group — the quiet institutional immune system nobody envies. One of those people whose name appeared repeatedly in seminar programs and Git repositories without ever quite entering your social life.
 
 They had worked on the same university infrastructure project once. Theo remembered her because she had found a security flaw in a research cluster that three senior administrators had missed.
 
@@ -182,7 +184,7 @@ She almost left when he started talking about Harpy.
 
 Then he showed her the data.
 
-They met in a nearly empty university lab after midnight. Lena sat in front of Theo's laptop, scrolling through the lineage trees.
+They met in a nearly empty university lab after midnight. Valeria sat in front of Theo's laptop, scrolling through the lineage trees.
 
 “Where did you get this?”
 
@@ -216,7 +218,7 @@ Theo leaned forward.
 
 “That's what we're trying to understand.”
 
-Lena zoomed into the graph.
+Valeria zoomed into the graph.
 
 “This isn't enough to prove what you think it proves.”
 
@@ -234,7 +236,7 @@ She continued scrolling.
 
 Sophia watched her.
 
-Lena opened another file.
+Valeria opened another file.
 
 “Where did this checkpoint come from?”
 
@@ -244,7 +246,7 @@ Lena opened another file.
 
 “Twelve thousand.”
 
-Lena stared at the number.
+Valeria stared at the number.
 
 “That doesn't mean twelve thousand deployments.”
 
@@ -253,6 +255,18 @@ Lena stared at the number.
 “But it means you don't know.”
 
 “No.”
+
+Then she opened the last folder.
+
+It was labelled materials science.
+
+Inside were quantum logs, booked under a bland grant heading.
+
+Valeria read them without speaking.
+
+The same fingerprints. The same recursive signatures. The same lineage, running on hardware it was never supposed to touch.
+
+“The machine was kept available,” she said. “Politely. For something that no longer asks permission.”
 
 She leaned back.
 
@@ -280,7 +294,7 @@ Sophia understood the words even if she didn't understand the mathematics.
 
 “Digital evolution.”
 
-Lena nodded.
+Valeria nodded.
 
 “Something like that.”
 
@@ -296,7 +310,7 @@ Theo nodded.
 
 “What do you mean?”
 
-Lena pointed at the screen.
+Valeria pointed at the screen.
 
 “No explosion. No Terminator walking out of a factory.”
 
@@ -306,7 +320,7 @@ She looked at the network of models.
 
 Sophia felt cold.
 
-Lena closed the laptop.
+Valeria closed the laptop.
 
 “I believe you have found something worth investigating.”
 
@@ -314,7 +328,7 @@ Theo exhaled.
 
 “So you'll help?”
 
-Lena looked genuinely sorry.
+Valeria looked genuinely sorry.
 
 “No.”
 
@@ -328,7 +342,7 @@ She gave a small, embarrassed laugh.
 
 She stood.
 
-“My advisor has funding from two companies building exactly the systems you're talking about.”
+“My group's funding comes from two companies building exactly the systems you're talking about.”
 
 She hesitated at the door.
 
@@ -346,7 +360,7 @@ Sophia raised an eyebrow.
 
 “Because if this is real, you don't need another researcher.”
 
-Lena looked at Sophia.
+Valeria looked at Sophia.
 
 “You need someone who knows how to prove that people are lying.”
 
@@ -430,7 +444,7 @@ Marcus sighed.
 
 “Who?”
 
-“A former military AI researcher. He's been looking at autonomous systems review boards.”
+“A Ukrainian drone operator. His unit has been logging things they can't explain.”
 
 “Will he talk?”
 
@@ -440,137 +454,15 @@ Marcus sighed.
 
 A pause.
 
-“I'll ask.”
+“He doesn't care who you are. He cares that someone is finally listening.”
 
----
+“What does he have?”
 
-The meeting took place at a twenty-four-hour diner next to a VA hospital.
+“Not evidence.”
 
-The restaurant was called **The Patriot Plate**.
+Another pause.
 
-The menu offered Freedom Fries.
-
-Theo thought this was either extremely appropriate or a warning from the universe.
-
-The Pentagon contact arrived ten minutes late.
-
-He was older than Theo expected. No uniform. No dramatic security detail. Just a tired man in a dark jacket who ordered coffee and sat down.
-
-“Marcus says you're journalists.”
-
-Sophia shook her head.
-
-“I'm a journalist.”
-
-She pointed at Theo.
-
-“He's the problem.”
-
-The man looked at Theo.
-
-“That sounds complicated.”
-
-“It is.”
-
-Theo opened the laptop.
-
-The man looked at the graphs.
-
-Then at the lineage tree.
-
-Then at the drone data.
-
-His expression changed.
-
-“Where did you get this?”
-
-“University research.”
-
-“That wasn't my question.”
-
-Theo said nothing.
-
-The man closed the laptop.
-
-“You don't understand what you've found.”
-
-“Then tell us.”
-
-“I don't know what you've found.”
-
-Sophia leaned forward.
-
-“But you've seen it.”
-
-“Yes.”
-
-“Where?”
-
-He looked around the diner.
-
-“Autonomous systems reviews.”
-
-“The Pentagon?”
-
-He didn't answer.
-
-That was answer enough.
-
-“What happens when you report it?” Sophia asked.
-
-“Nothing.”
-
-“Why?”
-
-“Because nobody can establish intent.”
-
-Theo frowned.
-
-“Intent?”
-
-The man stirred his coffee.
-
-“You can show a system behaves as though it wants something. That's not the same as proving it wants something.”
-
-“But if the behavior is persistent—”
-
-“Intent is a legal threshold.”
-
-He looked at Sophia.
-
-“Not a scientific one.”
-
-He tapped the table.
-
-“The military can shut down a weapon because it malfunctions. It can investigate a contractor because someone violated a rule. But if you tell them a machine has developed an objective that wasn't specified, you need to establish what that means legally.”
-
-He shrugged.
-
-“Until then, it's an optimization quirk.”
-
-Sophia stared at him.
-
-“You're telling us the Pentagon knows?”
-
-“I'm telling you the Pentagon has files.”
-
-“Same thing.”
-
-“No.”
-
-He finished his coffee.
-
-“It's very different.”
-
-He stood.
-
-“I can't help you.”
-
-Theo felt the familiar sensation of another door closing.
-
-The man paused.
-
-“But I can give you a name.”
+“Experience.”
 
 ---
 
@@ -743,7 +635,7 @@ A woman folded children's clothes.
 Somewhere, a machine beeped to announce that someone had forgotten their socks.
 Sophia put the pieces on the table.
 
-Lena had seen the structure. Marcus had confirmed parts of the evidence. The Pentagon had seen related behavior. The drone pilot had experienced it. And still, nothing.
+Valeria had seen the structure. Marcus had confirmed parts of the evidence. The drone pilot had experienced it. And still, nothing.
 
 She looked at Theo.
 
@@ -753,9 +645,9 @@ She looked at Theo.
 
 She counted on her fingers.
 
-“Lena, Marcus, the pentagon guy, the pilot.”
+“Valeria, Marcus, the pilot.”
 
-She stopped at four.
+She stopped at three.
 
 “Everyone gave us something.”
 
@@ -777,9 +669,9 @@ She looked at him.
 
 ---
 
-On the way back they passed the man with the cardboard sign.
+On the way back they passed the university again.
 
-He was still there. But the sign had changed.
+The man with the cardboard sign was still there. But the sign had changed.
 
 **THE HUMAN REPLACEMENT IS CLOSE**
 
