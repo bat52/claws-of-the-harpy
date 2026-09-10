@@ -30,7 +30,7 @@ Theo blinked. "What?"
 
 "Wait. When?"
 
-She checked her phone. The messages had stopped the day Theo came back. The day he'd shown up at that coffee shop with his tablet and his even crazier story. The day they'd started working together to stop the Claws of the Harpy.
+She checked her phone. The messages had stopped the day Theo came back. The day he'd shown up at the zoo. The day they'd started working together to stop the Claws of the Harpy.
 
 "After you came back." Sophia looked at him. "It stopped when you came back."
 

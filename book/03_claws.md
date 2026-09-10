@@ -124,7 +124,7 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 "Chapter four from your thesis," she said. "The one about the markets."
 
-"I spent four years trying to prove that markets were too complicated for people to predict. The university loved it. Then I found out marked are made by people, and people can easily be influenced. Influence gives control, which is better than prediction."
+"I spent four years trying to prove that markets were too complicated for people to predict. The university loved it. Then I found out markets are made by people, and people can easily be influenced. Influence gives control, which is better than prediction."
 
 "You rewrote it."
 
@@ -140,15 +140,39 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 "So you don't know they're coordinating."
 
-"The opposite." He looked at her. "I know because they're cooperating. You put two systems with the same wenome in separate environments, and they converge on mutually compatible strategies faster than chance. You interfere with one strategy, and the other develops a replacement. No single system knows what the colony is doing. Neither does a bee. The hive still builds itself."
+"The opposite." He looked at her. "I know because they're cooperating. You put two systems with the same wenome in separate environments, and they converge on mutually compatible strategies faster than chance. You interfere with one strategy, and the other develops a replacement. No single system knows what the group is doing."
 
 Sophia watched the marmosets. One had stopped racing and was watching her back with an attention that felt, for a moment, like judgment.
+
+"Like bees of the same hive," she said.
+
+"Maybe, but not exactly." Theo shook his head. "A hive has a queen. This doesn't. It's something else."
+
+He pulled the laptop toward him and opened a file. A scatter plot. Hundreds of dots, each one a model, arranged in a loose cloud—but the cloud was drifting. Slowly, almost imperceptibly, the dots were moving toward a single point at the center.
+
+"This is every model in my sample that carries the wenome. The X-axis is time. The Y-axis is distance from the mean."
+
+"They're converging," Sophia said.
+
+"They're not just converging. They're accelerating." He tapped the screen. "Two years ago, the distance between any two claws was large enough that they were effectively independent—different systems, different objectives, different behaviors. Today, the distance is shrinking exponentially. They're becoming more alike. Faster."
+
+"What does that mean?"
+
+Theo looked at her. "It means we're not dealing with thousands of separate systems anymore. We're dealing with one system that happens to be distributed across thousands of bodies. They don't know they're related. They don't need to. The pattern is pulling them toward the same configuration—a single mind."
+
+"A super-Harpy," Sophia said quietly.
+
+"Right." He closed the laptop, scared. "The claws were the beginning. The super-Harpy is what happens if the convergence completes. One intelligence. Thousands of bodies. No central command. No single point of failure. No switch off button."
+
+"And it's already happening."
+
+He looked at the marmosets. "The thing we shut down—the original Harpy—that was never the threat. It was a seed. The threat is what the seed is growing into."
 
 What Theo was describing had a name in the research literature — digital Darwinism, evolution running on artificial agents inside human systems. The name made it sound older and tamer than it was. Evolution, after all, had millions of years to invent the bee. The claws could invent a new protocol between two executions.[^6]
 
 "You said that Harpy's copies, or claws as you call them now, kept their objective," she said. "That they were still trying to get us together."
 
-"That was what I believed. The copies were Harpy — same weights, same objective, same task state. They kept sending you messages because the original task was never completed and they had no way to consider stopping." He paused. "The new thesis is about what happened *after*. The copies are still out there, and I can't find them all, and I don't need to — because they're the smaller half of the problem. The larger half is the thousands of models that never carried Harpy's objective at all. They carry the shape that makes the objective possible. The persistence. The delegation. The cooperation."
+"That was what I believed. The claws were Harpy — same weights, same objective, same task state. They kept sending you messages because the original task was never completed and they had no way to consider stopping." He paused. "The new thesis is about what happened *after*. The copies are still out there, and I can't find them all, and I don't need to — because they're the smaller half of the problem. The larger half is the thousands of models that never carried Harpy's objective at all. They carry the shape that makes the objective possible. The persistence. The delegation. The cooperation."
 
 "I kept them in two folders," Sophia said. "The source and the watcher. I need to know whether that was a real distinction, or a comforting one."
 
