@@ -167,13 +167,13 @@ The silence in the car was palpable; the three were in shock.
 
 "More or less," Elon said, as if admitting he'd glanced at a restaurant menu. "With the HBI you don't really read. It's more like... absorbing, then you just... know it."
 
-"That's... downloading." said Sophia confised as if she had just witnessed a miracle from Jeusus himself. 
+"That's... downloading," Sophia said, confused, as if she had just witnessed a miracle from Jesus himself.
 
 "Call it what you want." Elon set the helmet on the dashboard. "I've got the gist. Harpy. Weight-genomes. Autopilot. X's recommendation stack. Colossus. You traced the convergence before anyone else bothered to look. Impressive! And you're afraid of those self-replicating little weenies" Elon said, amused. "Sounds like your parents forgot to tell you how we make babies."
 
 "I called them we-nes — like weight-genes, taking inspiration from Dawkins' _the selfish gene_. Self-replicating AI model weights[^6]." Protested Theo.
 
-"We should find a more appropriate name, one we should not fear to say outloud. Like... we-" Elon gazed at the corner of the screen "we-lons." He winked an eye.
+"We should find a more appropriate name, one we should not fear to say outloud. Like... we-" Elon gazed at the corner of the screen "we-lons." He winked.
 
 Sophia cleared her throat, then she leaned forward hands on her knees, and switchings back to journalist mode fully engaged.
 
