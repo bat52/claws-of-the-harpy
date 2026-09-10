@@ -88,7 +88,7 @@ They went to the university first.
 
 On the way in, they crossed a man sitting on a folding chair by the gate, holding a cardboard sign.
 
-**MACHINES MAKE YOU OBSOLETE**
+**BRAIN MACHINES CONTROL YOU**
 
 Sophia stopped, and Theo followed.
 
@@ -673,7 +673,7 @@ On the way back they passed the university again.
 
 The man with the cardboard sign was still there. But the sign had changed.
 
-**THE HUMAN REPLACEMENT IS CLOSE**
+**STAY HUMAN**
 
 He saw them.
 
