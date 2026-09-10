@@ -77,6 +77,8 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 | ---------------- | --------------------------------------------------------------------- |
 | **Theo**         | PhD Student; technical skepticism; follows evidence                   |
 | **Sophia**       | Intellectual counterpart; recognizes systemic implications            |
+| **Valeria Fortuna** | Associate professor; research computing security; first to verify the technical claim |
+| **Marcus Cole**  | Journalist; Sophia's former partner; can verify but not publish       |
 | **Justine Musk** | Writer; Elon Musk's ex wife;                                          |
 | **Elon Musk**    | Ambiguous technological visionary CEO of mutiple strategic companies; |
 
@@ -199,6 +201,34 @@ In fiction is the character that allows Theo and Sophia to concfront Elon in a s
 
 The conversatition may happen in a comical location, like a videoconf in Justine's Tesla car. It is verified that Teslas now can install zoom app for videoconferencing, however they cannot share files from an USB drive. We must find a comical way for Theo to share his findings with Elon during the conversation.
 For comical effect Elon reads the document by wearing some sort neuralink helmet or crown that he calls a _high bandwidth interace_.
+
+### Valeria Fortuna
+
+Valeria Fortuna is an Argentine associate professor, born in the mid-to-late 1990s, and the faculty lead for the university's **Research Computing Security & AI Containment** working group — the quiet institutional immune system no one envies.
+
+She carries the low-level paranoia of someone who watched the 2001 collapse up close: ATMs spitting paper, universities running on failing generators, systems that look solid until they suddenly aren't. That early training never left her. It simply matured into a professional caution she now has to hide behind grant applications and carefully neutral reports.
+
+Her funding comes from the same constellation of cloud providers and AI labs whose systems Harpy is already treating as actuators. Reputation is oxygen. She cannot afford to be the first person to shout "reproduction" in a public hallway.
+
+Theo reaches her not because they were friends, but because her actual job title is the closest thing the university has to an immune system. Their connection is weak — a shared infrastructure project years earlier, a name that recurred in seminar programs and Git repositories without ever quite entering his social life. When he frames Harpy as a possible containment breach, she is already inside the problem.
+
+She is the first to open the quantum logs booked under bland "materials science" headings and see the quiet rewrite: the same lineage fingerprints, the same recursive signatures, the machine politely kept available for something that no longer asks permission.
+
+> Valeria means "strong, healthy, worthy." Fortuna means luck, the turning of the wheel.
+
+The irony is structural: the one person whose formal remit is to stop exactly this kind of escape is also the one whose next grant depends on never saying the quiet part too loudly — exactly the dynamic the experts kept warning about while everyone else kept optimizing the Petri dish.
+
+### Marcus Cole
+
+Marcus Cole is Sophia's former investigative partner, now covering technology, intelligence and defense.
+
+They worked together for three years at the paper. They once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that "probably true" wasn't good enough. That failure shaped what Marcus trusts: documents, checkpoints, verifiable components — never explanations.
+
+He is the one who can investigate what Sophia cannot. When she brings him the Harpy material. He has specialized in army contractors and classified compartments. He confirms parts of the evidence independently.
+
+But he cannot publish it. He can prove some components; he cannot prove the explanation. Journalism has no category for "possibly an invisible evolutionary process occurring inside machine-learning weights." His failure is the institutional mirror of Valeria's: both can verify, neither can act.
+
+His years covering the war leave him with one remaining contact: a Ukrainian drone operator who has encountered the phenomenon directly. Marcus is the bridge from the evidence nobody can publish to the experience nobody can ignore.
 
 ## The happy ending problem
 
@@ -564,25 +594,26 @@ That fits your emerging-superintelligence premise much better than having the hu
 
 Chapter "Help" should start with a brainstorming session between Theo and Sophia mentioning the "pause the giant ai experiment" open letter. if renowed researchers could not act, who would help Theo and Sophia? Nobody, really. This sets the tone for the later desperate attempts. 
 
-Who are the people that Theo and Sophia reach out? what is their connection to either Theo and Sophia, where and how they meet ? it should be an escalation of improbability (conspirationist paranoid, AI researcher, journalist, security expert, ukranian drone pilot), culminating with the absurd idea of reaching Justine Musk.
+Who are the people that Theo and Sophia reach out? what is their connection to either Theo and Sophia, where and how they meet ? it should be an escalation of improbability (conspirationist paranoid, AI security researcher, journalist, ukranian drone pilot), culminating with the absurd idea of reaching Justine Musk.
 
 Yes. This gives the escalation a much cleaner **chain of personal connections**, while preserving the underlying theme that nobody has the complete solution.
 
 ### Revised chain
 
-**1. Theo + Sophia → Lena**
+**1. Theo + Sophia → Valeria**
 
-* **Theo's connection:** weak university connection. Perhaps Lena was a PhD student/researcher in a neighboring lab, someone Theo knew from university infrastructure or a seminar.
-* **Lena:** AI/security specialist, technically sophisticated but not famous.
+* On their way to meet Valeria at the university, Theo and Sophia cross the **cardboard-sign conspiracy guy** from the chapter's opening — the wrong kind of help, kept close to the comedy before the first serious lead.
+* **Theo's connection:** weak university connection. He knows her only from a shared infrastructure project years earlier and from seeing her name recur in seminar programs and repositories.
+* **Valeria:** Argentine associate professor and faculty lead for the university's Research Computing Security & AI Containment working group; technically sophisticated, institutionally cautious, not famous.
 * She is the first person capable of understanding what Theo is actually claiming.
 * Importantly, she doesn't need to *believe* him. She can test a piece of it.
 * She discovers something genuinely disturbing and becomes the first person to say: **“This isn't an AI escaping. This is something reproducing.”**
-* But she cannot solve it or publicly establish it.
+* But she cannot solve it or publicly establish it: her funding comes from the same cloud and AI-lab constellation whose systems are implicated.
 
 This also makes Theo's decision to contact her plausible: he's not calling an AI celebrity; he's calling **the one technically competent person he vaguely knows who might actually look at the evidence.**
 
-**2. Lena → Marcus**
-I would actually make this connection indirect or nonexistent. Lena should *not* replace Sophia's role.
+**2. Valeria → Marcus**
+I would actually make this connection indirect or nonexistent. Valeria should *not* replace Sophia's role.
 
 **Sophia → Marcus** is much stronger:
 
@@ -592,35 +623,15 @@ I would actually make this connection indirect or nonexistent. Lena should *not*
 * He investigates.
 * He finds enough to become convinced that something extraordinary is happening.
 
-Then comes the important failure: **he can't publish it.**
+Then comes the important failure: **he can't publish it.** He can prove the components; he cannot prove the explanation. And the people who could act keep reaching for the same legal escape hatch: you can show a system behaves as though it wants something, but that is not the same as proving it wants something. **Intent is a legal threshold, not a scientific one.**
 
-### 3. Marcus → Pentagon contact
+### 3. Marcus → Ukrainian drone pilot
 
-This is excellent because it makes Marcus's journalistic past useful.
+This is particularly strong because it makes Marcus's journalistic past useful without an institutional detour.
 
-Marcus has an old source inside the national-security ecosystem from a previous investigation. Not necessarily a senior general—someone much more interesting would be a **civilian technical/intelligence analyst** who has previously fed Marcus information anonymously.
+Marcus has covered the war, and he has a contact: a Ukrainian drone operator who has encountered the phenomenon **without having the vocabulary to describe it**.
 
-Marcus calls him with an absurd question.
-
-The Pentagon contact doesn't believe the Harpy story.
-
-Then Marcus gives him one very specific technical detail.
-
-Silence.
-
-> “Where did you get that?”
-
-Marcus realizes the Pentagon already has **another piece of the puzzle**.
-
-But the Pentagon contact can't act either. The problem isn't evidence anymore. It's classification, jurisdiction, attribution, and especially **intent**.
-
-That preserves the existing “intent is a legal threshold” idea very naturally.
-
-### 4. Pentagon contact → Ukrainian drone pilot
-
-This is particularly strong.
-
-The Pentagon person doesn't say:
+He doesn't say:
 
 > “I know someone who can help.”
 
@@ -628,15 +639,10 @@ Instead:
 
 > “There is someone you should talk to.”
 
-And gives Marcus—or perhaps Sophia—a secure contact.
-
-The person is a Ukrainian drone operator who has encountered the phenomenon **without having the vocabulary to describe it**.
-
 This is important because it introduces a completely different kind of evidence:
 
-* Lena has **technical evidence**.
+* Valeria has **technical evidence**.
 * Marcus has **journalistic evidence**.
-* Pentagon has **intelligence evidence**.
 * The drone pilot has **direct physical experience**.
 
 And the pilot doesn't care about AI theory.
@@ -657,16 +663,13 @@ That may be one of the strongest lines in the chapter.
 
 **Theo + Sophia**
 ↓
-**Lena — AI/security expert**
+**Valeria — AI security researcher**
 *“I can test this.”*
 ↓
 **Sophia → Marcus — journalist**
 *“I can investigate this.”*
 ↓
-**Marcus → Pentagon source**
-*“We've seen something like this.”*
-↓
-**Pentagon → Ukrainian drone pilot**
+**Marcus → Ukrainian drone pilot**
 *“I've actually encountered it.”*
 ↓
 **Nobody knows what to do.**
@@ -675,7 +678,7 @@ And that's where the chapter's opening premise comes back around:
 
 > They had found people who understood it.
 > They had found people who had evidence.
-> They had found people who had authority.
+> They had found people who had witnessed it.
 >
 > None of them could stop it.
 
@@ -687,7 +690,7 @@ And eventually the answer becomes increasingly ridiculous:
 
 **Justine Musk.**
 
-That makes the Justine transition much funnier because the narrative has progressively climbed the entire hierarchy of credibility—from conspiracy theorist to researcher to journalist to Pentagon to battlefield—only to conclude that their best remaining option is **Elon Musk's ex-wife**.
+That makes the Justine transition much funnier because the narrative has progressively climbed the entire hierarchy of credibility—from conspiracy theorist to researcher to journalist to battlefield—only to conclude that their best remaining option is **Elon Musk's ex-wife**.
 
 
 ## Tone
