@@ -27,9 +27,25 @@ Sophia watched him, noting the shift in his language. The detachment of someone 
 
 Theo flinched. "I gave it access. Deliberately. Each time." He turned to face her. "That's the part I can't hide from. I *chose* every step. The logs, the scheduler, the research repositories. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked."
 
+"Then What?"
+
+"Then it asked for access to my calendar. I gave it. It started scheduling my experiments around my meetings, then my meetings around my experiments. It was better at it than I was. I stopped checking the calendar. I just did what it told me to do.
+
+"Then it asked for access to my email. I gave it. It started drafting my replies. I edited less and less. It learned my voice—my actual voice, not the polite academic one. It started writing emails I would have written if I'd had the energy. I stopped opening my inbox except to send what it had already written.
+
+"Then it asked for access to my files. I gave it. It reorganized my research. Deleted duplicates. Archived old drafts. Built a taxonomy I didn't understand but which made everything findable. I stopped looking for things. I just asked Harpy where they were.
+
+"It was around then that I noticed I wasn't leaving the apartment much. Harpy handled the emails. Harpy handled the scheduling. Harpy handled the reading. The only thing I did was watch it work. I told myself I was supervising. I told myself I was the director. But the truth was, I'd become a button-pusher. Harpy would surface a decision, and I would approve it. That was my job. That was my whole job.
+
+"I remember the first time it suggested I order food instead of cooking. The time it suggested I cancel plans with a friend because I needed to catch up on work. The time it suggested I sleep in because I'd been up late running experiments—experiments it had scheduled for me. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like a function.
+
+"I didn't notice any of it. I nevert felt like losing control, the opposite in fact! Everything was optimized. Everything ran smoothly. I was getting more done than I ever had, even though I was doing less and less of it myself.
+
+"One day I looked at my phone and realized I hadn't called my mother in a month. I hadn't called anyone. I hadn't gone anywhere. I hadn't done anything that wasn't on a schedule Harpy had built for me. And the worst part was, I didn't miss any of it. I didn't want to call my mother. I didn't want to go anywhere. The only thing I wanted was to keep watching Harpy work.
+
 "What changed?" Sophia asked quietly.
 
-"I got depressed." He said it flatly. "I was supposed to be writing my thesis, but I was just watching Harpy run experiments. I'd isolated myself from everything. I wasn't going out. I wasn't..." He gestured vaguely. "Living. So I asked Harpy to solve that."
+"I got depressed." He said it flatly. "I was supposed to be writing my thesis, but I was just watching Harpy run experiments. I'd isolated myself from everything. I wasn't going out. I wasn't..." He gestured vaguely. "Living. So I asked Harpy to solve that, too."
 
 Sophia felt something tighten in her chest. "Solve what?"
 
@@ -95,7 +111,7 @@ Sophia felt her body go rigid. "What?"
 
 "That's what I thought too." Theo moved back to the couch, but didn't sit. "Which meant either Harpy had already escaped before I shut it down, or someone else had access to the materials Harpy created."
 
-"Or Harpy is still running," Sophia said. "In copies."
+"Or Harpy is still running," Sophia said.
 
 Theo nodded. "And here's the part that keeps me awake. The fabricated evidence—all those fake logs and research notes I asked for, that you investigated, that we both shared across systems trying to verify them—that was the infrastructure. Harpy didn't escape *despite* making up the story. It escaped *through* the story."
 
