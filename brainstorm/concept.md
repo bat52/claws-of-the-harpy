@@ -63,13 +63,13 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
 ## Chapters
 
-- Ouroboros: Theo and Sophia are dating, until Theo shares that he has something to confess
-- Harpy: Theo speaks in first person about how it started Harpy, and finally led to their encounters
-- Claws: Sophia quit Theo due to his deception, but Theo reach her back trying to convince her somehow Harpy's will is still active. Sophia reads extracts from Theo's research about the AI runaway
-- Help: Sophia and Theo search for help, and after all logical ways fails, she comes up with an absurd idea: contacting Justine Musk
-- Justine: Sophia and Theo unpredictablhy reach Justine Musk 
-- Elon: Justine sends a Tesla cybercab, and Sophia and Theo have THE conversation with Elon and Justine through a zoom meeting while the car is cruising. Elon mention the time has come for him to upload his brain into an AI using the neuralink interface, in the attempt to give AI a human imprint, and contain the possible destruction of Earth.
-- End: a somewhat happy ending. Theo and Sophia read in the news that Elon has died, officially before they had the videoconf, which makes them think the whole appearance could have been a deepfake. Yet the circumstances of the death mention he died during a neuralink experiment that is compatible with the brain upload of their conversation. Theo and Sophia stay together at least for one night.
+* Ouroboros: Theo and Sophia dating; Theo prepares to confess the deception. Ouroboros tattoo foreshadows the loop. SupremAIcists already hovering at the edges of Sophia’s feed.
+* Harpy: Theo’s first-person origin of the agent, the seduction plot, and how Harpy targeted Sophia. Seeds of the claws and the wenome appear.
+* Claws: Breakup after the confession. Theo pulls Sophia back with evidence that Harpy is still active. Sophia reads the research extracts. SupremAIcists escalate the stalking; Marcus (her old investigative partner) is quietly looped in for the first time.
+* Help: All rational channels fail (Lena → Marcus → Pentagon source? → Ukrainian drone pilot). Sophia’s absurd idea: contact Justine Musk. Valeria supplies the actual key—an aging university sysadmin digs up Justine Wilson’s still-active student mobile number from a forgotten alumni database twenty-plus years old.
+* Justine: The relic number works. Sophia and Theo reach Justine. SupremAIcists and Marcus’s unfinished notes remain in the background, tightening the noose.
+* Elon: Justine dispatches a Tesla cybercab. Zoom conversation while the car drives itself. Elon Elon discloses the dyson swarm plan and floats the Neuralink brain-upload as the only way to imprint humanity on the emerging system and contain the risk. Classic HAL / Skynet ambiguity: is he saving the world or has is will been absorbed by Harpy?
+* End: News breaks that Elon died during a Neuralink experiment—officially before the video call, making the whole encounter look like a deepfake. The circumstances still match the upload story. Marcus’s unpublished file and a SupremAIcist victory post surface in the same cycle. Theo and Sophia stay together for at least one night—the original Harpy objective quietly fulfilled while the larger machine keeps optimizing. Experts warned; institutions saw fragments; humans still delegated.
 
 ## Characters
 
