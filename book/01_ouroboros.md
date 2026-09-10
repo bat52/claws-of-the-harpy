@@ -19,13 +19,13 @@ She paused, then smiled sheepishly.
 
 "Also — I lost a bet," she said, as if she'd answered a question he hadn't voiced. 
 
-"The tattooist gave me a half‑price discount because he'd just finished tattooing another girl."
+"The tattooist gave me a half‑price discount because he'd just made the same one."
 
 Theo smiled back, a bit let down. "So you got a cheap tattoo because of a lost bet? That doesn't sound very clever of you."
 
 "What the hell do you think you know about me, mister know-it-all?" she shot back, miming a slap with exaggerated indignation.
 
-Sophia's eyes drifted to a point beyond the ceiling, as if she could look through the roof and out into the Milky Way. "We were on holidays in Greece: careless and tipsy as young do." She remembered with a smile. "It sounds silly now, but back then, I had this hunger growing in me. A craving for... purpose, I think. And that little bit of Greek mojo felt..." she paused, then concluded solemnly, "... meaningful."
+Sophia's eyes drifted to a point beyond the ceiling, as if she could look through the roof and out into the Milky Way. "We were on holidays in Greece: careless and tipsy as the young do." She remembered with a smile. "It sounds silly now, but back then, I had this hunger growing in me. A craving for... purpose, I think. And that little bit of Greek mojo felt..." she paused, then concluded solemnly, "... meaningful."
 
 "It's strange. I thought I wanted to lose that bet, to come back with — I don't know — a scar, something that felt earned."
 
@@ -64,7 +64,7 @@ And yet the ouroboros crawled through their thoughts: a symbol neither fully und
 
 "Maybe you didn't need a scar," he murmured. "Maybe you just needed to choose something permanent, and the choosing was the point."
 
-Inevitably, Theo's thoughts circled back to how he had chosen Sophia — or rather how she had been chosen for him. Guilt stained the peace of his heart. 
+His thoughts circled back to the same turn: had he chosen Sophia, or had she been chosen for him? Guilt stained the peace of his heart. 
 He tried to hang on to that moment, closing his eyes and pulling her closer to his chest, but the shame of his deception crept back stronger and stronger as if a small, dark blot had spread across his body and soul, blackening his once-bright future forever. 
 
 Then he felt compelled to speak.

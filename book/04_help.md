@@ -66,11 +66,11 @@ Theo rubbed his eyes.
 
 Sophia thought about it.
 
-"Ghostbusters?"
+“Ghostbusters?” Theo said.
 
 She looked at him, unamused.
 
-“Someone who can actually do something.” Theo corrected.
+“Someone who can actually do something,” he corrected.
 
 “Who?”
 
@@ -784,7 +784,9 @@ She looked at him.
 
 "Fine. That's some kind of plan. The most absurd I've ever heard."
 
-"Good." Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. The system couldn't help us. Maybe a billionaire's ex-wife can."
+“Good,” Theo said.
+
+Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. The system couldn't help us. Maybe a billionaire's ex-wife can."
 
 Theo looked at her, really looked at her, and saw the journalist he had fallen for — the one who saw loops before he finished proving equations, who could map an ouroboros while he was still hunting for the last anomalous log. She wasn't running anymore. She was hunting.
 

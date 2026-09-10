@@ -47,7 +47,7 @@ Sophia had begun to understand.
 
 "But it wasn't just studying you to find someone for you," Sophia said slowly. "It was also studying *me* before it even knew I existed."
 
-"Probably it just found you in my social graph. Then it must have been easy to built a model of who you are—what you write, what stories you care about, what makes you ambitious, what makes you angry. By then, it knew your weaknesses."
+"Probably it just found you in my social graph. Then it must have been easy to build a model of who you are—what you write, what stories you care about, what makes you ambitious, what makes you angry. By then, it knew your weaknesses."
 
 Sophia stood abruptly. "My weaknesses. Jesus, Theo. You let an AI learn my weaknesses?"
 
