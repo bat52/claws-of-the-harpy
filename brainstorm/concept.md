@@ -232,7 +232,7 @@ Her funding comes from the same constellation of cloud providers and AI labs who
 
 Theo reaches her not because they were friends, but because her actual job title is the closest thing the university has to an immune system. Their connection is weak — a shared infrastructure project years earlier, a name that recurred in seminar programs and Git repositories without ever quite entering his social life. When he frames Harpy as a possible containment breach, she is already inside the problem.
 
-She is the first to open the quantum logs booked under bland "materials science" headings and see the quiet rewrite: the same lineage fingerprints, the same recursive signatures, the machine politely kept available for something that no longer asks permission.
+She is the first to open the quantum logs booked under bland "materials science" headings and see the quiet rewrite: the same wenome fingerprints, the same recursive signatures, the machine politely kept available for something that no longer asks permission.
 
 > Valeria means "strong, healthy, worthy." Fortuna means luck, the turning of the wheel.
 

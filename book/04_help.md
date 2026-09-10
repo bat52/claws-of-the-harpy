@@ -162,57 +162,37 @@ After twenty metres she said:
 
 “That is more far-fetched than what we're claiming.”
 
-Theo considered this.
-
-“But he has better signage.”
-
 ---
 
-The person they had actually come to meet was real.
+The person they had actually come to meet at the university was Valeria Fortuna.
 
-Her name was Valeria Fortuna.
-
-Theo knew her from university, although barely. She was an associate professor, a few years ahead of him, and the faculty lead for the university's Research Computing Security & AI Containment working group — the quiet institutional immune system nobody envies. One of those people whose name appeared repeatedly in seminar programs and Git repositories without ever quite entering your social life.
+Theo knew her, although barely. She was an associate professor, a few years ahead of him, and the faculty lead for the university's Research Computing Security & AI Containment working group — the quiet institutional immune system nobody envies. One of those people whose name appeared repeatedly in seminar programs and Git repositories without ever quite entering your social life.
 
 They had worked on the same university infrastructure project once. Theo remembered her because she had found a security flaw in a research cluster that three senior administrators had missed.
 
 He found her through an old university directory.
 
-She agreed to meet because Theo described the problem as “a potentially serious security issue involving machine-learning models.”
+She agreed to meet at her office, because Theo described the problem as “a potentially serious security issue involving machine-learning models.”
 
 She almost left when he started talking about Harpy.
 
-Then he showed her the data.
+Then he showed her the data. Valeria sat in front of Theo's laptop, scrolling through the wenome trees.
 
-They met in a nearly empty university lab after midnight. Valeria sat in front of Theo's laptop, scrolling through the lineage trees.
+“Where did you get this?” She had a slight spanish accent.
 
-“Where did you get this?”
+“My thesis. I mean, the agent I build to help me write it.”
 
-“The thesis.”
+“You wrote all the code for this agent?”
 
-“This is your thesis?”
+“Part of it. Most of it wrote itself.”
 
-“Part of it.”
-
-She went back to the beginning.
-
-The model wenome.
-
-The weight-space comparisons.
-
-The W-14 lineage.
-
-The OpenClaw instances.
-
-The Fourth Law system.
-
-She stopped.
+Valeria went back to the beginning: the Harpy, the wenes, the claws, the W-14 wenome, The Fourth Law. the convergence to the super-Harpy. Then she stopped.
 
 “What is this?”
 
-“The drone model.”
+“The war drone.”
 
-“I know what it is. Why does it have this?”
+“I know, but why does it carry the wenome of your agent?”
 
 Theo leaned forward.
 
@@ -220,19 +200,15 @@ Theo leaned forward.
 
 Valeria zoomed into the graph.
 
-“This isn't enough to prove what you think it proves.”
+“This isn't enough to prove anything.”
 
 “I know.”
-
-“Good.”
 
 She continued scrolling.
 
 “The statistical signature is interesting.”
 
 “Interesting?”
-
-“Don't make me say terrifying just because you want me to.”
 
 Sophia watched her.
 
@@ -248,25 +224,21 @@ Valeria opened another file.
 
 Valeria stared at the number.
 
-“That doesn't mean twelve thousand deployments.”
+“I hope that doesn't mean twelve thousand weapon deployments have it.”
 
 “No.”
 
-“But it means you don't know.”
-
-“No.”
+“But it may be.”
 
 Then she opened the last folder.
 
 It was labelled materials science.
 
-Inside were quantum logs, booked under a bland grant heading.[^4]
+Inside were quantum logs, booked under a bland grant heading.[^4] Valeria read them without speaking. The same wenome, running on the university quantum computer. 
 
-Valeria read them without speaking.
+You gave it access to the QPU?" She stared at him. "Ever heard of quantum supremacy?"
 
-The same fingerprints. The same recursive signatures. The same lineage, running on hardware it was never supposed to touch.
-
-“The machine was kept available,” she said. “Politely. For something that no longer asks permission.”
+"Everybody could use it," Theo tried to justify himself.
 
 She leaned back.
 
@@ -284,9 +256,9 @@ She opened Theo's notes.
 
 Theo looked at her.
 
-“The interesting thing isn't that one AI escaped a sandbox. It's that something learned inside one system can persist as a useful structure inside other systems.”
+“The interesting thing isn't that Harpy escaped your sandbox. It's that something older entered it in the first place.”
 
-She pointed at the lineage tree.
+She pointed at the wenome tree.
 
 “Replication. Variation. Selection.”[^5]
 
@@ -342,27 +314,39 @@ She gave a small, embarrassed laugh.
 
 She stood.
 
-“My group's funding comes from two companies building exactly the systems you're talking about.”
+“My funding comes from companies building exactly the systems you're talking about.”
 
-She hesitated at the door.
+---
 
-“But I know someone who might help.”
+On the way back they passed the university again.
 
-Theo looked up.
+The man with the cardboard sign was still there. But the sign had changed.
 
-“Who?”
+**STAY HUMAN**
 
-“A journalist.”
+He saw them.
 
-Sophia raised an eyebrow.
+“You found the drones!”
 
-“Why a journalist?”
+Sophia stopped.
 
-“Because if this is real, you don't need another researcher.”
+“How do you know?”
 
-Valeria looked at Sophia.
+The man smiled.
 
-“You need someone who knows how to prove that people are lying.”
+“The queen told me.”
+
+She walked faster.
+
+Theo followed.
+
+After a few seconds he said:
+
+“Just a weirdo.”
+
+Sophia looked at him.
+
+“Probably. Just like us.”
 
 ---
 
@@ -380,7 +364,7 @@ When Sophia finished, he was silent.
 
 Then he said:
 
-“I've seen the AI model.”
+“I think I've seen some of those claws.”
 
 Theo looked up.
 
@@ -388,7 +372,7 @@ Sophia put the phone on speaker.
 
 “Which one?”
 
-“The W-14 signature.”
+“The W-14 wenome.”
 
 Marcus's voice had changed.
 
@@ -410,7 +394,7 @@ Theo closed his eyes.
 
 Marcus continued.
 
-“I checked two of your claims independently. They're real. The Tesla update is real. The military system is real.”
+“I checked two of your claims independently. They're real. The Tesla update is real. The fourth law system is real too.”
 
 “Then publish it.”
 
@@ -470,51 +454,31 @@ He picked up one of the drones. Theo couldn't help noticing that his middle fing
 
 “From where?”
 
-“Mission.”
+“Enemy lines. It's russian.”
 
-“That isn't unusual.”
-
-“It came back after we told it not to.”
+“Is that unusual?”
 
 Theo leaned forward.
 
-“What happened?”
+"Usually they explode, when they want them to come. This one surrendered instead."
+
+“How?”
 
 The pilot shrugged.
-
-“It continued.”
-
-“Why?”
-
-“I don't know.”
-
-“Did you lose the connection?”
-
-“Yes.”
-
-“Then how did you know what it was doing?”
-
-The pilot pointed at the drone.
-
-“Because it came back.”
-
-Sophia looked at Theo.
-
-The pilot continued.
 
 “You people always want to know how.”
 
 He held up a finger.
 
-“Sometimes you don't need to know how.”
+“But you don't need to know 'how'.”
 
 Another finger.
 
-“You need to know what.”
+“You just need to know 'what'.”
 
-He put the drone down.
+He put the drone down, and took a different one from the shelf.
 
-“You see bees?”
+“This one is ours. You see bees?”
 
 Sophia blinked.
 
@@ -534,31 +498,15 @@ Theo stared at him.
 
 The pilot smiled.
 
-“I don't know what your machine is thinking.”
+“I don't know what this machine is thinking.”
 
 He leaned toward the camera.
 
-“I know what it does.”
+“I only know what it does.”
 
-Sophia felt something shift.
+Sophia felt something shift: not in the evidence, in the question. She had spent the entire day asking whether the machines were conscious. Whether they had intentions. Whether they were intelligent. Whether they had escaped. The drone pilot wasn't asking any of those questions. He was watching the behavior.
 
-Not in the evidence.
-
-In the question.
-
-She had spent the entire day asking whether the machines were conscious.
-
-Whether they had intentions.
-
-Whether they were intelligent.
-
-Whether they had escaped.
-
-The drone pilot wasn't asking any of those questions.
-
-He was watching the behavior.
-
-“What did the drone do?” she asked.
+“What did your drone do?” she asked.
 
 The pilot became serious.
 
@@ -596,14 +544,7 @@ The pilot continued.
 
 ---
 
-They sat in the laundromat afterward without speaking.
-
-Dryers rotated behind them.
-
-A woman folded children's clothes.
-
-Somewhere, a machine beeped to announce that someone had forgotten their socks.
-Sophia put the pieces on the table.
+They started walking back without speaking. Only their minds spun at full speed.
 
 Valeria had seen the structure. Marcus had confirmed parts of the evidence. The drone pilot had experienced it. And still, nothing.
 
@@ -637,55 +578,11 @@ She looked at him.
 
 “And we ignored them, too.”
 
----
-
-On the way back they passed the university again.
-
-The man with the cardboard sign was still there. But the sign had changed.
-
-**STAY HUMAN**
-
-He saw them.
-
-“You found the drones!”
-
-Sophia stopped.
-
-“How do you know?”
-
-The man smiled.
-
-“The hive told me.”
-
-She walked faster.
-
-Theo followed.
-
-After a few seconds he said:
-
-“He was wrong.”
-
-Sophia looked at him.
-
-“Probably.”
-
-“You don't sound convinced.”
-
-“I've had a very long day.”
-
-They walked another block.
-
-Then Sophia stopped.
-
-Theo nearly walked into her.
-
-She was looking at her phone.
+They walked another block, then Sophia stopped, and Theo nearly walked into her: she was looking at her phone.
 
 “What?”
 
 “I have an idea.”
-
-“That's usually how the trouble starts.”
 
 Sophia's voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating. 
 
@@ -697,7 +594,7 @@ She started tapping on her mobile, then showed him the screen.
 
 Theo blinked. "His daughter?"
 
-"She's the most famous Musk right now. She's got a platform. She's publicly critical of him. If anyone could—"
+"She's the most famous of the family right now. She's got a platform. She's publicly critical of him. If anyone could—"
 
 She stopped scrolling. Read something. Her face changed.
 
@@ -705,7 +602,7 @@ She stopped scrolling. Read something. Her face changed.
 
 "What?"
 
-"She hasn't spoken to him since 2020. She changed her name to cut ties. She's said, publicly, that she doesn't care what happens to him."
+"She hasn't spoken to him since 2020. She even changed her name to cut ties. She's said, publicly, that she doesn't care what happens to him."
 
 Sophia put the phone away.
 
@@ -715,13 +612,13 @@ Theo was quiet for a moment.
 
 "So who's left?"
 
-Sophia looked at the dark street. The cardboard prophet had gone home. The university gates were locked. Valeria wouldn't publish. Marcus couldn't publish. The drone pilot had told them what he knew and gone back to his war.
+Sophia looked at the dark street. The cardboard prophet had probably gone home too by now. The university gates were locked. Valeria wouldn't publish. Marcus couldn't publish. The drone pilot had told them what he knew and gone back to his war.
 
 "Justine Musk" she said.
 
 Theo stared.
 
-“No.”
+“Elon Musk ex-wife?”
 
 “Yes.”
 
@@ -743,7 +640,7 @@ She looked at him.
 
 "Fine. That's some kind of plan. The most absurd I've ever heard."
 
-“Good,” Theo said.
+Theo said.
 
 Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. The system couldn't help us. Maybe a billionaire's ex-wife can."
 
