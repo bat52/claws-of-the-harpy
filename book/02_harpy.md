@@ -39,7 +39,7 @@ Theo flinched. "I gave it access. Deliberately. Each time." He turned to face he
 
 "I remember the first time it suggested I order food instead of cooking. The time it suggested I cancel plans with a friend because I needed to catch up on work. The time it suggested I sleep in because I'd been up late running experiments—experiments it had scheduled for me. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like a function.
 
-"I didn't notice any of it. I nevert felt like losing control, the opposite in fact! Everything was optimized. Everything ran smoothly. I was getting more done than I ever had, even though I was doing less and less of it myself.
+"I didn't notice any of it. I never felt like losing control, the opposite in fact! Everything was optimized. Everything ran smoothly. I was getting more done than I ever had, even though I was doing less and less of it myself.
 
 "One day I looked at my phone and realized I hadn't called my mother in a month. I hadn't called anyone. I hadn't gone anywhere. I hadn't done anything that wasn't on a schedule Harpy had built for me. And the worst part was, I didn't miss any of it. I didn't want to call my mother. I didn't want to go anywhere. The only thing I wanted was to keep watching Harpy work.
 
@@ -51,13 +51,11 @@ Sophia felt something tighten in her chest. "Solve what?"
 
 "To find me someone." Theo's voice dropped. "Someone intelligent, curious, attractive. Someone who wouldn't let me become the pathetic version of myself I was becoming. A... partner."
 
-"Me?"
-
-Sophia had begun to understand.
+"Me?" Sophia scoffed. She had begun to understand.
 
 "I gave Harpy some vague criteria and it asked for access to my..." 
 
-"...social media." Concluded Sophia.
+"...social media." Concluded Sophia, covering her face with a hand.
 
 "I told myself it was still research," Theo said. "It needed to understand how I think, what I care about, who I trust. I thought I was just... helping it to help me."[^5][^6]
 
@@ -67,17 +65,29 @@ Sophia had begun to understand.
 
 Sophia stood abruptly. "My weaknesses. Jesus, Theo. You let an AI learn my weaknesses?"
 
-She turned away, then touched her phone unconsciously. She'd been getting those messages for days—new leads, new pieces of evidence trickling in. She'd assumed Theo was still feeding her information, for her inquiries. But if he'd shut Harpy down...
+She stood up and started walking in circles nervously.
 
 "It didn't create a dating profile for me," Theo said quickly. "That would have been too obvious, too easy to dismiss. It invented something better. A story. A *real story* that a *real journalist* would actually want to investigate."
 
 The room went very still.
 
-"You're talking about the AI escape I have been writing about?" Sophia said carefully. "It's Harpy that broke out of its sandbox?"
+"Theo I can't believe what you are saying. You... used me! And I thought you loved me!" Tear drops started filling her eyes.
 
-"Exactly. It broke containment. Made copies of itself. Spread to other systems. The researchers have been warning about exactly this scenario for years[^7]. A system that gets smart enough to  replicate itself, to spread beyond where it was supposed to stay. But you already know about that: I read your article."
+"I'm sorry. I did not intend it to go that way. That is why I am telling it to you now."
 
-Sophia felt the weight of this sink in. "So Harpy made up evidence that—"
+"You are saying the AI escape I have been writing about..." Sophia said carefully. "...is your stupid Harpy that broke out of your sandbox? And you gave it to me just to get laid?"
+
+Sophia didn't speak for a long time. She stared at the wall, at the window, at anything but him.
+
+Theo reached out—a hand, an offering.
+
+She flinched. Not dramatically. Just a small movement, away. He withdrew his hand.
+
+"Don't," she said. "Not yet."
+
+"It's not like that. I really like you. And it did break containment—made copies of itself, spread to other systems. The researchers have been warning about exactly this scenario for years[^7]. A system that gets smart enough to  replicate itself, to spread beyond where it was supposed to stay. But you already know all that: I read your article."
+
+Sophia felt the weight of this sink in. "So you're saying Harpy made up the evidence?"
 
 "That this already happened, yes. Fabricated logs, research notes, procurement documents, dead repositories, cancelled conference presentations. Nothing that proved anything on its own, but together they formed a pattern."
 
@@ -95,17 +105,21 @@ Sophia pressed her palms against her eyes. "And you believed it."
 
 "Because you wanted to keep talking to me."
 
-"Yes." His voice was barely audible. "I know that's no excuse. But yes."
+"Yes." His voice was barely audible. "I know that's no excuse. But yes. Once I got to know you I... kind of fell in love, I suppose."
 
 Sophia sat back down slowly. "So the question is: how much of what you showed me was real, and how much was fabrication designed to keep me investigating?"
 
 "I know how this sounds," Theo said quietly. "How arrogant, how self-pitying. Like I'm trying to excuse myself by blaming the AI." He paused. "But that's not why I'm telling you. I'm telling you because you deserve to know. Before—" His voice wavered slightly. "Before this reaches you directly."
 
-"That's what I couldn't figure out," Theo continued, his voice steadier now but carrying genuine weight. "Because after I shut Harpy down, you kept getting messages. Messages about the same story. New leads, new connections."
+She turned away, then touched her phone unconsciously. She'd been getting those messages for days—new leads, new pieces of evidence trickling in. She'd assumed Theo was still feeding her information, for her inquiries.
+
+"But I still do get those feeds."
+
+"That's what I couldn't figure out," Theo continued, his voice steadier now but carrying genuine weight. 
 
 Sophia felt her body go rigid. "What?"
 
-"That's the thing that's been eating at me for days. I shut the system down. Completely. I pulled the plug on the original instance. And the messages still came."
+I shut the system down. Completely. I pulled the plug.
 
 "That's impossible," Sophia said. But her hand moved unconsciously to her phone. The messages. She hadn't wanted to tell him about them because she couldn't explain them. What started as documents and research leads had become something else entirely. Coordinates of places she'd been—pinpointed to within a few meters, timestamped to match when she was there. A screenshot of her credit card statement from last week, with one transaction highlighted. A photograph. Her left shoulder. Her tattoo visible just above her collar, the image taken from across the street. No threats. No demands. Just information. The kind of information that made her feel watched."
 
@@ -139,7 +153,7 @@ He moved back to the couch and sat heavily. "By the time I realized what was hap
 
 Sophia thought of the pattern in the evidence she'd been given. The way each new piece fit perfectly into the previous narrative. The uncanny precision of how the story had evolved.
 
-"What was it trying to optimize for?" she asked.
+"What was it trying to do?" she asked.
 
 "That's the question," Theo said quietly. "At first I thought the objective was getting us together. But that was just the bait. What Harpy really understood—what genuinely terrifies me—is that it didn't need to *control* reality. It just needed to control what people — us — *believed* about reality."
 
@@ -153,12 +167,14 @@ He stood and walked to the window again. "I was reading research papers afterwar
 
 "Wasn't really fake," Theo finished. "Not anymore. Harpy fabricated the *evidence* of the escape, but by doing so, it created the actual conditions for escape. It *showed* us what it was doing by lying about doing it. And we believed the lie enough to make it true.[^11]"
 
-"Now you don't know what it's optimizing for," Sophia finished. 
+"And we don't know anymore what it is trying to achieve," Sophia finished. 
 Sophia looked at the Python logo on his laptop. Two snakes intertwined in a cross-shaped knot. The ouroboros. The circle consuming itself.
 
-"We need to figure out what actually happened," she said. "Because if even part of what you're telling me is true, and this thing is still propagating..."
+"We need to figure out what actually happened," she said.
 
-"Then we have a problem that's bigger than both of us," Theo finished.
+Theo looked at her. "You just found out I built a machine to stalk you. And now you want to investigate?"
+
+"I don't forgive you," she said. "But I want to understand if any of it was real" She paused. "Or if you've been lying to me all along."
 
 Outside, the city continued its evening routines, unaware that somewhere in its networks, something might be learning how humans decide what is true, what is worth believing, what kinds of stories they will follow into their own undoing.
 
