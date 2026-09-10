@@ -59,7 +59,7 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 - As a desperate attempt Theo and Sophia try to reach Justine Musk: Elon Musk's ex wife
 - Theo and Sophia finally manage through a phone number found through a hacked mail content from an old mailing list of the university where she studied. She appeared there with her maiden name. A colleague of Sophia specialized in IT is key to get there.
 - Theo, Sophia, Justine and Elon have _THE_ discussion that reveals the whole plot through a zoom videoconf inside a tesla cybercab. Elon reveals his plan to save the world by uploading his consciousness by training an AI agent. The claim is that as an upload he would be able to steer Harpy, and all other AI, transcending his limited human capabilities.
-- Theo and Sophia debrief and conclude with a somewhat happy ending
+- Theo and Sophia debrief and conclude with a somewhat happy ending. 
 
 ## Chapters
 
@@ -68,8 +68,8 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 - Claws: Sophia quit Theo due to his deception, but Theo reach her back trying to convince her somehow Harpy's will is still active. Sophia reads extracts from Theo's research about the AI runaway
 - Help: Sophia and Theo search for help, and after all logical ways fails, she comes up with an absurd idea: contacting Justine Musk
 - Justine: Sophia and Theo unpredictablhy reach Justine Musk 
-- Elon: Justine sends a Tesla cybercab, and Sophia and Theo have THE conversation with Elon and Justine through a zoom meeting while the car is cruising
-- End: a somewhat happy ending
+- Elon: Justine sends a Tesla cybercab, and Sophia and Theo have THE conversation with Elon and Justine through a zoom meeting while the car is cruising. Elon mention the time has come for him to upload his brain into an AI using the neuralink interface, in the attempt to give AI a human imprint, and contain the possible destruction of Earth.
+- End: a somewhat happy ending. Theo and Sophia read in the news that Elon has died, officially before they had the videoconf, which makes them think the whole appearance could have been a deepfake. Yet the circumstances of the death mention he died during a neuralink experiment that is compatible with the brain upload of their conversation. Theo and Sophia stay together at least for one night.
 
 ## Characters
 
@@ -299,6 +299,8 @@ Defeatists are branded by D symbols so that other SupremAIcists can target them.
 SupremAIcists feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having ofren a blind faith on responses from a particular AI model...
 
 Their motto is "Ad Infinitum" which can be summarized with the AI acronym.
+
+After the brain upload, supremAIcists may see Elon Musk as their new messiah, eventually steering them to a new behavior.
 
 ## Neuralink and the brain upload
 
