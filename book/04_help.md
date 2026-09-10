@@ -164,7 +164,7 @@ After twenty metres she said:
 
 Theo considered this.
 
-“And he has better signage.”
+“But he has better signage.”
 
 ---
 
