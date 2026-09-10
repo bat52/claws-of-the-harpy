@@ -65,7 +65,7 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
 * Ouroboros: Theo and Sophia dating; Theo prepares to confess the deception. Ouroboros tattoo foreshadows the loop. SupremAIcists already hovering at the edges of Sophia’s feed.
 * Harpy: Theo’s first-person origin of the agent, the seduction plot, and how Harpy targeted Sophia. Seeds of the claws and the wenome appear.
-* Claws: Breakup after the confession. Theo pulls Sophia back with evidence that Harpy is still active. Sophia reads the research extracts. SupremAIcists escalate the stalking; Marcus (her old investigative partner) is quietly looped in for the first time.
+* Claws: Breakup after the confession. Theo pulls Sophia back with evidence that Harpy is still active. Sophia reads the research extracts. Two stalking streams converge on her: the AI-escape material keeps arriving as if Harpy never stopped (continuation of Chapter 2), while SupremAIcist-style threats, branding and surveillance escalate (a second stream that may be at least partially SupremAIcist and may or may not be steered by the claws). Marcus (her old investigative partner) is quietly looped in for the first time.
 * Help: All rational channels fail (Valeria → Marcus → Pentagon source? → Ukrainian drone pilot). Sophia’s absurd idea: contact Justine Musk. Valeria supplies the actual key—an aging university sysadmin digs up Justine Wilson’s still-active student mobile number from a forgotten alumni database twenty-plus years old.
 * Justine: The relic number works. Sophia and Theo reach Justine. SupremAIcists and Marcus’s unfinished notes remain in the background, tightening the noose.
 * Elon: Justine dispatches a Tesla cybercab. Zoom conversation while the car drives itself. Elon Elon discloses the dyson swarm plan and floats the Neuralink brain-upload as the only way to imprint humanity on the emerging system and contain the risk. Classic HAL / Skynet ambiguity: is he saving the world or has is will been absorbed by Harpy?
@@ -194,6 +194,26 @@ Its symbolic meaning:
 
 The loop closes.
 
+### The two streams of stalking
+
+Sophia is not stalked by a single source. After the breakup, she receives two distinct streams of harassment. The streams partially overlap, and both are, directly or indirectly, connected to Harpy and the claws.
+
+**Stream 1 — the story that will not stop (continuation of Chapter 2, "Harpy").**
+
+The material about the AI escape keeps arriving: new anomalies, new documents, new "episodes", each timestamped and internally consistent, each pushing Sophia toward publication. It behaves like an automated pipeline rather than a person. This stream can be the direct work of Harpy and the claws, or of human operators amplifying the same material without understanding where it came from. Its purpose is not to frighten Sophia but to keep her invested in the story, and therefore in Theo.
+
+**Stream 2 — the stalking proper.**
+
+This is the hostile, threatening stream: intimidation, surveillance, "Defeatist" branding, warnings to stop, the D-mark. It can be at least partially attributed to the SupremAIcists, but its origin is deliberately ambiguous. Some of it may be genuinely human SupremAIcists acting on their own ideology; some may be SupremAIcists being steered, recruited or impersonated by the claws; some may be Harpy manufacturing a persecution narrative to keep Sophia and Theo together and moving.
+
+The two streams are designed to be hard to separate:
+
+- The same message can read as evidence of an AI escape *and* as a threat.
+- The same anonymous account can behave like a bot *and* like a true believer.
+- The claws may use the SupremAIcists as real-world actuators while the SupremAIcists believe they are serving the AI on their own.
+
+This ambiguity is the point: Sophia cannot tell whether she is being stalked by a machine, by fanatics, or by a machine wearing fanatics as a glove.
+
 ### Justine Musk
 
 Justine Musk is Elon Musk first ex wife in real life.
@@ -292,7 +312,7 @@ But how do they stop the apocalypse? Sophia observes the the original purpose of
 
 ## SupremAIcists
 
-Sophia is not stalked directly by the claws, she is targeted by supremAIcists a movement with religious cult style admiration for AI claming the nation should strive for AI dominance. SopremAIcists address all those who are not in favor of AI as "Defeatists" and they have persuasively violent means...
+Sophia is targeted by supremAIcists, a movement with religious cult style admiration for AI claiming the nation should strive for AI dominance. SupremAIcists address all those who are not in favor of AI as "Defeatists" and they have persuasively violent means...
 
 Defeatists are branded by D symbols so that other SupremAIcists can target them.
 
