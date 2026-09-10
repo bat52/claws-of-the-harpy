@@ -242,7 +242,7 @@ The irony is structural: the one person whose formal remit is to stop exactly th
 
 Marcus Cole is Sophia's former investigative partner, now covering technology, intelligence and defense.
 
-They worked together for three years at the paper. They once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that "probably true" wasn't good enough. That failure shaped what Marcus trusts: documents, checkpoints, verifiable components — never explanations.
+They worked together for three years at the paper. They once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that "probably true" wasn't good enough. That failure shaped what Marcus trusts: documents, ai models, verifiable components — never explanations.
 
 He is the one who can investigate what Sophia cannot. When she brings him the Harpy material. He has specialized in army contractors and classified compartments. He confirms parts of the evidence independently.
 

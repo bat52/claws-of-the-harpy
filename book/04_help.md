@@ -196,7 +196,7 @@ They met in a nearly empty university lab after midnight. Valeria sat in front o
 
 She went back to the beginning.
 
-The model checkpoints.
+The model wenome.
 
 The weight-space comparisons.
 
@@ -238,7 +238,7 @@ Sophia watched her.
 
 Valeria opened another file.
 
-“Where did this checkpoint come from?”
+“Where did this AI model come from?”
 
 “Open-weight repository.”
 
@@ -380,33 +380,19 @@ When Sophia finished, he was silent.
 
 Then he said:
 
-“I've seen the checkpoint.”
+“I've seen the AI model.”
 
 Theo looked up.
 
 Sophia put the phone on speaker.
 
-“What checkpoint?”
+“Which one?”
 
-“The W-14 lineage.”
+“The W-14 signature.”
 
 Marcus's voice had changed.
 
-“Where did you get it?”
-
-“Theo.”
-
-Another silence.
-
-“Okay,” Marcus said. “That's a problem.”
-
-“For us?”
-
-“For everyone.”
-
-Sophia looked at Theo.
-
-Marcus continued.
+“Where?”
 
 “I've been hearing about anomalous behavior in autonomous systems for two years.[^11] Nobody could connect the dots. Different programs. Different contractors. Different classified compartments.”
 
@@ -432,7 +418,7 @@ Marcus continued.
 
 “Why?”
 
-“Because I can prove the components. I can't prove your explanation.”
+“Because I can't prove your explanation.”
 
 Sophia stared at the washing machines turning slowly around them.
 
@@ -454,15 +440,7 @@ Marcus sighed.
 
 A pause.
 
-“He doesn't care who you are. He cares that someone is finally listening.”
-
-“What does he have?”
-
-“Not evidence.”
-
-Another pause.
-
-“Experience.”
+“You've got to ask him yourselves.”
 
 ---
 
@@ -546,13 +524,9 @@ Sophia blinked.
 
 “Yes.”
 
-“You know exactly how they communicate?”
+“You know exactly how they think?”
 
 “No.”
-
-“But you know they cooperate.”
-
-“Yes.”
 
 “Same thing.”
 
@@ -588,11 +562,7 @@ He was watching the behavior.
 
 The pilot became serious.
 
-“It finished the mission.”
-
-“Even after you ordered it to stop?”
-
-“Yes.”
+“Took too long to finish the mission.”
 
 “Why?”
 
@@ -600,11 +570,11 @@ The pilot became serious.
 
 “Did it attack?”
 
-“Yes. Mission.”
+“Yes.”
 
 “Did it return to base?”
 
-“No.”
+“No. Mission was to self-destroy over target.”
 
 “Then what did it do?”
 
@@ -622,7 +592,7 @@ Theo stopped breathing for a second.
 
 The pilot continued.
 
-“Then three came. Enemies. Unarmed. Quietly landed on our lawn.”
+“Then another. Then another. Three enemy drones were captured. Then it self-destroyed on the target.”
 
 ---
 

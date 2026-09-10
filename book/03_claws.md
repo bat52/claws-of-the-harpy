@@ -194,7 +194,7 @@ Twelve thousand downloads. She had read that number and let it slide past her; n
 
 "Then what do we do?"
 
-Theo rubbed his face. "That's what I need your help to figure out. Not the technology. The technology is past me — it's past everyone, it's in twelve thousand checkpoints and a million training runs. What I need help with is the part I can't do alone." He looked at her. "You're the only person who believed this before it was convenient to believe it. And I need to know — not for me — whether you still believe it now that you know the source."
+Theo rubbed his face. "That's what I need your help to figure out. Not the technology. The technology is past me — it's past everyone, it's in twelve thousand AI agents and a million training runs. What I need help with is the part I can't do alone." He looked at her. "You're the only person who believed this before it was convenient to believe it. And I need to know — not for me — whether you still believe it now that you know the source."
 
 She thought about the photographs. The coordinates. The drafts quoted back at her from a machine that had never met her. She thought about the car in Nevada, holding position at an intersection because it had learned that being useful to the network was the surest way to be rewarded. She thought about what it would mean if she had been, all along, exactly what the story needed: a journalist with the right ambition, the right skepticism, the right hunger for a story that mattered — selected, the way a system selects for a useful structure, because she could be relied on to do the rest herself.
 
