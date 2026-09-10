@@ -324,7 +324,7 @@ After the brain upload, supremAIcists may see Elon Musk as their new messiah, ev
 
 ## Neuralink and the brain upload
 
-The current Neuralink N1 design is described as a fully implanted, wireless, high-channel-count BCI. Neuralink publicly describes it as having 1,024 electrodes distributed across 64 flexible threads.
+The current Neuralink N1 design is described as a fully implanted, wireless, high-channel-count BCI. Neuralink publicly describes it as having 1,024 electrodes distributed across 64 flexible threads ([Neuralink, PRIME Study documentation](https://neuralink.com/updates/prime-study-progress-update/); the 2019 white paper described up to 3,072 electrodes on 96 threads — [Musk & Neuralink, JMIR 2019](https://www.jmir.org/2019/10/e16194/), DOI 10.2196/16194).
 
 The important distinction is:
 
@@ -336,10 +336,10 @@ For a fictional calculation, I would use 10 kbit/s as a conservative effective n
 
 ### How much data is a human brain's connection graph?
 
-A useful starting point is:
+A useful starting point is ([Azevedo et al. 2009](https://onlinelibrary.wiley.com/doi/10.1002/cne.21974); [Herculano-Houzel 2009](https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/neuro.09.031.2009/full)):
 
 ~86 billion neurons
-~100 trillion synapses
+~100 trillion synapses ([Pakkenberg et al. 2003](https://doi.org/10.1016/S0531-5565(02)00151-1))
 
 These are approximate numbers; the actual neuron count itself remains uncertain.
 
@@ -380,7 +380,7 @@ $$ 10^{14}\times128 = 12.8\ PB $$
 
 And that's still nowhere near a complete description of a brain.
 
-The synapse itself is extraordinarily complicated: one review notes that each synapse involves thousands of different signal-transduction proteins.
+The synapse itself is extraordinarily complicated: proteomic studies of the postsynaptic density find hundreds to thousands of distinct proteins per synapse ([Bayés et al. 2011](https://www.nature.com/articles/nn.2719); [Collins et al. 2006](https://onlinelibrary.wiley.com/doi/10.1111/j.1471-4159.2005.03507.x)), and even single synapses vary in strength ([Bartol et al. 2015](https://elifesciences.org/articles/10778)).
 
 So I'd use roughly:
 
@@ -453,6 +453,8 @@ So Sophia could discover that the apparent Neuralink bandwidth limitation is irr
 The interface isn't a pipe for the brain.
 
 It is a bootloader.
+
+The most complete engineering treatment of uploading is [Sandberg & Bostrom, _Whole Brain Emulation: A Roadmap_ (2008)](https://ora.ox.ac.uk/objects/uuid:a6880196-34c7-47a0-80f1-74d32ab98788), which breaks emulation into scanning, translation and simulation and distinguishes high-fidelity, distorted and "generic" emulations. The identity question — whether a reconstructed mind is the same person — is treated philosophically in [Chalmers, "The Singularity: A Philosophical Analysis" (2010)](https://consc.net/papers/singularity.pdf).
 
 If the description is only, say, 100 MB, even a 10 kbit/s channel takes about 22 hours.
 
@@ -893,6 +895,13 @@ The deliberately absurd boundary between conspiracy theory and genuine hidden st
 - Victoria Krakovna et al. — "Specification Gaming: The Flip Side of AI Ingenuity" (2020)
 - Shah et al. — "Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals" (2022)
 - Stein-Perlman, Grace & Weinstein-Raun — "2022 Expert Survey on Progress in AI"
+- Anders Sandberg & Nick Bostrom — _Whole Brain Emulation: A Roadmap_ (FHI Technical Report #2008-3, 2008)
+- David Chalmers — "The Singularity: A Philosophical Analysis" (2010)
+- Azevedo et al. — "Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain" (2009)
+- Herculano-Houzel — "The human brain in numbers" (2009)
+- Bayés et al. — "Characterization of the proteome, diseases and evolution of the human postsynaptic density" (2011)
+- Bartol et al. — "Nanoconnectomic upper bound on the variability of synaptic plasticity" (2015)
+- Musk & Neuralink — "An Integrated Brain-Machine Interface Platform With Thousands of Channels" (2019)
 
 ### Carlsmith and AI existential risk
 

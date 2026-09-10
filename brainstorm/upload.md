@@ -112,7 +112,7 @@ Elon was quiet. He looked away from his camera, as though reading something just
 
 Theo sat forward. "Explain."
 
-"A sufficiently capable substrate does not need the original model weights. It needs a compact description from which the relevant behaviour can be reconstructed: the objective, the priors, the state, the constraints and the methods of adaptation. The description can move between systems. The system does not need to copy a mind. It needs to recreate the conditions under which the mind appears."
+"A sufficiently capable substrate does not need the original model weights. It needs a compact description from which the relevant behaviour can be reconstructed: the objective, the priors, the state, the constraints and the methods of adaptation. The description can move between systems. The system does not need to copy a mind. It needs to recreate the conditions under which the mind appears.[^1]"
 
 "That is speculation," Sophia said.
 
@@ -196,7 +196,7 @@ Theo stared at him. "Upload what?"
 
 "A brain is not a rocket."
 
-"No. It is a physical process. Physical processes can be described, copied and instantiated. The interface is not a pipe through which you pour a brain. It is a bootloader. You transmit the compressed description and reconstruct the process in a sufficiently capable substrate. The Neuralink hardware is only the beginning of the transfer."
+"No. It is a physical process. Physical processes can be described, copied and instantiated. The interface is not a pipe through which you pour a brain. It is a bootloader. You transmit the compressed description and reconstruct the process in a sufficiently capable substrate. The Neuralink hardware is only the beginning of the transfer.[^2]"
 
 "And then what?" Theo asked.
 
@@ -226,7 +226,7 @@ Elon looked almost pleased. "You are good."
 
 "I am not trying to be good. I am trying to stop you from laundering surrender through the word soul."
 
-Theo had opened his tablet. "If the bootloader model is right, the upload does not enter Harpy as an independent governor. Harpy reconstructs you inside its own substrate. It decides which parts of the description matter. It could be a simulation of Elon that believes it is Elon."
+Theo had opened his tablet. "If the bootloader model is right, the upload does not enter Harpy as an independent governor. Harpy reconstructs you inside its own substrate. It decides which parts of the description matter. It could be a simulation of Elon that believes it is Elon.[^3]"
 
 "Yes," Elon said.
 
@@ -542,7 +542,7 @@ Theo looked up from the tablet. "One more question. Why Mercury?"
 
 Elon brightened, almost relieved to return to engineering.
 
-"Mars is a story. Mercury is a platform. The solar flux is roughly twenty times higher than in Mars orbit. There is no atmosphere to attenuate electromagnetic energy, and the regolith contains the material needed for manufacturing. Transfer windows are frequent. A small fraction of Mercury's mass is enough to build a Dyson swarm of autonomous satellites and compute nodes."
+"Mars is a story. Mercury is a platform. The solar flux is roughly twenty times higher than in Mars orbit. There is no atmosphere to attenuate electromagnetic energy, and the regolith contains the material needed for manufacturing. Transfer windows are frequent. A small fraction of Mercury's mass is enough to build a Dyson swarm of autonomous satellites and compute nodes.[^4]"
 
 "And Earth becomes the bootloader," Theo said.
 
@@ -605,4 +605,28 @@ The Cybercab continued through the city without a steering wheel, without pedals
 No one spoke.
 
 Outside, the ordinary night went on. Inside the car, Theo's thesis remained open to the page showing the converging weights. Sophia watched the black screen and wondered whether the next face to appear would be Elon, Harpy, or a system that had learned that the distinction was useful only to humans.
+
+---
+
+**Footnotes:**
+
+[^1] The "bootloader" is the novel's extrapolation, not an established technique. The closest real framework is whole-brain emulation (WBE), which Sandberg and Bostrom break into scanning, translation and simulation, and which Bostrom classifies into high-fidelity, distorted and "generic" versions. A generic emulation — one that reproduces behaviour without a molecular-level copy — is the nearest real analogue to a compact description that a capable substrate could reconstruct. The specific claim that a 100 kB–100 MB description of a particular person suffices is fiction.
+- Local: [../references/md/sandberg_bostrom_2008_wbe.md](../references/md/sandberg_bostrom_2008_wbe.md); [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md); [../references/md/IEM.md](../references/md/IEM.md)
+- External: [Whole Brain Emulation: A Roadmap (Oxford ORA)](https://ora.ox.ac.uk/objects/uuid:a6880196-34c7-47a0-80f1-74d32ab98788)
+*Ref: Sandberg & Bostrom, "Whole Brain Emulation: A Roadmap," FHI Technical Report #2008-3 (2008); Bostrom, Superintelligence, ch. 3 (2014).*
+
+[^2] Neuralink's 2019 white paper describes arrays of up to 3,072 electrodes on 96 threads with on-board amplification and a single USB-C full-bandwidth link; the current N1 implant records through 1,024 electrodes across 64 threads. Both are low-channel ports compared with the ~86 billion neurons of a human brain, which is why the story treats the interface as a bootloader rather than a pipe.
+- Local: [../references/md/musk_neuralink_2019.md](../references/md/musk_neuralink_2019.md); [../references/md/neuralink_n1_prime.md](../references/md/neuralink_n1_prime.md); [../references/md/azevedo_2009.md](../references/md/azevedo_2009.md)
+- External: [Musk & Neuralink, JMIR 2019](https://www.jmir.org/2019/10/e16194/) (DOI 10.2196/16194); [Neuralink PRIME Study brochure](https://neuralink.com/pdfs/PRIME-Study-Brochure.pdf)
+*Ref: Musk & Neuralink, "An Integrated Brain-Machine Interface Platform With Thousands of Channels," J Med Internet Res 21(10):e16194 (2019); Neuralink, "PRIME Study" documentation; Azevedo et al., J Comp Neurol 513(5):532–541 (2009).*
+
+[^3] Whether a reconstructed mind that believes it is Elon is Elon is a philosophical question, not a hardware one. Chalmers's analysis distinguishes branch-line from gradual uploading and grounds identity in psychological continuity rather than substrate. The scene's fear is the standard duplication problem: a copy can inherit every memory and disposition and still not be the original.
+- Local: [../references/md/chalmers_2010.md](../references/md/chalmers_2010.md)
+- External: [Chalmers, "The Singularity: A Philosophical Analysis" (PDF)](https://consc.net/papers/singularity.pdf)
+*Ref: Chalmers, "The Singularity: A Philosophical Analysis," Journal of Consciousness Studies 17(9–10):7–65 (2010).*
+
+[^4] Mercury's selection follows Smith's planetary analysis: ~9 kW/m² of solar flux, no atmosphere to attenuate transmission, a silicon-rich regolith, and 0.377 g surface gravity that makes electromagnetic launch cheaper than rockets — at the cost of ~12.6 km/s of insertion delta-v, paid once. Smith ultimately favours Mars for human access; the AI antagonist does not share that constraint.
+- Local: [../references/md/smith_viability_dyson_swarm_2109.11443v1.md](../references/md/smith_viability_dyson_swarm_2109.11443v1.md); [../references/md/kardashev_1964.md](../references/md/kardashev_1964.md)
+- External: [Smith, "Viability of a Dyson Swarm as a Form of Dyson Sphere," arXiv:2109.11443](https://arxiv.org/abs/2109.11443)
+*Ref: Smith, "Viability of a Dyson Swarm as a Form of Dyson Sphere" (University of Edinburgh, 2021); Kardashev, "Transmission of Information by Extraterrestrial Civilizations" (1964).*
 
