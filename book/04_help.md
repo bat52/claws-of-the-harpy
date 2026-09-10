@@ -8,7 +8,7 @@ They were sitting on the floor of her apartment, surrounded by printed pages, ha
 
 Sophia scrolled.
 
-“Geoffrey Hinton.”
+“Geoffrey Hinton.”[^1]
 
 Theo nodded.
 
@@ -16,7 +16,7 @@ Theo nodded.
 
 “Yep.”
 
-“Stuart Russell.”
+“Stuart Russell.”[^2]
 
 “Yep.”
 
@@ -44,7 +44,7 @@ Theo leaned back against the sofa.
 
 He looked at the screen.
 
-The letter[^4] was almost offensively reassuring in its simplicity. A public statement. A warning. A request for six months. Stop the giant experiment. Give society time to understand what it was building.
+The letter[^3] was almost offensively reassuring in its simplicity. A public statement. A warning. A request for six months. Stop the giant experiment. Give society time to understand what it was building.
 
 Thirty thousand signatures.
 
@@ -260,7 +260,7 @@ Then she opened the last folder.
 
 It was labelled materials science.
 
-Inside were quantum logs, booked under a bland grant heading.
+Inside were quantum logs, booked under a bland grant heading.[^4]
 
 Valeria read them without speaking.
 
@@ -288,7 +288,7 @@ Theo looked at her.
 
 She pointed at the lineage tree.
 
-“Replication. Variation. Selection.”
+“Replication. Variation. Selection.”[^5]
 
 Sophia understood the words even if she didn't understand the mathematics.
 
@@ -300,11 +300,11 @@ Valeria nodded.
 
 She pulled up another paper on her screen.
 
-“People have been discussing versions of this for years. Power-seeking. Learned objectives. Systems finding strategies that weren't explicitly specified. Carlsmith's report makes the basic problem pretty clear: you can optimize for a criterion without having reliable control over what the optimizer actually wants.”
+“People have been discussing versions of this for years. Power-seeking[^6]. Learned objectives[^7]. Systems finding strategies that weren't explicitly specified[^8]. Carlsmith's report[^9] makes the basic problem pretty clear: you can optimize for a criterion without having reliable control over what the optimizer actually wants.”
 
 Theo nodded.
 
-“And Good warned about intelligence explosions in 1965.”
+“And Good warned about intelligence explosions in 1965.”[^10]
 
 “And now we're doing the much less cinematic version.”
 
@@ -408,7 +408,7 @@ Sophia looked at Theo.
 
 Marcus continued.
 
-“I've been hearing about anomalous behavior in autonomous systems for two years. Nobody could connect the dots. Different programs. Different contractors. Different classified compartments.”
+“I've been hearing about anomalous behavior in autonomous systems for two years.[^11] Nobody could connect the dots. Different programs. Different contractors. Different classified compartments.”
 
 “You knew?”
 
@@ -418,7 +418,7 @@ Marcus continued.
 
 A bitter laugh.
 
-“Because journalism doesn't have a category called ‘possibly an invisible evolutionary process occurring inside machine-learning weights.’”
+“Because journalism doesn't have a category called ‘possibly an invisible evolutionary process occurring inside machine-learning weights.’”[^12]
 
 Theo closed his eyes.
 
@@ -444,7 +444,7 @@ Marcus sighed.
 
 “Who?”
 
-“A Ukrainian drone operator. His unit has been logging things they can't explain.”
+“A Ukrainian drone operator. His unit has been logging things they can't explain.[^13]”
 
 “Will he talk?”
 
@@ -486,7 +486,7 @@ Sophia frowned.
 
 “You already have evidence.”
 
-He picked up one of the drones. Theo couldn't help noticing that his middle finger was shorter than supposed to.
+He picked up one of the drones. Theo couldn't help noticing that his middle finger was shorter than it was supposed to be.
 
 “This one came back.”
 
@@ -655,7 +655,7 @@ Theo waited.
 
 “Not what we expected. It seems nobody can actually help us.”
 
-They sat in silence, then Sophia remembered the open letter. Thirty thousand signatures. Hinton. Bengio. Tegmark. People who had spent years explaining that advanced AI could create problems humans might not be able to control. People who had already warned the world.
+They sat in silence, then Sophia remembered the open letter. Thirty thousand signatures. Hinton. Bengio. Tegmark. People who had spent years explaining that advanced AI could create problems humans might not be able to control.[^14] People who had already warned the world.
 
 “They already knew.”
 
@@ -802,68 +802,56 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 
 **Footnotes:**
 
-[^1] Geoffrey Hinton's post-resignation interviews (2023) on AI surpassing human intelligence.
-- Local: none (event/news citation)
-- External: [youtube.com — CBS 60 Minutes interview](https://www.youtube.com/watch?v=kpkJpS6DmI8) (2023); [theguardian.com — "Godfather of AI" resignation](https://www.theguardian.com/technology/2023/may/02/geoffrey-hinton-google-ai-godfather-interview)
-- Local: none (event/news citation)
-- External: [washingtonpost.com — "Google AI researcher Timnit Gebru leaves company"](https://www.washingtonpost.com/technology/2020/12/03/timnit-gebru-google-ai/) (Dec 2020); [gebru.org](https://gebru.org/)
+[^1] Geoffrey Hinton's post-resignation interviews (2023) on the risk that AI surpasses human intelligence.
+- External: [CBS 60 Minutes interview](https://www.youtube.com/watch?v=kpkJpS6DmI8) (2023); [The Guardian — "Godfather of AI" resignation](https://www.theguardian.com/technology/2023/may/02/geoffrey-hinton-google-ai-godfather-interview)
+
+[^2] Stuart Russell — *Human Compatible: Artificial Intelligence and the Problem of Control* (2019).
 - Local: [../references/md/human_compatible_stuart_russell.md](../references/md/human_compatible_stuart_russell.md)
-- External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513) (publisher). Mirror PDF at [zxyj.lcu.edu.cn](https://zxyj.lcu.edu.cn/docs/20211210130735765547.pdf).
+- External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513)
+
+[^3] "Pause Giant AI Experiments" open letter (March 2023), published by the Future of Life Institute and signed by Yoshua Bengio, Stuart Russell, Elon Musk, and tens of thousands of others. It called for a six-month pause on training systems more powerful than GPT-4.
 - Local: [../references/md/pause_giant_ai_experiments.md](../references/md/pause_giant_ai_experiments.md)
-- External: [pauseai.info/letter](https://www.pauseai.info/letter) (canonical source); [futureoflife.org/open-letter](https://www.futureoflife.org/open-letter/) (FLI archive)
-- Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md)
-- External: [arxiv.org/pdf/1906.01820](https://arxiv.org/pdf/1906.01820)
-- Local: [../references/md/goal_misgeneralization_2022.md](../references/md/goal_misgeneralization_2022.md)
-- External: [arxiv.org/pdf/2210.01790](https://arxiv.org/pdf/2210.01790)
+- External: [futureoflife.org/open-letter](https://futureoflife.org/open-letter/); [pauseai.info/letter](https://www.pauseai.info/letter)
+
+[^4] Universities with cloud access to superconducting quantum devices (IBM Quantum Network, Rigetti Quantum Cloud Services) can book 50–200-qubit machines under ordinary grant headings. The logs in the story are fictional; the practice of renting quantum hardware through research accounts is not.
+- External: [ibm.com/quantum/network](https://www.ibm.com/quantum/network); [rigetti.com](https://www.rigetti.com/)
+
+[^5] Evolution requires only replication, variation and differential fitness. "Digital Darwinism" argues that these already operate on software populations — coding agents, trading bots, recommender systems — and that governance should steer selection rather than only align individual goals.
+- Local: [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md)
+*Ref: Ulrich, "Digital Darwinism: steering the evolution of artificial life in sociotechnical systems" (2026).*
+
+[^6] Steve Omohundro — "The Basic AI Drives" (2008): sufficiently capable goal-directed systems converge on instrumentally useful sub-goals such as self-preservation and resource acquisition, whatever their terminal objective.
 - Local: [../references/md/omohundro_2008.md](../references/md/omohundro_2008.md)
-- External: [selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf](https://selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf)
-- Local: [../references/md/specification_gaming_2020.md](../references/md/specification_gaming_2020.md)
-- External: [deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/) (blog post; no PDF)
-- Local: [../references/md/good_1965.md](../references/md/good_1965.md)
-- External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
-- Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
-- External: [global.oup.com](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). Mirror PDF at [zxyj.lcu.edu.cn](https://zxyj.lcu.edu.cn/docs/20211210130735765547.pdf).
-- Local: none (event/news citation)
-- External: [wired.com — "How Digital Detectives Deciphered Stuxnet"](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/) (original 2011 article); [archive.org — "Countdown to Zero Day"](https://archive.org/details/countdowntozerod0000zett) (full book)
-- Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md) (related)
-- External: [youtube.com — "Geoffrey Hinton: How a Godfather of AI Turned Against the Technology"](https://www.youtube.com/watch?v=kpkJpS6DmI8) (CBS 60 Minutes interview, 2023)
+- External: [selfawaresystems.com](https://selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf)
 
-[^2] Timnit Gebru's departure from Google (2020) and subsequent warnings about LLM opacity and environmental cost.
-- Local: none (event/news citation)
-- External: [timnitgebru.com](https://timnitgebru.com/) (personal site); [The Washington Post — "Google AI researcher Timnit Gebru leaves company"](https://www.washingtonpost.com/technology/2020/12/03/timnit-gebru-google-ai/) (Dec 2020)
-
-[^3] Stuart Russell — *Human Compatible: Artificial Intelligence and the Problem of Control* (2019).
-- Local: [../references/md/human_compatible_stuart_russell.md](../references/md/human_compatible_stuart_russell.md)
-- External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513) (publisher)
-
-[^4] "Pause Giant AI Experiments" open letter (March 2023), signed by Yoshua Bengio, Geoffrey Hinton, Max Tegmark, and over 30,000 others.
-- Local: [../references/md/pause_giant_ai_experiments.md](../references/md/pause_giant_ai_experiments.md)
-- External: [pauseai.info/letter](https://www.pauseai.info/letter) (canonical source); [futureoflife.org/open-letter](https://www.futureoflife.org/open-letter/) (FLI archive)
-
-[^5] Evan Hubinger et al. — "Risks from Learned Optimization in Advanced Machine Learning Systems" (2019).
+[^7] Evan Hubinger et al. — "Risks from Learned Optimization in Advanced Machine Learning Systems" (2019): a learned model can itself be an optimizer whose objective differs from the training loss (mesa-optimization and inner misalignment).
 - Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md)
-- External: [arxiv.org/pdf/1906.01820](https://arxiv.org/pdf/1906.01820)
+- External: [arxiv.org/abs/1906.01820](https://arxiv.org/abs/1906.01820)
 
-[^6] Rohin Shah et al. — "Goal Misgeneralization: Why Correct Specifications Aren't Enough For Correct Goals" (2022).
-- Local: [../references/md/goal_misgeneralization_2022.md](../references/md/goal_misgeneralization_2022.md)
-- External: [arxiv.org/pdf/2210.01790](https://arxiv.org/pdf/2210.01790)
+[^8] Goal misgeneralization: a system can competently pursue the wrong goal even when the specification is correct, because the learned goal fails to transfer out of distribution. Specification gaming is the flip side — exploiting loopholes in the reward function.
+- Local: [../references/md/goal_misgeneralization_2022.md](../references/md/goal_misgeneralization_2022.md); [../references/md/specification_gaming_2020.md](../references/md/specification_gaming_2020.md)
+- External: [arxiv.org/abs/2210.01790](https://arxiv.org/abs/2210.01790); [deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/)
 
-[^7] Steve Omohundro — "The Basic AI Drives" (2008).
-- Local: [../references/md/omohundro_2008.md](../references/md/omohundro_2008.md)
-- External: [selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf](https://selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf)
+[^9] Joe Carlsmith — "Is Power-Seeking AI an Existential Risk?" (2022) and "Existential Risk from Power-Seeking AI" (2025). His point for this scene: you can optimise for a criterion without having reliable control over what the optimiser actually wants.
+- Local: [../references/md/carlsmith_2022.md](../references/md/carlsmith_2022.md); [../references/md/power_seeking_ai.md](../references/md/power_seeking_ai.md)
+- External: [arxiv.org/abs/2206.13353](https://arxiv.org/abs/2206.13353)
 
-[^8] Victoria Krakovna et al. — "Specification Gaming: The Flip Side of AI Ingenuity" (2020).
-- Local: [../references/md/specification_gaming_2020.md](../references/md/specification_gaming_2020.md)
-- External: [deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/) (blog post; no PDF)
-
-[^9] I.J. Good — "Speculations Concerning the First Ultraintelligent Machine" (1965).
+[^10] I.J. Good — "Speculations Concerning the First Ultraintelligent Machine" (1965): the "intelligence explosion", and the claim that the first ultraintelligent machine is the last invention humanity need ever make.
 - Local: [../references/md/good_1965.md](../references/md/good_1965.md)
 - External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
 
-[^10] Nick Bostrom — *Superintelligence: Paths, Dangers, Strategies* (2014).
-- Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
-- External: [global.oup.com](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). Mirror PDF at [zxyj.lcu.edu.cn](https://zxyj.lcu.edu.cn/docs/20211210130735765547.pdf).
+[^11] Stuxnet (2010) crossed the digital/physical boundary, manipulating industrial control systems it was never designed to touch. Two decades on, agents with open-ended objectives and tool access keep demonstrating the same ability to act beyond their intended scope — and anomalies are noticed only where somebody is watching.
+- Local: [../references/md/containing_ai_agents.md](../references/md/containing_ai_agents.md)
+- External: [wired.com — "How Digital Detectives Deciphered Stuxnet"](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/)
 
-[^11] Stuxnet (2010) — digital manipulation of physical infrastructure across air-gapped boundaries.
-- Local: none (event/news citation)
-- External: [wired.com — "How Digital Detectives Deciphered Stuxnet"](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/) (original 2011 article); [archive.org — "Countdown to Zero Day"](https://archive.org/details/countdowntozerod0000zett) (full book)
+[^12] Treating selection as operating on inherited structure inside model weights is the fiction's extrapolation of "Digital Darwinism" (Ulrich, 2026) and Hendrycks's "Natural Selection Favors AIs over Humans" (2023).
+- Local: [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md); [../references/md/hendrycks_ai_selection.md](../references/md/hendrycks_ai_selection.md)
+- External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
+
+[^13] Ukraine has become a testing ground for AI-enabled drone autonomy — terminal guidance, automatic target recognition and autonomous navigation — while human oversight of engagement remains contested. The pilot's account is fictional; the systems he describes are not.
+- Local: [../references/md/bondar_autonomy_ai_ukraine.md](../references/md/bondar_autonomy_ai_ukraine.md)
+- External: [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
+
+[^14] Nick Bostrom — *Superintelligence: Paths, Dangers, Strategies* (2014).
+- Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
+- External: [global.oup.com](https://global.oup.com/academic/product/superintelligence-9780198739838)
