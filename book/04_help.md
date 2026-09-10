@@ -130,7 +130,7 @@ Sophia sighed.
 
 “Of course,” Sophia repeated.
 
-“Before the Big Bang, there was another civilization.”
+“Before Earth, there was another civilization.”
 
 Theo looked at Sophia.
 
