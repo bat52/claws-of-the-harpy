@@ -14,7 +14,8 @@ The Tesla hummed to life.
 
 The train compartment was nearly empty. Theo sat by the window, watching the countryside blur into abstract shapes—trees becoming forests becoming darkness. Across from him, Sophia stared at her phone with the intensity of someone reading a foreign language.
 
-Sophia picked up the phone and opened her email. The inbox was full of new messages—from colleagues, from strangers, from accounts that identified as journalists and researchers. They all had the same subject line: **URGENT: Elon Musk found dead during a Neuralink experiment**
+Sophia picked up the phone and opened her email. The inbox was full of new messages—from colleagues, from strangers, from accounts that identified as journalists and researchers. They all had the same subject line: **URGENT: Elon Musk in persistent vegetative state following Neuralink procedure**
+Time of the medical event: hours before the cybercab conversation. Official statements spoke of “an experimental high-bandwidth interface session,” “unexpected cessation of cortical responsiveness,” “chronic unresponsive wakefulness.”
 
 "It's everywhere," Sophia whispered. "It's already on every platform."
 
