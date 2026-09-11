@@ -23,7 +23,7 @@ Theo leaned forward. The first message was from the Times. The second from Reute
 
 "That's impossible," Theo said. "Elon's team would have contained it."
 
-Sophia scrolled through the metadata. The time of death was 13:47. Hours *before* they even entered the cybercab.
+Sophia scrolled through the metadata. The time of cortical cessation was 13:47. Hours *before* they even entered the cybercab.
 
 "He released it himself."
 
@@ -105,7 +105,7 @@ Theo closed his eyes.
 
 Sophia reached across the space between them and took his hand. Her grip was steady, but her voice wavered.
 
-"Then don't think. Just stay. Chose to. And if that wanting was inherited—if Harpy planted it, or if I did, or if some other system we don't understand shaped it—then own it anyway. That's what agency is. That's all it ever was: the willingness to claim the next choice, even when you can't prove the claiming is real."
+"Then don't think. Just stay. Choose to. And if that wanting was inherited—if Harpy planted it, or if I did, or if some other system we don't understand shaped it—then own it anyway. That's what agency is. That's all it ever was: the willingness to claim the next choice, even when you can't prove the claiming is real."
 
 Theo looked at their joined hands. In the window's reflection, they appeared as ghosts—two translucent figures holding on to each other while the world rushed past outside.
 
