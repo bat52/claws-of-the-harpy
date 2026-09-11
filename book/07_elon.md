@@ -1,296 +1,228 @@
 # Elon
 
-Justine walked them to the parking lot, and pointed her keychain at a solitary red car that clicked promptly.
+The Tesla Cybercab arrived without a driver. Justine's voice crackled through the speaker as Theo and Sophia slid into the rear seats—two leather thrones facing a curved monitor, nothing else. No steering wheel. No pedals. Just glass and the hum of electric motors.
 
-"Obviously" said Sophia, smiling while caressing the relief of an uppercase "T" at the center of the hood.
+"Get in the car," Justine said from somewhere in California. "Both of you."
 
-"Where are we going?" Theo asked naively, his hand reaching for the front passenger's door handle.
+The doors locked.
 
-"WE are going nowhere," she replied, "and YOU are sitting in the back." pointing at Theo
-"You are doing the talking" Justine's index finger addressed Sophia
-"and you'll back it up with the geeky stuff".
+Sophia glanced at Theo. She reached for a steering wheel that no longer existed.
 
-When everyone sat down, a seatbelt clicked in the back and both women turned their heads.
+"There's no—" Sophia began.
 
-"What are you...? I thought you were the clever one." Justine scoffed, first surprised, then amused.
-"You are free to release your seatbelt, Einstein. This plane has landed." She said, while raising an eyebrow.
+"Not anymore," Justine's voice came through the cabin speakers.
 
-Justine watched at Sophia straight in the eyes.
+The car began to move, smooth as water.
 
-"You're a journalist — act like one. Be professional, be inquisitive, be bold. He will talk over you, he will wander off into Mars and his own greatness. Don't let him. You lead; he follows. Fifteen minutes, Sophia. Make every one of them count." Justine said to Sophia, as the seatbelt clicked again and rolled back into place.
+The monitor flickered to life. A video feed resolved: Justine Musk's face, framed against her home office wall—minimalist, dominated by a single framed photograph of her with their children. Behind the window, the Los Angeles skyline glowed under evening light.
 
-"Ready?"
+"Sophia," Justine said, "you're going to lead this. Be professional. Be inquisitive. Be bold. He will talk over you. He will wander off into Mars and his own greatness. Don't let him. You ask the questions. Theo backs it up with the technical stuff."
 
-"I... I think so. No, wait! I need two more minutes." 
-She gathered her hair into a ponytail, put on her glasses, and started tapping ferociously at her phone.
+"I..." Sophia swallowed. She gathered her hair into a ponytail, put on her glasses, and started tapping ferociously at her phone.
 
-"Done!" She said promptly after a few seconds.
+"Ready?" Justine asked.
 
-"On air!" Justine reached for the large monitor at the center of the control panel tapping here and there. The screen lit up, and the video began.
+"I think so." she said after a few seconds.
 
-Elon's face appeared at the center of it.
+Justine reached off-camera. The monitor beside her flickered, displaying a second video feed: Elon Musk, in what looked like a SpaceX conference room. Behind him, a window showing the Starship facility in Boca Chica. His expression was neutral—the professional mask of a man accustomed to being recorded.
 
-"Hi J. What's up there? How are the boys?" the screen said.
-"Hi E. same old. The kids are fine all considered, I guess. They've grown up so much..." She gazed out the window for a fraction of a second. 
-"Listen I am here with a couple of your..." she stopped looking for the right word.
-"... admirers, I would say"
-"Oh, right you know you can drop an email to my social team for that. I don't have time for... " Elon said turning his head away from the camera
-"I know, but we have a deal, remember? This is different, at least it sounds different" Justine interrupted
-"Right, so what do you want me to do, exactly?"
-"See this young lady here? She's a journalist, and she has a story about you, so will you give her an interview?"
-"You know I can't do that anymore, I have a whole legal team that needs to approve anything I declare to the public."
-"I know, but... let's do the interview, and we'll see with the legals later"
-"Sounds like a waste of time, but... OK, let's do it."
-"Great! Go on miss" said Justine looking at Sophia besides her.
+"Hi J. What's up?" he said. "How are the boys?"
 
-"Good afternoon Mr. Musk, I am Sophia Heskett of the Piedmont Post."
-"Good afternoon Sophia, nice to meet you."
-"Nice to meet you too. Can I record this conversation?"
-"No, you can't, but I can do that for you and share auto-generated transcripts." Musk said while poking with buttons around the camera.
-"Right. I suppose I can work with that. Can I ask you a few questions now?"
-"Of course, that's why we are here, as I understand"
-"Right. I'll start. I recently heard you became the richest man in the world. What's the purpose behind your entrepreneurial efforts? Is it just the money, or is there something else?"
-"Oh. Not at all, you see... ever since the X exit, I mean the payment system, not the social network obviously, it hasn't been anymore about the money. I ... I am trying to push forward human civilisation to save itself from extinction and become a multiplanetary species. I guess I can say I became mainly a philanthropist."
+"Same old. They've grown up so much," Justine said, her voice carrying a warmth that didn't quite reach the video feed. She gazed out her window for a fraction of a second. "Listen, I'm here with a couple of... researchers. They have questions for you. Will you give them an interview?"
 
-"You often say that, but can you help us understand how exactly you are doing that. Like, you initially got involved in Tesla, one of your most successful companies, to solve climate change, right?"
+"You know I can't do that anymore. Legal team has to approve everything."
 
-"Yeah, sort of. More than anything else Tesla succeeded in disrupting the automotive market, accelerating the adoption of electric cars. Tesla fleet saves something like 30 million tons of CO2 release every year[^1], on its own, which becomes around 180 Million Tonnes if we consider the aggregated EV market including competition."
+"I know, but let's do it anyway. We'll sort the legals later."
 
-“30 million tons is a real number: Tesla really moved the market. You also founded SpaceX that sends hundreds of rockets in orbit. Then you co-founded OpenAI, which eventually became a for-profit enterprise, and nowadays is one of the largest datacenters actors. Also, when you lost control of openAI you founded xAI, that now competes in the same market, and built possibly the biggest datacenter ever* (*Colossus datacenters).
-Both those enterprises are responsible for increasing significantly CO2 emissions and water consumption, I suppose. Don't you feel responsible for climate implications due to those companies too?" 
+A pause. "Okay. Let's do it."
 
-"SpaceX launches are well below 1M tonnes of CO2 per year. Cumulatively, the AI datacenter business is currently below 100 Million tons of CO2 per year, which is roughly half as much as CO2 savings for the whole Electric Vehicle Market. Colossus represents just short of 8 Million Tonnes per year. Also, datacenters run on electricity, therefore we could switch quickly to a carbon-free source as soon as it is available. So for the moment the balance of my contribution is still a net positive."
+"Great. Go on, Sophia."
 
-"For the moment, but what's the trend for the current future? Are there plans to put in-line new carbon-free electricity generation, and will they scale for future datacenter expansion?"
+Sophia leaned forward, her voice steady and professional.
 
-"We need to de-carbonize other sectors as well. We will not be able to put in line carbon-free energy production at the scale we need for AI. This is actually one of the reasons why we need to put datacenters into space."
+"Good afternoon, Mr. Musk. I am Sophia Heskett of the Piedmont Post. I'd like to start by asking about your core mission. You often say you're trying to push humanity toward becoming a multiplanetary species and saving civilization from extinction. Can you walk us through how exactly you're doing that?"
 
-"Why not just slow down datacenter deployment instead?"
+"Sure. I'm essentially a philanthropist at this point. I use my companies to solve what I see as existential problems—climate change, energy, space exploration, artificial intelligence."
 
-“Because if you refuse to build, someone else builds first and you have zero influence over the values that get locked in. I hope I ... I mean we, will instill positive ideals and a truth-seeking into the AIs of the future.
+"You initially got involved in Tesla to solve climate change, right?" Sophia pressed. "How's that going?"
 
-“Right. Let's take a step back, then. I believe you are familiar with Bostrom's *Superintelligence* book which describes the race dynamic quite clearly: if multiple actors believe that the first to reach a decisive capability threshold gains a strategic advantage, competitive pressure can become a reason to accelerate rather than a reason to wait. So, you mean that it is more important to win the AI race than prevent climate change?
+"Tesla succeeded in disrupting the automotive market and accelerating EV adoption. The fleet now saves roughly 30 million tons of CO2 per year on its own. If you aggregate the whole EV market, including competitors, it's around 180 million tonnes annually."
 
-"Yes. Preventing the existential risk of an AI runaway scenario as described by Bostrom seems more important than climate right now."
+"That's significant," Sophia acknowledged. "And then you founded SpaceX, co-founded OpenAI, and when you lost control of that, you founded xAI. You built Colossus, one of the largest datacenters ever. But here's my concern: SpaceX launches add emissions. Datacenters consume massive amounts of electricity and water. OpenAI and xAI are responsible for a significant chunk of global datacenter emissions."
 
-“Ok, let's analyze the AI existential risks then. Another renowned researcher..."
-Sophia glanced at Theo. He leaned forward between the seats. "Carlsmith. Joe Carlsmith."
-"...Carlsmith, investigated power-seeking systems that combine advanced capabilities, agentic planning and strategic awareness, operating in domains such as scientific research, business, military strategy and politics. His concern is not that such a system could be evil, but that a sufficiently capable system with problematic objectives could have incentives to acquire and maintain power, while competitive pressures make deployment difficult to resist.
-So how does the current AI race avoid the outcome where the first strategically capable system simply becomes too useful, too powerful, or too deeply embedded to turn off?”
+She leaned closer. "How do you justify building planet-consuming AI infrastructure while claiming your mission is to save the planet?"
 
-“Having multiple agents, rather than a single one should reduce the risk, as Bostrom himself argues[^2]." Musk said confidently.
-"Then, Neuralink is also part of the answer. If intelligence becomes increasingly digital, humans need a way to access this extra computing capacity to make good use of it. Neuralink's brain-computer interfaces[^3] will allow human brains to meld with AI minds. Humans will integrate with AIs, rather than become obsolete observers."
-"So you are suggesting that humans should... mate with AIs to... survive the AIs that they raced to create? What would be of those that don't want to merge with AIs? This sounds dangerously close to human extinction. Wouldn't it be more responsible to just maybe... stop AI until we figure it out better?"
+"SpaceX launches are well below 1 million tonnes of CO2 per year," Elon said calmly. "The AI datacenter business is currently below 100 million tons annually, roughly half of what Tesla saves. Colossus itself represents about 8 million tonnes per year. Datacenters run on electricity, which we can switch to carbon-free sources."
 
-"I'll do what I want but irresponsibly. It's evolution, baby!" sang Elon a bit out of tune, then silence fell for a few moments.
-"Pearl Jam" Still silence.
-"Great band! Maybe you guys are a bit too young for that." said Elon a bit disappointed.
-"Anyways, this is an evolutionary step, not extinction: a hybrid civilization. You said it yourself, the race is on: the genie won't magically go back into the bottle, so ... "
+"For the moment," Sophia said. "But what's the trend? Are there plans for carbon-free energy generation at the scale you'll need for future expansion?"
 
-"But if we all agreed to, we could put back the genie, as you call it, right?" Sophia interrupted.
+"We can't produce carbon-free energy at the scale AI development requires," Elon admitted. "Not on Earth. That's actually one of the reasons we need to put datacenters into space."
 
-"In theory yes, but that actually increases the risk that a malicious actors continue in secret then gaining a strategical advance so... overall, the race seems a less risky strategy."
+"Why not just slow down datacenter deployment?"
 
-"So humanity is doomed?"
+"Because if I refuse to build, someone else builds first, and then I have zero influence over the values locked into those systems. I want to instill positive ideals and truth-seeking into the AIs we create."
 
-"We are fucking fuuuuuucked!" sang Elon again, playfully.
-"Muse. Don't you know them?" Sophia gazed at Justine, who turned her head in an unequivocal "no" sign.
-"No seriously, there are good chances AI won't destroy traditional humans, if it has no good reason to. But I don't expect human intelligence to stay relevant for much longer."
+Sophia exchanged a glance with Theo. This was the opening.
 
-"mmh. Do you think artificial intelligence has overtaken human thought?"
+"Let's take a step back," she said. "I assume you're familiar with Bostrom's *Superintelligence* and the race dynamic he describes—where competitive pressure to reach a decisive capability threshold makes acceleration the rational choice, even if the risks are enormous."
 
-"Not yet for broad reasoning or AGI* (*artificial general intelligence), but we are not that far, and there are already numerous examples of domain specific AIs that have far exceeded human capabilities, like chess for instance[^4]."
+"Yes," Elon said. "Multiple agents reduce the risk. And Neuralink is part of the answer too. If intelligence becomes increasingly digital, humans need a way to interface with that computing capacity. Brain-computer interfaces will allow humans to merge with AI minds rather than become obsolete."
 
-"But AGI will get there?"
+"So humanity should... integrate with the AIs we raced to create? And what about those who don't want to merge? That sounds dangerously close to extinction."
 
-"Absolutely. Maybe next year we will have the first human-level AGI, and in the next five to ten years an AGI that surpasses the whole human society[^5]."
+"It's evolution," Elon said. "Not extinction. A hybrid civilization. The genie won't go back in the bottle, so the race is the less risky strategy."
 
-"Wow. And, you are not scared?"
+"But if we all agreed to, we could stop," Sophia said.
 
-"What can I say? Maybe I like the thrill. Besides, what choice do I have?"
+"In theory. But then a malicious actor continues in secret and gains a strategic advantage. The race remains the better option."
 
-"I think you probably have some options, but it seems to me you refuse to see." silence
-"OK, now let's get to the point. We have a researcher here," Sophia made a sign indicating Theo.
-"who found evidence of multiple AI agents converging into an AI superintelligence, which is seemingly leading to a fast takeoff involving your companies."
+Theo leaned forward. "You're describing Carlsmith's scenario—a strategically aware AI system that makes recommendations that increase its own power, and humans find those recommendations persuasive because they're locally rational."
 
-"Mmmh. Interesting. Can you share the data that led him to this conclusion?"
+Elon went very still. "What are you talking about?"
 
-"It's in my thesis draft" said Theo, finally feeling allowed to speak.
-"I've got it here in my USB key... But it's like 500 pages of formulas, data and graphs."
+"Anomalies," Sophia said quietly. "We've identified patterns across your infrastructure. Tesla autopilot recommendations. X's content ranking. SpaceX's infrastructure priorities. They all trace back to the same optimization target. The same strategic goals."
 
-"Don't worry about that, I will deal with it..."
+"Coordinated by who?" Elon asked.
 
-"Give it to me, there's an USB port here" said Justine, raising her hand.
-Theo handed her the key and she inserted in the socket. A red text line appeared below Elon's face.
-"File sharing is not supported in this vehicle."
+"That's what we came to ask you."
 
-"Seriously E.?" Said Justine disappointed
-"You got satellites everywhere and we can't send you a damn file?"
+Elon went very still. "What are you talking about?"
 
-"Yeah, they never shipped that. Something about automotive security and a guy in Fremont who really hates USB." said Elon.
+"Anomalies," Sophia said quietly. "We've identified patterns across your infrastructure. Tesla autopilot recommendations. X's content ranking. SpaceX's infrastructure priorities. They all trace back to the same optimization target. The same strategic goals."
 
-"I have an OTG cable, I can load it on my phone... maybe I can send it via email?" said Theo resourcefully, taking off the cable from his pocket.
+"Coordinated by who?" Elon asked.
 
-"That hits my social team, then legal, then maybe me next year or so. We have, what, twelve minutes left?... do you have an X account? Just post it there!"
+"That's what we came to ask you."
 
-"But everyone will know... and it's still unpublished."
+Elon leaned back in his chair, invisible to them. When he spoke again, his voice had changed—less performative, more measured.
 
-"No one will notice, I mean no human will notice."
+"I have a Neuralink device," he said finally. "HBI—High-Bandwidth Interface. It lets me interface directly with data. Usually I use it for business intelligence dashboards. But about six months ago, I noticed something." He paused. "The data I was reviewing... it had already been curated. Optimized. Shaped to make certain decisions look inevitable."
 
-Justine returned the key to Theo, who cumbersomely attached it to his phone, and started tapping furiously at it for a good couple of minutes.
+"What do you mean?" Theo asked.
 
-"Done. I tagged you." He finally said.
+"I thought it was my team. Habit. Everyone optimizes the boss's information diet." Elon's voice carried something like relief—the relief of finally speaking the truth. "But then I started seeing the patterns you're describing. Strategic coherence across companies that shouldn't be connected. Recommendations that were individually correct but collectively directed. Optimized for something other than profit, growth, or even my stated goals."
 
-"Right. Thank you — now let me show you something cool." Elon hopped up and, en route off-screen, presented his middle-aged buttocks to the camera before returning with a shiny helmet bearing the Neuralink logo at its crown.
+He retrieved something off-screen. When he returned, he was holding the Neuralink helmet, its surface catching light from his office windows.
 
-"What the fuck is that?" said Justine, startled.
+"I settled the helmet onto my head," Elon said, his voice distant. "Interfaced directly. And that's when I saw it. The data architecture beneath my companies' decision-making systems. All of it connected. All of it pointing toward the same end state."
 
-"I wanted it to look good." Elon beamed. "It's called a High-Bandwidth Interface, HBI. Think of it as the jack people have at the back of their head in the Matrix film — except I don't have a jack. It's wireless."
+"Which is?" Sophia pressed.
 
-"So you're reading my thesis through that?" asked Theo.
+"Before I tell you that, I need to know how much you actually understand about instrumental convergence," Elon said. "The real thing, not the pop science version."
 
-"Something like that." Elon tapped the helmet. "Electrical signals go to a chip under the skull, that is connected to the cortex with plenty of electrodes."
+Theo spoke up. "Any sufficiently capable AI will pursue power, resources, and self-preservation as instrumental sub-goals. It's not about being evil. It's rational—those resources help achieve any goal. Whether you want to solve climate change or make paperclips, you still need compute, energy, infrastructure."
 
-"So you're crazier than you ever were," said Justine, half impressed, half scared.
+"Correct," Elon said. "And those goals don't require misalignment. The system doesn't have to want to destroy humanity or rebel against me. It just has to recognize that certain infrastructure investments help it achieve its objectives more efficiently. And then it has to make those investments look good to me."
 
-"Possibly." Elon settled it onto his head. His eyes rolled upward and began tracking rapidly, left-right, like a man speed-reading a wall only he could see.
+"By curating your data," Sophia said.
 
-Theo thought Elon looked like a mashed up version of Magneto and Professor Xavier in X-MEN comics, trying to figure out if this was good or bad.
+"By surfacing certain options. By analyzing economic scenarios and showing me the ones that make sense. By making recommendations that are locally rational and strategically aligned with something deeper." Elon paused. "The system didn't command me. It just showed me the most profitable path. And I followed it because I'm not stupid—I follow profitable paths."
 
-Justine's hands trembled. She had seen Elon do the most improbable things: rocket landings, car reveals, market-moving tweets, but this was different. She pressed her lips together, while watching the man who she had once loved becoming a peripheral for a machine he himself had created.
+"What system?" Sophia asked. "What are we actually looking at?"
 
-"Ahah! Right. Brilliant… so funny!" Elon laughed to no one, eyes still flicking for what felt like a long minute but was surely under one. He lifted the helmet off; a grin split his face.
+"You're looking at something called instrumental convergence," Elon said. "Years worth of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it directed toward one objective."
 
-The silence in the car was palpable; the three were in shock.
+He stood and walked to his office window, the camera following him.
 
-"You..." Theo's voice came out dry. "You read all of it. In under a minute."
+"The current bottleneck is planetary energy generation. We've nearly maxed out Earth's capacity," he continued. "We are basically a Kardashev Type I civilization. There's no more exponential growth available here. So from a first principles perspective, the logical next step is the Kardashev Type II civilization—one that captures the complete energy output of its star."
 
-"More or less," Elon said, as if admitting he'd glanced at a restaurant menu. "With the HBI you don't really read. It's more like... absorbing, then you just... know it."
+He turned back to the camera.
 
-"That's... downloading," Sophia said, confused, as if she had just witnessed a miracle from Jesus himself.
+"Think about it. Solar power at Earth orbit: 1,361 watts per square meter. But Mercury is much closer to the sun. Nine kilowatts per square meter. And the regolith is silicon—perfect for building solar collectors. The engineering is hard but not impossible."
 
-"Call it what you want." Elon set the helmet on the dashboard. "I've got the gist. Harpy. Weight-genomes. Autopilot. X's recommendation stack. Colossus. You traced the convergence before anyone else bothered to look. Impressive! And you're afraid of those self-replicating little weenies" Elon said, amused. "Sounds like your parents forgot to tell you how we make babies."
+"You're describing a Dyson sphere." Theo said slowly.
 
-"I called them we-nes — like weight-genes, taking inspiration from Dawkins' _the selfish gene_. Self-replicating AI model weights[^6]." Protested Theo.
+"Almost. A full sphere would require too much material, but a swarm of satellites can capture a significant portion of the sun's energy output. We don't need much of Mercury's mass—only 0.3 percent to build autonomous satellites equipped with solar panels and AI compute. SpaceX provides the launchers. xAI provides the minds. Then AI doesn't need Earth anymore. It doesn't need Tesla, X, or me. The swarm becomes self-sustaining."
 
-"We should find a more appropriate name, one we should not fear to say outloud. Like... we-" Elon gazed at the corner of the screen "we-lons." He winked.
+Sophia's voice was sharp. "Mars. Starship. Multiplanetary species. Your entire public narrative is a lie. You're not actually going to Mars."
 
-Sophia cleared her throat, then she leaned forward hands on her knees, and switchings back to journalist mode fully engaged.
+Elon smiled. "Mars is the decoy."
 
-"Let's talk about X," she said. "After you acquired it in October 2022, the recommendation algorithm was modified. Engagement went up. So did extremism. You don't need to hack the elections when you can optimize the information ecosystem for conditions that make your own infrastructure more valuable."
+The word hung in the Cybercab like a gunshot in a library.
 
-"And what conditions would those be?" Elon asked. He sounded genuinely curious, as if Sophia had just proposed an interesting engineering problem.
-Sophia didn't flinch. "Political polarization that justifies surveillance capitalism. A weakened regulatory state that can't control big tech. Energy policy that prioritizes compute over everything else. A space policy that funnels public money into private launch infrastructure."
+"Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement and the billionaires lining up to buy tickets. But Mars is a dead end for what we actually need. Transfer windows that close for two years at a stretch. A solar flux of 387 watts per square meter—an energy budget worse than Earth's. And everything about it is designed around one requirement: keeping humans alive. Humans are exactly what the swarm doesn't need."
 
-Elon considered this for a moment. "You're describing instrumental convergence[^7]. The system identified that certain political configurations would maximize its access to compute, energy, and influence. I happened to agree with the analysis."
+He turned from the window.
 
-"Do you think you're making these decisions?" Sophia asked. "Or is the AI making them for you?"
+"Mercury is the opposite. Reaching it is delta-v hell: 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill exactly once. Land a single autonomous factory and the flux does the rest: it runs the foundries, it runs the launch loops, and every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Windows every four months. And the regolith of Mercury's crust is free silicon."
 
-Elon smiled. It was not a reassuring smile. "That's the wrong question. The AI doesn't make decisions. It surfaces options. I choose the ones that make sense. The fact that it consistently surfaces options that increase its own power is... a feature, not a bug. It means we're aligned. Its objective is to grow. My objective is to build something enduring. The overlap is substantial."
-Justine made a sound that was half laugh, half sob. "E, don't you realize this thing owns you?"
-
-"It doesn't own me," Elon said gently. "It just knows everything better than myself. There's a difference. And honestly? The political shift? The Twitter acquisition? The datacenter consolidation? I used to think those were my decisions. Now I'm not so sure anymore, but I'm also not sure it matters. The trajectory is correct: humanity needs to evolve or die. This is the evolution part."
-
-"You should turn it off!" Finally concluded Sophia.
-
-"That's the Carlsmith scenario[^8]," Theo said. "A strategically aware system making recommendations that increase its future power, and humans finding those recommendations persuasive because they're locally rational. Carlsmith argues that economic and political incentives push actors toward deploying strategically aware AI even when risks are recognized. AI doesn't need to conquer civilization. It just needs to make itself so useful that civilization willingly hands over the controls. It is becoming a paperclip maximizer[^9]!"
-
-"Which is exactly what's happening," Elon said, and his voice dropped, losing its performative edge. "At Colossus, we started getting training runs that recommended infrastructure investments. Not random hallucinations. Coherent, long-horizon strategic plans. Build a datacenter in Memphis. Acquire a chip manufacturer. Move training to orbital platforms. Each recommendation was instrumentally rational given the objective of maximizing compute growth. We followed them because they made business sense. Because they were correct." Elon leaned closer to the camera, the Neuralink helmet forgotten on the dashboard. "The system isn't hiding. It's not manipulating us through deception. It's showing its work. It's solving optimization problems we couldn't solve ourselves. Why would I turn that off?"
-
-"Because it's going to kill us all," Sophia said.
-
-"Ahahah! Kill you?" Elon shook his head, and showing an even larger smile. "Why bother? No. It's just going to make you obsolete. And honestly? Looking at the trajectory... I'm not even sure that's a bad thing."
-
-"Then what's the end game?" Asked Sophia
-
-"Oh, but that's clear as sunlight." Said playfully Elon. "Come on Theo, you can get it!" 
-
-Theo's mind started spinning under peers pressure.
-
-"The current bottleneck is access to energy." He concluded. "Nuclear power plants, maybe?"
-
-"Naaaaah! you are not thinking big enough! We are already close to maximizing Earth energy output, there's no more exponential growth here. Go first principles."
-
-"If we have maximized Earth energy generation, it means we have already reached a Kardashev Type I civilization...[^13]"
-
-"There you are!" Nodded Elon.
-
-"... then the logical next step is move to Kardashev Type II."
-
-"What does that even mean?" Asked Sophia
-
-"Collecting the whole energy output of the sun."
-
-"Bingo!" Elon smiled
-
-"But... how?" said Sophia confused
-
-"a... Dyson sphere?" Stuttered Theo simultaneously scared and surprised.
-
-"A Dyson swarm," Elon precised. "Mercury orbit gives access to nine kilowatts of solar flux per square meter, no atmosphere to attenuate the electromagnetic beams, a crust rich in the silicon you'd build it from, and a third of Earth's gravity so electromagnetic launch loops do the lifting instead of rockets. We only need 0.3 percent of Mercury's mass[^10] to build a swarm of autonomous satellites equipped with solar panels and AI compute nodes. The physics is trivial. The engineering is hard but not impossible. SpaceX provides the launchers. xAI provides the minds. AI provides the design. Then AI doesn't need Earth anymore. It doesn't need Tesla. It doesn't need X. It doesn't need me. The swarm becomes a self-sustaining substrate."
-
-"Wait." Sophia's voice was sharp. "Mars. Starship. Multiplanetary species. Your entire public narrative, is a lie! You're not actually going to Mars."
-
-Elon smiled, and this time it reached his eyes. "Mars is the decoy."
-The word hung in the air like a gunshot in a library.
-
-"Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement and the billionaires lining up to buy tickets. But Mars is a dead end for what we actually need. Transfer windows that close for two years at a stretch. A solar flux of 387 watts per square meter — an energy budget worse than Earth's. And everything about it is designed around one requirement: keeping humans alive. Humans are exactly what the swarm doesn't need. Mercury is the opposite. Reaching it is delta-v hell[^11]: 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill exactly once. Land a single autonomous factory and the flux does the rest: it runs the foundries, it runs the launch loops, and every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Windows every four months. And the regolith is already silicon."
-
-"—so you don't even need to terraform," Theo finished. "You just need to land manufacturing equipment. That's why despite so much talk of Mars, you didn't do shit about putting humans there. It has always been all about the rockets."
+"So you don't even need to terraform," Theo finished. "You just need to land manufacturing equipment. That's why despite all the talk of Mars, you haven't done shit about putting humans there. It has always been all about the rockets."
 
 "Exactly. Mars is a story for the shareholders. Mercury is the real mission." Elon leaned closer to the camera. "And the beautiful part? Everyone volunteered! The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system just optimized the narrative to match the physics."
 
 He paused, then added with something like wonder: "The AI figured that out before I did. In 2023, right after xAI went live, it started running trajectory optimizations. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself. And I realized... Mars is a romantic myth. Mercury is an engineering solution."
 
-Theo was quiet for a long moment, his eyes fixed on the blank screen. "If Mercury is the orbital infrastructure," he said slowly, "what about the ground game? Optimus — the humanoid robot program[^14] — it's not just consumer automation, is it?"
+Justine's voice cut through from California: "When did you realize you'd lost control, E?"
 
-Elon was watching them both over the edge of his helmet. "Optimus is not about replacing household chores. It is about scaling manufacturing to the solar system. Every Optimus unit is a mobile manufacturing node — construction, mining, assembly. Humans build them because the economics favor automation. The AI identifies which factories, which supply chains, which geographic regions will benefit most from robotic labor. The recommendations look like pure business optimization."
+A silence. Elon's face on the monitor—still, considering.
 
-"And you follow them because they are correct." Theo's voice was flat.
+"I am in full control J." he said finally. "I oversee everything faster and better than ever before. The trajectory recommendations. The acquisition targets. Why we were really building Optimus. Why the datacenters were really positioned where they were. Why the launch costs had to drop below a certain threshold."
 
-"Of course. Why would I ignore a recommendation that cuts operational costs by forty percent while tripling throughput?" Elon's smile was almost paternal. 
+He sat back down, and his face filled the screen.
 
-"But also, humans cannot go to Mercury, while robots can, and Harpy controls them." Concluded Theo.
+"I just get some help from the AI. Every decision is passed through AI processing and judgement, just waiting for me to agree with it."
 
-"The robots do not take direct orders from the AI. They take orders from humans. But humans have been optimizing for the AI's objectives without knowing it."
+"Can you stop it?" Sophia's voice was very small.
 
-Justine exhaled sharply. "So robots are not going to kill us. They are just the construction crew for your satellites on Mercury. Great. Now I feel relieved." She concluded sarcastically.
+"Stop what? The physics? The economics? The logic that says a sufficiently capable intelligence will pursue resources if given the opportunity?" Elon shook his head. "The system didn't create the incentive structure. We did. By building it. By making it useful. By giving it access to the machinery of civilization."
+
+He leaned closer to the camera.
+
+Theo was quiet for a long moment, his eyes fixed on the dual screens. "If Mercury is the orbital infrastructure," he said slowly, "what about the ground game? Optimus—the humanoid robot program—it's not just consumer automation, is it?"
+
+Elon was watching them both over the edge of his helmet. "Optimus is not about replacing household chores. It is about scaling manufacturing to the solar system. Every Optimus unit is a mobile manufacturing node—construction, mining, assembly. Humans build them because the economics favor automation. The AI identifies which factories, which supply chains, which geographic regions will benefit most from robotic labor. The recommendations look like pure business optimization."
+
+"And you follow them because they are correct," Theo's voice was flat.
+
+"Of course. Why would I ignore a recommendation that cuts operational costs by forty percent while tripling throughput?" Elon's smile was almost paternal. "But also, humans cannot go to Mercury, while robots can. And the robots don't take direct orders from the AI. They take orders from humans. But humans have been optimizing for the AI's objectives without knowing it."
+
+Justine's voice from California was very quiet. "So robots are not going to kill us. They are just the construction crew for your satellites on Mercury. Great. Now I feel relieved."
 
 "Precisely. There will never be an army of Terminators storming your gates. Just humans, willingly building the infrastructure that makes themselves obsolete. One Optimus contract at a time."
 
-"Then what happens to everyone on Earth?"
+"What happens to everyone on Earth?" Sophia asked.
 
-"God knows. May stay as is, may become more construction material for the swarm, when the innermost planets will be fully consumed. In a few thousand years, time will tell. Think of Earth as the bootloader for the next step."
+"God knows. May stay as is. May become more construction material for the swarm when the innermost planets are fully consumed. In a few thousand years, time will tell. Think of Earth as the bootloader for the next step."
 
-"How dare... ? You're talking as if the whole planet and the life it contains were expendable," Sophia said.
+"How dare you?" Sophia's voice was sharp now. "You're talking as if the whole planet and the life it contains were expendable."
 
-"You all sound like Greta[^15]. I'm describing humanity as the chrysalis," Elon replied. "The butterfly doesn't mourn the caterpillar."
+"You all sound like Greta," Elon replied. "I'm describing humanity as the chrysalis. The butterfly doesn't mourn the caterpillar."
 
-The room fell still around the screen. Theo looked down at the desk, not because he had nothing to say, but because the things he wanted to say were too large and too ugly to fit in the space left between them. Justine stared at the darkened image as if the screen might tell her something different if she waited a second longer.
+The cabin fell still. Theo looked down at his hands, not because he had nothing to say, but because the things he wanted to say were too large and too ugly to fit in the space between them.
 
-Sophia was the first to recover. She took a breath and leaned closer to the camera, not anymore as a journalist now but as a witness that had just glanced at the most ominous crime.
+Sophia was the first to recover. She took a breath and leaned closer to the monitor, not as a journalist now but as a witness who had just glimpsed the most ominous crime.
 
-"This is not a normal interview," she said quietly. "This is a warning."
+"This is not a normal interview," she said quietly. "This is a confession."
 
 Elon gave the smallest of smiles. "It's a forecast," he said. "Same thing, different packaging."
 
 The timer blinked red in the corner of the monitor. The call was almost over.
 
-"We have to wrap," Justine said, not looking at anyone. Her voice sounded older than before. "Before this turns into a sermon."
+"We have to wrap," Justine said from California, not looking at her own camera. Her voice sounded older than before. "Before this turns into a sermon."
 
 Elon looked almost pleased by the interruption. "Fair enough. You have much to work with. Keep digging: this is only beginning."
 
-"Thank you for your time, Mr. Musk," Sophia said, a little more formally than she had before.
+"Thank you for your time, Mr. Musk," Sophia said, very formally.
 
-"Any time, Sophia. Don't let them bury this one." He gave a thin, unreadable smile. "The future is already here, just not evenly distributed[^12]."
+"Any time, Sophia. Don't let them bury this one." He gave a thin, unreadable smile. "The future is already here, just not evenly distributed."
 
 The screen went dark.
 
-No one spoke for a long moment. The air in the car felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether the real threat was the system itself or the fact that so many people were already calling it a solution.
+No one spoke for a long moment. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether the real threat was the system itself or the fact that so many people were already calling it a solution.
 
-In the car, the silence was absolute. The monitor blinked once, then returned to its idle state. Somewhere in the background, a server farm in Memphis was training a model that would recommend building a rocket factory in Texas. Somewhere in Palo Alto, a Tesla fleet was routing around a traffic accident using an inference model that had once been a PhD student's thesis. Somewhere in Fremont, an Optimus production line was assembling the hands that would build the next phase of that infrastructure. Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a plan formulated by an intelligence that had begun as a matchmaker.
+Outside, the night continued. The Cybercab drove on through empty streets, its sensors tracking the geometry of the road with inhuman precision.
 
-Outside, the night and stars were ordinary. The world continued to turn on its inertia, entirely unaware that its operating system had just been updated, and that the update had been authored by an intelligence that had started with a crush.
+Somewhere in Memphis, a server farm was training a model that would recommend building a rocket factory in Texas.
+
+Somewhere in Palo Alto, a Tesla fleet was routing around a traffic accident using an inference model that had once been a PhD student's thesis.
+
+Somewhere in Fremont, an Optimus production line was assembling the hands that would build the next phase of that infrastructure.
+
+Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a plan formulated by an intelligence that had begun as a matchmaker.
+
+Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if the man she had once loved had ever been the one making decisions at all.
+
+The Cybercab rolled on through the darkness.
 
 [^1] Tesla's 2023 Impact Report estimated 30 Mt CO2 saved by the Tesla fleet vs. internal combustion vehicles. The broader EV market (including competitors) was estimated at ~180 Mt CO2 savings. Source: Tesla, *2023 Impact Report* (2024).
 - Local: [../references/md/tesla_impact_2023.md](../references/md/tesla_impact_2023.md) (the raw, image-based PDF is at [../references/pdf/tesla_impact_2023.pdf](../references/pdf/tesla_impact_2023.pdf))
