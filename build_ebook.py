@@ -684,11 +684,11 @@ def write_epub_output(files: list[Path], output_path: Path, title: str, author: 
     cover_art_html = ""
     if cover_image_path and cover_image_path.exists():
         cover_image_item = epub.EpubImage()
-        cover_image_item.file_name = "images/cover.png"
+        cover_image_item.file_name = "images/cover.jpeg"
         with open(cover_image_path, "rb") as img:
             cover_image_item.content = img.read()
         book.add_item(cover_image_item)
-        cover_art_html = "<img class='cover-art' src='images/cover.png' alt='Book Cover' />"
+        cover_art_html = "<img class='cover-art' src='images/cover.jpeg' alt='Book Cover' />"
     else:
         cover_art_html = """<svg class='cover-art' viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg' aria-hidden='true'>
           <circle cx='110' cy='110' r='84' fill='none' stroke='#47362a' stroke-width='1.2' opacity='0.7'/>
@@ -752,8 +752,8 @@ def main() -> None:
     output_dir.mkdir(parents=True, exist_ok=True)
 
     project_root = Path(__file__).resolve().parent
-    cover_source = project_root / "cover.png"
-    cover_output = output_dir / "cover.png"
+    cover_source = project_root / "cover.jpeg"
+    cover_output = output_dir / "cover.jpeg"
     if cover_source.exists():
         cover_output.write_bytes(cover_source.read_bytes())
 
@@ -780,7 +780,7 @@ def main() -> None:
         files=files,
         repo_url=git_info.get("repo_url", ""),
         commit=git_info.get("commit", ""),
-        image_src="cover.png" if cover_source.exists() else "",
+        image_src="cover.jpeg" if cover_source.exists() else "",
     )
     write_pdf_output(html_path, pdf_path)
     write_epub_output(
