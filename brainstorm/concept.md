@@ -220,7 +220,7 @@ This ambiguity is the point: Sophia cannot tell whether she is being stalked by 
 
 Sophia said she majored in literature too. Sophia studied a semester in canada providing her the contact to harold (librarian who as access to former studends credential) this might thicken the plot about harpy selecting her for multiple reasons, giving her a weak connection to Justine and Elon. If Sophia studied at the same university as Justine and Elon, we need to solve why she contacts Justine rather than Elon directly.
 
-The sequence must be she initally thinks of contacting Vivian Jenna Wilson, but she reads she is not in contact with Elon anymore. Investigating Elon's background she discovers both Elon and Justine studied at Queen’s University in Kingston, Ontario where Sophia spent a semester. When contacting Harold (old librarian at Queen's university holding a paper archive) she first asks about Elon.
+The sequence must be she initally thinks of contacting Vivian Jenna Wilson, but she reads she is not in contact with Elon anymore. Investigating Elon's background she discovers both Elon and Justine studied at Queen’s University in Kingston, Ontario where Sophia spent a semester. When contacting Harold (old librarian at Queen's university holding a paper archive) she first asks about Elon. However Elon never was at the library, while Justine was a regular. She never returned Misery by Stephen King.
 
 ### Justine Musk (Wilson)
 
