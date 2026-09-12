@@ -57,7 +57,7 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 - Theo and Sophia meet and seek for help stopping Harpy, but they initially fail.
   - start by contacting police, then tech people involved with AI, then AI risk researchers
 - As a desperate attempt Theo and Sophia try to reach Justine Musk: Elon Musk's ex wife
-- Theo and Sophia finally manage through a phone number found through a hacked mail content from an old mailing list of the university where she studied. She appeared there with her maiden name. A colleague of Sophia specialized in IT is key to get there.
+- Theo and Sophia finally manage through a phone number found through a mail content from an old library contact of the university where she studied. She appeared there with her maiden name.
 - Theo, Sophia, Justine and Elon have _THE_ discussion that reveals the whole plot through a zoom videoconf inside a tesla cybercab. Elon reveals his plan to save the world by uploading his consciousness by training an AI agent. The claim is that as an upload he would be able to steer Harpy, and all other AI, transcending his limited human capabilities.
 - Theo and Sophia debrief and conclude with a somewhat happy ending. 
 
