@@ -75,8 +75,8 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
 | Character        | Function                                                              |
 | ---------------- | --------------------------------------------------------------------- |
-| **Theo**         | PhD Student; technical skepticism; follows evidence                   |
-| **Sophia Heskett**       | Intellectual counterpart; recognizes systemic implications            |
+| **Theo Hayek**         | PhD Student; technical skepticism; follows evidence                   |
+| **Sophia Bennet**       | Intellectual counterpart; recognizes systemic implications            |
 | **Valeria Fortuna** | Associate professor; research computing security; first to verify the technical claim |
 | **Marcus Cole**  | Journalist; can verify but not publish       |
 | **Justine Musk (Wilson)** | Writer; Elon Musk's ex wife;                                          |
@@ -152,7 +152,7 @@ This creates deliberate ambiguity:
 - Is Elon independently pursuing the same conclusion?
 - Or has the distinction ceased to matter?
 
-### Theo
+### Theo Hayek
 
 Theo is a PhD student in economics. He is investigating whether it is possible to predict market using AI.
 
@@ -160,7 +160,7 @@ His investigation gradually reveals that several apparently unrelated systems fo
 
 His tragedy is that **being right does not give him the ability to act**.
 
-### Sophia Heskett
+### Sophia Bennet
 
 Sophia is Theo's intellectual counterpart. She is an ambitious smart and beatiful journalist that dreams about important role, but is currently relegated to report on local sport events.
 She must have a pivotal role for the story: for instance it must be her idea to contact Justine Musk. She may also be involved in the happy ending.

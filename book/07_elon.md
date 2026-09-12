@@ -40,7 +40,7 @@ A pause. "Okay. Let's do it."
 
 Sophia leaned forward, her voice steady and professional.
 
-"Good afternoon, Mr. Musk. I am Sophia Heskett of the Piedmont Post. I'd like to start by asking about your core mission. You often say you're trying to push humanity toward becoming a multiplanetary species and saving civilization from extinction. Can you walk us through how exactly you're doing that?"
+"Good afternoon, Mr. Musk. I am Sophia Bennet of the Piedmont Post. I'd like to start by asking about your core mission. You often say you're trying to push humanity toward becoming a multiplanetary species and saving civilization from extinction. Can you walk us through how exactly you're doing that?"
 
 "Sure. I'm essentially a philanthropist at this point. I use my companies to solve what I see as existential problems—climate change, energy, space exploration, artificial intelligence."
 
