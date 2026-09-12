@@ -76,10 +76,10 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 | Character        | Function                                                              |
 | ---------------- | --------------------------------------------------------------------- |
 | **Theo**         | PhD Student; technical skepticism; follows evidence                   |
-| **Sophia**       | Intellectual counterpart; recognizes systemic implications            |
+| **Sophia Heskett**       | Intellectual counterpart; recognizes systemic implications            |
 | **Valeria Fortuna** | Associate professor; research computing security; first to verify the technical claim |
 | **Marcus Cole**  | Journalist; Sophia's former partner; can verify but not publish       |
-| **Justine Musk** | Writer; Elon Musk's ex wife;                                          |
+| **Justine Musk (Wilson)** | Writer; Elon Musk's ex wife;                                          |
 | **Elon Musk**    | Ambiguous technological visionary CEO of mutiple strategic companies; |
 
 ### Elon Musk
@@ -96,6 +96,8 @@ He realizes what has been achieved and, rather than immediately trying to destro
 > If AI is maintaining the nuclear deterrent and preventing catastrophic strategic failure, why should he care whether he is fully in control?
 
 Elon is therefore not stupid enough to miss the danger. He understands it — and accepts it because the technological achievement is extraordinary.
+
+Unverified source (https://www.esquire.com/entertainment/books/a35508/elon-musk-college-years-canada-u-penn/): "Elon ended up enrolling at Queen's University in Kingston, Ontario, in 1989. (He picked Queen's over the University of Waterloo because he felt there were more good looking women at Queen's.)"
 
 #### Elon getting progressively controlled by AI
 
@@ -158,7 +160,7 @@ His investigation gradually reveals that several apparently unrelated systems fo
 
 His tragedy is that **being right does not give him the ability to act**.
 
-### Sophia
+### Sophia Heskett
 
 Sophia is Theo's intellectual counterpart. She is an ambitious smart and beatiful journalist that dreams about important role, but is currently relegated to report on local sport events.
 She must have a pivotal role for the story: for instance it must be her idea to contact Justine Musk. She may also be involved in the happy ending.
@@ -214,13 +216,20 @@ The two streams are designed to be hard to separate:
 
 This ambiguity is the point: Sophia cannot tell whether she is being stalked by a machine, by fanatics, or by a machine wearing fanatics as a glove.
 
-### Justine Musk
+#### The weak connection to Elon and Justine
+
+Sophia said she majored in literature too. Sophia studied a semester in canada providing her the contact to harold (librarian who as access to former studends credential) this might thicken the plot about harpy selecting her for multiple reasons, giving her a weak connection to Justine and Elon. If Sophia studied at the same university as Justine and Elon, we need to solve why she contacts Justine rather than Elon directly.
+
+### Justine Musk (Wilson)
 
 Justine Musk is Elon Musk first ex wife in real life.
 In fiction is the character that allows Theo and Sophia to concfront Elon in a single conversation.
 
 The conversatition may happen in a comical location, like a videoconf in Justine's Tesla car. It is verified that Teslas now can install zoom app for videoconferencing, however they cannot share files from an USB drive. We must find a comical way for Theo to share his findings with Elon during the conversation.
 For comical effect Elon reads the document by wearing some sort neuralink helmet or crown that he calls a _high bandwidth interace_.
+
+From wikipedia: "Justine Musk spent her senior year of high school in Wagga Wagga, Australia, as an exchange student. She went on to attend Queen's University in Kingston, Ontario, and obtained a degree in English literature. There she met Elon Musk.[4]... 
+Justine Musk was born in Peterborough, Ontario, Canada and earned a degree in English literature from Queen's University. After working and traveling in Australia and Japan, she moved to California. She is divorced and lives in Los Angeles."
 
 ### Valeria Fortuna
 
