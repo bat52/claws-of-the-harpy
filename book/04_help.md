@@ -646,23 +646,33 @@ Theo watched her.
 Sophia nodded. She was already moving to the next layer.
 “Which means we go deeper. Not the public directory. The stuff they never cleaned up.”
 
-She started making short, precise calls while Theo listened. First the current alumni office — polite, useless. Then the IT helpdesk for any legacy listservs still running on old servers. Then a departmental administrator in English literature who remembered that some of the 1990s mailing lists had never been fully decommissioned. One of them, had sat untouched for decades. The administrator wouldn’t give her the list. Another dead end. But she mentioned a name: she pictured the oldest librarian alive who was still working there. Harold. 
+She started making short, precise calls while Theo listened. First the current alumni office — polite, useless. Then the IT helpdesk for any legacy list still running on old servers. Then a departmental administrator in English literature who remembered that some of the 1990s mailing lists had never been fully decommissioned. One of them, had sat untouched for decades. The administrator wouldn’t give her the list. Another dead end. But she mentioned a name: she pictured the oldest librarian alive who was still working there. Harold. 
 
-“That’s the next call,” she said. 
+"Mr. Pellerin?" Sophia's heart trembled.
+“He is still working there." She had known him from her times there.
+"That’s the next call,” she said.
 
-Harold was seventy-three, and he had spent thirty years running the library archives at Queen's University in Kingston, Ontario. When the university decided the old paper records were redundant, he had quietly conserved the oldest records, those too old to deserve digitization, instead of let them go to the incinerator. This was probably a privacy breach that had gone unnoticed for decades.
+Harold was seventy-three, and he had spent thirty years running the library archives at Queen's University in Kingston, Ontario. When the university decided to digitalize the archive, they only did that for the ones *still meaningful*. The older records stayed on paper *just in case*, and there were less and less of those cases. Harold was the only one still able to find anything in there.
 
 She put it on speaker and balanced it on the dashboard. The first ring was long. The second was longer.
 
 "Queen's Univeristy Library. How can I help you?" A young female voice responded with courtesy.
 
-"I am looking for Mr. Harold Pellerin. My name is Sophia Bennet. Your IT department said  might be able to help me find an old record. I studied at Queen's—well, a semester."
+"I am looking for Mr. Harold Pellerin. My name is Sophia Bennet. Your IT department said  might be able to help me find some old record. I studied at Queen's—well, a semester."
 
 There was a pause, the sound of a chair. "Ok, just a sec, let me look for him."
 
 "Hi this is Harold Pellerin, What can I do for you?"
 
-"Hi Sophia Bennet on the phone. Former student. I am trying to organize an alumni reunion, and invite some speakers. I'm looking for three people. Late 80s or early 90s."
+"Harold? It's so nice to hear you! It's Sophia Bennet on the phone. Former student. Class 2013. You used to call me "the inquisitor, remember?"
+
+"Oh, Sophia? The inquisition is back then? What's been of you dear? How are you doing?"
+
+"Well... Fine. I suppose." She hesitated. "I became a journalist."
+
+"To what do I owe your call?"
+
+"I'm looking for three people. Late 80s or early 90s."
 
 "This is not a registry office, we just track library books. I don't think I can actually help you."
 
@@ -698,7 +708,7 @@ More pages. "There's an address. A dormitory that doesn't exist anymore. And a s
 
 She sounded convincing enough, and he read it out. Sophia wrote it on the back of her hand.
 
-"Thank you," she said. "Really."
+"Thank you," she said. "Really. You rock."
 
 "Don't thank me." Harold's voice changed. "You're going to call her?"
 
