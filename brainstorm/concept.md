@@ -325,11 +325,11 @@ But how do they stop the apocalypse? Sophia observes the the original purpose of
 
 Sophia is targeted by AI-lluminati, a movement with religious cult style admiration for AI claiming the nation should strive for AI dominance. AI-lluminati address all those who are not in favor of AI as "Obscurantists" and they have persuasively violent means...
 
-Obscurantists are branded by D symbols so that other AI-lluminati can target them.
+Obscurantists are branded by O symbols so that other AI-lluminati can target them. The "O" symbol has also the shape of a vortex, or a dark hole.
 
 AI-lluminati feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having ofren a blind faith on responses from a particular AI model...
 
-Their motto is "Astra Illumina" which can be summarized with the AI acronym.
+Their motto is "Astra Illumina" which can also be summarized with the AI acronym.
 
 After the brain upload, AI-lluminati may see Elon Musk as their new messiah, eventually steering them to a new behavior.
 

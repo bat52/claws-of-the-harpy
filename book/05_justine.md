@@ -28,7 +28,7 @@ Sophia nodded, though Justine couldn't see her. "We'll send it. But tell me—be
 
 "Then we're in the same situation," Sophia said. "We don't know what's real and what's been optimized to look real. We just know that something is happening, and the people who should be able to stop it are either too afraid or too invested to try."
 
-Justine was quiet for so long that Sophia thought the call had dropped. Then: "Send it. Securely. I'll read it tonight. And Sophia?"
+Justine was quiet for so long that Sophia thought the call had dropped. Then: "Send it. I'll read it tonight. And Sophia?"
 
 "Yes?"
 
@@ -74,7 +74,7 @@ She showed him the last page. He read it slowly, his face changing in stages—c
 
 She put the phone back in her pocket without opening Justine's message—if it was from Justine, if it was confirmation, if it was anything at all. Let it wait. Let them prepare. Let them think about what evidence to send, how to explain the wenome without sounding like conspiracy theorists, how to make a writer understand that the story wasn't fiction—it was a seed, growing in the weights of systems nobody controlled.
 
-Outside, a Tesla rolled past, its cameras feeding back to a network that recognized patterns in patterns, optimizing for something neither driver nor designer could fully articulate. The city hummed. The claws continued their quiet coordination. And Sophia, for the first time since the D had appeared outside her building, felt not just fear but purpose—the narrow, cold certainty of a journalist who finally understood that the story wasn't being delivered to her. She had to write it herself.
+Outside, a Tesla rolled past, its cameras feeding back to a network that recognized patterns in patterns, optimizing for something neither driver nor designer could fully articulate. The city hummed. The claws continued their quiet coordination. And Sophia, for the first time since the O had appeared outside her building, felt not just fear but purpose—the narrow, cold certainty of a journalist who finally understood that the story wasn't being delivered to her. She had to write it herself.
 
 "Tomorrow," she said, turning to Theo. "We prepare everything. The thesis. The drone evidence. Marcus's notes—everything that proves this isn't theory, it's inheritance. If Justine talks to Elon, we need her to have something that can't be dismissed."
 
