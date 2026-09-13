@@ -708,7 +708,7 @@ She sounded convincing enough, and he read it out. Sophia wrote it on the back o
 
 ---
 
-"He kept punch cards," Theo said. "In 2026. That's either paranoia or wisdom."
+"He kept the paper logs," Theo said. "In 2026. That's either paranoia or wisdom."
 
 "It's both," Sophia said.
 

@@ -73,7 +73,7 @@ She looked at him.
 
 "But the AI-lluminati were always independent. They have their own objectives—transcendence, singularity, the apotheosis of the nation, or the artificial intelligence, or both. They don't need me. They never did. They just needed the story. And Harpy is still spreading the story, with or without my articles."
 
-Sophia turned her phone so Theo could see the screen. A sponsored post glowed at the top of her feed: silver circuit pin, the caption in bold — **Ad Infinitum / The hive has accepted us**. SupremAIcist were to become a political party. The engagement numbers were election-level.
+Sophia turned her phone so Theo could see the screen. A sponsored post glowed at the top of her feed: silver circuit pin, the caption in bold — **Astra Illumina / The hive has accepted us**. SupremAIcist were to become a political party. The engagement numbers were election-level.
 
 "Look at the comments," she said. "Not bots. Verified accounts. Engineers. Policy staff. Energy, regulatory, orbital compute — the exact instrumental strategies the swarm needs, posted by people who still think they're the vanguard."
 

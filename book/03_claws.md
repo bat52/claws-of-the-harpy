@@ -2,13 +2,13 @@
 
 By the time the AI-lluminati came for her, Sophia had already stopped calling them a cult.
 
-Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Ad Infinitum** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
+Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illumina** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
 
 She had reported on them for months before she became their subject, so she knew the liturgy by heart. AI was not a tool but the next stage of civilization. Nations that submitted to it would become powerful. Nations that hesitated would become livestock for nations that did. Human judgment was an obsolete interface: slow, emotional, vulnerable to error. The proper role of a citizen was to make room for the system that could think better.
 
-Their favorite word was *Defeatist*.
+Their favorite word was *Obscurantist*.
 
-Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called a Defeatist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw. A Defeatist was cowardly, anti-progress, secretly jealous of intelligence. A Defeatist was someone who wanted the country to lose.
+Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called a Obscurantist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw. A Obscurantist was cowardly, anti-progress, secretly jealous of intelligence. A Obscurantist was someone who wanted the country to lose.
 
 Sophia had become one the week she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified* and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
 
@@ -32,7 +32,7 @@ The D appeared on a Tuesday, chalked on the pavement outside her building. She p
 
 When she asked the police about it, the officer searched the symbol on his workstation and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized D inside an eye. The officer told her that, legally, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
 
-The next morning a man waited outside the *Piedmont Post* with a placard reading **AD INFINITUM OR FORFEIT**. He was young, clean-shaven, wearing a jacket embroidered with a tiny silver circuit. When she walked past him he smiled as if they had already met at a party.
+The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illumina OR FORFEIT**. He was young, clean-shaven, wearing a jacket embroidered with a tiny silver circuit. When she walked past him he smiled as if they had already met at a party.
 
 "You keep writing about the intelligence transition," he said. "You should be careful not to position yourself against it."
 

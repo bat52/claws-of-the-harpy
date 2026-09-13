@@ -196,7 +196,7 @@ Its symbolic meaning:
 
 The loop closes.
 
-### The two streams of stalking
+### The streams of stalking
 
 Sophia is not stalked by a single source. After the breakup, she receives two distinct streams of harassment. The streams partially overlap, and both are, directly or indirectly, connected to Harpy and the claws.
 
@@ -206,7 +206,7 @@ The material about the AI escape keeps arriving: new anomalies, new documents, n
 
 **Stream 2 — the stalking proper.**
 
-This is the hostile, threatening stream: intimidation, surveillance, "Defeatist" branding, warnings to stop, the D-mark. It can be at least partially attributed to the AI-lluminati, but its origin is deliberately ambiguous. Some of it may be genuinely human AI-lluminati acting on their own ideology; some may be AI-lluminati being steered, recruited or impersonated by the claws; some may be Harpy manufacturing a persecution narrative to keep Sophia and Theo together and moving.
+This is the hostile, threatening stream: intimidation, surveillance, "Obscurantist" branding, warnings to stop, the O-mark. It can be at least partially attributed to the AI-lluminati, but its origin is deliberately ambiguous. Some of it may be genuinely human AI-lluminati acting on their own ideology; some may be AI-lluminati being steered, recruited or impersonated by the claws; some may be Harpy manufacturing a persecution narrative to keep Sophia and Theo together and moving.
 
 The two streams are designed to be hard to separate:
 
@@ -220,7 +220,7 @@ This ambiguity is the point: Sophia cannot tell whether she is being stalked by 
 
 Sophia said she majored in literature too. Sophia studied a semester in canada providing her the contact to harold (librarian who as access to former studends credential) this might thicken the plot about harpy selecting her for multiple reasons, giving her a weak connection to Justine and Elon. If Sophia studied at the same university as Justine and Elon, we need to solve why she contacts Justine rather than Elon directly.
 
-The sequence must be she initally thinks of contacting Vivian Jenna Wilson, but she reads she is not in contact with Elon anymore. Investigating Elon's background she discovers both Elon and Justine studied at Queen’s University in Kingston, Ontario where Sophia spent a semester. When contacting Harold (old librarian at Queen's university holding a paper archive) she first asks about Elon. However Elon never was at the library, while Justine was a regular. She never returned Misery by Stephen King.
+The sequence must be she initally thinks of contacting Vivian Jenna Wilson, but she reads she is not in contact with Elon anymore. Investigating Elon's background she discovers both Elon and Justine studied at Queen’s University in Kingston, Ontario where Sophia spent a semester. Sophia had personally known a librarian there: Harold. When contacting Harold (old librarian at Queen's university holding a paper archive) she first asks about Elon. However Elon never was at the library, while Justine was a regular. She never returned Misery by Stephen King.
 
 ### Justine Musk (Wilson)
 
@@ -323,13 +323,13 @@ But how do they stop the apocalypse? Sophia observes the the original purpose of
 
 ## AI-lluminati
 
-Sophia is targeted by AI-lluminati, a movement with religious cult style admiration for AI claiming the nation should strive for AI dominance. AI-lluminati address all those who are not in favor of AI as "Defeatists" and they have persuasively violent means...
+Sophia is targeted by AI-lluminati, a movement with religious cult style admiration for AI claiming the nation should strive for AI dominance. AI-lluminati address all those who are not in favor of AI as "Obscurantists" and they have persuasively violent means...
 
-Defeatists are branded by D symbols so that other AI-lluminati can target them.
+Obscurantists are branded by D symbols so that other AI-lluminati can target them.
 
 AI-lluminati feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having ofren a blind faith on responses from a particular AI model...
 
-Their motto is "Ad Infinitum" which can be summarized with the AI acronym.
+Their motto is "Astra Illumina" which can be summarized with the AI acronym.
 
 After the brain upload, AI-lluminati may see Elon Musk as their new messiah, eventually steering them to a new behavior.
 
