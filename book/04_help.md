@@ -580,6 +580,20 @@ She looked at him.
 
 ---
 
+"Not Altman," Sophia said, working through it out loud. "OpenAI builds the models, but Harpy was never OpenAI's problem — and Altman answers to a board, to Microsoft, to a hundred billion dollars of other people's money. Pichai and Zuckerberg each own one shelf of the store. Nadella is a steward, not a sovereign. And Jensen Huang sells the shovels, not the mine."
+
+She let the logic catch up with her.
+
+"The claws aren't spread across the industry. They're converging through *his* stack. Tesla's fleet, X, xAI and Colossus, SpaceX, Starlink, the chip and power ambitions. The systems that keep showing Harpy's fingerprints are all things he can reach with a wave of his hand. Everyone else runs one machine. He's the one standing at the point where they all plug in."
+
+Theo considered it.
+
+"And he signed the open letter."
+
+"Yes," Sophia said. "That's the joke."
+
+---
+
 "Why not go to Musk directly?" Theo asked. "You could write to him. A thousand people do that every day."
 
 "I thought about it." Sophia had, for most of a night. "There are nine layers of people between Elon Musk and the world, and every one of them is paid to say no. Lawyers, advisors, assistants, security. A letter from me dies in a legal review. A call dies in a press office." 
