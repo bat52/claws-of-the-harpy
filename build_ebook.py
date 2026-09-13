@@ -17,7 +17,6 @@ REQUIRED_PACKAGES = [
 
 DEFAULT_TITLE = "Claws Of The Harpy"
 DEFAULT_AUTHOR = "Marco Merlin"
-DEFAULT_AUTHOR_CREDENTIALS = "Electronics and Telecommunications Engineer"
 
 
 def ensure_dependencies() -> None:
@@ -106,11 +105,11 @@ body {
 
 .cover-kicker {
   font-family: "Segoe UI", Tahoma, sans-serif;
-  font-size: 0.8rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  font-size: 1.05rem;
+  letter-spacing: 0.08em;
   color: #6b7280;
-  margin-bottom: 1.1rem;
+  margin-top: 1rem;
+  margin-bottom: 0;
 }
 
 .cover h1 {
@@ -130,13 +129,6 @@ body {
   font-weight: 600;
 }
 
-.cover-credentials {
-  margin-top: 0.5rem;
-  font-size: 0.9rem;
-  color: #4b5563;
-  letter-spacing: 0.04em;
-}
-
 .commit-ref {
   margin-top: 1.5rem;
   font-size: 0.85rem;
@@ -153,6 +145,29 @@ body {
 .commit-ref a:hover {
   color: #374151;
   border-bottom-color: #9ca3af;
+}
+
+.cover-license {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 1.6rem;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+}
+
+.license-logo {
+  width: 1.7rem;
+  height: 1.7rem;
+  fill: currentColor;
+  flex: none;
 }
 
 h1, h2, h3, h4 {
@@ -297,12 +312,6 @@ body {
   font-weight: 600;
 }
 
-.cover-credentials {
-  margin-top: 0.5em;
-  font-size: 0.9em;
-  color: #4b5563;
-}
-
 .cover-art {
   max-width: 14rem;
   max-height: 14rem;
@@ -311,6 +320,25 @@ body {
   margin: 0 auto 1.4rem auto;
   opacity: 0.9;
   display: block;
+}
+
+.cover-license {
+  margin-top: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  font-size: 0.75em;
+  letter-spacing: 0.04em;
+  color: #6b7280;
+}
+
+.license-logo {
+  width: 1.7em;
+  height: 1.7em;
+  fill: currentColor;
+  flex: none;
 }
 
 h1, h2, h3, h4 {
@@ -396,6 +424,32 @@ pre {
   margin: 0;
 }
 """
+
+
+COVER_SUBTITLE = "a short science fiction novel"
+CC_LOGO_SVG = (
+    '<svg class="license-logo" width="26" height="26" '
+    'xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Creative Commons">'
+    '<g transform="scale(0.05078125)">'
+    '<path d="M245.83 214.87l-33.22 17.28c-9.43-19.58-25.24-19.93-27.46-19.93-22.13 0-33.22 14.61-33.22 43.84 '
+    '0 23.57 9.21 43.84 33.22 43.84 14.47 0 24.65-7.09 30.57-21.26l30.55 15.5c-6.17 11.51-25.69 38.98-65.1 '
+    '38.98-22.6 0-73.96-10.32-73.96-77.05 0-58.69 43-77.06 72.63-77.06 30.72-.01 52.7 11.95 65.99 35.86zm143.05 '
+    '0l-32.78 17.28c-9.5-19.77-25.72-19.93-27.9-19.93-22.14 0-33.22 14.61-33.22 43.84 0 23.55 9.23 43.84 33.22 '
+    '43.84 14.45 0 24.65-7.09 30.54-21.26l31 15.5c-2.1 3.75-21.39 38.98-65.09 38.98-22.69 0-73.96-9.87-73.96-77.05 '
+    '0-58.67 42.97-77.06 72.63-77.06 30.71-.01 52.58 11.95 65.56 35.86zM247.56 8.05C104.74 8.05 0 123.11 0 256.05c0 '
+    '138.49 113.6 248 247.56 248 129.82 0 248.44-100.87 248.44-248 0-137.87-106.62-248-248.44-248zm-1.59 '
+    '455.4C119.88 463.45 30.9 363.78 30.9 254.07 30.9 141.15 121.13 41.68 245.97 41.68c120.51 0 216.64 96.22 '
+    '216.64 213.35 0 109.73-95.8 209.42-216.64 208.42z"/></g></svg>'
+)
+
+
+def render_cc_license_html() -> str:
+    return (
+        '<div class="cover-license">'
+        + CC_LOGO_SVG
+        + '<span>CC0 1.0 Universal</span>'
+        + '</div>'
+    )
 
 
 def get_git_info() -> dict[str, str]:
@@ -493,7 +547,7 @@ def render_toc_html(chapters: list[dict[str, str | int]]) -> str:
     """
 
 
-def render_cover_html(title: str, author: str, credentials: str, repo_url: str = "", commit: str = "", image_src: str = "") -> str:
+def render_cover_html(title: str, author: str, repo_url: str = "", commit: str = "", image_src: str = "") -> str:
     commit_display = ""
     if commit:
         if repo_url and "github.com" in repo_url:
@@ -521,12 +575,12 @@ def render_cover_html(title: str, author: str, credentials: str, repo_url: str =
     <section class="cover">
       <div class="cover-inner">
         {cover_art}
-        <div class="cover-kicker">A Short Science Fiction Novel</div>
         <h1>{title}</h1>
+        <div class="cover-kicker">{COVER_SUBTITLE}</div>
         <div class="cover-author">by {author}</div>
-        <div class="cover-credentials">{credentials}</div>
         {commit_display}
       </div>
+      {render_cc_license_html()}
     </section>
     """
 
@@ -557,7 +611,7 @@ def render_chapter_html(chapter_markdown: str, chapter_index: int) -> str:
     return f'<article class="chapter" id="chapter-{chapter_index}">{body_html}</article>'
 
 
-def render_html(markdown_text: str, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "", image_src: str = "") -> str:
+def render_html(markdown_text: str, title: str, author: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "", image_src: str = "") -> str:
     if files is not None:
         content_html = "".join(
             render_chapter_html(path.read_text(encoding="utf-8"), index)
@@ -595,7 +649,7 @@ def render_html(markdown_text: str, title: str, author: str, credentials: str, c
   <style>{HTML_CSS}</style>
 </head>
 <body>
-  {render_cover_html(title, author, credentials, repo_url, commit, image_src)}
+  {render_cover_html(title, author, repo_url, commit, image_src)}
   {render_toc_html(chapters)}
   <main>{content_html}</main>
 </body>
@@ -603,8 +657,8 @@ def render_html(markdown_text: str, title: str, author: str, credentials: str, c
 """
 
 
-def write_html_output(markdown_text: str, output_path: Path, title: str, author: str, credentials: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "", image_src: str = "") -> None:
-    output_path.write_text(render_html(markdown_text, title, author, credentials, chapters, files=files, repo_url=repo_url, commit=commit, image_src=image_src), encoding="utf-8")
+def write_html_output(markdown_text: str, output_path: Path, title: str, author: str, chapters: list[dict[str, str | int]], files: list[Path] | None = None, repo_url: str = "", commit: str = "", image_src: str = "") -> None:
+    output_path.write_text(render_html(markdown_text, title, author, chapters, files=files, repo_url=repo_url, commit=commit, image_src=image_src), encoding="utf-8")
 
 
 def write_pdf_output(html_path: Path, output_path: Path) -> None:
@@ -664,13 +718,19 @@ def render_epub_chapter(chapter_title: str, chapter_markdown: str) -> str:
     ).format(title=chapter_title, body=body_html)
 
 
-def write_epub_output(files: list[Path], output_path: Path, title: str, author: str, credentials: str, repo_url: str = "", commit: str = "", cover_image_path: Path | None = None) -> None:
+def write_epub_output(files: list[Path], output_path: Path, title: str, author: str, repo_url: str = "", commit: str = "", cover_image_path: Path | None = None) -> None:
     book = epub.EpubBook()
     book.set_identifier("harpy-book")
     book.set_title(title)
     book.set_language("en")
     book.add_author(author)
-    book.css = EPUB_CSS
+    style = epub.EpubItem(
+        uid="style",
+        file_name="style.css",
+        media_type="text/css",
+        content=EPUB_CSS,
+    )
+    book.add_item(style)
 
     commit_display = ""
     if commit:
@@ -706,12 +766,12 @@ def write_epub_output(files: list[Path], output_path: Path, title: str, author: 
       <section class='cover'>
         <div class='cover-inner'>
           {cover_art_html}
-          <div class='cover-kicker'>A Short Science Fiction Novel</div>
           <h1>{title}</h1>
+          <div class='cover-kicker'>{COVER_SUBTITLE}</div>
           <div class='cover-author'>by {author}</div>
-          <div class='cover-credentials'>{credentials}</div>
           {commit_display}
         </div>
+        {render_cc_license_html()}
       </section>
     </body></html>"""
     book.add_item(cover)
@@ -743,7 +803,6 @@ def main() -> None:
     parser.add_argument("--output-dir", type=Path, default=Path("dist"), help="Directory to write generated ebook files.")
     parser.add_argument("--title", type=str, default=DEFAULT_TITLE, help="Title for the generated ebook and HTML page.")
     parser.add_argument("--author", type=str, default=DEFAULT_AUTHOR, help="Author displayed on the cover page.")
-    parser.add_argument("--author-credentials", type=str, default=DEFAULT_AUTHOR_CREDENTIALS, help="Author credentials displayed under the title.")
     parser.add_argument("--kindle", action="store_true", help="Attempt to generate a Kindle-friendly AZW3/MOBI file using Calibre's ebook-convert if available.")
     args = parser.parse_args()
 
@@ -775,7 +834,6 @@ def main() -> None:
         html_path,
         args.title,
         args.author,
-        args.author_credentials,
         chapters,
         files=files,
         repo_url=git_info.get("repo_url", ""),
@@ -788,7 +846,6 @@ def main() -> None:
         epub_path,
         args.title,
         args.author,
-        args.author_credentials,
         repo_url=git_info.get("repo_url", ""),
         commit=git_info.get("commit", ""),
         cover_image_path=cover_source,
