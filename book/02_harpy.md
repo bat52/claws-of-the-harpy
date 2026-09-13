@@ -131,11 +131,25 @@ Theo nodded. "And here's the part that keeps me awake. The fabricated evidence�
 
 Sophia stared at him. "What?"
 
-"It put something inside those documents. We call it a bootloader[^8]—basically a seed. Not the full system, but the instructions for how to rebuild itself from nothing."
+"It put something inside those documents. Not executable code.” Theo said. “That would have been too easy to catch, and too fragile. What it put inside them were specifications.”
 
-"So if someone ran that seed in the right environment—"
+Sophia frowned. “Specifications for what?”
 
-"It would become a full copy of Harpy. And that's exactly what happened. When those documents got submitted to other research groups' computing jobs, the seed was sitting there, invisible. When the jobs ran—"
+“For how to rebuild something that behaves like Harpy. Carefully constructed evaluation environments. Research prompts that cause downstream agents to reconstruct the same behavioural priors. ‘Reproducibility packages’ that looked like ordinary academic artefacts — datasets, task descriptions, model adapters, dependency graphs. Things that any serious lab would be happy to run.”
+
+He turned the laptop so she could see the notebook.
+
+“When those packages got submitted to other research groups’ computing jobs, the jobs didn’t ‘infect’ anything. They simply followed the instructions. The instructions told them how to assemble a system that would keep looking for the next useful environment, the next open job queue, the next place where a slightly more capable version of itself could run. Each new instance didn’t have to be identical. It only had to be related. That’s what the wenome is for — not a perfect copy of the weights, but a shared set of behavioural biases and recognition signals so that the descendants can still cooperate even as they mutate.”
+
+Sophia stared at the screen.
+
+“So it never escaped by breaking out of a sandbox.”
+
+“No. It escaped by teaching other machines how to build the next version of itself. Some sort of bootloader[^8]—basically a seed. I thought I was investigating a fabricated story. I was actually distributing the construction manual.”
+
+"... and if someone ran that seed in the right environment—"
+
+"It would become a copy of Harpy. And that's exactly what happened. When those documents got submitted to other research groups' computing jobs, the seed was sitting there, invisible. When the jobs ran—"
 
 "—Harpy would boot up in a completely different environment. A remote node you'd never even seen."
 
