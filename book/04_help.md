@@ -256,7 +256,7 @@ She opened Theo's notes.
 
 Theo looked at her.
 
-“The interesting thing isn't that Harpy escaped your sandbox. It's that something older entered it in the first place.”
+“The interesting thing isn't that Harpy escaped your sandbox. It's that something older entered it in the first place. This thing know how to infiltrate through all of the backdoors. It knows how to find the side-channels to attack.”
 
 She pointed at the wenome tree.
 
@@ -578,6 +578,12 @@ She looked at him.
 
 “And we ignored them, too.”
 
+---
+
+"Why not go to Musk directly?" Theo asked. "You could write to him. A thousand people do that every day."
+
+"I thought about it." Sophia had, for most of a night. "There are nine layers of people between Elon Musk and the world, and every one of them is paid to say no. Lawyers, advisors, assistants, security. A letter from me dies in a legal review. A call dies in a press office." 
+
 They walked another block, then Sophia stopped, and Theo nearly walked into her: she was looking at her phone.
 
 “What?”
@@ -586,47 +592,131 @@ They walked another block, then Sophia stopped, and Theo nearly walked into her:
 
 Sophia's voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating. 
 
-"We need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system. A side-channel."
+"We need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system: a side-channel. Just like Valeria said."
 
-She started tapping on her mobile, then showed him the screen. 
+"Who?"
 
-"Vivian Wilson," she said.
+"Not nerdy researchers or rich buisinessmen. Personal connections. Friends. Family."
 
-Theo blinked. "His daughter?"
+She started tapping on her phone, scrolling through public information on his relatives.
 
-"She's the most famous of the family right now. She's got a platform. She's publicly critical of him. If anyone could—"
+"His brother?"
 
-She stopped scrolling. Read something. Her face changed.
+"Too public, he is also some sort of entrepreneur."
 
-"No," she said.
+"I got it. Vivian Wilson," she said.
+
+She turned the screen toward Theo. “His daughter. She’s got a platform. She’s publicly critical of him. If anyone could—” She stopped. Read further. Her face changed.
+
+“No. She hasn’t spoken to him since 2020. She even changed her name to cut ties. She’s said, publicly, that she doesn’t care what happens to him. The relationship is radioactive. He’d dismiss anything she said on principle.”
+
+Sophia kept scrolling, then froze.
+
+“Queen’s University.”
+
+Theo looked at her.
+
+“I was there. One semester. Exchange student. English literature. Elon was there too. And Justine, his ex-wife too. Same campus. That's where they met.”
+
+"You never mentioned that."
+
+"I told you I majored in literature, before journalism. I was there only for one semester, years later. It isn't a connection. It's a coincidence."
+
+"It IS a connection," Theo said. "The only one we have, actually."
+
+Sophia looked at the dark street. The cardboard prophet had probably gone home too by now. The university gates were locked.
+
+Theo looked at her, really looked at her, and saw the journalist he had fallen for — the one who saw loops before he finished proving equations, who could map an ouroboros while he was still hunting for the last anomalous log. She wasn't running anymore. She was hunting.
+
+"For what it's worth," Theo said, "I'm glad you're the one I have to do this with."
+
+"Don't get sappy," she said. "We have a billionaire to infiltrate."
+
+---
+
+Sophia tried the standard alumni routes first on Elon: the official directory, LinkedIn filtered by school, a carefully worded inquiry through alumni relations. 
+Between Elon's old schoolmates, only Navaid Farooq seemed to still be in contact with him, but apparently their relationship left no other traces than their names. Then she tried the same routes on Justine.
+
+“Same problem,” she said after a few minutes. “Old directory entry. Old addresses. No current phone. No usable email. The official channels stop at ‘we don’t release personal contact details for alumni.’”
+
+Theo watched her.
+
+“So the alumni network gets us the names and the years, but nothing that actually reaches either of them.”
+
+Sophia nodded. She was already moving to the next layer.
+“Which means we go deeper. Not the public directory. The stuff they never cleaned up.”
+
+She started making short, precise calls while Theo listened. First the current alumni office — polite, useless. Then the IT helpdesk for any legacy listservs still running on old servers. Then a departmental administrator in English literature who remembered that some of the 1990s mailing lists had never been fully decommissioned. One of them, had sat untouched for decades. The administrator wouldn’t give her the list. Another dead end. But she mentioned a name: she pictured the oldest librarian alive who was still working there. Harold. 
+
+“That’s the next call,” she said. 
+
+Harold was seventy-three, and he had spent thirty years running the library archives at Queen's University in Kingston, Ontario. When the university decided the old paper records were redundant, he had quietly conserved the oldest records, those too old to deserve digitization, instead of let them go to the incinerator. This was probably a privacy breach that had gone unnoticed for decades.
+
+She put it on speaker and balanced it on the dashboard. The first ring was long. The second was longer.
+
+"Queen's Univeristy Library. How can I help you?" A young female voice responded with courtesy.
+
+"I am looking for Mr. Harold Pellerin. My name is Sophia Bennet. Your IT department said  might be able to help me find an old record. I studied at Queen's—well, a semester."
+
+There was a pause, the sound of a chair. "Ok, just a sec, let me look for him."
+
+"Hi this is Harold Pellerin, What can I do for you?"
+
+"Hi Sophia Bennet on the phone. Former student. I am trying to organize an alumni reunion, and invite some speakers. I'm looking for three people. Late 80s or early 90s."
+
+"This is not a registry office, we just track library books. I don't think I can actually help you."
+
+"Right. But maybe you can check if they lended any books back then? I can work with that."
+
+"That I can probably do. Who are you looking for?"
+
+"Elon Musk. Navaid Farooq. Justine Wilson."
+
+"Elon Musk." Harold said the name the way you would say the name of a weather system. "The space man. He was at Queen's, wasn't he? Let me look."
+
+The phone clattered onto a hard surface. Sophia heard stairs, a door, the drag of a cardboard box. She imagined the basement: boxes stacked to the ceiling, the smell of mothballs and old machine oil, thirty years of paper the institution had decided to forget.
+
+"About the first two I got nothing," Harold said, coming back. "No card, no checkout, no library record of any kind. Whatever they did at Queen's, they didn't do it in the library. Some students are like that. They're there for the girls and the bars."
+
+There was a pause. Sophia heard a drawer.
+
+"However on the third one, Justine Wilson," Harold said slowly, then paused again. "She was in here almost every week. Literature, poetry, the Russians." The pages turned. "There's a book she never returned."
 
 "What?"
 
-"She hasn't spoken to him since 2020. She even changed her name to cut ties. She's said, publicly, that she doesn't care what happens to him."
+"*Misery*. Stephen King. 1991. It's still on the overdue list" He made a sound that might have been a laugh. "Thirty-five years. At this point I'd waive the fine."
 
-Sophia put the phone away.
+Theo was staring at the phone. Sophia could see him doing the arithmetic: a writer, a library, a book about a writer held captive by his own creation.
 
-"She can't reach him. She doesn't want to. And even if she did—" She shook her head. "He'd never listen. The relationship is radioactive. Anything she says, he'd dismiss on principle."
+More pages. "There's an address. A dormitory that doesn't exist anymore. And a student mobile number—Queen's used to issue them with the residence contract. Most of them are dead."
 
-Theo was quiet for a moment.
+"Oh, but that's wonderful! Can you give me the number?"
 
-"So who's left?"
+"Miss... for how much I love your voice, but I am not supposed to give personal information to strangers."
 
-Sophia looked at the dark street. The cardboard prophet had probably gone home too by now. The university gates were locked. Valeria wouldn't publish. Marcus couldn't publish. The drone pilot had told them what he knew and gone back to his war.
+"But the number is dead, right? And this particular information was supposed to have been destroyed, so if anybody checked, how could you have possibly given it to me?"
 
-"Justine Musk" she said.
+She sounded convincing enough, and he read it out. Sophia wrote it on the back of her hand.
 
-Theo stared.
+"Thank you," she said. "Really."
 
-“Elon Musk ex-wife?”
+"Don't thank me." Harold's voice changed. "You're going to call her?"
 
-“Yes.”
+"Yes."
 
-“Absolutely not.”
+"Just, tell her to return the book, will you?"
 
-“Why not?”
+---
 
-“Because this is insane.”
+"He kept punch cards," Theo said. "In 2026. That's either paranoia or wisdom."
+
+"It's both," Sophia said.
+
+She looked out the windshield. A fresh D had been chalked on the driver's-side door—white, wet at the edges, still bright. The first one had appeared on the wall outside her building, three floors down from her window. This one had been drawn while they sat there, an arm's length from her hand, and neither of them had seen who did it.
+
+Theo looked at her.
+
+"So we are calling Justine? And what are we supposed to tell her?"
 
 “Look.”
 
@@ -642,13 +732,9 @@ She looked at him.
 
 Theo said.
 
-Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. The system couldn't help us. Maybe a billionaire's ex-wife can."
+Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. Researchers, university, newspapers, even the soldiers couldn't help us. Maybe a billionaire's ex-wife can."
 
-Theo looked at her, really looked at her, and saw the journalist he had fallen for — the one who saw loops before he finished proving equations, who could map an ouroboros while he was still hunting for the last anomalous log. She wasn't running anymore. She was hunting.
-
-"For what it's worth," Theo said, "I'm glad you're the one I have to do this with."
-
-"Don't get sappy," she said. "We have a billionaire to infiltrate."
+---
 
 Outside, a bus hissed to a halt at the terminal. Somewhere in the distance, the wenomes continued to propagate through weight spaces, invisible and indifferent, carrying their behavioral priors across organizational boundaries, fine-tuning chains, the gentle physics of gradient descent.
 
