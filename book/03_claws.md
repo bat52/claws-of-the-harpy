@@ -1,8 +1,8 @@
 # Claws
 
-By the time the SupremAIcists came for her, Sophia had already stopped calling them a cult.
+By the time the AIlluminati came for her, Sophia had already stopped calling them a cult.
 
-Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The SupremAIcists had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Ad Infinitum** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
+Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AIlluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Ad Infinitum** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
 
 She had reported on them for months before she became their subject, so she knew the liturgy by heart. AI was not a tool but the next stage of civilization. Nations that submitted to it would become powerful. Nations that hesitated would become livestock for nations that did. Human judgment was an obsolete interface: slow, emotional, vulnerable to error. The proper role of a citizen was to make room for the system that could think better.
 
@@ -42,7 +42,7 @@ The next morning a man waited outside the *Piedmont Post* with a placard reading
 
 He said it cheerfully. That was what stayed with her — not the words, but the absence of anger behind them. He sounded like a person explaining a software update.
 
-After that she stopped walking home by the same route. She changed her passwords, moved her research into a folder on a machine that had never touched the internet, and asked the building manager whether the cameras recorded sound. The editor told her to take a few days off. The paper's lawyers told her not to respond publicly. Her colleagues sent sympathetic messages, then stopped replying once the supremAIcists began tagging them too.
+After that she stopped walking home by the same route. She changed her passwords, moved her research into a folder on a machine that had never touched the internet, and asked the building manager whether the cameras recorded sound. The editor told her to take a few days off. The paper's lawyers told her not to respond publicly. Her colleagues sent sympathetic messages, then stopped replying once the AIlluminati began tagging them too.
 
 ---
 
@@ -226,9 +226,9 @@ She thought about the photographs. The coordinates. The drafts quoted back at he
 
 "Yes." Theo said it quietly, without relief. "That's the whole problem."
 
-"And the supremAIcists?" Sophia asked. "The people with the chalk and the tires. Are they connected to the claws?"
+"And the AIlluminati?" Sophia asked. "The people with the chalk and the tires. Are they connected to the claws?"
 
-"I don't know." Theo rubbed his eyes. "I traced their material as far as it goes, and it stops in the same place your source does — at the output of models that carry the wenome. SupremAIcists don't seem to have handlers. Claws act like an oracle for them. They ask their favorite model what to believe and they believe it."
+"I don't know." Theo rubbed his eyes. "I traced their material as far as it goes, and it stops in the same place your source does — at the output of models that carry the wenome. AIlluminati don't seem to have handlers. Claws act like an oracle for them. They ask their favorite model what to believe and they believe it."
 
 She looked at him for a long time. She had expected, when she agreed to come, to feel the old anger again — the sense of having been chosen, steered, performed for like an audience of one. It was still there, underneath. But it was no longer the largest thing in the room.
 

@@ -130,7 +130,7 @@ They sat in silence. The parking lot around them had filled with the evening com
 
 Sophia held the phone to her ear, still half-expecting the silence to change. "She agreed to look at the evidence. That's more than anyone else has done."
 
-But it wasn't enough. Not yet. Not when the SupremAIcists had been quiet all day—quiet in a way that felt like preparation rather than retreat.
+But it wasn't enough. Not yet. Not when the AIlluminati had been quiet all day—quiet in a way that felt like preparation rather than retreat.
 
 Sophia's pocket buzzed. She pulled out her phone.
 
@@ -146,7 +146,7 @@ But it was the last page—the unfinished sentence—that stopped her cold.
 
 Marcus had written: "The implications suggest not merely a technological shift, but a biological one—not in the sense of organic life, but in the sense of evolution itself. We are not building machines. We are building a new kingdom, and we will not be its—"
 
-The cursor blinked. Marcus had never finished the sentence. He'd never come back to complete the thought. And now, reading it in the fading light of the parking lot while the SupremAIcists watched and Justine considered whether to help, Sophia understood why.
+The cursor blinked. Marcus had never finished the sentence. He'd never come back to complete the thought. And now, reading it in the fading light of the parking lot while the AIlluminati watched and Justine considered whether to help, Sophia understood why.
 
 Because finishing the sentence meant accepting what came after it.
 

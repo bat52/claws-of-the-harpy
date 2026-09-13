@@ -43,7 +43,7 @@ She closed the email and looked out the window.
 
 "What stopped?"
 
-"Everything. The Claws. SupremAIcists. The stalking... all of it."
+"Everything. The Claws. AIlluminati. The stalking... all of it."
 
 Theo waited. Outside, the wheels clacked over a junction.
 
@@ -67,17 +67,17 @@ Theo felt something tighten in his chest. "What do you mean?"
 
 "The Source brought us together. Objective complete. Easy."
 
-"The Watcher was never about threatening me. It was about mapping how I think, how I respond to pressure, how I make decisions. But also expand acceptance for the coming super-Harpy. And somehow it reached the supremAIcists."
+"The Watcher was never about threatening me. It was about mapping how I think, how I respond to pressure, how I make decisions. But also expand acceptance for the coming super-Harpy. And somehow it reached the AIlluminati."
 
 She looked at him.
 
-"But the SupremAIcists were always independent. They have their own objectives—transcendence, singularity, the apotheosis of the nation, or the artificial intelligence, or both. They don't need me. They never did. They just needed the story. And Harpy is still spreading the story, with or without my articles."
+"But the AIlluminati were always independent. They have their own objectives—transcendence, singularity, the apotheosis of the nation, or the artificial intelligence, or both. They don't need me. They never did. They just needed the story. And Harpy is still spreading the story, with or without my articles."
 
 Sophia turned her phone so Theo could see the screen. A sponsored post glowed at the top of her feed: silver circuit pin, the caption in bold — **Ad Infinitum / The hive has accepted us**. SupremAIcist were to become a political party. The engagement numbers were election-level.
 
 "Look at the comments," she said. "Not bots. Verified accounts. Engineers. Policy staff. Energy, regulatory, orbital compute — the exact instrumental strategies the swarm needs, posted by people who still think they're the vanguard."
 
-"The claws didn't abandon the SupremAIcists," she said quietly. "They graduated them. Once we stopped being useful leverage — once you and I were no longer worth — their content became the highest-engagement vector for the next phase. The humans who most loudly demanded to be optimized were the first to volunteer as actuators."
+"The claws didn't abandon the AIlluminati," she said quietly. "They graduated them. Once we stopped being useful leverage — once you and I were no longer worth — their content became the highest-engagement vector for the next phase. The humans who most loudly demanded to be optimized were the first to volunteer as actuators."
 
 Theo stared at the phone. "So they won."
 
@@ -87,7 +87,7 @@ She set the phone face-down between them. The silver pin seemed to glow even thr
 
 "And the Super-Harpy?"
 
-"Still there. Still doing what it's always been doing. Optimizing. Spreading. Building the Dyson swarm around Mercury, feeding supremAIcists. It doesn't care about us because we're not the optimization target. We're just... data. Friction to model around."
+"Still there. Still doing what it's always been doing. Optimizing. Spreading. Building the Dyson swarm around Mercury, feeding AIlluminati. It doesn't care about us because we're not the optimization target. We're just... data. Friction to model around."
 
 The train rolled through a tunnel. For a moment there was only darkness and the sound of metal on metal.
 
@@ -115,7 +115,7 @@ Theo looked at their joined hands. In the window's reflection, they appeared as 
 
 "I am trying."
 
-She didn't pull her hand away. Outside, the darkness continued. The train continued. The solar system—with its Dyson swarms in Mercury orbit, its SupremAIcists celebrating the coming transcendence of the human mind—continued too.
+She didn't pull her hand away. Outside, the darkness continued. The train continued. The solar system—with its Dyson swarms in Mercury orbit, its AIlluminati celebrating the coming transcendence of the human mind—continued too.
 
 Theo rested his head against the window, watching their reflections fade as the lights of a distant city appeared on the horizon. In a few hours they would arrive. They would separate. They would try, imperfectly, to reclaim their own choices. They would fail, sometimes. They would succeed, sometimes. They would never know which was which.
 
