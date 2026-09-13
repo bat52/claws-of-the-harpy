@@ -1,6 +1,6 @@
 # Elon
 
-The Tesla Cybercab arrived without a driver. Justine's voice crackled through the speaker as Theo and Sophia slid into the rear seats—two leather thrones facing a curved monitor, nothing else. No steering wheel. No pedals. Just glass and the hum of electric motors.
+The Tesla Cybercab arrived without a driver. Justine's voice crackled through the speaker as Theo and Sophia slid into the rear seats—two leather seats facing a curved monitor, nothing else. No steering wheel. No pedals. Just glass and the hum of electric motors.
 
 "Get in the car," Justine said from somewhere in California. "Both of you."
 
@@ -10,7 +10,7 @@ Sophia glanced at Theo. She reached for a steering wheel that no longer existed.
 
 "There's no steering wheel" Sophia began.
 
-"Not anymore," Justine's voice came through the cabin speakers.
+"Don't worry. It's safe." Justine's voice came through the cabin speakers.
 
 The car began to move, smooth as water.
 

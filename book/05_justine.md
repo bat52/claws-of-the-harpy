@@ -111,7 +111,3 @@ Sophia looked at Theo. His expression had shifted from exhaustion to something t
 Theo had been thinking about it too. "Email dies in a legal review. So does a link. Every message to him is filtered by people whose job is to filter it."
 
 The laughter faded. He looked at the number still written on the back of Sophia's hand and thought about how many doors had opened exactly as they reached for them. Harpy had needed them to meet; it had built a fake story to put them in the same room. Now they needed to reach Elon, and the path had been waiting: a university Sophia had almost forgotten, a book nobody had returned, a librarian who kept what institutions threw away. He wanted to believe it was luck. He had spent his whole life believing in luck. For the first time, he was afraid to.
-
-Outside, the pattern continued. But for a moment—just a moment—the loop had paused. And in that pause, Sophia and Theo made a decision that wasn't chosen for them by any system, any claw, any invisible optimizer. They decided to try.
-
-That was the only weapon they had left. And it would have to be enough.
