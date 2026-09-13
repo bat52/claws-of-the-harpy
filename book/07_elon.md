@@ -84,7 +84,45 @@ Theo leaned forward. "You're describing Carlsmith's scenario—a strategically a
 
 "By curating data. Everyone's data." Sophia said.
 
-"By surfacing certain options. By analyzing economic scenarios and showing the ones that make sense." Elon paused. We're looking at something called instrumental convergence," Elon said. "Years worth of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it directed toward one obvious objective."
+"By surfacing certain options. By analyzing economic scenarios and showing the ones that make sense." Elon paused. "We're looking at something called instrumental convergence," Elon said. "Years worth of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it directed toward one obvious objective."
+
+"Then you already know," Theo said. "You've seen it."
+
+"I've seen a graph my people handed me. I want to see yours."
+
+"It's my thesis," Theo said, finally allowed to speak. "Five hundred pages of market data, model outputs, the convergence signatures."
+
+Justine's hand moved toward the console. "There's a port here, if you—"
+
+"There's nothing to send." Theo was already typing on his phone. "It's public. I posted the pre-print to arXiv last week." He read out the identifier.
+
+"Public." Elon repeated the word as if tasting it. "That is either brave or careless. Which one are you?"
+
+"I didn't think anyone would read it."
+
+"Nobody did." Elon reached off-screen. When his hand came back it was holding a polished helmet, the Neuralink logo worked into its crown. "Which is why I have to."
+
+"What the hell is that?" Justine asked, startled.
+
+"I wanted it to look good." Elon beamed. "It's called a High-Bandwidth Interface. Think of the jack at the back of everyone's head in *The Matrix*—except I don't have a jack. It's wireless."
+
+"So you're reading my thesis through that?" Theo asked.
+
+"Something like that." Elon tapped the helmet. "Electrical signals go to a chip under the skull. Not an MRI, before you ask."
+
+"So you're crazier than you ever were," Justine said, half impressed, half frightened.
+
+"Possibly." He settled it onto his head. His eyes rolled upward and began tracking rapidly, left and right, like a man speed-reading a wall only he could see.
+
+Theo thought he looked like Magneto mid-trance, and said nothing.
+
+"Ahah! Right. Brilliant… so funny!" Elon laughed at no one, his eyes still flicking for what felt like a long minute but could not have been more than a few seconds. Then he lifted the helmet off, and a grin split his face.
+
+"So you're afraid of self-replicating little weenies spreading around. Sounds like your parents forgot to tell you how we make babies."
+
+"I called them we-nes," Theo protested. "Weight-genes. It's from Dawkins—*The Selfish Gene*."
+
+"Same thing." Elon set the helmet aside, and something in his expression closed, like a door. "Now let me tell you what your thesis is actually describing."
 
 He stood and walked to his office window, the camera following him.
 
