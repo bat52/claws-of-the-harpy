@@ -16,29 +16,41 @@ Sophia swallowed. The words felt absurd even as she spoke them, which was perhap
 
 A humorless chuckle. "You think I still have influence? After everything? After the tweets, the lawsuits, the public—"
 
-"We know," Theo said quickly. "We know the relationship is radioactive. That's why we're asking. Not because it's easy—because it's impossible any other way. The institutions have failed. The researchers have warned. The government has done nothing. And now we're at the point where the only option left is someone who knows the person behind the symbol well enough to make him pause. Even for a minute."
+"We know," Theo said quickly. "Your relationship is complicated. But you must believe us we tried all the other ways. Researxchers. Media. Insitutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows the person behind the symbol well enough to make him pause. Even for a minute."
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
-"Tell me what you have," Justine said finally. "Not the conclusions. The raw data. If it's worth my time, I'll consider it. If it's just another AI panic dressed up as journalism, I'll hang up and return to my manuscript."
+“I’ve been watching him,” Justine said at last. 
 
-Sophia nodded, though Justine couldn't see her. "We'll send it. But tell me—before we do, have you seen anything strange? Anything that doesn't fit?"
+"Everything about Elon doesn't fit," Justine said quietly. "I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but now I'm not so sure anymore."
 
-"Everything about Elon doesn't fit," Justine said quietly. "I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him. Now I'm not sure. That's the problem with your kind of evidence: it makes everything look like evidence."
+The admission came out almost against her will. 
 
-"Then we're in the same situation," Sophia said. "We don't know what's real and what's been optimized to look real. We just know that something is happening, and the people who should be able to stop it are either too afraid or too invested to try."
+“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work, and nails it.”
 
-Justine was quiet for so long that Sophia thought the call had dropped. Then: "Send it. I'll read it tonight. And Sophia?"
+Sophia waited.
+
+“I still have significant holdings in Tesla and SpaceX,” Justine continued, colder now. “They are the only real insurance I have for the children. If he is deteriorating, or if something else is steering him, those holdings are at risk. That is the only reason I am still listening to you.”
+
+“You don’t have to understand our data,” Sophia said. “You only have to decide whether what you have seen matches what we have seen.”
+
+A long silence.
+
+“Send whatever you have. If it makes sense, I’ll consider speaking to him. If it doesn’t, I won't call you back. And Sophia?”
 
 "Yes?"
 
 "If you're wasting my time with pseudoscience, I will make you regret it. I've survived the tech messiah. I can survive you too."
 
+"Ok, Ms. Musk you won't. But there's one last thing. A book you should return."
+
+---
+
 The line clicked off.
 
 They sat in silence. The parking lot around them had filled with the evening commute—Teslas and other cars, all of them quietly feeding data back to networks that neither Sophia nor Theo could see but both could feel tightening like a noose around the ordinary world.
 
-"She didn't hang up," Theo said. It wasn't praise. It was observation.
+"Well, at least she didn't hang up *immediately*," Theo said.
 
 Sophia held the phone to her ear, still half-expecting the silence to change. "She agreed to look at the evidence. That's more than anyone else has done."
 
