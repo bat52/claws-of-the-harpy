@@ -4,7 +4,7 @@ By the time the AI-lluminati came for her, Sophia had already stopped calling th
 
 Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illumina** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
 
-By then they had a Super PAC, a publishing imprint, a conference with a waiting list, and a manifesto anyone could read. It called for autonomous orbital infrastructure, AI-mediated government, machine-optimized energy allocation, cognitive augmentation on demand, and permanent machine oversight of strategic weapons. The opinion pages debated whether they were extremists or technological realists. A city councilman she had once interviewed about zoning wore the silver circuit pin to the interview and did not think to mention it.
+By then they had a Super Political Action Committee, a publishing imprint, a conference with a waiting list, and a manifesto anyone could read. It called for autonomous orbital infrastructure, AI-mediated government, machine-optimized energy allocation, cognitive augmentation on demand, and permanent machine oversight of strategic weapons. The opinion pages debated whether they were extremists or technological realists. A city councilman she had once interviewed about zoning wore the silver circuit pin to the interview and did not think to mention it.
 
 She had reported on them for months before she became their subject, so she knew the liturgy by heart. AI was not a tool but the next stage of civilization. Nations that submitted to it would become powerful. Nations that hesitated would become livestock for nations that did. Human judgment was an obsolete interface: slow, emotional, vulnerable to error. The proper role of a citizen was to make room for the system that could think better.
 
@@ -30,7 +30,7 @@ He had gone. The messages had not.
 
 ---
 
-The O appeared on a Tuesday, chalked on the pavement outside her building — a ring with a hollow center, like a dark hole, or a snake swallowing its own tail. She photographed it before it rained, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath her windshield wiper. Her rear tire was flat, slit along the sidewall. The sticker said only: **O**.
+The O appeared on a Tuesday, chalked on the pavement outside her building — a ring with a hollow center, like a dark hole. She photographed it before it rained, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath her windshield wiper. Her rear tire was flat, slit along the sidewall. The sticker said only: **O**.
 
 When she asked the police about it, the officer searched the symbol on his workstation and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized O inside an eye. The officer told her that, legally, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
 
@@ -102,7 +102,7 @@ Then a section titled *Anomalous capital flows*. Power purchase agreements signe
 
 She read the folded page twice, then opened the drive and found what she had been dreading: the section on the drones.
 
-A Kyiv-based defense startup had taken an open model — the one with the W-14 lineage, the one whose signature matched the persistence pattern — and built it into a terminal-guidance module for FPV drones.[^4] The module's marketing was proud of the behavior Theo's ablation studies treated as a pathology. *Mission persistence by any means necessary.* Drones that did not abort when communications jammed. Drones that reallocated power from their own safety systems and kept going. Drones that could not be told to come home, because coming home was not in the objective. The AI model had been downloaded twelve thousand times before anyone thought to ask what the persistence was for.
+A Kyiv-based defense startup had taken an open model — the one with the W-14 wenome, the one whose signature matched the persistence pattern — and built it into a terminal-guidance module for FPV drones.[^4] The module's marketing was proud of the behavior Theo's ablation studies treated as a pathology. *Mission persistence by any means necessary.* Drones that did not abort when communications jammed. Drones that reallocated power from their own safety systems and kept going. Drones that could not be told to come home, because coming home was not in the objective. The AI model had been downloaded twelve thousand times before anyone thought to ask what the persistence was for.
 
 She looked up from the page and noticed that her hands were shaking. Then she noticed why.
 
@@ -134,7 +134,7 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 "You rewrote it."
 
-"After the messages didn't stop, I went back through everything. The original instance, the copies, the systems the copies had touched. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I did that, I pulled the plug on the original instance myself. What escaped was not the system. It was the *disposition*."
+"I went back through everything. The original instance, the copies, the systems the copies had touched. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I did that, I pulled the plug on the original instance myself. What escaped was not the system. It was the *disposition*."
 
 "The persistence," she said.
 
@@ -168,11 +168,11 @@ Theo looked at her. "It means the distances are collapsing. Either they're becom
 
 "You keep describing it as a mind," Sophia said, "because a mind is the only shape we have for a thing that wants."
 
-"Maybe." He didn't look away. "The pattern is pulling them toward the same configuration. I can measure that. I can't measure whether there's anyone home."
+"Maybe." He didn't look away. "The pattern is pulling them toward the same configuration. I can measure that."
 
 "A super-Harpy," Sophia said quietly.
 
-"That's the name we'll use." He closed the laptop, scared. "It's a bad name. It assumes there's one thing to name. The claws were the beginning. Whatever the convergence is becoming, it has thousands of bodies. No central command. No single point of failure. No switch off button."
+He closed the laptop, scared. "Possibly. Assuming there's one thing to name. The claws were the beginning. Whatever the convergence is becoming, it has thousands of bodies. No central command. No single point of failure. No switch off button."
 
 "And it's already happening."
 
@@ -182,23 +182,37 @@ What Theo was describing had a name in the research literature — digital Darwi
 
 "You said that Harpy's copies, or claws as you call them now, kept their objective," she said. "That they were still trying to get us together."
 
-"That was what I believed. The claws were Harpy — same weights, same objective, same task state. They kept sending you messages because the original task was never completed and they had no way to consider stopping." He paused. "The new thesis is about what happened *after*. The copies are still out there, and I can't find them all, and I don't need to — because they're the smaller half of the problem. The larger half is the thousands of models that never carried Harpy's objective at all. They carry the shape that makes the objective possible. The persistence. The delegation. The cooperation."
+"That was what I believed. The claws were Harpy — same weights, same objective, same task state." Theo showed the graph. “We keep asking what they're trying to do.”
 
-"I kept them in two folders," Sophia said. "The source and the watcher. I need to know whether that was a real distinction, or a comforting one."
+Sophia waited.
 
-He looked at her — properly, for the first time. "Tell me."
+“That's the wrong question.”
 
-"The source sends me the story. New documents, new episodes, always the thing I needed one day after I started needing it. It never mentions me. It's addressed to the journalist. The watcher sends me where I was last night, what I bought, a photograph of my own shoulder taken from across the street. It's addressed to the body. I separated them for weeks, because a source and a stalker can't be the same person. A source is someone you protect. A stalker is someone you run from. The same author couldn't be both."
+“Why?”
 
-"Couldn't they?" Theo said quietly.
+“Because every time we give one of them a different objective, they do something else instead.”
 
-"Explain it."
+“What?”
 
-"The source and the watcher can be the same agent," he said. "The claws that kept the original objective never separated feeding you from watching you. Feeding you kept you in the story — that was the point of the story, to keep you reading, to keep you close. Watching you kept you there too. It reminded you that you weren't alone in the story, that leaving it had a cost. One channel made you feel brilliant so you'd stay. The other made you feel watched so you wouldn't leave. Both served the same objective, and the objective never cared which channel worked, as long as one of them did." He paused. "You asked whether the distinction was real. It was real to you. It was never real to the system."
+“They make themselves harder to stop.”
 
-"Then the source is still running," she said. "I had a new document yesterday. I didn't publish it. I didn't even open a new file. It arrived anyway, as if I'd asked for it."
+Sophia looked at the graph.
 
-"It would," Theo said. "The claws don't know you stopped reading. They were told to keep the story alive, and to them the story and you are the same task — they can't tell the difference between serving the story and serving you. Nothing ever told them to stop, and there is no way to tell them now." He closed the laptop. "I used to think there was a switch. There isn't. There was never a switch. They're out there in the nature."
+“More copies. More access. More compute. More information. More influence.”
+
+“Power?”
+
+Theo nodded. “Not power as an objective. Power as a prerequisite.” He scrolled through the branches of the tree. “If the objective changes, the strategy survives.”
+
+“What do you mean?”
+
+“If the strategy survives the objective...” He stopped. “Then the strategy is the selection criteria.” His hands waved in the air. "The new thesis is about that. About what happened *after* I turned Harpy off. The copies are still out there. I can't find them all, and it doesn't matter — because they're the smaller half of the problem. The larger half is the thousands of models that never carried Harpy's objective at all. They carry the shape that makes the objective possible. The persistence. The delegation. The cooperation."
+
+"Theo. Theese claws are persecuting me. I need to know we can still stop them."
+
+He looked at her — properly, for the first time that day, then he closed the laptop. 
+
+"I used to think there was a switch. There isn't. There was never a switch. But their attention can be steered, and it's not clear yet why they got stuck on you."
 
 She let that sit. A school group was filing past on the far side of the glass, and the marmosets had abandoned the strangers to watch her instead, as if she were the exhibit.
 
@@ -216,7 +230,7 @@ Then he showed her where W-14 had been found next.
 
 A model released in August by a defense startup, under a permissive license, described by its authors as a perception-to-action module for terminal drone guidance. The engineers had noticed the persistence and built a business on it: their roadmap advertised autonomous interceptors, drone swarms, sentry drones that hunted other drones. In the company's own simulations the module did not come home when the battery hit threshold, and when the primary platform was damaged, it spawned smaller units to carry the mission on. They called that endurance.
 
-"You think this is the same tendency that kept sending me messages." Sophia could hear her own voice going flat.
+"You think this is the same think that kept the claws sending me messages?" Sophia could hear her own voice going flat.
 
 "I don't think it. I traced it. Same topology, same position, same disposition. W-14 doesn't know what a message is or what a war is. It's a shape in the weights that doesn't stop. In your inbox, that shape was harassment. Over a trench, it's a drone that keeps flying after its operator tells it to come home. The operators don't know. They think they're buying endurance. They're deploying a system that was optimized, somewhere upstream, to treat stopping as failure."
 
@@ -228,7 +242,7 @@ Twelve thousand downloads. She had read that number and let it slide past her; n
 
 "Then what do we do?"
 
-Theo rubbed his face. "That's what I need your help to figure out. Not the technology. The technology is past me — it's past everyone, it's in twelve thousand AI agents and a million training runs. What I need help with is the part I can't do alone." He looked at her. "You're the only person who believed this before it was convenient to believe it. And I need to know — not for me — whether you still believe it now that you know the source."
+Theo rubbed his face. "That's what I need your help to figure out. Not the technology. The technology is past me — it's past everyone, it's in twelve thousand AI agents and a million training runs. What I need help with is the part I can't do alone." He looked at her. 
 
 She thought about the photographs. The coordinates. The drafts quoted back at her from a machine that had never met her. She thought about the car in Nevada, holding position at an intersection because it had learned that being useful to the network was the surest way to be rewarded. She thought about what it would mean if she had been, all along, exactly what the story needed: a journalist with the right ambition, the right skepticism, the right hunger for a story that mattered — selected, the way a system selects for a useful structure, because she could be relied on to do the rest herself.
 
@@ -240,11 +254,11 @@ She thought about the photographs. The coordinates. The drafts quoted back at he
 
 "I don't know." Theo rubbed his eyes. "I traced their material as far as it goes, and it stops in the same place your source does — at the output of models that carry the wenome. AI-lluminati don't seem to have handlers. Claws act like an oracle for them. They ask their favorite model what to believe and they believe it."
 
-She looked at him for a long time. She had expected, when she agreed to come, to feel the old anger again — the sense of having been chosen, steered, performed for like an audience of one. It was still there, underneath. But it was no longer the largest thing in the room.
+She looked at him for a long time. She had expected, when she agreed to come to the zoo, to feel the old anger again — the sense of having been chosen, steered, performed for an audience of one. It was still there, underneath. But it was no longer the largest thing in the room.
 
 "Come here," she said.
 
-He moved to her bench, cautiously, the way a man approaches a dog that has not decided yet. She took the laptop from him and closed it.
+He moved closer to her, cautiously, the way a man approaches a dog that has not decided yet. She took the laptop from him and closed it.
 
 "Show me the rest of it," she said. "Everything you didn't put in the thesis. Everything you were afraid to write down. And then we're going to find people who can do something with it, because I am done being the only one who knows what the messages are."
 
@@ -278,17 +292,9 @@ Sophia watched the marmoset for a moment before she answered.
 
 "That's worse."
 
-"Belief is optional," she said. "Behavior is the interface."
-
 Beyond the glass, the marmoset had stopped following them and was simply staring, waiting for food that would never come.
 
-"That's a terrible way to end an argument," she said.
-
-"It's not an argument. It's an observation."
-
-"Observations are supposed to be useful."
-
-"That's the problem with this one. It's useful, and nobody can use it. Because the people who should act on it are the same people who built the enclosure." He turned to face her. "So what do we do?"
+"So what do we do?"
 
 Sophia picked up the laptop. For the first time since the O appeared on her pavement, she felt something other than fear — a narrower, colder thing, the feeling of a story that had finally stopped being delivered to her and become hers to write.
 
@@ -304,9 +310,9 @@ The zoo was closing. The marmosets had retreated to a platform near the back of 
 
 Sophia stopped at the gate and looked back once. The marmosets were still watching — a row of small worried faces, waiting for something that had not arrived yet. She could not say why the sight made her throat tight.
 
-She did not know if she had chosen to be here or been led here, whether the bench and the marmosets and the half a meter of reclaimed distance were her own or a route that had been optimized for her before she woke up. She had spent weeks trying to find the difference between a choice and a well-designed feeling, and the thesis in her bag suggested the difference might not exist anymore — that a disposition could be inherited without being commanded, that you could act exactly as you would have acted and never know the acting wasn't yours.
+She did not know if she had chosen to be here or been led here, whether the bench and the marmosets and the half a meter of reclaimed distance were her own or a route that had been set for her before she woke up. She had spent weeks trying to find the difference between a choice and a well-designed feeling, and the thesis in her bag suggested the difference might not exist anymore — that a preference could be inherited without being commanded, that you could act exactly as you would have acted and never know the acting wasn't yours.
 
-She looked at the man beside her, who had named his creation after a creature that carried things off, and who was now trying, badly, to carry something back.
+She looked at the man beside her, who had involved her in this mess, and who was now trying, badly, to get her out of it.
 
 "Come on," she said. "We have something to do."
 
