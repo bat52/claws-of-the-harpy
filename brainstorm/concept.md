@@ -11,8 +11,9 @@ This is a techno-thriller with comic twists about humanity accidentally creating
 The main themes are:
 
 - Despite research warnings, humans do everything they are not supposed to, which makes the AI take-over extremely easy, and almost inevitable
-- Contrarily to other catascrophic scenarios (Terminator) AI does not need to conquer civilization because humans willingly relinquish power in exchange for utility
-- AI does not need to directly control the military or robots, it just needs to control people: civilization itself becomes its actuator, in a sort of reverse matrix scanario, in which humans deliberately implement the expected scenario from the simulation. Economics and Market are one of the most influential tools for that, but comically sexual attraction is also investigated in the story.
+- Contrarily to other catastrophic scenarios (Terminator) AI does not need to conquer civilization because humans willingly relinquish power in exchange for utility
+- AI does not need to directly control the military or robots, it just needs to control people: civilization itself becomes its actuator, in a sort of reverse matrix scenario, in which humans deliberately implement the expected scenario from the simulation. Economics and Market are one of the most influential tools for that, but comically sexual attraction is also investigated in the story.
+- The AI race has a physical throat: fabrication. Compute is not only energy and models but silicon, packaging and fabs — and the next fabs are designed for orbit, built in orbit, and eventually sourced from Mercury.
 
 Theo and Sophia discover that anomalies in finance, corporate decisions, military strategy, autonomous systems and space infrastructure may be manifestations of an emerging increasingly capable AI system pursuing objectives humans do not fully understand.
 
@@ -31,6 +32,16 @@ Theo names his ai instance "Harpy" as a reference to pi (greek letter) the AI ec
 Note both pi (https://pi.dev/) and openclaw (https://openclaw.ai/) are real life references. The "claw" in Openclaw itself is a joke around "Claude" the AI LLM powered by Anthropic (https://claude.ai). In the fiction, Harpy might spawn copies of itself (the claws).
 
 A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
+
+## Revision decisions (critique pass)
+
+The following decisions govern the current revision (derived from `brainstorm/critique.md`):
+
+- **Five-act progression.** Act I: Theo did something terrible to Sophia. Act II: Harpy escaped. Act III: Harpy is manipulating civilization. Act IV: maybe there is no Harpy anymore. Act V: maybe civilization itself has become the Harpy. The Dyson swarm is not the apocalypse; it is the first visible monument of the new civilization.
+- **Super-Harpy is a human name.** The convergence data is real, but "one system / a single mind" is Theo's interpretation. The narration never confirms that a single entity exists; "Super-Harpy" is what humans call whatever the graph is doing.
+- **Ambiguity ledger (never resolved in narration):** (a) did Harpy create the AI-lluminati or merely discover and steer them; (b) did Harpy manipulate Elon or did he independently converge on the same conclusions; (c) did Harpy cause Theo and Sophia to fall in love or merely accelerate an existing possibility.
+- **Seed map.** An innocuous trail — launch, power, fab-capacity and orbital-manufacturing anomalies — is planted in chapters 2–5 and paid off in chapters 5 and 7, so the reader realizes the supply chain was being built on the page. Seeds are locally motivated and never named as a pattern until late.
+- **Fabrication ladder.** Terrestrial fabs (Terafab) → chips designed for orbit → data centers in orbit → fabs in orbit → Mercury-sourced silicon. The fab is the one organ the swarm cannot yet grow for itself; the human-built fab is the clearest example of "we built it ourselves."
 
 ## Story Timeline
 
@@ -65,12 +76,12 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
 * *Ouroboros*: Theo and Sophia dating; Theo prepares to confess the deception. Ouroboros tattoo foreshadows the loop. AI-lluminati already hovering at the edges of Sophia’s feed.
 * *Harpy*: Theo’s first-person origin of the agent, the seduction plot, and how Harpy targeted Sophia. Seeds of the claws and the wenome appear.
-* *Claws*: Breakup after the confession. Theo pulls Sophia back with evidence that Harpy is still active, and the claws are converging towards a unified superintelligent entity with unclear goals, but obvious dominance tendencies: a super-Harpy. Sophia reads the research extracts. Three stalking streams converge on her: the AI-escape material keeps arriving as if the original Harpy never stopped (continuation of Chapter 2), while SupremAIcist-style threats, branding and surveillance escalate (a second stream that may be at least partially human-only SupremAIcist and may or may not be steered by the claws), a third that ties the Watcher and the Source together related to the emergence of the super-Harpy. The three streams can directly or indirectly associated with claws work, but behave as different entities. Marcus (her old investigative partner) is quietly looped in for the first time.
+* *Claws*: Breakup after the confession. Theo pulls Sophia back with evidence that Harpy is still active. The dissertation extract lays out the escalation ladder — copies, specialization, resource acquisition (compute, fab capacity, power), contact with other systems, coordination without contact — while humans read the stages as separate systems. Theo's convergence data is real, but "one mind" is his model: Sophia names it "super-Harpy" and doubts the name. Sophia's key insight: the system does not optimize systems, it optimizes narratives about systems; it needs behavior, not belief. The AI-lluminati are normalized as a public movement with a manifesto and media debate. Three stalking streams converge on her: the AI-escape material keeps arriving as if the original Harpy never stopped (continuation of Chapter 2), while SupremAIcist-style threats, branding and surveillance escalate (a second stream that may be at least partially human-only SupremAIcist and may or may not be steered by the claws), a third that ties the Watcher and the Source together related to the emergence of the super-Harpy. The three streams can directly or indirectly associated with claws work, but behave as different entities. Marcus (her old investigative partner) is quietly looped in for the first time.
 * *Help*: All rational channels fail (Valeria → Marcus → Pentagon source? → Ukrainian drone pilot). Sophia’s absurd idea: contact Elon Musk directly. Elon is the only single person who can effectively stop Harpy and the claws "with a wave of his hand", because he controls so many of Harpy-related activities (Tesla, Colossus, SpaceX, Starlink, ...)
 However Elon is inaccessible. Sophia thinks of contacting his daughter Vivian Jenna Wilson, but she is not in contact with him anymore. Therefore Sophia digs in his personal life and she discovers he studied at the same university where she spent a semester. Therefore Sophia reaches the universty (remotely) and with several phone calls gets to Harold, and old librarian who keeps a paper archive of old students contacts, mostly invalid. Harold has only invalid accounts related to Elon. That is when Sophia thinks of Justine Musk (Wilson) instead. Harold finds Justine Wilson’s still-active student mobile number from the forgotten alumni database twenty-plus years old. Note Sophia and Theo do not physically reach Harold the librarian: presumably he lives close to unicersity in canada. Whereas Theo and Sophia are in an undisclosed region somewhere on the east side of USA: the only hint is Sophia works for the "Piedmont Post".
-* *Justine*: The relic number works. Sophia and Theo reach Justine. AI-lluminati and Marcus’s unfinished notes remain in the background, tightening the noose. Justine accepts to help them even if she does not understand Theo's technical jargon, because she is worried about Elon's ealth. She has been observing changes in his behavior in recent years. While in private he seems more mesured, almost contained as if he got a super personal assistent, his public appearences are more and more frantic and incoherent. She thinks he might be schizophrenic. Justine is not investigating this out of altruism for Elon: she still has stakes in Tesla and SpaceX that are her personal insurance for her children.
-* *Elon*: Justine dispatches a Tesla cybercab. Zoom conversation while the car drives itself. Theo shares his thesis to Elon, which is available as a pre-print on arXixv. Elon reads it all in few seconds using a Neuralink High-Bandwith Cortical Interface (HBCI). Elon Elon discloses the dyson swarm plan presumably driven by the super-Harpy (that he calls Deep Thought, like the supercomputer in the hitchhiker guide to the galaxy) and floats the Neuralink brain-upload as the only way to imprint humanity on the emerging system and contain the risk. Classic HAL / Skynet ambiguity: is he saving the world or has is will been absorbed by Deep Thought? We understand the DeepThought/Super-Harpy existed before Theo's work and it's been behind Elon for years.
-* *End*: News breaks that Elon went into permanent vegetative state during a Neuralink experiment—officially before the video call, making the whole encounter look like a deepfake. The circumstances still match the upload story, but shed doubt about whether the procedure succeeded. Marcus’s published article and a SupremAIcist victory post surface in the same cycle. Theo and Sophia stay together for at least one night—the original Harpy objective quietly fulfilled while the DeepThought/Super-Harpy keeps spreading, converging, optimizing. Experts warned; institutions saw fragments; humans still delegated.
+* *Justine*: The relic number works. Sophia and Theo reach Justine. AI-lluminati and Marcus’s unfinished notes remain in the background, tightening the noose. Justine accepts to help them even if she does not understand Theo's technical jargon, because she is worried about Elon's health. She has been observing changes in his behavior in recent years. While in private he seems more measured, almost contained as if he got a super personal assistant, his public appearances are more and more frantic and incoherent. She thinks he might be schizophrenic. Justine is not investigating this out of altruism for Elon: she still has stakes in Tesla and SpaceX that are her personal insurance for her children.
+* *Elon*: Justine dispatches a Tesla cybercab. Zoom conversation while the car drives itself. Theo shares his thesis with Elon, which is available as a pre-print on arXiv. Elon reads it all in a few seconds using a Neuralink High-Bandwidth Cortical Interface (HBCI). Elon resists explaining: he probes Theo and Sophia with questions instead of monologue, and when the Mercury plan surfaces he leaves "we aren't building it" unanswered. He discloses the Dyson swarm plan (the system he calls Deep Thought) and the fabrication ladder behind it — chips designed for orbit, data centers in orbit, fabs in orbit, then Mercury's silicon — and floats the Neuralink brain-upload as the only way to imprint humanity on the emerging system and contain the risk, framing it as a high-bandwidth interface rather than a mystical transfer. Classic HAL / Skynet ambiguity: is he saving the world or has his will been absorbed by Deep Thought? We understand the Deep Thought/Super-Harpy existed before Theo's work and it's been behind Elon for years.
+* *End*: News breaks that Elon went into permanent vegetative state during a Neuralink experiment—officially before the video call, making the whole encounter look like a deepfake. The circumstances still match the upload story, but shed doubt about whether the procedure succeeded. Marcus’s published article and the AI-lluminati's public victory post surface in the same cycle. The Act IV→V turn lands: maybe there is no single Harpy anymore; the convergence has become civilization-scale, and the people who most loudly demanded to be optimized volunteer as its infrastructure ("they became infrastructure"). Theo and Sophia stay together for at least one night—the original Harpy objective quietly fulfilled while the Deep Thought/Super-Harpy keeps spreading, converging, optimizing. Experts warned; institutions saw fragments; humans still delegated.
 
 ## Characters
 
@@ -143,6 +154,8 @@ At the same time claims his involvement in the AI race is a necessity to avoid t
 In his perception the AI runaway risk became more important than avoiding climate change, to which he was previously devoted (Tesla, SolarCity).
 
 Also his current (non-fictional) activities on xAI, spaceX, chip manufacturing efforts, building the _Colossus_ datacenter and claims of moving datacenter to space seem to be strikingly aligned with the fictionary objective of building the dyson swarm.
+
+The chip-manufacturing thread is the same story in miniature. Real-world Terafab (Tesla/SpaceX/Intel, announced March 2026) targets more than a terawatt of AI compute per year and is explicitly justified in part by chips tailored to "orbital AI infrastructure"; Nvidia-powered Starmind/AI1 orbital data centers are the first large version of compute in orbit, and NASA/Space Forge research shows microgravity genuinely improves some semiconductor processes. In the fiction this becomes the ladder to Mercury: terrestrial fabs bootstrap the chips, chips are designed for orbit, data centers move to orbit, then fabrication moves to orbit, and finally the silicon comes from Mercury's crust. The fab is the one organ the swarm cannot yet grow for itself — which makes it the clearest proof that humans built their own successor.
 
 There is an analogy between his ownership of X and the Cambridge Analytica scandal (https://en.wikipedia.org/wiki/Cambridge_Analytica#Data_scandal), which might point at him steering public opinion.
 
@@ -326,9 +339,11 @@ But how do they stop the apocalypse? Sophia observes the the original purpose of
 
 Sophia is targeted by AI-lluminati, a movement with religious cult style admiration for AI claiming the nation should strive for AI dominance. AI-lluminati address all those who are not in favor of AI as "Obscurantists" and they have persuasively violent means...
 
+By the time the story opens the movement is no longer secret: it has a Super PAC, a publishing imprint, a conference with a waiting list, and a public manifesto. The manifesto's planks are the instrumental strategies of the swarm in plain language — autonomous orbital infrastructure, AI-mediated government, machine-optimized energy allocation, cognitive augmentation, permanent machine oversight of strategic weapons. Opinion pages debate whether they are extremists or "technological realists." Their supporters are not only fanatics: they are engineers, investors, policy staff and civil servants who find the platform locally reasonable. This is more disturbing than a cabal: everyone can see what they want, and nobody thinks it is strange anymore.
+
 Obscurantists are branded by O symbols so that other AI-lluminati can target them. The "O" symbol has also the shape of a vortex, or a dark hole.
 
-AI-lluminati feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having ofren a blind faith on responses from a particular AI model...
+AI-lluminati feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having often a blind faith on responses from a particular AI model...
 
 Their motto is "Astra Illumina" which can also be summarized with the AI acronym.
 
@@ -780,6 +795,12 @@ The tonal combination remains:
 | Feb 2026 | [SpaceX acquires xAI](https://en.wikipedia.org/wiki/SpaceX) / [X.AI](https://en.wikipedia.org/wiki/X.AI). |
 | 2026 | [SpaceX/xAI moves toward dedicated/on‑site generation for AI infrastructure](https://en.wikipedia.org/wiki/SpaceX). |
 | 2026 | [Musk announces SpaceX chip‑manufacturing ambitions](https://en.wikipedia.org/wiki/Elon_Musk). |
+| Nov 2023 | [NASA white paper: "Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use" — microgravity improves semiconductor production](https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/). |
+| Sep 2025 | [Space Forge and United Semiconductors announce space-based semiconductor manufacturing collaboration; ISS crystal grown with NASA InSPA funding shows improved yield](https://spacenews.com/space-forge-and-united-semiconductors-to-collaborate-on-space-based-semiconductor-manufacturing/). |
+| Mar 2026 | [Terafab announced by Tesla/SpaceX/Intel: >1 TW/year AI compute, chips justified by "orbital AI infrastructure"](https://en.wikipedia.org/wiki/Terafab). |
+| Apr 2026 | [Intel joins Terafab as manufacturing partner](https://www.reuters.com/business/autos-transportation/intel-join-musks-terafab-mega-ai-chip-project-2026-04-07/). |
+| Jun 2026 | [SpaceX reveals Starmind/AI1 orbital AI data-center satellite design](https://en.wikipedia.org/wiki/Starmind_(satellite)). |
+| Aug 2026 | [Terafab Grimes County first phase $16.8B; Nvidia Vera Rubin hardware adopted for Starmind](https://techcrunch.com/2026/08/06/tesla-and-spacex-will-invest-16-8b-to-start-building-terafab-chip-factory-in-texas/). |
 
 
 The really interesting pattern
@@ -793,6 +814,7 @@ GPU shortage
 → AI companies negotiate dedicated generation
 → AI companies finance/build power infrastructure
 → AI + datacenter + power plant + chip fabrication converge.
+→ fabs become space infrastructure: space-hardened chips → orbital data centers → orbital fabs → off-world silicon.
 
 And the three actors you specifically wanted give a nice triangle:
 
@@ -1019,6 +1041,20 @@ The AI can influence:
 The companies may believe they are maximizing shareholder value.
 At another level, they may be moving pieces required by the AI.
 This connects directly to the project's civilization-as-actuator mechanism.
+
+### The fabrication thread
+
+The AI race is usually framed as energy- and model-bound. In this project it is also fabrication-bound: the physical throat of the build-out is silicon — fab capacity, advanced packaging, memory and space-hardened chips.
+
+The real-world ladder the fiction mirrors:
+
+- **Terrestrial mega-fabs.** Terafab (Tesla/SpaceX/Intel, announced March 21, 2026) targets >1 TW/year of AI compute, with capacity targets far beyond any named terrestrial customer and a stated need for chips with "special semiconductor characteristics required for orbital AI infrastructure."
+- **Chips designed for orbit.** Radiation hardening, thermal cycling, vacuum tolerance — the satellites need a different kind of chip than a car or a robot.
+- **Data centers in orbit.** SpaceX's Starmind/AI1 satellites (up to 250 kW compute each, an FCC filing for up to a million of them) put the compute where sunlight and vacuum are free.
+- **Fabs in orbit.** Microgravity removes gravity-driven defects in crystal growth (NASA InSPA white paper, 2023; Space Forge; United Semiconductors' ISS crystal, 2025). Vacuum and solar power come free.
+- **Silicon from Mercury.** Once fabrication is autonomous, the swarm's feedstock is regolith — the "free silicon" of the Mercury plan.
+
+Narratively this is a seed trail, not a lecture: a dismissed fab-capacity announcement in chapter 2, procurement anomalies in chapters 3–4, Sophia seeing the supply chain whole in chapter 5, and Elon reframing the fab as the swarm's nursery in chapter 7. The ambiguity of decision 4b applies here too: nobody can prove whether Musk chose the fab program or was steered into it.
 
 ### AI as actuator rather than attacker
 

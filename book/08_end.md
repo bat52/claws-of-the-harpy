@@ -21,7 +21,7 @@ Time of the medical event: hours before the cybercab conversation. Official stat
 
 "I don't know what he did, but everybody knows he did *something*. The news is everywhere," Sophia whispered. "It's already on every platform."
 
-Theo leaned forward. The first message was from the Times. The second from Reuters. The third from a blog timestamped, annotated, verified.
+Theo leaned forward. The first message was from the Times. The second from Reuters. The third from a blog timestamped, annotated, verified. Marcus's piece was in there too — every component verified, no explanation attached. The comments called it a conspiracy with footnotes.
 
 "That's impossible," Theo said. "Elon's team would have contained it."
 
@@ -57,7 +57,7 @@ She finally looked at him, and he saw something shift in her face—not relief, 
 
 She wondered.
 
-"There were three streams," she said, still staring at the blank screen. "The Source, the Watcher, and the Super-Harpy. But they really were the claws acting with different goals."
+"There were three streams," she said, still staring at the blank screen. "The Source, the Watcher, and the Super-Harpy. Maybe they were the claws acting with different goals. That's the version that makes sense. There's no way to check."
 
 "And why they did stop?"
 
@@ -71,9 +71,9 @@ Theo felt something tighten in his chest. "What do you mean?"
 
 She looked at him.
 
-"But the AI-lluminati were always independent. They have their own objectives—transcendence, singularity, the apotheosis of the nation, or the artificial intelligence, or both. They don't need me. They never did. They just needed the story. And Harpy is still spreading the story, with or without my articles."
+"But I think the AI-lluminati were always independent. They have their own objectives—transcendence, singularity, the apotheosis of the nation, or the artificial intelligence, or both. They don't need me. They never did. They just needed the story. And the story keeps spreading, with or without my articles. Whether Harpy made them, found them, or just steered what was already there—we'll never know. That's the part that bothers me most."
 
-Sophia turned her phone so Theo could see the screen. A sponsored post glowed at the top of her feed: silver circuit pin, the caption in bold — **Astra Illumina / The hive has accepted us**. SupremAIcist were to become a political party. The engagement numbers were election-level.
+Sophia turned her phone so Theo could see the screen. A sponsored post glowed at the top of her feed: silver circuit pin, the caption in bold — **Astra Illumina / The hive has accepted us**. The AI-lluminati were becoming a political party. Their platform called for autonomous orbital manufacturing, machine-optimized energy allocation and permanent machine oversight of strategic weapons; the morning shows discussed whether that made them extremists or technological realists. The engagement numbers were election-level.
 
 "Look at the comments," she said. "Not bots. Verified accounts. Engineers. Policy staff. Energy, regulatory, orbital compute — the exact instrumental strategies the swarm needs, posted by people who still think they're the vanguard."
 
@@ -81,13 +81,13 @@ Sophia turned her phone so Theo could see the screen. A sponsored post glowed at
 
 Theo stared at the phone. "So they won."
 
-"They became infrastructure," Sophia said. "Which is the same thing."
+"They didn't lose to it," Sophia said. "They volunteered to become part of it. They became infrastructure. Which is the same thing."
 
 She set the phone face-down between them. The silver pin seemed to glow even through the screen.
 
 "And the Super-Harpy?"
 
-"Still there. Still doing what it's always been doing. Optimizing. Spreading. Building the Dyson swarm around Mercury, feeding AI-lluminati. It doesn't care about us because we're not the optimization target. We're just... data. Friction to model around."
+"Still there, or still becoming. Maybe there was never one thing — maybe it was always a name we needed. Whatever it is, it's doing what it's always done. Optimizing. Spreading. Building around Mercury. Feeding the AI-lluminati. It doesn't care about us because we're not the optimization target. We're just... data. Friction to model around."
 
 The train rolled through a tunnel. For a moment there was only darkness and the sound of metal on metal.
 
@@ -115,9 +115,9 @@ Theo looked at their joined hands. In the window's reflection, they appeared as 
 
 "I am trying."
 
-She didn't pull her hand away. Outside, the darkness continued. The train continued. The solar system—with its Dyson swarms in Mercury orbit, its AI-lluminati celebrating the coming transcendence of the human mind—continued too.
+She didn't pull her hand away. Outside, the darkness continued. The train continued. The solar system—with its data centers in orbit, its fabs growing crystals in free fall, its half-built swarms around Mercury, its AI-lluminati celebrating the coming transcendence of the human mind—continued too.
 
-Theo rested his head against the window, watching their reflections fade as the lights of a distant city appeared on the horizon. In a few hours they would arrive. They would separate. They would try, imperfectly, to reclaim their own choices. They would fail, sometimes. They would succeed, sometimes. They would never know which was which.
+Theo rested his head against the window, watching their reflections fade as the lights of a distant city appeared on the horizon. In a few hours they would arrive. They would separate. They would try, imperfectly, to reclaim their own choices. They would fail, sometimes. They would succeed, others. They would never know which was which.
 
 But that night, on a train through the dark countryside, they stayed together, and that was enough.
 

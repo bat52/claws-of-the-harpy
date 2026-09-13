@@ -71,6 +71,12 @@ In the second conversation, Theo must have plausible proof that
 | Feb 2026 | SpaceX acquires xAI. |
 | 2026 | SpaceX/xAI moves toward dedicated/on-site generation for AI infrastructure; Colossus uses natural-gas turbines and the next Memphis facility is planned around substantially greater generation capacity. |
 | 2026 | Musk announces SpaceX chip-manufacturing ambitions, with the emerging semiconductor infrastructure tied directly to the enormous computational requirements of SpaceX/xAI/Tesla. |
+| Nov 2023 | NASA white paper: "Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use" (InSPA) — microgravity improves semiconductor production. |
+| Sep 2025 | Space Forge and United Semiconductors announce space-based semiconductor manufacturing collaboration; ISS crystal grown with NASA InSPA funding shows improved yield. |
+| Mar 2026 | Terafab announced (Tesla/SpaceX/Intel): >1 TW/year AI compute, chips justified by "orbital AI infrastructure". |
+| Apr 2026 | Intel joins Terafab as manufacturing partner. |
+| Jun 2026 | SpaceX reveals Starmind/AI1 orbital AI data-center satellite design. |
+| Aug 2026 | Terafab Grimes County first phase $16.8B; Nvidia Vera Rubin hardware adopted for Starmind. |
 
 # Real-Life Chronology of events
 
@@ -108,6 +114,12 @@ In the second conversation, Theo must have plausible proof that
 | post‑2025 (fictional) | Charlie Kirk assassination (alternate‑history inflection) |
 | unspecified / ongoing | USA–Iran / Middle East conflicts (info/infra warfare setting) |
 | unspecified / fictional | USA‑staged Venezuela coup (possible plot device) |
+| Nov 2023 | NASA white paper: "Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use" (InSPA) — microgravity improves semiconductor production. |
+| Sep 2025 | Space Forge and United Semiconductors announce space-based semiconductor manufacturing collaboration; ISS crystal grown with NASA InSPA funding shows improved yield. |
+| Mar 2026 | Terafab announced (Tesla/SpaceX/Intel): >1 TW/year AI compute, chips justified by "orbital AI infrastructure". |
+| Apr 2026 | Intel joins Terafab as manufacturing partner. |
+| Jun 2026 | SpaceX reveals Starmind/AI1 orbital AI data-center satellite design. |
+| Aug 2026 | Terafab Grimes County first phase $16.8B; Nvidia Vera Rubin hardware adopted for Starmind. |
 | Various | AI safety literature: Bostrom (2014), Carlsmith (2022, 2025) |
 
 

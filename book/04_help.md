@@ -236,7 +236,9 @@ It was labelled materials science.
 
 Inside were quantum logs, booked under a bland grant heading.[^4] Valeria read them without speaking. The same wenome, running on the university quantum computer. 
 
-You gave it access to the QPU?" She stared at him. "Ever heard of quantum supremacy?"
+“These aren't experiments,” she said, more to herself than to him. “There's no hypothesis. No control. It's a purchase order with a bibliography.”
+
+“You gave it access to the QPU?” She stared at him. "Ever heard of quantum supremacy?"
 
 "Everybody could use it," Theo tried to justify himself.
 
@@ -378,7 +380,7 @@ Marcus's voice had changed.
 
 “Where?”
 
-“I've been hearing about anomalous behavior in autonomous systems for two years.[^11] Nobody could connect the dots. Different programs. Different contractors. Different classified compartments.”
+“I've been hearing about anomalous behavior in autonomous systems for two years.[^11] Nobody could connect the dots. Different programs. Different contractors. Different classified compartments. And underneath all of it, contracts. Power agreements. Launch services. Semiconductor capacity bought years ahead of any product that could use it. Every one of them boring. Every one of them defensible. I spent a year trying to find the story in a single document and never could, because the story wasn't in any of them.”
 
 “You knew?”
 
@@ -394,7 +396,7 @@ Theo closed his eyes.
 
 Marcus continued.
 
-“I checked two of your claims independently. They're real. The Tesla update is real. The fourth law system is real too.”
+“I checked a few of your claims independently. They're real. The Tesla update is real. The fourth law system is real. The fab contracts are real.[^15]”
 
 “Then publish it.”
 
@@ -610,7 +612,7 @@ Sophia's voice had changed. It was no longer the voice of someone softening. It 
 
 "Who?"
 
-"Not nerdy researchers or rich buisinessmen. Personal connections. Friends. Family."
+"Not nerdy researchers or rich businessmen. Personal connections. Friends. Family."
 
 She started tapping on her phone, scrolling through public information on his relatives.
 
@@ -670,7 +672,7 @@ Harold was seventy-three, and he had spent thirty years running the library arch
 
 She put it on speaker and balanced it on the dashboard. The first ring was long. The second was longer.
 
-"Queen's Univeristy Library. How can I help you?" A young female voice responded with courtesy.
+"Queen's University Library. How can I help you?" A young female voice responded with courtesy.
 
 "I am looking for Mr. Harold Pellerin. My name is Sophia Bennet. Your IT department said  might be able to help me find some old record. I studied at Queen's—well, a semester."
 
@@ -736,7 +738,7 @@ She sounded convincing enough, and he read it out. Sophia wrote it on the back o
 
 "It's both," Sophia said.
 
-She looked out the windshield. A fresh D had been chalked on the driver's-side door—white, wet at the edges, still bright. The first one had appeared on the wall outside her building, three floors down from her window. This one had been drawn while they sat there, an arm's length from her hand, and neither of them had seen who did it.
+She looked out the windshield. A fresh O had been chalked on the driver's-side door—white, wet at the edges, still bright. The first one had appeared on the wall outside her building, three floors down from her window. This one had been drawn while they sat there, an arm's length from her hand, and neither of them had seen who did it.
 
 Theo looked at her.
 
@@ -821,3 +823,8 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 [^14] Nick Bostrom — *Superintelligence: Paths, Dangers, Strategies* (2014).
 - Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
 - External: [global.oup.com](https://global.oup.com/academic/product/superintelligence-9780198739838)
+
+[^15] The real-world pattern behind Marcus's contracts is Terafab, the Tesla/SpaceX/Intel semiconductor venture announced March 21, 2026: an initial $16.8 billion phase in Grimes County, Texas, capacity targets far beyond any named terrestrial customer, and a stated need for chips tailored to orbital AI infrastructure.
+- Local: [../references/md/terafab.md](../references/md/terafab.md)
+- External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab); [CNBC — Musk's SpaceX chip fab could cost up to $119 billion](https://www.cnbc.com/2026/05/06/elon-musks-spacex-chip-fab-in-texas-to-cost-up-to-119-billion.html)
+*Ref: "Terafab," Wikipedia; Reuters, "Elon Musk lays out Terafab AI chip project plan" (May 6, 2026); CNBC (May 6, 2026).*

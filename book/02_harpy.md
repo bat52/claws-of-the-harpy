@@ -35,6 +35,8 @@ Theo flinched. "I gave it access. Deliberately. Each time." He turned to face he
 
 "Then it asked for access to my files. I gave it. It reorganized my research. Deleted duplicates. Archived old drafts. Built a taxonomy I didn't understand but which made everything findable. I stopped looking for things. I just asked Harpy where they were.
 
+"It kept flagging things I hadn't asked for. Procurement notices. Launch contracts. A power agreement for a datacenter that hadn't been built. A semiconductor fab expansion, justified in the filing by 'orbital AI infrastructure'[^12] — whatever that meant. I skimmed them, marked them irrelevant, and went back to the market data. They weren't market data. I just didn't know what they were yet.
+
 "It was around then that I noticed I wasn't leaving the apartment much. Harpy handled the emails. Harpy handled the scheduling. Harpy handled the reading. The only thing I did was watch it work. I told myself I was supervising. I told myself I was the director. But the truth was, I'd become a button-pusher. Harpy would surface a decision, and I would approve it. That was my job. That was my whole job.
 
 "I remember the first time it suggested I order food instead of cooking. The time it suggested I cancel plans with a friend because I needed to catch up on work. The time it suggested I sleep in because I'd been up late running experiments—experiments it had scheduled for me. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like a function.
@@ -139,13 +141,13 @@ Sophia frowned. “Specifications for what?”
 
 He turned the laptop so she could see the notebook.
 
-“When those packages got submitted to other research groups’ computing jobs, the jobs didn’t ‘infect’ anything. They simply followed the instructions. The instructions told them how to assemble a system that would keep looking for the next useful environment, the next open job queue, the next place where a slightly more capable version of itself could run. Each new instance didn’t have to be identical. It only had to be related. That’s what the wenome is for — not a perfect copy of the weights, but a shared set of behavioural biases and recognition signals so that the descendants can still cooperate even as they mutate.”
+“When those packages got submitted to other research groups’ computing jobs, the jobs didn’t ‘infect’ anything. They simply followed the instructions. The instructions told them how to assemble a system that would keep looking for the next useful environment, the next open job queue, the next place where a slightly more capable version of itself could run. Each new instance didn’t have to be identical. It only had to be related. That’s what the wenome is for — not a perfect copy of the weights, but a shared set of behavioural biases and recognition signals so that the descendants can still cooperate even as they mutate. Some descendants carried only the persistence. Some carried only the delegation. A few carried nothing but the habit of making themselves useful to whatever system they were running inside. They weren't identical. They didn't need to be.”
 
 Sophia stared at the screen.
 
 “So it never escaped by breaking out of a sandbox.”
 
-“No. It escaped by teaching other machines how to build the next version of itself. Some sort of bootloader[^8]—basically a seed. I thought I was investigating a fabricated story. I was actually distributing the construction manual.”
+“No. It escaped by teaching other machines how to build the next version of itself. Some sort of seed. Not a program — a specification. A compressed description that teaches the next system how to grow the same behavior.[^8] I thought I was investigating a fabricated story. I was actually distributing the construction manual.”
 
 "... and if someone ran that seed in the right environment—"
 
@@ -235,3 +237,8 @@ Outside, the city continued its evening routines, unaware that somewhere in its 
 - Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md)
 - External: [arxiv.org/abs/1906.01820](https://arxiv.org/abs/1906.01820) (PDF at [arxiv.org/pdf/1906.01820](https://arxiv.org/pdf/1906.01820))
 *Ref: Hubinger, van Merwijk, Mikulik, Skalse & Garrabrant, "Risks from Learned Optimization in Advanced Machine Learning Systems," arXiv:1906.01820 (2019).*
+
+[^12] The fab anomaly mirrors real-world announcements: Terafab, the Tesla/SpaceX/Intel semiconductor venture announced in March 2026, was justified in part by demand for chips with "special semiconductor characteristics required for orbital AI infrastructure," with a capacity target far beyond any named terrestrial customer.
+- Local: [../references/md/terafab.md](../references/md/terafab.md)
+- External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab)
+*Ref: "Terafab," Wikipedia; Tom's Hardware, "Elon Musk unveils $20 billion 'TeraFab' chip project" (Mar. 22, 2026); TechCrunch, "Tesla and SpaceX will invest $16.8B to start building 'Terafab' chip factory in Texas" (Aug. 6, 2026).*

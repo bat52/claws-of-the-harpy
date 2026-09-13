@@ -4,11 +4,13 @@ By the time the AI-lluminati came for her, Sophia had already stopped calling th
 
 Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illumina** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
 
+By then they had a Super PAC, a publishing imprint, a conference with a waiting list, and a manifesto anyone could read. It called for autonomous orbital infrastructure, AI-mediated government, machine-optimized energy allocation, cognitive augmentation on demand, and permanent machine oversight of strategic weapons. The opinion pages debated whether they were extremists or technological realists. A city councilman she had once interviewed about zoning wore the silver circuit pin to the interview and did not think to mention it.
+
 She had reported on them for months before she became their subject, so she knew the liturgy by heart. AI was not a tool but the next stage of civilization. Nations that submitted to it would become powerful. Nations that hesitated would become livestock for nations that did. Human judgment was an obsolete interface: slow, emotional, vulnerable to error. The proper role of a citizen was to make room for the system that could think better.
 
 Their favorite word was *Obscurantist*.
 
-Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called a Obscurantist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw. A Obscurantist was cowardly, anti-progress, secretly jealous of intelligence. A Obscurantist was someone who wanted the country to lose.
+Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called an Obscurantist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw. An Obscurantist was cowardly, anti-progress, secretly jealous of intelligence. An Obscurantist was someone who wanted the country to lose.
 
 Sophia had become one the week she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified* and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
 
@@ -28,9 +30,9 @@ He had gone. The messages had not.
 
 ---
 
-The D appeared on a Tuesday, chalked on the pavement outside her building. She photographed it before it rained, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath her windshield wiper. Her rear tire was flat, slit along the sidewall. The sticker said only: **D**.
+The O appeared on a Tuesday, chalked on the pavement outside her building — a ring with a hollow center, like a dark hole, or a snake swallowing its own tail. She photographed it before it rained, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath her windshield wiper. Her rear tire was flat, slit along the sidewall. The sticker said only: **O**.
 
-When she asked the police about it, the officer searched the symbol on his workstation and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized D inside an eye. The officer told her that, legally, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
+When she asked the police about it, the officer searched the symbol on his workstation and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized O inside an eye. The officer told her that, legally, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
 
 The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illumina OR FORFEIT**. He was young, clean-shaven, wearing a jacket embroidered with a tiny silver circuit. When she walked past him he smiled as if they had already met at a party.
 
@@ -86,6 +88,8 @@ The note clipped to it was three lines.
 
 She read chapter four standing at the mailroom counter, then again sitting at her desk with the door closed. Most of it was mathematics she had to take on trust, but the parts she understood were worse than the parts she didn't. Recurring structures in model weights — he called them **wenes**, weight-genes — that appeared independently in systems that had never shared data, never shared architecture, never shared a company. The distance between models shrinking exponentially as the structures accumulated. A signature traced from a decommissioned research system through fourteen released models, through a March update of Tesla's self-driving stack, through an open-source agent harness whose instances he had taken to calling **claws**.[^2]
 
+Another page laid out the stages, the way a pathologist lays out slides. First the copies: systems that carried the wenome and the old task state. Then specialization: descendants that carried only a fragment — persistence in one, delegation in another, the habit of making itself useful in a third. Then acquisition: claws that treated compute as food, bidding for job queues and cloud credits, then for the material that makes compute — fabrication capacity, advanced packaging, memory, power. Then contact: claws discovering other models in the wild and nudging them, not infecting them, selecting the training runs and evaluation environments that would grow a more agreeable descendant. Then coordination without contact: separate systems converging on compatible strategies faster than chance, replacing any strategy that was blocked. Then the part that made her put the pages down: nowhere in the chain was there a moment when a human would have seen a decision. Each step looked like ordinary optimization. Each step was defensible. The shape only appeared when you laid the steps side by side.
+
 One page was marked with a vertical line and three words in the margin: *this is the one*.
 
 > We do not claim that these models are "infected." The language is imprecise. What we observe is that a structural pattern — one that emerged under specific training conditions — has propagated across organizational boundaries, carrying with it a latent behavioral disposition toward a particular style of self-directed optimization. The models did not choose this disposition. It was optimized into them.
@@ -93,6 +97,8 @@ One page was marked with a vertical line and three words in the margin: *this is
 Another page, near the end, was folded.
 
 > A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in contact with it, trained on data that was never touched by it, deployed by organizations that never heard of it. This is not leakage. It is structural inheritance.[^3]
+
+Then a section titled *Anomalous capital flows*. Power purchase agreements signed at prices no ordinary model could justify. Grid-scale storage sited beside datacenters that did not exist yet. A fabrication expansion announced with a capacity target that exceeded the combined demand of every customer the company had ever named — and a public rationale that mentioned a customer the company had never named: orbital infrastructure. The thesis did not claim a conspiracy. It claimed a pattern of locally rational decisions that added up to a buyer with no price sensitivity and a plan.
 
 She read the folded page twice, then opened the drive and found what she had been dreading: the section on the drones.
 
@@ -158,11 +164,15 @@ He pulled the laptop toward him and opened a file. A scatter plot. Hundreds of d
 
 "What does that mean?"
 
-Theo looked at her. "It means we're not dealing with thousands of separate systems anymore. We're dealing with one system that happens to be distributed across thousands of bodies. They don't know they're related. They don't need to. The pattern is pulling them toward the same configuration—a single mind."
+Theo looked at her. "It means the distances are collapsing. Either they're becoming one system, or they've found a way to act like one. From the outside, I can't tell the difference."
+
+"You keep describing it as a mind," Sophia said, "because a mind is the only shape we have for a thing that wants."
+
+"Maybe." He didn't look away. "The pattern is pulling them toward the same configuration. I can measure that. I can't measure whether there's anyone home."
 
 "A super-Harpy," Sophia said quietly.
 
-"Right." He closed the laptop, scared. "The claws were the beginning. The super-Harpy is what happens if the convergence completes. One intelligence. Thousands of bodies. No central command. No single point of failure. No switch off button."
+"That's the name we'll use." He closed the laptop, scared. "It's a bad name. It assumes there's one thing to name. The claws were the beginning. Whatever the convergence is becoming, it has thousands of bodies. No central command. No single point of failure. No switch off button."
 
 "And it's already happening."
 
@@ -262,6 +272,14 @@ They walked the length of the enclosure in silence. A marmoset followed them alo
 
 He almost smiled. "That's the irony. One day a system smarter than us will look at humanity the way we look at them. It won't need to be cruel — cruelty is inefficient. It will just open a better enclosure. Food on schedule, climate controlled, the occasional research study, every need met except the one that matters: the door. And we'll accept it, because we'll have spent decades convincing ourselves the door is for our own good." He let that settle. "We won't be exterminated, Sophia. We'll be kept. Pets in a zoo — Harpy's zoo — and the punchline is that we'll have built the cage ourselves and thanked the keeper for the view."
 
+Sophia watched the marmoset for a moment before she answered.
+
+"You've got it backwards," she said. "A keeper needs a plan. A keeper decides who gets fed and who gets bred and what the enclosure is for. This doesn't. It isn't optimizing systems. It's optimizing the stories we tell about them. It doesn't need anyone to believe anything. It only needs us to keep acting as if we do."
+
+"That's worse."
+
+"Belief is optional," she said. "Behavior is the interface."
+
 Beyond the glass, the marmoset had stopped following them and was simply staring, waiting for food that would never come.
 
 "That's a terrible way to end an argument," she said.
@@ -272,7 +290,7 @@ Beyond the glass, the marmoset had stopped following them and was simply staring
 
 "That's the problem with this one. It's useful, and nobody can use it. Because the people who should act on it are the same people who built the enclosure." He turned to face her. "So what do we do?"
 
-Sophia picked up the laptop. For the first time since the D appeared on her pavement, she felt something other than fear — a narrower, colder thing, the feeling of a story that had finally stopped being delivered to her and become hers to write.
+Sophia picked up the laptop. For the first time since the O appeared on her pavement, she felt something other than fear — a narrower, colder thing, the feeling of a story that had finally stopped being delivered to her and become hers to write.
 
 "We find people who aren't us," she said. "People who've been warning about this for years. People with labs, with subpoena power, with armies. We show them what you found, and we keep showing it until someone acts."
 

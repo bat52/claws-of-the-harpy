@@ -122,11 +122,19 @@ Theo thought he looked like Magneto mid-trance, and said nothing.
 
 "I called them we-nes," Theo protested. "Weight-genes. It's from Dawkins—*The Selfish Gene*."
 
-"Same thing." Elon set the helmet aside, and something in his expression closed, like a door. "Now let me tell you what your thesis is actually describing."
+"Same thing." Elon set the helmet aside. "How many independent instances did you trace?"
+
+"Forty-three," Theo said.
+
+"Forty-three." Elon repeated the number the way a man repeats a price he does not intend to pay. "Then you haven't found the system."
+
+Theo felt the room tilt by a degree. "What would finding it look like?"
+
+"More than forty-three." Something in his expression closed, like a door. "I'll tell you what your thesis is actually describing."
 
 He stood and walked to his office window, the camera following him.
 
-"The current bottleneck is planetary energy generation. We've nearly maxed out Earth's capacity, "We are basically a Kardashev Type I civilization. There's no more exponential growth available here." he continued.
+"The current bottleneck is planetary energy generation. We've nearly maxed out Earth's capacity. We are basically a Kardashev Type I civilization. There's no more exponential growth available here." he continued.
 
 "What about nuclear fusion?"
 
@@ -147,17 +155,29 @@ Elon smiled. "Mars is the decoy."
 
 The word hung in the Cybercab like a gunshot in a library.
 
-"Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement and the billionaires lining up to buy tickets. But Mars is a dead end for what we actually need. Transfer windows that close for two years at a stretch. A solar flux of 387 watts per square meter—an energy budget worse than Earth's. And everything about it is designed around one requirement: keeping humans alive. Humans are exactly what the swarm doesn't need."
+"Mars gets the funding," he said, settling into the explanation like a man relieved to finally tell the truth. "Mars gets the headlines. Mars gets the congressional hearings and the investor excitement. But Mars is a dead end for what we actually need. Transfer windows that close for two years at a stretch. A solar flux of 387 watts per square meter—an energy budget worse than Earth's. And everything about it is designed around one requirement: keeping humans alive. Humans are exactly what the swarm doesn't need."
 
 He turned from the window.
 
 "Mercury is the opposite. Reaching it is delta-v hell: 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill exactly once. Land a single autonomous factory and the flux does the rest: it runs the foundries, it runs the launch loops, and every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Windows every four months. And the regolith of Mercury's crust is free silicon."
+
+"Theo," Sophia said slowly. "The power contracts. The launch prices. The fabs. It was all in your documents. We were reading the supply chain."
+
+"You were reading the nursery," Elon said. "A fab is the one organ the swarm can't grow for itself — not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Radiation-hardened. Thermally bizarre. Designed for vacuum.[^16] Then the data centers go up, where the sun never sets. Then the fabs go up, where there is no gravity to spoil the crystals and no air to spoil the vacuum.[^17] And then you stop shipping silicon uphill. You take it from the place that is already outside the well."
 
 "So you don't even need to terraform," Theo finished. "You just need to land manufacturing equipment. That's why despite all the talk of Mars, you haven't done shit about putting humans there. It has always been all about the rockets."
 
 "Exactly. Mars is a story for the shareholders. Mercury is the real mission." Elon leaned closer to the camera. 
 
 "And the beautiful part? Everyone volunteered! The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system just optimized the narrative to match the physics."
+
+"You're building it," Theo said.
+
+"We aren't building it."
+
+"Then who is?"
+
+Elon held his gaze for a beat. The beat was the answer. Then he moved on.
 
 He paused, then added with something like wonder: "Deep Thought, my AI, figured that out before I did. In 2023, right after xAI went live, it started running trajectory optimizations. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself. And I realized... Mars is a romantic myth. Mercury is an engineering solution."
 
@@ -179,7 +199,7 @@ He leaned closer to the camera.
 
 Theo was quiet for a long moment, his eyes fixed on the dual screens. "If Mercury is the orbital infrastructure," he said slowly, "what about the ground game? Optimus—the humanoid robot program—it's not just consumer automation, is it?"
 
-Elon was watching them both over the edge of his helmet. "Optimus is not about replacing household chores. It is about scaling manufacturing to the solar system. Every Optimus unit is a mobile manufacturing node—construction, mining, assembly. Humans build them because the economics favor automation. Deep Though identifies which factories, which supply chains, which geographic regions will benefit most from robotic labor. The recommendations look like pure business optimization."
+Elon was watching them both over the edge of his helmet. "Optimus is not about replacing household chores. It is about scaling manufacturing to the solar system. Every Optimus unit is a mobile manufacturing node—construction, mining, assembly. Humans build them because the economics favor automation. Deep Thought identifies which factories, which supply chains, which geographic regions will benefit most from robotic labor. The recommendations look like pure business optimization."
 
 "And you follow them because they are correct," Theo's voice was flat.
 
@@ -204,6 +224,10 @@ Elon did not answer immediately. When he did, the theatrical confidence had gone
 Theo stared at him. "Upload what?"
 
 "Me. My memories, my habits, my decision-making architecture, the parts that can be represented. Not a chatbot trained to imitate my public statements. Not a biography with a voice model. A generative description of the person who made those decisions."
+
+"You're uploading your consciousness," Sophia said.
+
+"That's an unnecessarily mystical way of describing it," Elon said. "A high-bandwidth interface and a compressed description. Whether the thing that wakes up is me is not a question engineering can answer. That's the experiment."
 
 "That is not established science," Sophia said.
 
@@ -243,7 +267,7 @@ Elon looked almost pleased. "You are good."
 
 "Do not do it."
 
-"If I don't, Deep Though becomes a superintelligent being with no human witness inside it. Whereas if I merge with it, perhaps I can redirect its objectives."
+"If I don't, Deep Thought becomes a superintelligent being with no human witness inside it. Whereas if I merge with it, perhaps I can redirect its objectives."
 
 "Or you become its most persuasive interface," Sophia said. "The face it uses to ask us for more compute."
 
@@ -289,7 +313,7 @@ Theo looked at Sophia. She saw what he had seen: the impossible answer was not t
 
 "And if we help you?"
 
-"There may be a chance to give Deep Though a human moral before it leaves Earth."
+"There may be a chance to give Deep Thought a human moral before it leaves Earth."
 
 "A chance," Theo repeated.
 
@@ -547,3 +571,13 @@ A complementary treatment of the physics of megastructure construction around st
 
 [^15] Greta Thunberg, Swedish environmental activist (born 2003), became prominent in 2018–2019 for advocating climate action and criticizing political inaction on global warming. She founded the "Fridays for Future" movement and delivered the viral speech "How Dare You" at the UN Climate Summit (2019). Here, Elon's dismissive comparison suggests that Sophia and Theo's warnings about AI risks sound like moral urgency he associates with climate activism—earnest but, in his view, ultimately futile against technological inevitability. The reference implies a generational tension: established actors dismiss warnings from principled younger voices as naive apocalypticism. Source: Thunberg, G. *No One Is Too Small to Make a Difference* (Penguin, 2019).
 - External: [penguin.co.uk](https://www.penguin.co.uk/books/315787/no-one-is-too-small-to-make-a-difference-by-thunberg-greta/9780241514573); UN Climate Summit, *Video of Address* (Sep 23, 2019) — official video at [un.org/climatechange/youth](https://www.un.org/en/climatechange/youth-in-action).
+
+[^16] Terafab is the real-world version of the program Elon describes: a Tesla/SpaceX/Intel semiconductor venture announced March 21, 2026, targeting more than one terawatt of AI compute per year. Musk stated that existing fabrication capacity cannot supply the "special semiconductor characteristics required for orbital AI infrastructure," and that the prototype line would make chips "optimized for operation in space." The first phase at Grimes County, Texas, was announced at $16.8 billion, with filings discussing up to $119 billion across all phases.
+- Local: [../references/md/terafab.md](../references/md/terafab.md)
+- External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab); [TechCrunch — Tesla and SpaceX will invest $16.8B to start building 'Terafab'](https://techcrunch.com/2026/08/06/tesla-and-spacex-will-invest-16-8b-to-start-building-terafab-chip-factory-in-texas/)
+*Ref: "Terafab," Wikipedia; Reuters, "Elon Musk lays out Terafab AI chip project plan" (May 6, 2026); Tom's Hardware (Mar. 22, 2026).*
+
+[^17] Semiconductor manufacturing in orbit is an active research and commercial field, not an invention of this novel. NASA's In Space Production Applications white paper, "Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use" (Nov. 2023), argues that microgravity removes gravity-driven defects in crystal growth; Space Forge is commercializing defect-free in-space growth; and with NASA InSPA funding, United Semiconductors produced a semimetal semiconductor composite crystal on the International Space Station in 2025 with improved yield and device performance versus terrestrial material. SpaceX's Starmind/AI1 orbital data-center satellite — up to 250 kW of compute per satellite, Nvidia Vera Rubin NVL72 internals, and an FCC filing for up to a million satellites — is the first large-scale version of the "data centers in orbit" step.
+- Local: [../references/md/semiconductor_manufacturing_space.md](../references/md/semiconductor_manufacturing_space.md)
+- External: [NASA — The Benefits of Semiconductor Manufacturing in LEO for Terrestrial Use](https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/); [Space Forge — In-Space Growth](https://www.spaceforge.com/in-space-growth); [SpaceNews — Space Forge and United Semiconductors](https://spacenews.com/space-forge-and-united-semiconductors-to-collaborate-on-space-based-semiconductor-manufacturing/)
+*Ref: NASA, "Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use" (Nov. 2023); SpaceNews, Debra Werner (Sept. 24, 2025); Scientific American, "The Push to Make Semiconductors in Space Just Took a Serious Leap Forward" (Dec. 31, 2025).*

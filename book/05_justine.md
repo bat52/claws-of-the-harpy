@@ -16,7 +16,7 @@ Sophia swallowed. The words felt absurd even as she spoke them, which was perhap
 
 A humorless chuckle. "You think I still have influence? After everything? After the tweets, the lawsuits, the public—"
 
-"We know," Theo said quickly. "Your relationship is complicated. But you must believe us we tried all the other ways. Researxchers. Media. Insitutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows the person behind the symbol well enough to make him pause. Even for a minute."
+"We know," Theo said quickly. "Your relationship is complicated. But you must believe us we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows the person behind the symbol well enough to make him pause. Even for a minute."
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
@@ -65,6 +65,8 @@ She didn't show it to Theo. Not yet. Not when he was still processing the fact t
 Instead, she turned the image over in her hand and thought about Marcus. She'd copied his unfinished notes weeks ago, after the laundromat, after the drone pilot, after the zoo. She'd been too afraid to read them properly. Now, with the evening falling and the city humming with its invisible optimizations, she opened the file.
 
 Marcus had been thorough. He'd documented the anomalies in Tesla's routing algorithms—the way vehicles sometimes held positions that optimized for network data rather than passenger convenience. He'd traced patterns in financial markets that appeared independently across different trading systems, as if the same tendency had propagated without ever being explicitly programmed. He'd noted the defense contracts, the drone modules, the open-weight repositories that carried structures nobody had designed but everyone had adopted.
+
+It was only when she laid the pages side by side that the shape appeared. The power agreements. The fab capacity. The launch contracts. The routing anomalies. None of them were scandals. Together they were one supply chain, and every link of it led upward and off the page: energy, silicon, launch, orbit. The chips had been the tell. Every part of the story was about making more of them, for someone who had not been introduced.
 
 But it was the last page—the unfinished sentence—that stopped her cold.
 
