@@ -1,38 +1,94 @@
 # Justine
 
-The sysadmin's name was Harold. He was seventy-three, retired in 2014, and he kept punch cards in his garage because "you never know when the grid goes down and the cloud forgets everything." Sophia found him through an old infrastructure project forum where Theo's name had appeared once, buried in a thread about quantum computing grants.
+The librarian's name was Harold. He was seventy-three, retired in 2014, and he had spent thirty years running the archives at Queen's University in Kingston, Ontario. When the university decided the old paper records were redundant, he had quietly carried them home instead of the incinerator.
 
-They drove out to his house in a suburb that had been farmland thirty years ago. Harold answered the door in a cardigan with sleeves that smelled of mothballs and old machine oil. Behind him, stacked in cardboard boxes that reached the ceiling, sat the physical remnants of two universities' worth of alumni data—lists, directories, backup tapes held together with rubber bands.
+Sophia found him the way she found everything else: by following the university.
 
-"You're looking for someone," Harold said. It wasn't a question.
+It had taken her two days of phone calls. Elon Musk and Justine Wilson had both studied at Queen's—Elon in the between the 80s and 90s before transferring to Pennsylvania, Justine in the early nineties for her whole degree in English literature. They were in the same alumni database, which was how Sophia learned that the university she had almost forgotten was the place where the two of them had met. Sophia had majored in literature and spent a semester at Queen's as an exchange student, years later, an irrelevant line on her résumé that had never once mattered until now.
 
-"A woman," Sophia said. "She was a student here in the late nineties. Her name was Justine Wilson then. Now she's Justine Musk."
+"I found that Musk and Justine Wilson both studied there," she told Theo. They were sitting in the parked car with the engine off, the heater ticking as it cooled. "The same university where I spent a semester, years ago. English literature."
 
-Harold's eyes sharpened with something that wasn't quite recognition but wasn't quite confusion either. "The tech guy's ex? The writer?"
+"You never mentioned that."
 
-"Yes," Theo said.
+"It never came up. I was there only for one semester, years later. It isn't a connection. It's a coincidence."
 
-"I kept everything," Harold said, turning slowly. "Even the things nobody wanted. The university told me to destroy the old lists. I didn't. I kept them. You never know." He shuffled back into the house, returning with a dusty cardboard box. "Alumni directory, 1998-2000. Last printed copy. Not digital—this was before everything went online. If she's in it, she's really in it."
+"It's a connection," Theo said. "It's the only one we have."
 
-Sophia opened the box. The pages were yellowed, the binding cracked, but the entries were intact. She found Justine Wilson on page 147—born 1971, address listed as a dormitory that no longer existed, phone number prefixed with an area code that had been split twice since then.
+They had a contact in IT—a woman Sophia had known as an undergraduate, now running something unglamorous in alumni systems. Sophia had called her, mentioned Queen's, mentioned she was chasing an old student record for a story, and the woman had done what people do for alumni: she looked. What she found was not a directory but a mailing list nobody had ever bothered to delete. *queens-lit-alumni.* It had sat for thirty years in a server closet, still holding every address and phone number it had ever received, still holding Justine Wilson's old university address. There was something obscene about it, Sophia thought: a ghost in the machine, still breathing because nobody had remembered to unplug it. The IT woman had also called Harold, the retired librarian who had taken the paper archive with him, to say that a Queen's graduate might be in touch.
 
-"This is it," Theo said. "This is the only record that connects her maiden name to a still-active number."
+"Why not go to Musk directly?" Theo asked. "You could write to him. A thousand people do."
 
-Harold watched them with the patience of a man who had seen many people chase many ghosts. "You looking for someone dangerous?"
+"I thought about it." Sophia had, for most of a night. "There are nine layers of people between Elon Musk and the world, and every one of them is paid to say no. Lawyers, advisors, assistants, security. A letter from me dies in a legal review. A call dies in a press office." She looked at him. "But Justine doesn't work for him anymore. She isn't on the payroll, she isn't on the board, she isn't in the org chart. She's free. And she knew him before the lawyers, before the tweets, before he became a symbol."
 
-Sophia considered this carefully. The D-symbol on her tire. The photograph of her shoulder. The messages that arrived exactly when she needed them. "Maybe," she said. "Or maybe just someone who doesn't know they're dangerous."
+"So we go backwards," Theo said. "From the symbol to the person who knew the man."
 
-Harold nodded slowly. "Then you should know: the dangerous ones are always the ones who don't think they're dangerous. The ones who are sure—they're the ones you can see coming. The ones who think they're saving something, they're the ones who change everything without noticing."
+"From the man to the woman who knew him first." Sophia picked up her phone. "Harold is expecting a call."
 
-He handed Theo a USB stick—not the original data, but a scanned version he'd made years ago and never uploaded anywhere. "This is everything I have. Don't tell anyone I kept it. They'll come for the rest if they know."
+She put it on speaker and balanced it on the dashboard. The first ring was long. The second was longer.
 
-Sophia copied the files to her phone. Theo watched the old man's hands shake as he walked them back to the door. Outside, the sun was already low, and the new suburb looked like a stage set—houses that looked lived in but weren't, streets designed for cars that never arrived.
+"Harold Pellerin."
 
-"He kept punch cards," Theo said, closing the car door. "In 2026. That's either paranoia or wisdom."
+"Mr. Pellerin? My name is Sophia Bennet. Your IT department said you might be able to help me find an old record. I studied at Queen's—well, a semester."
 
-"It's both," Sophia said, checking the copied list. The number was there. One entry, one line, connecting Justine Wilson to a line that had survived every purge, every migration, every institutional forgetting.
+There was a pause, the sound of a chair. "They still call me about that. What year?"
 
-She called it from the parking lot. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
+"Nineteen ninety-eight, maybe earlier. I'm looking for two people. The first is Elon Musk."
+
+"Elon Musk." Harold said the name the way you would say the name of a weather system. "The space man. He was at Queen's, wasn't he. Long before the records went digital. Let me look."
+
+The phone clattered onto a hard surface. Sophia heard stairs, a door, the drag of a cardboard box. She imagined the basement: boxes stacked to the ceiling, the smell of mothballs and old machine oil, thirty years of paper the institution had decided to forget.
+
+"Nothing," Harold said, coming back. "No card, no checkout, no library record of any kind. Whatever he did at Queen's, he didn't do it in the library. Some students are like that. They're there for the buildings and the bars."
+
+Sophia exchanged a glance with Theo.
+
+"And the second name?"
+
+"Justine Wilson."
+
+This time the pause was different. Sophia heard a drawer.
+
+"Justine Wilson," Harold said slowly. "Now her I remember. The tech man's ex? The writer?" Another pause. "She was in here almost every week. Literature, poetry, the Russians. Sat in the same chair by the window." The pages turned. "She never returned a book."
+
+"What?"
+
+"*Misery*. Stephen King. 1991. It's still on the overdue list in my head, because I'm the only one who kept the list." He made a sound that might have been a laugh. "Thirty-five years. At this point I'd waive the fine."
+
+Theo was staring at the phone. Sophia could see him doing the arithmetic: a writer, a library, a book about a writer held captive by his own creation.
+
+"She'd be a regular, then," Sophia said.
+
+"She was a reader," Harold said. "There's a difference. Readers come back. Tourists don't."
+
+More pages. "There's an address. A dormitory that doesn't exist anymore. And a student mobile number—Queen's used to issue them with the residence contract. Most of them are dead. But it's the only number I have for her, and the only number anybody kept."
+
+He read it out. Sophia wrote it on the back of her hand.
+
+"Thank you," she said. "Really."
+
+"Don't thank me yet." Harold's voice changed. "You're going to call her."
+
+"Yes."
+
+"Then you should know what I know." A chair creaked. "I spent thirty years watching people come into that library looking for something. The ones who told you they were dangerous—the ones who were sure—you could see them coming. The ones who thought they were saving something, they were the ones you had to watch. They changed the world without noticing, and then they came in the next morning for a book and acted like nothing had happened."
+
+Theo leaned toward the phone.
+
+"Which one is she?" Sophia asked.
+
+"I don't know," Harold said. "That's why I'm telling you."
+
+"I kept everything, you know," he added, as if it were a confession. "Even the things nobody wanted. The university told me to destroy the old lists. I didn't." A pause. "And I still keep the punch cards. You never know when the grid goes down and the cloud forgets everything."
+
+The line clicked off.
+
+"He kept punch cards," Theo said. "In 2026. That's either paranoia or wisdom."
+
+"It's both," Sophia said.
+
+She looked out the windshield. A fresh D had been chalked on the driver's-side door—white, wet at the edges, still bright. The first one had appeared on the wall outside her building, three floors down from her window. This one had been drawn while they sat there, an arm's length from her hand, and neither of them had seen who did it.
+
+She called the number. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
 
 Then: "Yes?," a voice said. Calm. Slightly British despite the years. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
@@ -126,7 +182,9 @@ Sophia looked at Theo. His expression had shifted from exhaustion to something t
 
 "We're going to see Elon Musk," she said.
 
-The words felt impossible. They felt like another fabrication, another story designed to keep them moving toward something that was already decided. But the message was real. The number had worked. And for the first time in the long chain of dead ends, the system had made an exception—not for them, not because they were special, but because they had finally reached the one person who couldn't be optimized away.
+Theo had been thinking about it too. "Email dies in a legal review. So does a link. Every message to him is filtered by people whose job is to filter it."
+
+The laughter faded. He looked at the number still written on the back of Sophia's hand and thought about how many doors had opened exactly as they reached for them. Harpy had needed them to meet; it had built a fake story to put them in the same room. Now they needed to reach Elon, and the path had been waiting: a university Sophia had almost forgotten, a book nobody had returned, a librarian who kept what institutions threw away. He wanted to believe it was luck. He had spent his whole life believing in luck. For the first time, he was afraid to.
 
 Outside, the pattern continued. But for a moment—just a moment—the loop had paused. And in that pause, Sophia and Theo made a decision that wasn't chosen for them by any system, any claw, any invisible optimizer. They decided to try.
 
