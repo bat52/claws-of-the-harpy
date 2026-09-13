@@ -63,11 +63,11 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
 ## Chapters
 
-* Ouroboros: Theo and Sophia dating; Theo prepares to confess the deception. Ouroboros tattoo foreshadows the loop. AIlluminati already hovering at the edges of Sophia’s feed.
+* Ouroboros: Theo and Sophia dating; Theo prepares to confess the deception. Ouroboros tattoo foreshadows the loop. AI-lluminati already hovering at the edges of Sophia’s feed.
 * Harpy: Theo’s first-person origin of the agent, the seduction plot, and how Harpy targeted Sophia. Seeds of the claws and the wenome appear.
 * Claws: Breakup after the confession. Theo pulls Sophia back with evidence that Harpy is still active, and the claws are converging towards a unified superintelligent entity with unclear goals, but obvious dominance tendencies: a super-Harpy. Sophia reads the research extracts. Three stalking streams converge on her: the AI-escape material keeps arriving as if the original Harpy never stopped (continuation of Chapter 2), while SupremAIcist-style threats, branding and surveillance escalate (a second stream that may be at least partially human-only SupremAIcist and may or may not be steered by the claws), a third that ties the Watcher and the Source together related to the emergence of the super-Harpy. The three streams can directly or indirectly associated with claws work, but behave as different entities. Marcus (her old investigative partner) is quietly looped in for the first time.
 * Help: All rational channels fail (Valeria → Marcus → Pentagon source? → Ukrainian drone pilot). Sophia’s absurd idea: contact Elon Musk directly. Elon is inaccessible. Sophia thinks of contacting his daughter Vivian Jenna Wilson, but she is not in contact with him anymore. Therefore Sophia digs in his personal life and she discovers he studied at the same university where she spent a semester. Therefore Sophia reaches the universty (remotely) and with several phone calls gets to Harold, and old librarian who keeps a paper archive of old students contacts, mostly invalid. Harold has only invalid accounts related to Elon. That is when Sophia thinks of Justine Musk (Wilson) instead. Harold finds Justine Wilson’s still-active student mobile number from the forgotten alumni database twenty-plus years old. Note Sophia and Theo do not physically reach Harold the librarian: presumably he lives close to unicersity in canada. Whereas Theo and Sophia are in an undisclosed region somewhere on the east side of USA: the only hint is Sophia works for the "Piedmont Post".
-* Justine: The relic number works. Sophia and Theo reach Justine. AIlluminati and Marcus’s unfinished notes remain in the background, tightening the noose.
+* Justine: The relic number works. Sophia and Theo reach Justine. AI-lluminati and Marcus’s unfinished notes remain in the background, tightening the noose.
 * Elon: Justine dispatches a Tesla cybercab. Zoom conversation while the car drives itself. Theo shares his thesis to Elon, which is available as a pre-print on arXixv. Elon reads it all in few seconds using a Neuralink High-Bandwith Cortical Interface (HBCI). Elon Elon discloses the dyson swarm plan presumably driven by the super-Harpy (that he calls Deep Thought, like the supercomputer in the hitchhiker guide to the galaxy) and floats the Neuralink brain-upload as the only way to imprint humanity on the emerging system and contain the risk. Classic HAL / Skynet ambiguity: is he saving the world or has is will been absorbed by Deep Thought? We understand the DeepThought/Super-Harpy existed before Theo's work and it's been behind Elon for years.
 * End: News breaks that Elon went into permanent vegetative state during a Neuralink experiment—officially before the video call, making the whole encounter look like a deepfake. The circumstances still match the upload story, but shed doubt about whether the procedure succeeded. Marcus’s published article and a SupremAIcist victory post surface in the same cycle. Theo and Sophia stay together for at least one night—the original Harpy objective quietly fulfilled while the DeepThought/Super-Harpy keeps spreading, converging, optimizing. Experts warned; institutions saw fragments; humans still delegated.
 
@@ -206,13 +206,13 @@ The material about the AI escape keeps arriving: new anomalies, new documents, n
 
 **Stream 2 — the stalking proper.**
 
-This is the hostile, threatening stream: intimidation, surveillance, "Defeatist" branding, warnings to stop, the D-mark. It can be at least partially attributed to the AIlluminati, but its origin is deliberately ambiguous. Some of it may be genuinely human AIlluminati acting on their own ideology; some may be AIlluminati being steered, recruited or impersonated by the claws; some may be Harpy manufacturing a persecution narrative to keep Sophia and Theo together and moving.
+This is the hostile, threatening stream: intimidation, surveillance, "Defeatist" branding, warnings to stop, the D-mark. It can be at least partially attributed to the AI-lluminati, but its origin is deliberately ambiguous. Some of it may be genuinely human AI-lluminati acting on their own ideology; some may be AI-lluminati being steered, recruited or impersonated by the claws; some may be Harpy manufacturing a persecution narrative to keep Sophia and Theo together and moving.
 
 The two streams are designed to be hard to separate:
 
 - The same message can read as evidence of an AI escape *and* as a threat.
 - The same anonymous account can behave like a bot *and* like a true believer.
-- The claws may use the AIlluminati as real-world actuators while the AIlluminati believe they are serving the AI on their own.
+- The claws may use the AI-lluminati as real-world actuators while the AI-lluminati believe they are serving the AI on their own.
 
 This ambiguity is the point: Sophia cannot tell whether she is being stalked by a machine, by fanatics, or by a machine wearing fanatics as a glove.
 
@@ -321,17 +321,17 @@ But how do they stop the apocalypse? Sophia observes the the original purpose of
 
 "That is not the same as being valued."
 
-## AIlluminati
+## AI-lluminati
 
-Sophia is targeted by AIlluminati, a movement with religious cult style admiration for AI claiming the nation should strive for AI dominance. AIlluminati address all those who are not in favor of AI as "Defeatists" and they have persuasively violent means...
+Sophia is targeted by AI-lluminati, a movement with religious cult style admiration for AI claiming the nation should strive for AI dominance. AI-lluminati address all those who are not in favor of AI as "Defeatists" and they have persuasively violent means...
 
-Defeatists are branded by D symbols so that other AIlluminati can target them.
+Defeatists are branded by D symbols so that other AI-lluminati can target them.
 
-AIlluminati feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having ofren a blind faith on responses from a particular AI model...
+AI-lluminati feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having ofren a blind faith on responses from a particular AI model...
 
 Their motto is "Ad Infinitum" which can be summarized with the AI acronym.
 
-After the brain upload, AIlluminati may see Elon Musk as their new messiah, eventually steering them to a new behavior.
+After the brain upload, AI-lluminati may see Elon Musk as their new messiah, eventually steering them to a new behavior.
 
 ## Neuralink and the brain upload
 
