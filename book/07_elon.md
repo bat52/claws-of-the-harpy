@@ -147,7 +147,13 @@ He turned back to the camera.
 
 "You're describing a Dyson sphere." Theo said slowly.
 
-"Almost. A full sphere would require too much material, but a swarm of satellites can capture a significant portion of the sun's energy outputfor much less. We need only 0.3 percent of Mercury's mass to build enough autonomous satellites equipped with solar panels and AI compute. SpaceX provides the launchers. xAI provides the minds. Then AI doesn't need Earth anymore. It doesn't need Tesla, X, or me. The swarm becomes self-sustaining."
+"Almost. A full sphere would require too much material, but a swarm of satellites can capture a significant portion of the sun's energy output for much less. We need only 0.3 percent of Mercury's mass to build enough autonomous satellites equipped with solar panels and AI compute. SpaceX provides the launchers. xAI provides the minds. Then AI doesn't need Earth anymore. It doesn't need Tesla, X, or—"
+
+He stopped.
+
+His eyes went somewhere. Not off-screen, not to Justine's feed. Somewhere in the room that wasn't on camera. Half a second or less.
+
+"—or me," he said. "The swarm becomes self-sustaining.""
 
 Sophia's voice was sharp. "Mars. Starship. Multiplanetary species. Your entire public narrative is a lie. You're not actually going to Mars."
 
