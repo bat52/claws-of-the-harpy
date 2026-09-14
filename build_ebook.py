@@ -18,6 +18,17 @@ REQUIRED_PACKAGES = [
 DEFAULT_TITLE = "Claws Of The Harpy"
 DEFAULT_AUTHOR = "Marco Merlin"
 
+CHAPTER_SEQUENCE = [
+    "01_ouroboros.md",
+    "02_harpy.md",
+    "03_claws.md",
+    "04_preprint.md",
+    "05_help.md",
+    "06_justine.md",
+    "07_elon.md",
+    "08_end.md",
+]
+
 
 def ensure_dependencies() -> None:
     missing = []
@@ -475,7 +486,11 @@ def get_git_info() -> dict[str, str]:
 
 
 def collect_markdown_files(book_dir: Path) -> list[Path]:
-    files = sorted(book_dir.glob("*.md"))
+    ordered = [book_dir / name for name in CHAPTER_SEQUENCE if (book_dir / name).exists()]
+    remaining = sorted(
+        path for path in book_dir.glob("*.md") if path.name not in CHAPTER_SEQUENCE
+    )
+    files = ordered + remaining
     if not files:
         raise FileNotFoundError(f"No markdown files were found in {book_dir}")
     return files
