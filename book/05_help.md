@@ -628,17 +628,26 @@ She turned the screen toward Theo. “His daughter. She’s got a platform. She�
 
 Sophia kept scrolling, then froze.
 
-“Queen’s University.”
+"Musk attended Queen's University in Kingston, Ontario, from 1990 to 1992."
 
-Theo looked at her.
+She read it twice. Then a third time. The phone was very bright and the street was very dark and somewhere to her left Theo was still talking about the daughter, the estrangement, the name change — and then he wasn't, because she had stopped moving.
 
-“I was there. One semester. Exchange student. English literature. Elon was there too. And Justine, his ex-wife too. Same campus. That's where they met.”
+"I was there." Her voice came out flat. "One semester. Exchange. English literature. 2013."
+"You never mentioned that," he said.
 
-"You never mentioned that."
+He was quiet. 
 
-"I told you I majored in literature, before journalism. I was there only for one semester, years later. It isn't a connection. It's a coincidence."
+"And Justine was there, too" she said. "That's where they met. Same campus. Same—"
 
-"It IS a connection," Theo said. "The only one we have, actually."
+She stopped.
+
+"It can't be a coincidence," she said.
+
+"But Harpy didn't exist in 2013."
+
+"No." She was looking at the phone, not at him. "But it knew when it picked me out of your social graph and built the model of me — when it was deciding whether I was the right one — it would have found this. It would have seen the loop."
+
+"It's a connection," Theo said. "The only one we have."
 
 Sophia looked at the dark street. The cardboard prophet had probably gone home too by now. The university gates were locked.
 
