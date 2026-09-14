@@ -463,6 +463,18 @@ def render_cc_license_html() -> str:
     )
 
 
+def render_cover_markdown(title: str, author: str, subtitle: str = "") -> str:
+    """Generate a markdown representation of a cover page."""
+    spacing = "\n" * 12
+    parts = [spacing, f"# {title}", spacing]
+    if subtitle:
+        parts.append(f"*{subtitle}*")
+        parts.append(spacing)
+    parts.append(f"**by {author}**")
+    parts.append(spacing)
+    return "\n".join(parts)
+
+
 def get_git_info() -> dict[str, str]:
     """Retrieve GitHub repository URL and commit hash."""
     try:
@@ -842,7 +854,10 @@ def main() -> None:
     pdf_path = output_dir / "harpy.pdf"
     epub_path = output_dir / "harpy.epub"
 
-    md_path.write_text(combined_text, encoding="utf-8")
+    md_path.write_text(
+        render_cover_markdown(args.title, args.author, COVER_SUBTITLE) + "\n\n" + combined_text,
+        encoding="utf-8",
+    )
 
     write_html_output(
         combined_text,
