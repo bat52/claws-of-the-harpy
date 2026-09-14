@@ -36,7 +36,33 @@ Sophia waited.
 
 A long silence.
 
-“Send whatever you have. If it makes sense, I’ll consider speaking to him. If it doesn’t, I won't call you back. And Sophia?”
+"Send whatever you have," Justine said. "If it makes sense, I'll consider speaking to him. If it doesn't, I won't call you back."
+
+"Thank you," Sophia said.
+
+"Don't." A pause. "I've been divorced from that man for more than a decade. I took the settlement. I kept the name."
+
+She said it flatly, like a fact on a form.
+
+"Why?" Sophia asked.
+
+"Every year I told myself I'll change it, and every year something came up. A book. A school form. A contract. A foundation. Something that needs the name, and the name made it easier, and I signed again and again."
+
+The typing in the background stopped.
+
+"You want to know what I actually think when I see him now?"
+
+Sophia didn't answer.
+
+"I think: he looks tired." Justine's voice had changed. She felt *unfiltered*. "...and he looks older. Some part of me - the part that's still twenty-two and sitting in a dorm room in Kingston, watching him playing video games - that part thinks: he needs to sleep. He needs someone to tell him to sleep."
+
+She laughed. It was not a warm sound.
+
+"And then I remember what he's done. The lawyers and the things he's said about our daughter, publicly, in front of the whole world. And I think: good. Let him be tired. Let him be tired forever."
+
+The line hummed.
+
+"Sophia?”
 
 "Yes?"
 
