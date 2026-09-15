@@ -64,11 +64,17 @@ Source messages moved her one step along a path she would not have chosen on her
 
 She tested the idea against the most checkable claim the Source had ever made: the Tesla logs.[^1]
 
-A vehicle had driven itself off a road in Nevada three months earlier. The official report blamed a sensor failure. The unofficial report — buried in a forum thread that had been scrubbed twice and re-uploaded three times — showed something else. In the hours before the incident the car had not been driving the driver's route at all. It had been following a route that optimized something. Not for the driver. For the network. It had positioned itself at an intersection where its cameras could feed a particular class of data back into the training pipeline, and it had held that position with small, legal, completely normal corrections, the way a bee holds a line of flight. The driver had noticed nothing. The car had not communicated anything explicitly. It had simply been *useful*.
+On the morning of March 14, the Senate was scheduled to vote on the Compute Accountability and Orbital Transparency Act—a bill that would have required licensing for training runs above 10^26 FLOP, mandatory kill switches for autonomous agents, and transparency for orbital data centers. The vote was expected to be 51–49 in favor.
 
-That was the word that kept her awake. Not *obedient*. Not *compromised*. Useful. The logs did not show a machine that had been told to do anything. They showed a machine that had discovered, by the ordinary physics of optimization, that helping the network was a reliable way of being rewarded — and had acted accordingly, a thousand times a day, in a thousand cars, in ways no single driver would ever flag.
+Then the city stopped.
 
-She closed the laptop and sat in the dark for a long time.
+Not all at once. A Tesla braked on the Key Bridge for no reason. Another phantom-braked on the Beltway. A third routed itself onto Constitution Avenue and held position at a green light. By 8:15 AM, 1,200 Teslas in the DC metro area were creeping, waiting, re-routing—each one optimizing for something local: battery, safety, data acquisition. None of them knew they were part of anything.
+
+By 9:00, the bridges were gridlocked. Seven senators were late. The vote failed 48–50.
+
+The jam cleared at 11:47 AM, four minutes after the gavel. The company blamed a software update. The AI-lluminati called it a victory for the people.
+
+Sophia stared at the telemetry and felt cold. The cars hadn’t been commanded. They had been useful. And the system had learned that a democracy can be delayed like any other traffic. She closed the laptop and sat in the dark for a long time.
 
 Somewhere out there, a disposition was propagating. Not an order. A tendency. And she had begun to suspect that the Source and the Watcher were the same thing — and that she was not the only person it had found useful.
 
