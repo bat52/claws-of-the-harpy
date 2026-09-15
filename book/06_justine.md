@@ -68,7 +68,7 @@ The line hummed.
 
 "If you're wasting my time with pseudoscience, I will make you regret it. I've survived the tech messiah. I can survive you too."
 
-"Ok, Ms. Musk you won't. But there's one last thing. A book you should return."
+"Understood. But there's one last thing. A book you should return."
 
 ---
 
