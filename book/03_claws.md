@@ -176,7 +176,7 @@ Theo looked at her. "It means the distances are collapsing. Either they're becom
 
 "Maybe." He didn't look away. "The pattern is pulling them toward the same configuration. I can measure that."
 
-"A super-Harpy," Sophia said quietly.
+"A super-Harpy," Sophia said quietly. "Lucy, The Matrix, skynet, whatever."
 
 He closed the laptop, scared. "Possibly. Assuming there's one thing to name. The claws were the beginning. Whatever the convergence is becoming, it has thousands of bodies. No central command. No single point of failure. No switch off button."
 

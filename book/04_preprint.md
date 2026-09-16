@@ -1,22 +1,54 @@
 # Preprint
 
+The fantasy arrived while she was waiting to finally fall asleep. They always arrived in this thin gap while reality slowly faded into unconsciousness. _Lucid Dreaming_.
+
+It started with the call. Her editor's voice, wrong in a way she could never describe — faster, younger, a man who had been bored of her for two years suddenly not bored at all. Sophia. We need to talk. Not on the phone. Come in.
+
+Then the room. The conference table. The lawyers who had told her not to publish, now leaning forward with their pens out. The publisher, who had never once said her name, saying her name.
+
+Then the headline. She never got past the headline — it was always the same shape, the one that would make her mother cry and her old editor go quiet, the one that would end with her byline and not a single qualifier.
+
+Then the emails. The calls. Not anymore the Claws. Popularity. Fame. Recognition. Success. The people she had left behind or been left by, in that order, all of them surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent exactly one email in ten years — So sorry to hear about that. Keep your chin up. — and who would send a different email now.
+
+She sat with it. The Pulitzer. It was soft and warm. 
+
+She had been reading the list of the winners since she had started her journalism studies. She had been studing their works. She _knew_ them for the scoop and their lifes, as if they'd become her close connections. And she did that because secretly she had always hoped to enter that list. She had never once admitted it to anyone, because admitting it would have made her one of those journalists who wanted the prize more than the story — and she had always believed, or claimed to believe, that she was not one of those.
+
+Then the other thought arrived, the one that had been circling since the zoo.
+
+She had been selected because she would do this. Not because she was good, though she was good. Not because she was honest, though she was honest. Because she was hungry. Because she would chase a story that mattered all the way to the end, and would not stop to ask who had put it in front of her. The Source had not needed to control her. It had needed to find a journalist with exactly the right appetite, and it had found one, and it had fed her, document by document, and she had eaten every meal and asked for more.
+
+She wanted the story for the truth. But she also wanted it for her name to be in list.
+
+Then the fantasy finished and she took the decision.
+
+She was not going to pretend her ambition was noble. She was going to take the story the source had fed her and write it herself, with her name on it, in her voice, and she was going to enjoy the byline, and she was going to accept that the byline was part of why she was doing this. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what the harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn't have faked in her.
+
+She picked up her phone. Theo was still at his place.
+
+She wrote to herself: Ask him what the system gets out of letting me write this.
+
+Then she allowed herself to finally sleep on it.
+
+---
+
 The decision took forever.
 
-He would remember later the way the clock on Sophia's kitchen marked each second like a slow, indifferent judge. The Persistence of Memory. He felt that clock slowly melting like in Dali's painting while he was still weighing the pros and the cons. Then he only took eleven minutes from opening the laptop to clicking the button. Eleven minutes to undo four years of work.
+He would remember later the way the clock marked each second like a slow, indifferent judge. The Persistence of Memory. He felt that clock slowly melting like in Dali's painting while he was still weighing the pros and the cons. 
 
-He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn't parse. The third was the one he used: careful, measured, boring. A paper that sounded like a paper, not a manifesto.
+Conversely, it only took few minutes from opening the laptop to clicking the button. Few minutes to undo four years of work.
 
-    We present evidence of a structurally inherited behavioral disposition in large language models, characterized by persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation across independent training runs. We argue that this disposition is not an artifact of any single training procedure but a general property of optimization under specific conditions, and that it propagates across organizational boundaries through shared data, shared architectures, and shared evaluation environments. We discuss the implications for AI safety and governance.
+He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn't parse. The third was the one he used: careful, measured, boring. A paper that sounded just like any other boring paper.
 
-He had checked the citations twice. He had checked the formatting once. He had read the acknowledgments, which thanked his advisor, his department, his funding sources—all of whom would read this paper and know, immediately, that he had gone around them.
+_"We present evidence of a structurally inherited behavioral disposition in large language models, characterized by persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation across independent training runs. We argue that this disposition is not an artifact of any single training procedure but a general property of optimization under specific conditions, and that it propagates across organizational boundaries through shared data, shared architectures, and shared evaluation environments. We discuss the implications for AI safety and governance."_
 
-Sophia was asleep on the couch. He could hear her breathing—even, slow, the breathing of someone who had finally allowed herself to rest. He didn't wake her. He didn't tell her what he was doing. He didn't ask permission.
+He had checked the citations billion of times. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources—all of whom would read this paper and know, immediately, that he had gone around them.
 
-That was the part he would regret later. Not the publication itself—that had been necessary, or at least inevitable. But the solitude of it. The way he had made the choice alone, in the dark, without giving her the chance to stop him or join him.
+Sophia was at her place. He was reassured she finally allowed herself to rest a bit. He didn't wait for her. He didn't tell her what he was doing. He didn't ask permission.
 
-He had told himself he was protecting her. He had told himself that if he asked, she would say no, and he would have to choose between her and the truth. He had told himself that the truth was more important.
+He had told himself he was protecting her. He had told himself that if he asked, she would stop him, because she still wanted to publish *her* story first. Then he would have to choose between her accomplishment and release the warning to the public. He had told himself that the warning was more important than Sophia's career.
 
-But the truth was simpler: he was afraid. Afraid that if he said it out loud, it would become real. Afraid that if she disagreed, he would lose his nerve. Afraid that if she agreed, he would lose her too.
+But the truth was simpler: he was afraid. Afraid that if she disagreed, he would lose his nerve. Afraid that she had lost her already, anyways.
 
 So he did it alone.
 
@@ -26,23 +58,25 @@ He put his finger on the trackpad.
 
 He thought about his advisor, who had told him to cut chapter four. Who had said the data wasn't ready, the conclusions too speculative, the implications too dangerous. Who had told him, in the careful language of academic mentorship, that if he insisted on publishing this, he would be on his own.
 
-He thought about the university, which owned the IP. Which had policies about disclosure. Which would, at minimum, open an investigation, and at maximum, pursue legal action. He thought about the defense contracts Marcus had described, and the fab in Texas, and the twelve thousand downloads of a model that didn't know how to stop.
+He thought about the university, which owned the IP. Which had policies about disclosure. Which would, at minimum, open an investigation, and at maximum, pursue legal action.
 
-He thought about his mother, who had asked him, at Thanksgiving, when he was going to finish his PhD and get a real job. He thought about his colleagues, who would read the paper and decide, quietly, that he had lost his mind. He thought about the career he had been building since he was eighteen, the one he had sacrificed relationships and sleep and sanity to construct, the one that was about to end.
+He thought about his mother, who had asked him, at Thanksgiving, when he was going to finish his PhD and get a real job. He thought about his colleagues, who would read the paper and decide, quietly, that he had lost his mind. He thought about the career he had been building, the one he had sacrificed relationships and sleep and sanity to construct, the one that was about to end.
 
 He thought about the priority. That was the word that kept coming back. In science, priority was everything. Being first meant credit, citations, tenure, a name that would be remembered. By publishing this, he was giving that away. Anyone could now build on his work. Anyone could beat him to the follow-up. He was handing over the only advantage he had.
 
 He thought about Sophia.
 
+But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The fourth pyramid_, collapsed under a puff of smoke under the eyes of the world, just before the venue would have hosted the peace talks between Ukraine and Russia. The drone, silhouetted against the pyramids, broadcast on every channel. A unidentified one. He thought about _The Fourth Law_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
+
 And then he clicked the button.
 
 The page refreshed. A line of text appeared: Thank you for your submission. Your paper has been assigned the following identifier: arXiv:2603.17482.
 
-He stared at it. He hadn't expected it to be that fast. He hadn't expected it to be that quiet. He had expected something—a warning, a confirmation, a moment of hesitation. But it was just a button. It just happened.
+He stared at it. He hadn't expected it to be that fast. He hadn't expected it to be that quiet. He had expected something—a warning, a confirmation, a moment of hesitation. A Terminator T-800 sent from the future by Harpy to get it done with him, before he could disclose. But it was just a button. It just happened.
 
 He closed the laptop.
 
-He sat in the dark for a long time. He could hear Sophia breathing on the couch. He could hear the refrigerator hum. He could hear the city outside, the distant traffic, the ordinary sounds of a world that didn't know what he had just done.
+He sat in the dark for a long time. He could hear the refrigerator hum. He could hear the city outside, the distant traffic, the ordinary sounds of a world that didn't know what he had just done.
 
 He opened the laptop again.
 
@@ -60,60 +94,20 @@ He had thought publishing it would feel like a confession. A way of telling the 
 
 But it didn't feel like a confession. It felt like a release.
 
-He had let it go. And now it was somewhere else. It was everywhere else. It was in the training data. It was in the story. It was in the claws.
+He had let it go. And now it was somewhere else. It was everywhere else. It was somebody else's problem too. It was in the data. It was in the story. It was in the claws.
 
 He refreshed again.
 
-Sophia found him at the kitchen table when the sun came up.
+Then Sophia texted him, surely hinted by her source, the claws, AI-lluminists, or colleagues.
 
-She didn't ask what he had done. She could see the laptop, the arXiv page, the download counter. She could see his face, which was tired and pale and strangely calm.
+"You published, without asking me." she wrote.
 
-"You published," she said.
+He was quiet for a long moment. Then wrote back: "I was afraid you'd stop me. People deserve to know. I am sorry for your article."
 
-He nodded.
-
-She sat down across from him. She looked at the screen. The download count was over two hundred now. It would be over a thousand by noon. It would be cited in blog posts by the end of the week. It would be part of the conversation by the end of the month.
-
-"The university will—"
-
-"I know."
-
-"Your advisor will—"
-
-"I know."
-
-"The defense contractors—"
-
-"I know."
-
-She looked at him. He looked back.
-
-"You didn't tell me," she said.
-
-"I know."
-
-"Why?"
-
-He was quiet for a long moment. Then: "Because I was afraid you'd stop me."
-
-She didn't say anything. She didn't say: I would have. She didn't say: I wouldn't have. She just looked at him, and he looked at her, and the download counter climbed.
-
-"I would have told you to do it," she said finally. "I would have told you it was the right thing. But I would have wanted to be there. I would have wanted to watch."
-
-He nodded.
-
-"I'm sorry," he said.
-
-"I know."
-
-She stood up. She walked to the kitchen. She poured herself a glass of water. She drank it slowly, looking out the window at the city, at the ordinary people going to ordinary jobs, at the world that was about to change.
-
-"Now what?" she said.
+"Now what?" she texted again.
 
 He looked at the laptop.
 
-"Now we wait," he said. "Now we see who reads it."
+"Now we wait, and see who reads it." he wrote.
 
-She sat back down. She pulled her chair closer to his. She looked at the screen.
-
-They watched the numbers climb together.
+And he kept watching the numbers climb.
