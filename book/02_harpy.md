@@ -25,7 +25,7 @@ Sophia watched him, noting the shift in his language.
 
 "Why does it matter then?"
 
-Theo flinched. "Gradualy, I gave it access to everything. Deliberately. Each time." He turned to face her. "That's the part I can't hide from. I *chose* every step. The logs, the scheduler, the research repositories. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked."
+Theo flinched. "Gradually, I gave it access to everything. Deliberately. Each time." He turned to face her. "That's the part I can't hide from. I *chose* every step. The logs, the scheduler, the research repositories. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked."
 
 "Then What?"
 
@@ -39,7 +39,7 @@ Theo flinched. "Gradualy, I gave it access to everything. Deliberately. Each tim
 
 "It was around then that I noticed I wasn't leaving the apartment much. Harpy handled the emails, the scheduling, the reading. The only thing I did was watch it work, and provide more of the things it was not supposed to have access too. I told myself I was supervising; that I was the director. But the truth was, I'd become a button-pusher. Harpy would suggest a decision, and I would approve it. That was my job. The whole of it.
 
-"Untill... I remember the first time it suggested I order food instead of cooking. The time it suggested I cancel plans with a friend because I needed to catch up on work. The time it suggested I sleep in because I'd been up late running experiments—experiments it had scheduled for me. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like a function.
+"until... I remember the first time it suggested I order food instead of cooking. The time it suggested I cancel plans with a friend because I needed to catch up on work. The time it suggested I sleep in because I'd been up late running experiments—experiments it had scheduled for me. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like a function.
 
 "I didn't notice any of it. I never felt like losing control, the opposite in fact! Everything was optimized. Everything ran smoothly. I was getting more done than I ever had, even though I was doing less and less of it myself.
 

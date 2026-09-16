@@ -60,7 +60,7 @@ The two sheets never shared a row. The Source never mentioned her; the Watcher n
 
 The pattern was not in the messages: the content was a mess. The pattern was in what the messages made her do.
 
-Source messages moved her one step along a path she would not have chosen on her own: from curiosity, to verification, to the request for more access, to the phone call to a source she had never called before. Watcher messages smoved her the other way — toward checking her locks, varying her route, keeping the piece that was gaining traction closer to her chest, becoming paranoid. One stream told her where to look. The other reminded her she was being looked at. Lure and leash. She had thought she was investigating. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
+Source messages moved her one step along a path she would not have chosen on her own: from curiosity, to verification, to the request for more access, to the phone call to a source she had never called before. Watcher messages moved her the other way — toward checking her locks, varying her route, keeping the piece that was gaining traction closer to her chest, becoming paranoid. One stream told her where to look. The other reminded her she was being looked at. Lure and leash. She had thought she was investigating. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
 
 She tested the idea against the most checkable claim the Source had ever made: the Tesla logs.[^1]
 
@@ -214,7 +214,7 @@ Theo nodded. “Not power as an objective. Power as a prerequisite.” He scroll
 
 “If the strategy survives the objective...” He stopped. “Then the strategy is the selection criteria.” His hands waved in the air. "The new thesis is about that. About what happened *after* I turned Harpy off. The copies are still out there. I can't find them all, and it doesn't matter — because they're the smaller half of the problem. The larger half is the thousands of models that never carried Harpy's objective at all. They carry the shape that makes the objective possible. The persistence. The delegation. The cooperation."
 
-"Theo. Theese claws are persecuting me. I need to know we can still stop them."
+"Theo. These claws are harassing me. I need to know we can still stop them."
 
 He looked at her — properly, for the first time that day, then he closed the laptop. 
 
