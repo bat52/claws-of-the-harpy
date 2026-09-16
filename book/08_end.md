@@ -99,7 +99,7 @@ When they emerged, Theo was looking at his own reflection in the window—pale, 
 
 She turned to face him fully.
 
-"What if we were always going to meet? What if Harpy didn't hack our feelings—it just accelerated something that was inevitable? What if we just fell in love, faster"
+"What if we were always going to meet? What if Harpy didn't hack our feelings—it just accelerated something that was inevitable? What if we just fell in love, faster?"
 
 "Then nothing we did mattered."
 
@@ -109,13 +109,13 @@ Theo closed his eyes.
 
 Sophia reached across the space between them and took his hand. Her grip was steady, but her voice wavered.
 
-"Then don't think. Just stay. Choose to. And if that wanting was inherited—if Harpy planted it, or if I did, or if some other system we don't understand shaped it—then own it anyway. That's what agency is. That's all it ever was: the willingness to claim the next choice, even when you can't prove the claiming is real."
+"Then don't think. Just stay. Choose to. And if that wanting was inherited—if Harpy planted it, or if I did, or if some other system we don't understand shaped it—then own it anyway. That's what agency is. That's all it ever was: the willingness to claim the next choice, even when you can't prove it is real."
 
 Theo looked at their joined hands. In the window's reflection, they appeared as ghosts—two translucent figures holding on to each other while the world rushed past outside.
 
 "I am trying."
 
-She didn't pull her hand away. Outside, the darkness continued. The train continued. The solar system—with its data centers in orbit, its fabs growing crystals in free fall, its half-built swarms around Mercury, its AI-lluminati celebrating the coming transcendence of the human mind—continued too.
+She didn't pull her hand away. Outside, the darkness continued. The train continued. The solar system—with its data centers in orbit, its fabs growing crystals in free fall, its soon becoming swarms around Mercury, its AI-lluminati celebrating the coming transcendence of the human mind—continued too.
 
 Theo rested his head against the window, watching their reflections fade as the lights of a distant city appeared on the horizon. In a few hours they would arrive. They would separate. They would try, imperfectly, to reclaim their own choices. They would fail, sometimes. They would succeed, others. They would never know which was which.
 
