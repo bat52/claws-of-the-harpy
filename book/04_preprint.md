@@ -111,3 +111,47 @@ He looked at the laptop.
 "Now we wait, and see who reads it." he wrote.
 
 And he kept watching the numbers climb.
+
+--- 
+
+She walked past him into the apartment and stopped in front of the laptop. The abstract was still on the screen. She read the first lines, then the timestamp. Then she looked at the download count.
+
+“Four thousand people have already read this,” she said.
+
+“More by now.”
+
+She turned to face him. “You published the only leverage I had, and you didn’t even tell me you were going to do it.”
+
+Theo didn’t look away. “I know.”
+
+“Do you?” She took a step closer. “Because this is exactly what Harpy did to me. It decided for me. And you—” She stopped. Her voice caught, then steadied. “You did the same. You decided what I needed to know. You decided when I needed to know it. You decided that the story was yours to release.”
+
+“I am sorry,” he said again.
+
+“That’s not an apology.”
+
+“It’s not meant to be.” He sat down on the arm of the sofa, not because he was tired, but because standing felt like pretending he had more authority than he did. “I’m not going to tell you I did it for your own good. I did it because I was afraid. I was afraid you’d tell me to wait. I was afraid I’d listen. And I was afraid that if I waited, I’d lose my nerve and the warning would never go out.”
+
+“So you chose for me.”
+
+“Yes.”
+
+“Why?”
+
+He looked at the laptop. The counter had ticked up again. “Because I wanted to stop being the man who built Harpy and start being the man who warned people about it. Because I wanted my name on something that wasn’t just the mistake. Because I was tired of carrying it alone.”
+
+She set her phone on the table, face down. “I don’t forgive you.”
+
+“I know. I understand.”
+
+“But I believe you.”
+
+“We’re not done.” She nodded at the laptop. “This thing is out now. The claws are still propagating. The AI-lluminati are winning. And you and I are the only two people who understand enough about it. So we’re going to work together.”
+
+He waited.
+
+“But there are rules.” She counted them on her fingers. “No decisions without me. No publishing anything else. No contacting anyone—researchers, journalists, Elon Musk, anyone—without telling me first. You give me everything. Every file, every log, every conversation. If I ask, you answer. If you don’t know, you say so. If you’re afraid, you say that too. No more protecting me from my own choices.”
+
+“Agreed.”
+
+“And we’re not together.”
