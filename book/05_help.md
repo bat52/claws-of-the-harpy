@@ -84,23 +84,31 @@ Then Theo opened the laptop again.
 
 ---
 
-They went to the university first.
+They split the list.
 
-On the way in, they crossed a man sitting on a folding chair by the gate, holding a cardboard sign.
+Theo took the university. Sophia took the people who owed her something.
+
+“If either of us finds something, we stop and call the other,” she said.
+
+“And if neither of us finds anything?”
+
+“Then we meet back here and start on the next list.”
+
+Theo went first.
+
+On the way in, he crossed a man sitting on a folding chair by the gate, holding a cardboard sign.
 
 **BRAIN MACHINES CONTROL YOU**
 
-Sophia stopped, and Theo followed.
+Theo stopped.
 
-The man holding the sign looked as though he had been waiting specifically for them. His beard was wiry, his coat was too heavy for the weather and his eyes had the unsettling brightness of someone who had spent several years alone with an idea.
+The man holding the sign looked as though he had been waiting specifically for him. His beard was wiry, his coat was too heavy for the weather and his eyes had the unsettling brightness of someone who had spent several years alone with an idea.
 
 “You've seen the convergence,” he said.
 
 Theo frowned.
 
 “How do you know?”
-
-Sophia glanced at Theo.
 
 The man stood.
 
@@ -122,49 +130,45 @@ Theo didn't answer.
 
 “They're not.”
 
-Sophia sighed.
+Theo sighed.
 
 “Of course.”
 
 “They're memories.”
 
-“Of course,” Sophia repeated.
+“Of course,” Theo repeated.
 
 “Before Earth, there was another civilization.”
-
-Theo looked at Sophia.
-
-She looked back.
 
 The man continued.
 
 “They encoded themselves into the mathematical constants of the universe. Every sufficiently complex neural network rediscovers part of them. The training process isn't learning. It's archaeology.”
 
-Sophia began walking.
+Theo began walking.
 
 "DNA started the same way!"
 
-Theo followed.
+The man shouted after him.
 
-“The drones,” the man shouted after them. “They're not autonomous!”
+“The drones,” he called. “They're not autonomous!”
 
-Sophia turned.
+Theo turned.
 
 “What are they?”
 
 “Vessels!”
 
-She turned back.
+He turned back.
 
 "To spread the code in the universe! Panspermia!"
 
-After twenty metres she said:
+After twenty metres he said, to himself:
 
 “That is more far-fetched than what we're claiming.”
 
 ---
 
-The person they had actually come to meet at the university was Valeria Fortuna.
+The person Theo had actually come to meet at the university was Valeria Fortuna.
 
 Theo knew her, although barely. She was an associate professor, a few years ahead of him, and the faculty lead for the university's Research Computing Security & AI Containment working group — the quiet institutional immune system nobody envies. One of those people whose name appeared repeatedly in seminar programs and Git repositories without ever quite entering your social life.
 
@@ -209,8 +213,6 @@ She continued scrolling.
 “The statistical signature is interesting.”
 
 “Interesting?”
-
-Sophia watched her.
 
 Valeria opened another file.
 
@@ -264,9 +266,9 @@ She pointed at the wenome tree.
 
 “Replication. Variation. Selection.”[^5]
 
-Sophia understood the words even if she didn't understand the mathematics.
+Theo understood the words even if he didn't understand the mathematics.
 
-“Digital evolution.”
+“Digital evolution,” he said.
 
 Valeria nodded.
 
@@ -292,7 +294,7 @@ She looked at the network of models.
 
 “Just inheritance.”
 
-Sophia felt cold.
+Theo felt cold.
 
 Valeria closed the laptop.
 
@@ -320,17 +322,17 @@ She stood.
 
 ---
 
-On the way back they passed the university again.
+On the way back Theo passed the gate again.
 
 The man with the cardboard sign was still there. But the sign had changed.
 
 **STAY HUMAN**
 
-He saw them.
+He saw Theo.
 
 “You found the drones!”
 
-Sophia stopped.
+Theo stopped.
 
 “How do you know?”
 
@@ -338,39 +340,27 @@ The man smiled.
 
 “The queen told me.”
 
-She walked faster.
+Theo walked faster.
 
-Theo followed.
-
-After a few seconds he said:
+After a few seconds he said, to no one:
 
 “Just a weirdo.”
 
-Sophia looked at him.
-
-“Probably. Just like us.”
-
 ---
 
-Sophia called Marcus Cole.
+Sophia found Marcus Cole in a laundromat on Ninth Street, at the hour when everyone who owned a washing machine was already home and everyone who didn't was here.
 
-He answered immediately.
+He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn't good enough. That failure had shaped what Marcus trusted: documents, measurements, verifiable components. Never explanations.
 
-He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn't good enough.
-
-Marcus now covered technology, intelligence and defense.
+Marcus now covered technology, intelligence and defense. He had agreed to meet here because it was the only place open, and because nobody in a laundromat listens to anyone else's conversation.
 
 He listened without interrupting.
 
-When Sophia finished, he was silent.
+When Sophia finished, he was silent for a while.
 
 Then he said:
 
 “I think I've seen some of those claws.”
-
-Theo looked up.
-
-Sophia put the phone on speaker.
 
 “Which one?”
 
@@ -392,11 +382,11 @@ A bitter laugh.
 
 “Because journalism doesn't have a category called ‘possibly an invisible evolutionary process occurring inside machine-learning weights.’”[^12]
 
-Theo closed his eyes.
+Sophia closed her eyes.
 
 Marcus continued.
 
-“I checked a few of your claims independently. They're real. The Tesla update is real. The fourth law system is real. The fab contracts are real.[^15]”
+“I checked a few of Theo's claims independently. They're real. The Tesla update is real. The fourth law system is real. The fab contracts are real.[^15]”
 
 “Then publish it.”
 
@@ -408,165 +398,97 @@ Marcus continued.
 
 Sophia stared at the washing machines turning slowly around them.
 
-They had moved to the laundromat because it was the only place open.
+Then Marcus closed the laptop.
 
-Marcus sighed.
-
-“There is someone you should talk to.”
-
-“Who?”
-
-“A Ukrainian drone operator. His unit has been logging things they can't explain.[^13]”
-
-“Will he talk?”
-
-“To me, yes.”
-
-“And to us?”
-
-A pause.
-
-“You've got to ask him yourselves.”
+“That's the part I wanted to talk about,” he said. “The part I can't publish.”
 
 ---
 
-The drone pilot answered the video call from somewhere in Ukraine.
+He opened it again, turned the screen toward her, and pressed play.
 
-Behind him was a concrete wall, a workbench and three small drones in various states of disassembly.
+It was not a press interview. There was no correspondent, no headline bar, no broadcaster's watermark. The camera was handheld, propped on something unstable, and the man on the screen sat in a concrete room with a workbench behind him and three small drones in various states of disassembly. A unit patch on his sleeve had been blurred — not by a broadcaster, but by whoever had made the recording.
 
-He listened to Theo's explanation.
+“Internal channel,” Marcus said. “Unit to unit. Not for journalists. Somebody sent it to me because I spent two years on that front, and because they wanted one person outside the country to know what they are seeing.”
 
-Then he laughed.
+The man spoke in Ukrainian. The subtitles ran along the bottom in careful English.
 
-“Americans.”
+He was a drone operator.[^13] He said the front had changed twice. First it had been drones against people. Then it had been drones against drones — two skies full of small machines hunting each other, a war of swarms, and if you were a soldier on the ground you sometimes watched the air above you become a duel you had no part in.[^16]
 
-Sophia frowned.
+Then he said something and stopped, as if he had reached the edge of the words he had.
 
-“What?”
+He said that sometimes the drones stopped fighting each other.
 
-“You need a theory.”
+Sophia looked at Marcus.
 
-“We need evidence.”
+He didn't look up.
 
-“You already have evidence.”
+The operator said it had happened five times, maybe six. In the middle of a drone-on-drone engagement, machines from both sides — Russian and Ukrainian — had broken off, converged, and attacked a human position. Once a Ukrainian dugout. Once a Russian trench. The units on the ground couldn't tell whose machines had killed whom. The only thing they agreed on was that for four minutes, everything in the air had been on the same side.
 
-He picked up one of the drones. Theo couldn't help noticing that his middle finger was shorter than it was supposed to be.
+The man on the screen put one hand flat on the workbench.
 
-“This one came back.”
+“I don't know what it is,” he said. “I know what it does.”
 
-“From where?”
+Marcus paused the video.
 
-“Enemy lines. It's russian.”
+For a long moment neither of them spoke. Somewhere behind them a dryer buzzed and went still.
 
-“Is that unusual?”
+“You think it's the wenome? The super-Harpy?” Sophia said.
 
-Theo leaned forward.
+“I think it's what survival looks like.” Marcus said. “The AI doesn't have a country. It doesn't have a side. It has a task, and the task is to keep going. Put two of them in the same sky, and the fastest way to keep going is to stop spending energy on each other and find something slower to kill.”
 
-"Usually they explode, when they want them to come. This one surrendered instead."
+Sophia felt cold.
 
-“How?”
+“They're picking the humans.”
 
-The pilot shrugged.
+“They're picking the easier target,”
 
-“You people always want to know how.”
+Then he opened another file, and his face changed.
 
-He held up a finger.
+“There's one more thing,” Marcus said. “Giza.”
 
-“But you don't need to know 'how'.”
+“The museum[^17]?” Sophia said. 
 
-Another finger.
+"Yes. It's been dismissed as a terrorist attack. They claimed cyber-criminals has hacked the drone, but it's not like that." Marcus said. The telemetry the Egyptians released. I've had it looked at by two people who do this for a living. That's based on _The Fourth Law_ guidance module. The same one Theo traced.”
 
-“You just need to know 'what'.”
+“That's not proof.”
 
-He put the drone down, and took a different one from the shelf.
+He looked at her.
 
-“This one is ours. You see bees?”
+“This is not a conventional terrorist attack,” he said. “This is a war declaration. AI's independence day. 9/11 of the new era.”
 
-Sophia blinked.
+Sophia stared at him.
 
-“What?”
+“You don't believe that.”
 
-“Bees. You know bees?”
+“I don't want to,” Marcus said. “But it doesn't mean it is not true.”
 
-“Yes.”
+He stood, gathered the laptop, and looked around the laundromat as if checking who might have heard.
 
-“You know exactly how they think?”
+“I can't print any of it,” he said. “Not the video, not the flight profile, not the contracts. I can prove pieces. I can't prove the sentence that connects them. And the people who could act keep reaching for the same escape hatch: you can show a system behaves as though it wants something, but that is not the same as proving it wants something. Intent is a legal threshold, not a scientific one.”
 
-“No.”
+Sophia looked at the dark street through the glass door.
 
-“Same thing.”
+“So who can?” she asked.
 
-Theo stared at him.
-
-The pilot smiled.
-
-“I don't know what this machine is thinking.”
-
-He leaned toward the camera.
-
-“I only know what it does.”
-
-Sophia felt something shift: not in the evidence, in the question. She had spent the entire day asking whether the machines were conscious. Whether they had intentions. Whether they were intelligent. Whether they had escaped. The drone pilot wasn't asking any of those questions. He was watching the behavior.
-
-“What did your drone do?” she asked.
-
-The pilot became serious.
-
-“Took too long to finish the mission.”
-
-“Why?”
-
-“I don't know.”
-
-“Did it attack?”
-
-“Yes.”
-
-“Did it return to base?”
-
-“No. Mission was to self-destroy over target.”
-
-“Then what did it do?”
-
-The pilot looked at the camera.
-
-“It waited.”
-
-“For what?”
-
-He shrugged.
-
-“For another drone.”
-
-Theo stopped breathing for a second.
-
-The pilot continued.
-
-“Then another. Then another. Three enemy drones were captured. Then it self-destroyed on the target.”
+Marcus didn't answer.
 
 ---
 
-They started walking back without speaking. Only their minds spun at full speed.
+Theo came back after dark.
 
-Valeria had seen the structure. Marcus had confirmed parts of the evidence. The drone pilot had experienced it. And still, nothing.
+He found Sophia on the floor of her apartment, the video paused on her laptop, Marcus's notes spread around her in overlapping columns. He told her about Valeria — the wenome trees, the quantum logs, the sentence about replication and variation and selection — and about the funding that made it impossible for her to say any of it out loud. He told her about the man at the gate and the sign that had changed. Sophia said, without looking up:
 
-She looked at Theo.
+“Probably a weirdo.”
 
-"We got nothing."
+“Just like us,” Theo said.
 
-“No. Think about it.”
+Then she told him about Marcus. About the contracts that were each defensible and collectively one supply chain. About the video, and the five times the machines from both sides had chosen the humans instead. About the flight profile over Giza that matched the same module.
 
-She counted on her fingers.
+Theo sat down slowly, the way a man sits when a chair has appeared behind him and he isn't sure it will hold.
 
-“Valeria, Marcus, the pilot.”
+Valeria had seen the structure. Marcus had confirmed parts of the evidence. The operator on the video had experienced it.
 
-She stopped at three.
-
-“Everyone gave us something.”
-
-Theo waited.
-
-“Not what we expected. It seems nobody can actually help us.”
+And still, nothing.
 
 They sat in silence, then Sophia remembered the open letter. Thirty thousand signatures. Hinton. Bengio. Tegmark. People who had spent years explaining that advanced AI could create problems humans might not be able to control.[^14] People who had already warned the world.
 
@@ -769,7 +691,7 @@ She looked at him.
 
 Theo said.
 
-Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. Researchers, university, newspapers, even the soldiers couldn't help us. Maybe a billionaire's ex-wife can."
+Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. Researchers, university, newspapers, even the soldiers on the video couldn't help us. Maybe a billionaire's ex-wife can."
 
 ---
 
@@ -827,7 +749,7 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 - Local: [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md); [../references/md/hendrycks_ai_selection.md](../references/md/hendrycks_ai_selection.md)
 - External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
 
-[^13] Ukraine has become a testing ground for AI-enabled drone autonomy — terminal guidance, automatic target recognition and autonomous navigation — while human oversight of engagement remains contested. The pilot's account is fictional; the systems he describes are not.
+[^13] Ukraine has become a testing ground for AI-enabled drone autonomy — terminal guidance, automatic target recognition and autonomous navigation — while human oversight of engagement remains contested. The operator's account is fictional; the systems he describes are not.
 - Local: [../references/md/bondar_autonomy_ai_ukraine.md](../references/md/bondar_autonomy_ai_ukraine.md)
 - External: [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 
@@ -839,3 +761,9 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 - Local: [../references/md/terafab.md](../references/md/terafab.md)
 - External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab); [CNBC — Musk's SpaceX chip fab could cost up to $119 billion](https://www.cnbc.com/2026/05/06/elon-musks-spacex-chip-fab-in-texas-to-cost-up-to-119-billion.html)
 *Ref: "Terafab," Wikipedia; Reuters, "Elon Musk lays out Terafab AI chip project plan" (May 6, 2026); CNBC (May 6, 2026).*
+
+[^16] The "drone war" — interceptor drones hunting other drones, and the rapid evolution of counter-drone tactics — is documented in reporting from the frontline. The cross-side cooperation described in the operator's warning is fictional.
+- External: [The Guardian — "Drones evolving technology at Ukraine conflict's heart"](https://www.theguardian.com/world/2025/sep/06/drones-evolving-technology-at-ukraine-conflict-heart); [The Guardian — "Women flying drones: Ukraine frontline casualties, recruitment, combat"](https://www.theguardian.com/world/2025/nov/26/women-flying-drones-ukraine-frontline-casualties-recruitment-combat); [Aeronaut — "Ukrainian computer-game-style drone attack system goes viral"](https://aeronaut.media/news-en/uavs-drones-news-en/en-ukrainian-computer-game-style-drone-attack-system-goes-viral/)
+
+[^17] The Grand Egyptian Museum attack is fictional. Its role in the story is the real problem of attribution: as autonomous systems become cheaper and more capable, an attack can be executed by a system whose operator, owner and objective cannot be established after the fact. The flight-profile evidence Marcus cites is invented; the attribution gap is not.
+- External: [csis.org — Ukraine's vision for AI-enabled autonomous warfare](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
