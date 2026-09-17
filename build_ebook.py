@@ -19,6 +19,7 @@ DEFAULT_TITLE = "Claws Of The Harpy"
 DEFAULT_AUTHOR = "Marco Merlin"
 
 CHAPTER_SEQUENCE = [
+    "00_intro.md",
     "01_ouroboros.md",
     "02_harpy.md",
     "03_claws.md",
