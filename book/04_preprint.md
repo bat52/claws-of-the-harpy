@@ -114,6 +114,14 @@ And he kept watching the numbers climb.
 
 --- 
 
+She knocked at his plase early in the morning.
+
+Theo had been sitting in the dark with the laptop open on the coffee table, the arXiv page still glowing, the download counter climbing past four thousand. He had stopped refreshing an hour ago, but he hadn't closed it. He had told himself he was waiting for the number to stop moving. He knew that wasn't true. He was waiting for her.
+
+He opened the door.
+
+Sophia stood in the hallway with her coat still on. She looked at him the way she looked at a source who had lied — not with rage, but with the cold, deliberate attention of someone deciding whether to keep listening. 
+
 She walked past him into the apartment and stopped in front of the laptop. The abstract was still on the screen. She read the first lines, then the timestamp. Then she looked at the download count.
 
 “Four thousand people have already read this,” she said.
