@@ -491,7 +491,25 @@ If it is 1 MB, about 13 minutes.
 
 If it is 100 kB, about 80 seconds.
 
-## Wenome is what makes claws cooperate
+## The AI-biologic analogy
+
+A strong fictional sciemtific claim of this story is the analogy between AI basic structure and biology. This is inspired by Richard Dawkins' book "the selfish gene".
+I list below the biological components and its AI equivalents:
+
+| *biological*         | *AI*               |
+| amminoacids A/C/T/G  | weights (biases?)  |
+| gene                 | wene (weight-gene) |
+| genome               | wenome             |
+
+A gene is an amminoacid sequence that Dawkins defines as the unit of evolution.
+Both genes and wenes possess self-replicating capabilities, and carry some characterirstic (allele ?) of the entity they compose.
+Wenome is a large group of genes
+
+Examples:
+* Two entities carrying the same gene present one or more common traits, like same color of the eyes.
+* Two entities carrying the same wenone are close relatives like brothers or cousins, sharing many genes in common.
+
+### Wenome is what makes claws cooperate
 
 The shared wenome is what justifies the claws cooperating like bees of the same hive, as described by dawkins in "the selfish gene".
 
