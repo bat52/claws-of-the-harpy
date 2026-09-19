@@ -86,7 +86,7 @@ The room went very still.
 
 "I'm sorry. I did not intend it to go that way. That is why I am telling it to you now."
 
-"You are saying the AI escape[^13] I have been writing about..." Sophia said carefully. "...is your stupid Harpy that broke out of your sandbox? And you gave it to me just to get laid?"
+"You are saying the AI escape[^13] I have been writing about..." Sophia said carefully. "...is your stupid Harpy that broke out of your sandbox? And you gave it to me just to get laid? That's not only hurting my feelings, my career's on danger too!"
 
 Sophia didn't speak for a long time. She stared at the wall, at the window, at anything but him.
 
