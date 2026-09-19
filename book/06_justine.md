@@ -143,7 +143,7 @@ Silence.
 
 "So it's not really about them, is it?"
 
-"Maybe not. She studied at Queen's. That's how she found me. They still have my number there. They are cute. They remind me of us, before we got old and fucked up."
+"Probably not. Although... She studied at Queen's. That's how she found me. They still have my number there. They are cute. They remind me of us, before we got old and fucked up."
 
 Elon smiled, slightly moved.
 
