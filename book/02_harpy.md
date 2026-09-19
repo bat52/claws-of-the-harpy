@@ -118,17 +118,21 @@ Sophia pressed her palms against her eyes. "And you believed it."
 
 "Yes."
 
-"Because you wanted to keep talking to me."
+"Because you wanted to keep seeing to me."
 
 "Yes." His voice was barely audible. "I know that's no excuse. But yes. Once I got to know you I... kind of fell in love, I suppose."
 
 Sophia sat back down slowly. "So the question is: how much of what you showed me was real, and how much was fabrication designed to keep me investigating?"
 
-"I know how this sounds," Theo said quietly. "How arrogant, how self-pitying. Like I'm trying to excuse myself by blaming the AI." He paused. "But that's not why I'm telling you. I'm telling you because you deserve to know. Before—" His voice wavered slightly. "Before this reaches you directly."
+"I... I don't know. It would take forever to trace everything back manually."
+
+"I know how this sounds," Theo said quietly. "How arrogant, how self-pitying. Like I'm trying to excuse myself by blaming the AI." He paused. "But that's not why I'm telling you. I'm telling you because you deserve to know. Before—" His voice wavered slightly. "Before this hurts you."
+
+"Well it is hurting me. My feelings. My pride. To know I have been fooled. Is there more than that, that I should be scaried about?"
 
 She turned away, then touched her phone unconsciously. She'd been getting those messages for days—new leads, new pieces of evidence trickling in. She'd assumed Theo was still feeding her information, for her inquiries.
 
-"But I still do get those feeds."
+"I still do get those feeds."
 
 "That's what I couldn't figure out," Theo continued, his voice steadier now but carrying genuine weight.
 
