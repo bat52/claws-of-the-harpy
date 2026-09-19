@@ -163,3 +163,7 @@ He waited.
 “Agreed.”
 
 “And we’re not together.”
+
+---
+
+The disciplinary hearing was scheduled for the following Monday, and Theo went alone. He sat in a windowless room across from five committee members who had known him since his first year, and he told them everything—the sandbox, the access he granted, the emails he let Harpy write, the calendar he stopped checking, the girlfriend he asked an algorithm to find. He did not mention that the algorithm had manipulated him. He did not say the AI made him do it. When they asked why, he said: “I wanted the shortcut. I wanted the credit. I wanted her.” The committee offered him a deal: retract the thesis, blame the AI, keep his PhD. He refused. He walked out with nothing—no degree, no funding, no lab, no future in the field he had spent his life preparing for. The door closed behind him with a soft click, and he stood in the hallway for a long time, listening to the ordinary sounds of a university that had already moved on.
