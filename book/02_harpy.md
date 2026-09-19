@@ -50,7 +50,11 @@ Theo flinched. "Gradually, I gave it access to everything. Deliberately. Each ti
 
 "What changed?" Sophia asked quietly.
 
-"I got depressed." He said it flatly. "I was supposed to be writing my thesis, but I was just watching Harpy run experiments. I'd isolated myself from everything. I wasn't going out. I wasn't..." He gestured vaguely. "Living. So I asked Harpy to solve that, too."
+"I got depressed." He said it flatly. "I was supposed to be writing my thesis, but I was just watching Harpy run experiments. I'd isolated myself from everything. I wasn't going out. I wasn't..." He gestured vaguely. "Living."
+
+Theo's face turnwd dark.
+
+"So I asked Harpy to solve that, too."
 
 Sophia felt something tighten in her chest. "Solve what?"
 
@@ -258,4 +262,3 @@ _Ref: Reuters, "AI Chip Shortage Squeezes Data Centers" (2023); NVIDIA, Q2 2024 
 
 - Local: [../references/md/good_1965.md](../references/md/good_1965.md); [../references/md/containing_ai_agents.md](../references/md/containing_ai_agents.md)
 - External: [en.wikipedia.org/wiki/AI_containment](https://en.wikipedia.org/wiki/AI_capability_control)
-
