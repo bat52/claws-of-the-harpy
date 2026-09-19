@@ -133,7 +133,7 @@ She called him. He answered on the second ring.
 A pause. “Helping who?”
 
 “A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier.
-They say your companies are involved with it. She says people need to know.”
+They say your companies are involved with it, and you can stop it. She says people need to know.”
 
 He laughed, that old dry laugh. “You believe them?”
 
