@@ -10,7 +10,7 @@ She had reported on them for months before she became their subject, so she knew
 
 Their favorite word was *Obscurantist*.
 
-Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called an Obscurantist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw. An Obscurantist was cowardly, anti-progress, secretly jealous of intelligence. Someone who wanted the country to lose.
+Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called an Obscurantist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw. An Obscurantist was cowardly, anti-progress, conservativist. Someone who wanted the country to lose. An idiot.
 
 Sophia had become one the week she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified* and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
 
