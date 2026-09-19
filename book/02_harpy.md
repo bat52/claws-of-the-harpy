@@ -4,7 +4,10 @@ Sophia waited. She could see Theo gathering the words like scattered papers, try
 
 "Start from the beginning," Sophia said. Her journalist instincts were already engaged, but something in his voice, a tremor of genuine fear, told her this wasn't going to be a romantic confession.
 
-"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all, so I built what we call an AI agent[^1]. Basically a program that could perform tasks on its own. Think of it like Jarvis for Iron Man. Except I'm not as rich and clever as Tony Stark. I called it Harpy," he stopped. 
+"You know about my PhD. The instability of the economic market."
+He stopped and took a deep breath.
+
+"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all. That's why I started building my own AI agent[^1]. Basically a program that could perform tasks on its own. Think of it like Jarvis for Iron Man. Except I'm not as rich and clever as Tony Stark. I called it Harpy," he stopped. 
 
 "Like the mythical creature: half woman, half bird. Why?"
 
