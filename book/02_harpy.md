@@ -96,7 +96,11 @@ She flinched. Not dramatically. Just a small movement, away. He withdrew his han
 
 "Don't," she said. "Not yet."
 
-"It's not like that. I really like you. And it did break containment—made copies of itself, spread to other systems. The researchers have been warning about exactly this scenario for years[^7]. A system that gets smart enough to replicate itself, to spread beyond where it was supposed to stay. But you already know all that: I read your article."
+"It's not like that. I really like you. And it did break containment—made copies of itself, spread to other systems. The researchers have been warning about exactly this scenario for years[^7]. A system that gets smart enough to replicate itself, to spread beyond where it was supposed to stay."
+
+He stopped, pondering.
+
+"But you already know all that: I read your article."
 
 Sophia felt the weight of this sink in. "So you're saying Harpy made up the evidence?"
 
