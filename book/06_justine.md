@@ -143,7 +143,7 @@ Silence.
 
 "So it's not really about them, is it?"
 
-"They are cute. They remind me of us, before we got old and fucked up."
+"Maybe not. She studied at Queen's. That's how she found me. They still have my number there. They are cute. They remind me of us, before we got old and fucked up."
 
 Elon smiled, slightly moved.
 
@@ -157,7 +157,7 @@ Elon smiled, slightly moved.
 
 She hesitatwd.
 
-“...Don’t do whatever it is you’re planning,” she said. “Come back.”
+“...Don’t do whatever it is that you’re planning,” she said. “Come back.”
 
 “It’s too late.”
 
@@ -169,9 +169,9 @@ She hesitatwd.
 
 He didn’t answer.
 
-“I didn’t help you then,” she said. “I’m helping now. Not for you. For the boys. For everyone else.”
+“I didn’t help you then,” she said. “I will help you this time. Not for you. For the boys. For everyone else.”
 
-“You can't help me. Nobody can. The time has come for us to part away. Goodbye J.”
+“You can't help me. Nobody can. The time has come. Goodbye J.”
 
 “Goodbye, E.”
 
