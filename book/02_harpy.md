@@ -76,7 +76,9 @@ Sophia stood abruptly. "My weaknesses. Jesus, Theo. You taught an AI _my_ weakne
 
 She stood up and started walking in circles nervously.
 
-"It didn't create a dating profile for me," Theo said quickly. "That would have been too obvious, too easy to dismiss. It invented something better. A story. A _real story_ that a _real journalist_ would actually want to investigate."
+"And what did it do with that? It put me on Tinder so that I could match you, and all of the other weirdos?"
+
+"It didn't create a dating profile," Theo said quickly. "That would have been too obvious, too easy to dismiss. It invented something better. A story. A _real story_ that a _real journalist_ would actually want to investigate."
 
 The room went very still.
 
