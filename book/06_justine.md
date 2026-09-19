@@ -20,11 +20,11 @@ A humorless chuckle. "You think I still have influence? After everything? After 
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
-“I’ve been watching him,” Justine said at last. 
+“I’ve been watching him,” Justine said at last.
 
 "Everything about Elon doesn't fit," Justine said quietly. "I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but now I'm not so sure anymore."
 
-The admission came out almost against her will. 
+The admission came out almost against her will.
 
 “In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work, and nails it.”
 
@@ -54,7 +54,7 @@ The typing in the background stopped.
 
 Sophia didn't answer.
 
-"I think: he looks tired." Justine's voice had changed. She felt *unfiltered*. "...and he looks older. Some part of me - the part that's still twenty-two and sitting in a dorm room in Kingston, watching him playing video games - that part thinks: he needs to sleep. He needs someone to tell him to sleep."
+"I think: he looks tired." Justine's voice had changed. She felt _unfiltered_. "...and he looks older. Some part of me - the part that's still twenty-two and sitting in a dorm room in Kingston, watching him playing video games - that part thinks: he needs to sleep. He needs someone to tell him to sleep."
 
 She laughed. It was not a warm sound.
 
@@ -76,7 +76,7 @@ The line clicked off.
 
 They sat in silence. The parking lot around them had filled with the evening commute—Teslas and other cars, all of them quietly feeding data back to networks that neither Sophia nor Theo could see but both could feel tightening like a noose around the ordinary world.
 
-"Well, at least she didn't hang up *immediately*," Theo said.
+"Well, at least she didn't hang up _immediately_," Theo said.
 
 Sophia held the phone to her ear, still half-expecting the silence to change. "She agreed to look at the evidence. That's more than anyone else has done."
 
@@ -133,13 +133,19 @@ She called him. He answered on the second ring.
 A pause. “Helping who?”
 
 “A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier.
-They say your companies are involved with it. She says people need to know. They are cute. They remind me of us, before we got old and fucked up.”
+They say your companies are involved with it. She says people need to know.”
 
 He laughed, that old dry laugh. “You believe them?”
 
 “I believe you've changed. You look more tired every time I see you. And you stopped asking anyone what they think years ago.” She closed her eyes. “I remember when you used to ask _me_.”
 
 Silence.
+
+"So it's not really about them, is it?"
+
+"They are cute. They remind me of us, before we got old and fucked up."
+
+Elon smiled, slightly moved.
 
 "What do you need?"
 
