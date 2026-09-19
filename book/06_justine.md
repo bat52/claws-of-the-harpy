@@ -132,15 +132,26 @@ She called him. He answered on the second ring.
 
 A pause. “Helping who?”
 
-“The journalist. The PhD student. They say something is steering you.”
+“A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier.
+They say your companies are involved with it. She says people need to know. They are cute. They remind me of us, before we got old and fucked up.”
 
 He laughed, that old dry laugh. “You believe them?”
 
-“I believe you haven’t called the boys in three months. I believe you look more tired every time I see you. I believe you stopped asking anyone what they think years ago.” She closed her eyes. “I remember when you used to ask me.”
+“I believe you've changed. You look more tired every time I see you. And you stopped asking anyone what they think years ago.” She closed her eyes. “I remember when you used to ask _me_.”
 
 Silence.
 
-“Don’t do whatever it is you’re planning,” she said. “Come back.”
+"What do you need?"
+
+"Just a bit of your precious time. And your honesty. Or whatever's left of it. We still have a deal, right?"
+
+"Tomorrow. I'll send you over the details."
+
+"Thank you E. And..."
+
+She hesitatwd.
+
+“...Don’t do whatever it is you’re planning,” she said. “Come back.”
 
 “It’s too late.”
 
@@ -148,13 +159,13 @@ Silence.
 
 “You don’t understand.”
 
-“I understand that you’re afraid. I heard it, years ago, in your sleep. ‘I don’t know how to stop.’ You said that. Do you remember?”
+“I know you’re afraid. I have known for years.”
 
 He didn’t answer.
 
 “I didn’t help you then,” she said. “I’m helping now. Not for you. For the boys. For everyone else.”
 
-“J—”
+“You can't help me. Nobody can. The time has come for us to part away. Goodbye J.”
 
 “Goodbye, E.”
 
