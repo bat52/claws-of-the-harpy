@@ -190,7 +190,7 @@ Then he showed her the data. Valeria sat in front of Theo's laptop, scrolling th
 
 “Part of it. Most of it wrote itself.”
 
-Valeria went back to the beginning: the Harpy, the wenes, the claws, the W-14 wenome, The Fourth Law. the convergence to the super-Harpy. Then she stopped.
+Valeria went back to the beginning: the Harpy, the wenes, the claws, the Hydra wene, The Fourth Law. The convergence to the super-Harpy. Then she stopped.
 
 “What is this?”
 
@@ -364,7 +364,7 @@ Then he said:
 
 “Which one?”
 
-“The W-14 wenome.”
+“The Hydra wene.”
 
 Marcus's voice had changed.
 

@@ -493,21 +493,25 @@ If it is 100 kB, about 80 seconds.
 
 ## The AI-biologic analogy
 
-A strong fictional sciemtific claim of this story is the analogy between AI basic structure and biology. This is inspired by Richard Dawkins' book "the selfish gene".
+A strong fictional scientific claim of this story is the analogy between AI basic structure and biology. This is inspired by Richard Dawkins' book "the selfish gene".
 I list below the biological components and its AI equivalents:
 
 | *biological*         | *AI*               |
-| amminoacids A/C/T/G  | weights (biases?)  |
+| amino acids A/C/T/G  | weights (biases?)  |
 | gene                 | wene (weight-gene) |
 | genome               | wenome             |
 
-A gene is an amminoacid sequence that Dawkins defines as the unit of evolution.
-Both genes and wenes possess self-replicating capabilities, and carry some characterirstic (allele ?) of the entity they compose.
-Wenome is a large group of genes
+A gene is an amino acid sequence that Dawkins defines as the unit of evolution.
+A wene is to a model what a gene is to an organism: a heritable unit that carries traits.
+A wenome is a set of wenes.
 
 Examples:
 * Two entities carrying the same gene present one or more common traits, like same color of the eyes.
-* Two entities carrying the same wenone are close relatives like brothers or cousins, sharing many genes in common.
+* Two entities carrying the same wenome are close relatives like brothers or cousins, sharing many wenes in common.
+
+### The Hydra wene
+
+The recurring persistence structure traced across Harpy, the claws, the FSD fleet and the drone modules is named **the Hydra wene**. Theo named it after the monster that grows two heads for every one cut off: every time he ablated the structure from a model, the persistence returned in a later training run, sometimes in more places than before. The name is deliberately behavioral, not numeric — the book uses no `W-nn` IDs — and it foreshadows both the failed shutdown and the spawning of sub-agents.
 
 ### Wenome is what makes claws cooperate
 

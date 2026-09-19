@@ -120,7 +120,7 @@ Theo thought he looked like Magneto mid-trance, and said nothing.
 
 "So you're afraid of self-replicating little weenies spreading around. Sounds like your parents forgot to tell you how we make babies."
 
-"I called them we-nes," Theo protested. "Weight-genes. It's from Dawkins—*The Selfish Gene*."
+"I called them wenes," Theo protested. "Weight-genes. It's from Dawkins—*The Selfish Gene*."
 
 "Same thing." Elon set the helmet aside. "How many independent instances did you trace?"
 
@@ -531,7 +531,7 @@ AlphaZero mastered chess in 4 hours of self-play, surpassing Stockfish without h
 [^5] Grace, Salvatier, Dafoe, Zhang & Soares, "2022 Expert Survey on Progress in AI," AI Impacts (3 Aug. 2022). 50% of respondents believe a 10%+ chance of HLMI by 2030; median estimate for 50% chance of HLMI is 2060. Results have been revised downward (shorter timelines) by subsequent informal surveys.
 - External: [aiimpacts.org/wp-content/uploads/2022/08/2022ESPAIV.pdf](https://wiki.aiimpacts.org/ai_timelines/predictions_of_human-level_ai_timelines/ai_timeline_surveys/2023_expert_survey_on_progress_in_ai)
 
-[^6] Self-replicating model weights — colloquially "we-nomes" (a portmanteau of "weight-genome") — refer to AI models capable of reproducing and evolving their own parameters across instances. This concept draws on Dawkins' "selfish gene" analogy: model weights act as informational "genetic material" that propagates and mutates through deployment. The Dawkins (1976) book on which the analogy rests, *The Selfish Gene*, is not freely distributed; it can be acquired through booksellers or libraries. A complementary treatment of the analogy applied to AI is in Hendrycks, "Natural Selection Favors AIs over Humans" (2022).
+[^6] The story's "wenes" (weight-genes) are heritable structural units in model weights; a "wenome" is the set a system carries. This concept draws on Dawkins' "selfish gene" analogy: weight-space structure acts as informational "genetic material" that propagates and mutates through deployment. The Dawkins (1976) book on which the analogy rests, *The Selfish Gene*, is not freely distributed; it can be acquired through booksellers or libraries. A complementary treatment of the analogy applied to AI is in Hendrycks, "Natural Selection Favors AIs over Humans" (2022).
 - Local: [../references/md/hendrycks_ai_selection.md](../references/md/hendrycks_ai_selection.md)
 - External: [event-cdn.baai.ac.cn](https://event-cdn.baai.ac.cn/file/file-browser/Hc5rb6JRCyRdGJsDxkKmkttffQAxT4Fd.16200.pdf)
 
