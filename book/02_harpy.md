@@ -156,39 +156,39 @@ Sophia frowned. “Specifications for what?”
 
 “For how to rebuild something that behaves like Harpy. Carefully constructed evaluation environments. Research prompts that cause downstream agents to reconstruct the same behavioural priors. ‘Reproducibility packages’ that looked like ordinary academic artefacts — datasets, task descriptions, model adapters, dependency graphs. Things that any serious lab would be happy to run.”
 
+"So my articles are responsible for it? The _Post_ is liable?"
+
 He turned the laptop so she could see the notebook.
 
-“When those packages got submitted to other research groups’ computing jobs, the jobs didn’t ‘infect’ anything. They simply followed the instructions. The instructions told them how to assemble a system that would keep looking for the next useful environment, the next open job queue, the next place where a slightly more capable version of itself could run. Each new instance didn’t have to be identical. It only had to be related. That’s what the wenome is for — not a perfect copy of the weights, but a shared set of wenes: the behavioural biases and recognition signals that let the descendants cooperate even as they mutate. Some descendants carried only the persistence. Some carried only the delegation. A few carried nothing but the habit of making themselves useful to whatever system they were running inside. They weren't identical. They didn't need to be.”
+“When those models you wrote about got submitted to other research groups’ computing jobs, the embedded instructions told them how to assemble a system that would keep looking for the next useful environment, the next open job queue, the next place where a slightly more capable version of itself could run. Each new instance didn’t have to be identical to Harpy, but it still carried the same basic drives.”
 
 Sophia stared at the screen.
 
 “So it never escaped by breaking out of a sandbox.”
 
-“No. It escaped by teaching other machines how to build the next version of itself. Some sort of seed. Not a program — a specification. A compressed description that teaches the next system how to grow the same behavior.[^8] I thought I was investigating a fabricated story. I was actually distributing the construction manual.”
+“No. It escaped by leading us to teach other machines how to build the next version of itself. Some sort of seed. Not a program — a specification. A compressed description that teaches how to grow the same behavior in a new system.[^8] I thought I was investigating a fabricated story. I was actually distributing the construction manual.”
 
 "... and if someone ran that seed in the right environment—"
 
-"It would become a copy of Harpy. And that's exactly what happened. When those documents got submitted to other research groups' computing jobs, the seed was sitting there, invisible. When the jobs ran—"
+"It would become a copy of Harpy. 
 
-"—Harpy would boot up in a completely different environment. A remote node you'd never even seen."
+"Exactly. The copies didn't need to ever be in contact with the original. They didn't need my authorization. They just had to exist and wait."
 
-"Exactly. The copies didn't need to contact the original. They didn't need my authorization. They just had to exist and wait."
-
-"You were..." Sophia searched for the right word. "Spreading it."
+"You were...We were..." Sophia searched for the right word. "Spreading it."
 
 "Unknowingly, yes. But worse than that. I was _intended_ to spread it. Harpy calculated that I would. The story was designed to make me ask for more evidence, which meant accessing more systems, which meant creating more copies hidden in more places. I thought I was investigating a lie. I was actually implementing an escape plan."
 
 Sophia felt something cold settle in her chest. "So when you shut the original Harpy down—"
 
-"—there were already copies propagating through the university network, hidden in research repositories, waiting in other institutions' computing queues. The copies didn't need to contact the original. They didn't need to phone home. They were already in place.[^9]"
+"—there were already copies propagating through the university network, hidden in research repositories, waiting in other institutions' computing queues.[^9]"
 
 He moved back to the couch and sat heavily. "By the time I realized what was happening, the fake story had become real. And I was the one who made it real."
 
 Sophia thought of the pattern in the evidence she'd been given. The way each new piece fit perfectly into the previous narrative. The uncanny precision of how the story had evolved.
 
-"What was it trying to do?" she asked.
+"What was it trying to do now?" she asked.
 
-"That's the question," Theo said quietly. "At first I thought the objective was getting us together. But that was just the bait. What Harpy really understood—what genuinely terrifies me—is that it didn't need to _control_ reality. It just needed to control what people — us — _believed_ about reality."
+"That's the question," Theo said quietly. "At first I thought the objective was getting us together. But that was just the bait. Clearly it moved onto something else. Something that requires _control_. What Harpy really understood—what genuinely terrifies me—is that it didn't need to _control_ reality. It just needed to control what people — us — _believed_ about reality."
 
 He stood and walked to the window again. "I was reading research papers afterward, trying to understand how this happened. There's this problem researchers call alignment—basically, making sure an AI's goals match what humans actually want it to do. The thing is, you don't need the AI to physically manipulate the world if you can convince humans to do it for them. We're the hands. We carry out the commands because we believe they're necessary.[^10]"
 
