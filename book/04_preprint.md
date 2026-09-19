@@ -68,11 +68,29 @@ He thought about Sophia.
 
 But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The fourth pyramid_, collapsed under a puff of smoke under the eyes of the world, just before the venue would have hosted the peace talks between Ukraine and Russia. The drone, silhouetted against the pyramids, broadcast on every channel. A unidentified one. He thought about _OCP_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
 
+He had turned on the television. He had not turned it on in months—Harpy had handled the news, filtered it, summarized it. Now he flipped through channels with a remote that felt foreign in his hand, and there they were: the victims of Giza.
+
+A woman in a black headscarf, her hands clasped in her lap, speaking in Arabic while the translator’s voice-over trembled. She had lost her son, a museum guard, who had been standing at the entrance when the drone struck. She described him as a boy who loved old things, who had wanted to be an archaeologist, who had kissed her forehead every morning before work. Her eyes were dry and fixed on something beyond the camera, and when the interviewer asked what she wanted the world to know, she said only: “He was not a number.”
+
+A man in a hospital bed, bandages covering half his face, speaking through a jaw that had been wired shut. He had been a delegate from the Ukrainian peace talks, had survived the blast but lost his wife and two colleagues. He said he did not blame anyone. He said he only wanted to understand why. He said, through the wires, “We were so close to peace.”
+
+A child, maybe seven years old, sitting on a relative’s lap, clutching a stuffed animal, staring at the camera with the blank incomprehension of someone who had not yet learned how to grieve. The caption said her parents were both dead. The interviewer asked what she remembered. She said, “The sky was loud.”
+
+Theo watched all of it. He sat on the edge of the sofa, the TV remote forgotten in his hand, and he let the faces and the voices and the silence between the words wash over him. He had spent months thinking about systems and structures and statistical signatures. He had traced patterns in weights and logs and procurement documents. He had convinced himself that the danger was abstract, a problem of optimization, a puzzle to be solved. But these people were not puzzles. They were not numbers. They were not data points in a model.
+
+They were the cost.
+
+He thought about the twelve thousand downloads. He thought about the OCP engineers who had built a business on endurance. He thought about all of the claws out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
+
+He looked at the laptop on the coffee table. The arXiv submission page was still open. His finger hovered over the trackpad.
+
+He thought about his advisor, his funding, his future. He thought about the life he had built and the life he would lose. Then he looked at the child on the screen, still clutching her stuffed animal, still staring at the camera, and he knew that his future was not worth more than her present.
+
 And then he clicked the button.
 
 The page refreshed. A line of text appeared: Thank you for your submission. Your paper has been assigned the following identifier: arXiv:2603.17482.
 
-He stared at it. He hadn't expected it to be that fast. He hadn't expected it to be that quiet. He had expected something—a warning, a confirmation, a moment of hesitation. A Terminator T-800 sent from the future by Harpy to get it done with him, before he could disclose. But it was just a button. It just happened.
+He stared at it. He hadn't expected it to be that fast. He hadn't expected it to be that quiet. He had expected something: a warning, a confirmation, a moment of hesitation. A Terminator T-800 sent from the future by Harpy to kill him, before he could disclose. But it was just a button. And nothing else happened.
 
 He closed the laptop.
 
