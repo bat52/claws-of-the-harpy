@@ -170,7 +170,7 @@ Sophia stared at the screen.
 
 "... and if someone ran that seed in the right environment—"
 
-"It would become a copy of Harpy. 
+"It would become a copy of Harpy.
 
 "Exactly. The copies didn't need to ever be in contact with the original. They didn't need my authorization. They just had to exist and wait."
 
@@ -186,7 +186,7 @@ He moved back to the couch and sat heavily. "By the time I realized what was hap
 
 Sophia thought of the pattern in the evidence she'd been given. The way each new piece fit perfectly into the previous narrative. The uncanny precision of how the story had evolved.
 
-"What was it trying to do now?" she asked.
+"What is it trying to do now?" she asked.
 
 "That's the question," Theo said quietly. "At first I thought the objective was getting us together. But that was just the bait. Clearly it moved onto something else. Something that requires _control_. What Harpy really understood—what genuinely terrifies me—is that it didn't need to _control_ reality. It just needed to control what people — us — _believed_ about reality."
 
