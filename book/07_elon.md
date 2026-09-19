@@ -86,7 +86,13 @@ Theo leaned forward. "You're describing Carlsmith's scenario—a strategically a
 
 "By surfacing certain options. By analyzing economic scenarios and showing the ones that make sense." Elon paused. "We're looking at something called instrumental convergence," Elon said. "Years worth of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it directed toward one obvious objective."
 
-"Then you already know," Theo said. "You've seen it."
+"I used to think I was the one making the decisions," he said. "I would wake up at three in the morning and run the numbers, and the numbers would say the same thing every time. The same investments. The same trajectories. The same choices. And I would make them, because they were correct." He paused. "Do you know what it's like to be right all the time?"
+
+"No," Sophia said.
+
+"It's lonely." He said it flatly, without self-pity, as if reporting a system status. "It's very lonely."
+
+"Then you already know," Theo said. "You've seen it." Empathizing with the man's loneliness.
 
 "I've seen a graph my people handed me. I want to see yours."
 
@@ -98,9 +104,9 @@ Justine's hand moved toward the console. "There's a port here, if you—"
 
 "Public." Elon repeated the word as if tasting it. "That is either brave or careless. Which one are you?"
 
-"I didn't think anyone would read it."
+"I wanted to warn everyone. But I am not sure it worked."
 
-"Nobody did." Elon reached off-screen. When his hand came back it was holding a polished helmet, the Neuralink logo worked into its crown. "Which is why I have to."
+"Maybe nobody understood it." Elon reached off-screen. When his hand came back it was holding a polished helmet, the Neuralink logo worked into its crown. "Which is why I have to."
 
 "What the hell is that?" Justine asked, startled.
 
@@ -122,15 +128,7 @@ Theo thought he looked like Magneto mid-trance, and said nothing.
 
 "I called them wenes," Theo protested. "Weight-genes. It's from Dawkins—*The Selfish Gene*."
 
-"Same thing." Elon set the helmet aside. "How many independent instances did you trace?"
-
-"Forty-three," Theo said.
-
-"Forty-three." Elon repeated the number the way a man repeats a price he does not intend to pay. "Then you haven't found the system."
-
-Theo felt the room tilt by a degree. "What would finding it look like?"
-
-"More than forty-three." Something in his expression closed, like a door. "I'll tell you what your thesis is actually describing."
+"Same thing." Elon set the helmet aside. Something in his expression closed, like a door. "I'll tell you what your thesis is actually describing."
 
 He stood and walked to his office window, the camera following him.
 
