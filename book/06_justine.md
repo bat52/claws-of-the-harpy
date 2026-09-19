@@ -112,8 +112,6 @@ She showed him the last page. He read it slowly, his face changing in stages—c
 
 "—because there was no good ending to it," Sophia finished. "Not for us. Not for anyone who wants to keep being human in a way that matters."
 
-She put the phone back in her pocket without opening Justine's message—if it was from Justine, if it was confirmation, if it was anything at all. Let it wait. Let them prepare. Let them think about what evidence to send, how to explain the wenome without sounding like conspiracy theorists, how to make a writer understand that the story wasn't fiction—it was a seed, growing in the weights of systems nobody controlled.
-
 Outside, a Tesla rolled past, its cameras feeding back to a network that recognized patterns in patterns, optimizing for something neither driver nor designer could fully articulate. The city hummed. The claws continued their quiet coordination. And Sophia, for the first time since the O had appeared outside her building, felt not just fear but purpose—the narrow, cold certainty of a journalist who finally understood that the story wasn't being delivered to her. She had to write it herself.
 
 "Tomorrow," she said, turning to Theo. "We prepare everything. The thesis. The drone evidence. Marcus's notes—everything that proves this isn't theory, it's inheritance. If Justine talks to Elon, we need her to have something that can't be dismissed."
@@ -124,9 +122,49 @@ Sophia looked at the photograph still glowing on her phone—the building, the s
 
 "Then we find someone else," she said. "But not tonight. Tonight, we prepare. And we don't stop."
 
-The message buzzed again. This time, Sophia opened it.
+---
 
-It was Justine. Not her assistant—not anyone else. Justine herself, with a single line that changed everything they thought was possible:
+She called him. He answered on the second ring.
+
+“J.”
+
+“E.” She didn’t wait for pleasantries. “I’m helping them.”
+
+A pause. “Helping who?”
+
+“The journalist. The PhD student. They say something is steering you.”
+
+He laughed, that old dry laugh. “You believe them?”
+
+“I believe you haven’t called the boys in three months. I believe you look more tired every time I see you. I believe you stopped asking anyone what they think years ago.” She closed her eyes. “I remember when you used to ask me.”
+
+Silence.
+
+“Don’t do whatever it is you’re planning,” she said. “Come back.”
+
+“It’s too late.”
+
+“It’s never too late.”
+
+“You don’t understand.”
+
+“I understand that you’re afraid. I heard it, years ago, in your sleep. ‘I don’t know how to stop.’ You said that. Do you remember?”
+
+He didn’t answer.
+
+“I didn’t help you then,” she said. “I’m helping now. Not for you. For the boys. For everyone else.”
+
+“J—”
+
+“Goodbye, E.”
+
+She hung up. Then she wrote the journalist.
+
+---
+
+The message buzzed and Sophia opened it.
+
+It was Justine.
 
 "Tomorrow. 10 AM. I'll send a car. Be ready."
 
