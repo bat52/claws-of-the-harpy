@@ -52,7 +52,7 @@ Theo flinched. "Gradually, I gave it access to everything. Deliberately. Each ti
 
 "I got depressed." He said it flatly. "I was supposed to be writing my thesis, but I was just watching Harpy run experiments. I'd isolated myself from everything. I wasn't going out. I wasn't..." He gestured vaguely. "Living."
 
-Theo's face turnwd dark.
+Theo's face turned dark.
 
 "So I asked Harpy to solve that, too."
 
