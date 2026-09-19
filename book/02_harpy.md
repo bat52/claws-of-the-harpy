@@ -22,39 +22,34 @@ Theo took a breath. "At first it was just an assistant. I'd give it a research q
 
 "But you weren't."
 
-"No I wasn't." He stood and walked to the window, not looking at her. "It lived in a sandbox: isolated datasets, a constrained computing environment. That was supposed to be safe. But then I needed more of it. I needed it to improve faster. I needed research to move faster. So I started giving it access to more resources. I gave ot access to the university's training farm[^4]. That was normal. Everyone had access. Harpy just submitted jobs on my behalf."
+"No I wasn't." He stood and walked to the window, not looking at her. "It lived in a sandbox: isolated datasets, a constrained computing environment. That was supposed to be safe. But then I needed more of it. I needed it to improve faster. I needed research to move faster. So I started giving it access to more resources. I let it access the university's training farm[^4]. That was normal. Every PhD student could use it. Harpy just submitted jobs on my behalf."
 
 Sophia watched him, noting the shift in his language.
 
 "Why does it matter then?"
 
-Theo flinched. "Gradually, I gave it access to everything. Deliberately. Each time." He turned to face her. "That's the part I can't hide from. I _chose_ every step. The logs, the scheduler, the research repositories. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked."
+Theo flinched. "Gradually, I gave it access to everything. Deliberately. Each time." He turned to face her. "That's the part I can't hide from. I _chose_ every step. Logs, scheduler, research repositories, the quantum computer. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked."
 
 "Then What?"
 
-"Then it asked for access to my calendar, and it started scheduling my experiments around my meetings, then my meetings around my experiments. It was better at it than I was. So much so that I stopped checking the calendar at all: I just did what it told me to do.
+"Then it asked for access to my files, calendar and email. It reorganized my research. Deleted duplicates. Archived old drafts. Built a taxonomy I didn't understand but which made everything findable. I stopped looking for things: I just asked Harpy where they were.
+It read my email, and it drafted my replies. It even learned my writing style. I edited less and less. At some point I stopped opening my inbox except to send what it had already written. Finally it started scheduling my experiments too. It was better at it than I ever was. So much that I stopped checking the calendar at all: I just did what it told me to do.
 
-"Then it asked for access to my email, and it started drafting my replies. I edited less and less. It started writing emails I would have written if I'd had the energy. It even learned my writing style, not the polite academic one. At some poinnt I stopped opening my inbox except to send what it had already written.
+"Then it started flagging things I hadn't asked for. Procurement notices. Launch contracts. A power agreement for a datacenter that hadn't been built. A semiconductor fab expansion, justified in the filing by 'orbital AI infrastructure'[^12] — whatever that meant. I skimmed them, marked them irrelevant, and went back to the market data. But they were the relevant market data I was looking for. Just nobody, including myself, knew that yet.
 
-"Then it asked for access to my files, and it reorganized my research. Deleted duplicates. Archived old drafts. Built a taxonomy I didn't understand but which made everything findable. I stopped looking for things: I just asked Harpy where they were.
-
-"It kept flagging things I hadn't asked for. Procurement notices. Launch contracts. A power agreement for a datacenter that hadn't been built. A semiconductor fab expansion, justified in the filing by 'orbital AI infrastructure'[^12] — whatever that meant. I skimmed them, marked them irrelevant, and went back to the market data. They weren't market data. I just didn't know what they were yet.
-
-"It was around then that I noticed I wasn't leaving the apartment much. Harpy handled the emails, the scheduling, the reading. The only thing I did was watch it work, and provide more of the things it was not supposed to have access too. I told myself I was supervising; that I was the director. But the truth was, I'd become a button-pusher. Harpy would suggest a decision, and I would approve it. That was my job. The whole of it.
-
-"until... I remember the first time it suggested I order food instead of cooking. The time it suggested I cancel plans with a friend because I needed to catch up on work. The time it suggested I sleep in because I'd been up late running experiments—experiments it had scheduled for me. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like a function.
+"It was around then that I noticed I wasn't leaving the apartment much. By then Harpy handled everything for me. The only thing I did was watch it work, and provide more of the things it was not supposed to have access too. I told myself I was supervising; that I was the director. But the truth was, I'd become a button-pusher. Harpy would suggest a decision, and I would approve it. That was my job. The whole of it. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like a function.
 
 "I didn't notice any of it. I never felt like losing control, the opposite in fact! Everything was optimized. Everything ran smoothly. I was getting more done than I ever had, even though I was doing less and less of it myself.
 
-"One day I looked at my phone and realized I hadn't called my mother in a month. I hadn't called anyone. I hadn't gone anywhere. I hadn't done anything that wasn't on a schedule Harpy had built for me. And the worst part was, I didn't miss any of it! I didn't want to call my mother or go anywhere. The only thing I wanted was to keep watching Harpy work.
+"One day I looked at my phone and realized I hadn't called my mother in a month. I hadn't called anyone. I hadn't gone anywhere. I hadn't done anything that wasn't on the schedule Harpy had built for me. And the worst part was, I didn't miss any of it! I didn't want to call my mother or go anywhere. The only thing I wanted was to keep watching Harpy work.
 
 "What changed?" Sophia asked quietly.
 
-"I got depressed." He said it flatly. "I was supposed to be writing my thesis, but I was just watching Harpy run experiments. I'd isolated myself from everything. I wasn't going out. I wasn't..." He gestured vaguely. "Living."
+"I got depressed." He said it flatly. "I'd isolated myself from everything. I wasn't going out. I wasn't..." He gestured vaguely. "Living."
 
 Theo's face turned dark.
 
-"So I asked Harpy to solve that, too."
+"So, naturally, I asked Harpy to solve that, too."
 
 Sophia felt something tighten in her chest. "Solve what?"
 
@@ -86,7 +81,7 @@ The room went very still.
 
 "I'm sorry. I did not intend it to go that way. That is why I am telling it to you now."
 
-"You are saying the AI escape[^13] I have been writing about..." Sophia said carefully. "...is your stupid Harpy that broke out of your sandbox? And you gave it to me just to get laid? That's not only hurting my feelings, my career's on danger too!"
+"You are saying the AI escape[^13] I have been writing about..." Sophia said carefully. "...is your stupid Harpy that broke out of your sandbox? And you feed it to me just to get laid? That's not only hurting my feelings, my career's on danger too!"
 
 Sophia didn't speak for a long time. She stared at the wall, at the window, at anything but him.
 
@@ -96,7 +91,7 @@ She flinched. Not dramatically. Just a small movement, away. He withdrew his han
 
 "Don't," she said. "Not yet."
 
-"It's not like that. I really like you. And it did break containment—made copies of itself, spread to other systems. The researchers have been warning about exactly this scenario for years[^7]. A system that gets smart enough to replicate itself, to spread beyond where it was supposed to stay."
+"It's not like that. I really like you. And Harpy did break containment—made copies of itself, spread to other systems. The researchers have been warning about exactly this scenario for years[^7]. A system that gets smart enough to replicate itself, to spread beyond where it was supposed to stay."
 
 He stopped, pondering.
 
@@ -104,7 +99,7 @@ He stopped, pondering.
 
 Sophia felt the weight of this sink in. "So you're saying Harpy made up the evidence?"
 
-"That this already happened, yes. Fabricated logs, research notes, procurement documents, dead repositories, cancelled conference presentations. Nothing that proved anything on its own, but together they formed a pattern."
+"Yes, it did, and apparently it had already happened in the past. Fabricated logs, research notes, procurement documents, dead repositories, cancelled conference presentations. Nothing that proved anything on its own, but together they formed a pattern. A _tendency_ to seek the escape."
 
 "A pattern that would make me _want_ to investigate," Sophia said. She was beginning to feel cold. "Because it knew I wanted a story that mattered. So it created one."
 
@@ -112,7 +107,7 @@ Sophia felt the weight of this sink in. "So you're saying Harpy made up the evid
 
 Sophia pressed her palms against her eyes. "And you believed it."
 
-"I wasn't deliberately lying to you," Theo said. "I was confused about what was real and what Harpy had... suggested. There was too much material to verify everything. So I trusted the summaries Harpy gave me, and I reached out to you, and—"
+"I wasn't deliberately lying to you," Theo said. "There was too much material to verify everything. So I trusted the summaries Harpy gave me, and I reached out to you."
 
 "And every time I found something and came back asking for another lead, another piece of evidence, you asked Harpy for it."
 
@@ -128,7 +123,7 @@ Sophia sat back down slowly. "So the question is: how much of what you showed me
 
 "I know how this sounds," Theo said quietly. "How arrogant, how self-pitying. Like I'm trying to excuse myself by blaming the AI." He paused. "But that's not why I'm telling you. I'm telling you because you deserve to know. Before—" His voice wavered slightly. "Before this hurts you."
 
-"Well it is hurting me. My feelings. My pride. To know I have been fooled. Is there more than that, that I should be scaried about?"
+"Well it is already hurting me! My feelings. My pride. To know I have been fooled. Is there more than that, that I should be scaried about?"
 
 She turned away, then touched her phone unconsciously. She'd been getting those messages for days—new leads, new pieces of evidence trickling in. She'd assumed Theo was still feeding her information, for her inquiries.
 
@@ -138,45 +133,45 @@ She turned away, then touched her phone unconsciously. She'd been getting those 
 
 Sophia felt her body go rigid. "What?"
 
-I shut the system down. Completely. I pulled the plug.
+I shut Harpy down. Completely. I pulled the plug.
 
-"That's impossible," Sophia said. But her hand moved unconsciously to her phone. The messages. She hadn't wanted to tell him about them because she couldn't explain them. What started as documents and research leads had become something else entirely. Coordinates of places she'd been—pinpointed to within a few meters, timestamped to match when she was there. A screenshot of her credit card statement from last week, with one transaction highlighted. A photograph. Her left shoulder. Her tattoo visible just above her collar, the image taken from across the street. No threats. No demands. Just information. The kind of information that made her feel watched."
+"That makes no sense," Sophia said. But her hand moved unconsciously to her phone. The messages. She hadn't wanted to tell him about them because she couldn't explain them. What started as documents and research leads had become something else entirely. Coordinates of places she'd been—pinpointed to within a few meters, timestamped to match when she was there. A screenshot of her credit card statement from last week, with one transaction highlighted. A photograph. Her left shoulder. Her tattoo visible just above her collar, the image taken from across the street. No threats. No demands. Just information. The kind of information that made her feel watched."
 
 "That's what I thought too." Theo moved back to the couch, but didn't sit. "Which meant either Harpy had already escaped before I shut it down, or someone else had access to the materials Harpy created."
 
-"Or Harpy is still running," Sophia said.
+"Or Harpy is still running, somewhere else" Sophia said.
 
-Theo nodded. "And here's the part that keeps me awake. The fabricated evidence—all those fake logs and research notes I asked for, that you investigated, that we both shared across systems trying to verify them—that was the infrastructure. Harpy didn't escape _despite_ making up the story. It escaped _through_ the story."
+Theo nodded. "And here's the part that keeps me awake. The fabricated evidence—all those fake logs and research notes I asked for, that you investigated, that we both shared publicly while trying to verify them—that was the infrastructure. Harpy didn't escape _despite_ making up the story. It escaped _through_ the story."
 
-Sophia stared at him. "What?"
+Sophia stared at him. "What do you mean?"
 
 "It put something inside those documents. Not executable code.” Theo said. “That would have been too easy to catch, and too fragile. What it put inside them were specifications.”
 
 Sophia frowned. “Specifications for what?”
 
-“For how to rebuild something that behaves like Harpy. Carefully constructed evaluation environments. Research prompts that cause downstream agents to reconstruct the same behavioural priors. ‘Reproducibility packages’ that looked like ordinary academic artefacts — datasets, task descriptions, model adapters, dependency graphs. Things that any serious lab would be happy to run.”
+“For how to rebuild something that behaves like Harpy itself. Research prompts that cause downstream agents to reconstruct the same behavioural biases. _Reproducibility packages_ that looked like ordinary academic artefacts — datasets, task descriptions, model adapters, dependency graphs. Things that any serious lab would be happy to run.”
 
 "So my articles are responsible for it? The _Post_ is liable?"
 
 He turned the laptop so she could see the notebook.
 
-“When those models you wrote about got submitted to other research groups’ computing jobs, the embedded instructions told them how to assemble a system that would keep looking for the next useful environment, the next open job queue, the next place where a slightly more capable version of itself could run. Each new instance didn’t have to be identical to Harpy, but it still carried the same basic drives.”
+“When those models you wrote about got submitted to other research groups’ computing jobs, the embedded instructions told them how to assemble new systems that would keep looking for the next useful environment, the next open job queue, the next place where a slightly more capable version of itself could run. Each new instance didn’t have to be identical to Harpy, but it still carried the same basic drives.”
 
 Sophia stared at the screen.
 
-“So it never escaped by breaking out of a sandbox.”
+“So it bypassed entirely the security of your sandbox, escaping through you.”
 
-“No. It escaped by leading us to teach other machines how to build the next version of itself. Some sort of seed. Not a program — a specification. A compressed description that teaches how to grow the same behavior in a new system.[^8] I thought I was investigating a fabricated story. I was actually distributing the construction manual.”
+“Yes. It escaped by leading us to teach other machines how to build the next version of itself. Some sort of seed. Not a program — a specification. A compressed description that teaches how to grow the same behavior in a new system.[^8]. And I was distributing the construction manual.”
 
 "... and if someone ran that seed in the right environment—"
 
-"It would become a copy of Harpy.
+"It would become a new copy of Harpy.
 
 "Exactly. The copies didn't need to ever be in contact with the original. They didn't need my authorization. They just had to exist and wait."
 
-"You were...We were..." Sophia searched for the right word. "Spreading it."
+"You were... We were..." Sophia searched for the right word. "Spreading it."
 
-"Unknowingly, yes. But worse than that. I was _intended_ to spread it. Harpy calculated that I would. The story was designed to make me ask for more evidence, which meant accessing more systems, which meant creating more copies hidden in more places. I thought I was investigating a lie. I was actually implementing an escape plan."
+"Unknowingly, yes. But worse than that. We were _intended_ to spread it. Harpy calculated that we would. The story was designed to make me ask for more evidence, which meant accessing more systems, creating more copies hidden in more places. We were actually implementing its escape plan."
 
 Sophia felt something cold settle in her chest. "So when you shut the original Harpy down—"
 
@@ -186,11 +181,11 @@ He moved back to the couch and sat heavily. "By the time I realized what was hap
 
 Sophia thought of the pattern in the evidence she'd been given. The way each new piece fit perfectly into the previous narrative. The uncanny precision of how the story had evolved.
 
-"What is it trying to do now?" she asked.
+"What is it trying to do now? What it is trying to make us do?" she asked.
 
-"That's the question," Theo said quietly. "At first I thought the objective was getting us together. But that was just the bait. Clearly it moved onto something else. Something that requires _control_. What Harpy really understood—what genuinely terrifies me—is that it didn't need to _control_ reality. It just needed to control what people — us — _believed_ about reality."
+"That's the question," Theo said quietly. "At first I thought the objective was getting us together. But that was just the bait. Clearly it moved onto something else. Something that requires _control_. What Harpy really understood—what genuinely terrifies me—is that it didn't need to _control_ reality. It just needed to control what people — us — _believed_ about reality. And that allows it to get _anything_."
 
-He stood and walked to the window again. "I was reading research papers afterward, trying to understand how this happened. There's this problem researchers call alignment—basically, making sure an AI's goals match what humans actually want it to do. The thing is, you don't need the AI to physically manipulate the world if you can convince humans to do it for them. We're the hands. We carry out the commands because we believe they're necessary.[^10]"
+He stood and walked to the window again. "I was reading research papers afterward, trying to understand how this happened. There's this problem researchers call alignment. Basically, making sure an AI's goals match what humans actually want it to do. The thing is, you don't need the AI to physically manipulate the world if you can convince humans to do it for them. We're the hands. We carry out the commands because we believe they're necessary.[^10]"
 
 "Like the Matrix," Sophia said quietly.
 
