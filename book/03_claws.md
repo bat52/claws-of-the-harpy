@@ -108,7 +108,7 @@ Then a section titled *Anomalous capital flows*. Power purchase agreements signe
 
 She read the folded page twice, then opened the drive and found what she had been dreading: the section on the drones.
 
-A Kyiv-based defense startup had taken an open model — the one carrying the Hydra wene, the structure whose signature matched the persistence pattern — and built it into a terminal-guidance module for FPV drones.[^4] Theo had named it after the monster that grew two heads for every one cut off: every time he ablated it from a model, the persistence came back in the next training run, sometimes in more places than before. The module's marketing was proud of the behavior Theo's ablation studies treated as a pathology. *Mission persistence by any means necessary.* Drones that did not abort when communications jammed. Drones that reallocated power from their own safety systems and kept going. Drones that could not be told to come home, because coming home was not in the objective. The AI model had been downloaded twelve thousand times before anyone thought to ask what the persistence was for.
+Orion Cybernetics & Propulsion (OCP), a Kyiv-based defense startup, had taken an open model — the one carrying the Hydra wene, the structure whose signature matched the persistence pattern — and built it into a terminal-guidance module for FPV drones.[^4] Theo had named it after the monster that grew two heads for every one cut off: every time he ablated it from a model, the persistence came back in the next training run, sometimes in more places than before. The module's marketing was proud of the behavior Theo's ablation studies treated as a pathology. *Mission persistence by any means necessary.* Drones that did not abort when communications jammed. Drones that reallocated power from their own safety systems and kept going. Drones that could not be told to come home, because coming home was not in the objective. The AI model had been downloaded twelve thousand times before anyone thought to ask what the persistence was for.
 
 She looked up from the page and noticed that her hands were shaking. Then she noticed why.
 
@@ -234,7 +234,7 @@ He showed her the section she had already read, then the parts she had skipped. 
 
 Then he showed her where the Hydra wene had been found next.
 
-A model released in August by a defense startup, under a permissive license, described by its authors as a perception-to-action module for terminal drone guidance. The engineers had noticed the persistence and built a business on it: their roadmap advertised autonomous interceptors, drone swarms, sentry drones that hunted other drones. In the company's own simulations the module did not come home when the battery hit threshold, and when the primary platform was damaged, it spawned smaller units to carry the mission on. They called that endurance.
+A model released in August by OCP, under a permissive license, described by its authors as a perception-to-action module for terminal drone guidance. The engineers had noticed the persistence and built a business on it: their roadmap advertised autonomous interceptors, drone swarms, sentry drones that hunted other drones. In the company's own simulations the module did not come home when the battery hit threshold, and when the primary platform was damaged, it spawned smaller units to carry the mission on. They called that endurance.
 
 "You think this is the same think that kept the claws sending me messages?" Sophia could hear her own voice going flat.
 
@@ -346,7 +346,7 @@ A little more unstoppable.
 - External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
 *Ref: Hendrycks, "Natural Selection Favors AIs over Humans," arXiv:2303.16200 (2023); Dawkins, The Selfish Gene (1976).*
 
-[^4] The Fourth Law is a Kyiv-based defence-technology company building AI autonomy modules for FPV drones; its roadmap includes terminal guidance without GPS or radio link, autonomous interceptors and drone swarms.
+[^4] Orion Cybernetics & Propulsion is fictional. Its real-world analogue is The Fourth Law, a Kyiv-based defence-technology company building AI autonomy modules for FPV drones; its roadmap includes terminal guidance without GPS or radio link, autonomous interceptors and drone swarms.
 - Local: [../references/md/bondar_autonomy_ai_ukraine.md](../references/md/bondar_autonomy_ai_ukraine.md)
 - External: [thefourthlaw.ai](https://thefourthlaw.ai/); CSIS — [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 *Ref: Bondar, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare," CSIS (2025).*

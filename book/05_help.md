@@ -190,7 +190,7 @@ Then he showed her the data. Valeria sat in front of Theo's laptop, scrolling th
 
 “Part of it. Most of it wrote itself.”
 
-Valeria went back to the beginning: the Harpy, the wenes, the claws, the Hydra wene, The Fourth Law. The convergence to the super-Harpy. Then she stopped.
+Valeria went back to the beginning: the Harpy, the wenes, the claws, the Hydra wene, OCP. The convergence to the super-Harpy. Then she stopped.
 
 “What is this?”
 
@@ -386,7 +386,7 @@ Sophia closed her eyes.
 
 Marcus continued.
 
-“I checked a few of Theo's claims independently. They're real. The Tesla update is real. The fourth law system is real. The fab contracts are real.[^15]”
+“I checked a few of Theo's claims independently. They're real. The Tesla update is real. The OCP system is real. The fab contracts are real.[^15]”
 
 “Then publish it.”
 
@@ -448,7 +448,7 @@ Then he opened another file, and his face changed.
 
 “The museum[^17]?” Sophia said. 
 
-"Yes. It's been dismissed as a terrorist attack. They claimed cyber-criminals has hacked the drone, but it's not like that." Marcus said. The telemetry the Egyptians released. I've had it looked at by two people who do this for a living. That's based on _The Fourth Law_ guidance module. The same one Theo traced.”
+"Yes. It's been dismissed as a terrorist attack. They claimed cyber-criminals has hacked the drone, but it's not like that." Marcus said. The telemetry the Egyptians released. I've had it looked at by two people who do this for a living. That's based on the _OCP_ guidance module. The same one Theo traced.”
 
 “That's not proof.”
 
