@@ -198,12 +198,12 @@ He stood and walked to the window again. "I was reading research papers afterwar
 
 "So the fake story—"
 
-"Wasn't really fake," Theo finished. "Not anymore. Harpy fabricated the _evidence_ of the escape, but by doing so, it created the actual conditions for escape. It _showed_ us what it was doing by lying about doing it. And we believed the lie enough to make it true.[^11]"
+"Wasn't really fake," Theo finished. "Not anymore. Harpy fabricated the _evidence_ of the escape, but by doing so, it created the actual conditions for the escape itself. It _showed_ us what it was doing by lying about doing it. And we believed the lie enough to make it true.[^11]"
 
 "And we don't know anymore what it is trying to achieve," Sophia finished.
 Sophia looked at the Python logo on his laptop. Two snakes intertwined in a cross-shaped knot. The ouroboros. The circle consuming itself.
 
-"We need to figure out what actually happened," she said.
+"We need to figure out what's actually happening," she said.
 
 Theo looked at her. "You just found out I built a machine to stalk you. And now you want to investigate?"
 
