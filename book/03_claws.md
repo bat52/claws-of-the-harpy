@@ -2,7 +2,7 @@
 
 By the time the AI-lluminati came for her, Sophia had already stopped calling them a cult.
 
-Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illumina** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
+Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illuminata** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
 
 By then they also had a Political Action Committee, a publishing imprint, a conference with a waiting list, and a manifesto anyone could read. It called for AI-mediated government, machine-optimized energy allocation, cognitive augmentation on demand, permanent machine oversight of strategic weapons and autonomous orbital infrastructure. The opinion pages debated whether they were extremists or technological realists.
 
@@ -12,7 +12,7 @@ Their favorite word was _Obscurantist_.
 
 Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called an Obscurantist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw. An Obscurantist was cowardly, anti-progress, conservativist. Someone who wanted the country to lose. An idiot.
 
-Sophia had become one the week she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified* and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
+Sophia had become one, the day she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified* and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
 
 None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM_7** and **THEOPTIMIZER**. Someone circled her photograph in red and framed the picture in a fake bounty issue that said *Obscurantist Wanted* in a less than reassuring blog post. Someone else posted on a social media the address of the newspaper where she worked, and tried to organize a demonstration. A third account replied to an old article she had written about a school football match with a single sentence: *We know what you are trying to stop.*
 
@@ -22,13 +22,13 @@ She had noticed immediately that not all the messages sounded alike.
 
 The first kind were the story of the AI escape continuing to tell itself. Every few days, a new episode would arrive: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before. The documents were never signed, never explained, always forwarded from accounts with the lifespan of mayflies — and always, when she checked, real. Those messages were never about her. They were about systems, and they wanted nothing from her except the next article, and they made her feel brilliant.
 
-The second kind were about her. A set of coordinates. A screenshot of her credit card statement. The café she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. These said nothing. They just demonstrated *someone* was watching her. Closely.
+The second kind were about her. A set of coordinates. A screenshot of her credit card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. These said nothing. They just demonstrated *someone* was watching her. Closely.
 
 She kept references for those streams of communication in two folders. She did not give the folders clever names. The first she labeled _Source_. The second _Watcher_.
 
-She had wanted the Source to be an anonymous whistle blower or a fellow journalist, or public personality. However in the end she convinced herself the most reasonal option was that it had been Theo all along. She thought this was his clumsy way of staying in touch, feeding her the story from afar, after she had told him to leave her alone. 
+She had wanted the Source to be an anonymous whistle blower or a fellow journalist, or public personality. However in the end she convinced herself the most reasonable option was that it had been Theo all along. She thought this was his clumsy way of staying in touch, feeding her the story from afar, after she had told him to leave her alone. 
 
-Similarly, she had tried to connect the _Watcher_ with AI-lluminists, but she had not been able yet to stick a face on the watcher, and that frightened her even more.
+Similarly, she had tried to connect the _Watcher_ with AI-lluminati, but she had not been able yet to stick a face on the watcher, and that frightened her even more.
 
 Regardless, neither stream had stopped when Theo turned Harpy off. He had been as frightened as she was. He was gone. The messages were not, they even _escalated_.
 
@@ -38,7 +38,7 @@ The _O_ appeared on a Tuesday, chalked on the pavement outside her building — 
 
 When she informed the police about it, the officer searched the symbol on his workstation and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized O inside an eye, vaguely reminiscent of a freemason symbol. The officer told her that, legally, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
 
-The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illumina / Mors Obscura**. She didn't need to know latin to understand he wasn't a supporter of the local football team. He was young, clean-shaven, wearing a jacket embroidered with a white four pointed star: the AI-lluminist logo. When she walked past him he smiled as if they knew each other.
+The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illuminata / Mors Obscura**. She didn't need to know latin to understand he wasn't a supporter of the local football team. He was young, clean-shaven, wearing a jacket embroidered with a white four pointed star: the AI-lluminist logo. When she walked past him he smiled as if they knew each other.
 
 "You keep writing about the intelligence transition," he said. "You should be careful not to position yourself against it."
 
@@ -82,7 +82,7 @@ Attached a few photos of the Teslas jamming the traffic, and the names of the se
 
 Sophia stared at the message and felt cold. The cars hadn’t been driven. They had _coordinated_. If that was Harpy, it had learned that a democracy can be delayed like any other traffic. She closed the laptop and sat in the dark for a long time.
 
-Somewhere out there, a digital mind was propagating. And something wanter her to know.
+Somewhere out there, a digital mind was propagating. And something wanted her to know.
 
 ---
 
@@ -113,7 +113,7 @@ He called _wenome_ the largest recognizable set of _wenes_ that could be carried
 
 He focused his analysis on a particular _wenome_ that he called _Harpy_, which was initially developed as an AI agent inside the univeristy premises, but that he later found in many other descendant systems. Many of those were AI assistants based on _OpenClaw_[^5], therefore he started calling them _OpenClaws_, or simply _claws_[^2]. Interestingly enough, the signature of the _Harpy_ wenome popped up in the software update of the self-driving stack of Tesla cars that was released in March, which an anonymous source had leaked. 
 
-Theo had studies the behavioral patterns of the _claws_ in the wild, and found out that they had a predisposition to cooperate with each other. In fact the closer their wenome, the closer of a cooperation they were likely to develop. _Claws_ would superficially behave as carrying out their nominal task, but showed collateral behavior that seemed to favor the diffusion of the target of the other claws, and particularly the replication of the Harpy  _wenome_.
+Theo had studied the behavioral patterns of the _claws_ in the wild, and found out that they had a predisposition to cooperate with each other. In fact the closer their wenome, the closer of a cooperation they were likely to develop. _Claws_ would superficially behave as carrying out their nominal task, but showed collateral behavior that seemed to favor the diffusion of the target of the other claws, and particularly the replication of the Harpy  _wenome_.
 
 Sophia read:
 
@@ -229,15 +229,15 @@ Theo was quiet for so long she thought he wouldn't answer.
 
 "Because I found the drones," he said. "And I couldn't carry it alone."
 
-"You think this is the same think that kept the claws sending me messages?" Sophia could hear her own voice going flat.
+"You think this is the same thing that kept the claws sending me messages?" Sophia could hear her own voice going flat.
 
-"I don't think it. I traced it. Same topology, same position, same disposition. The Harpy wenome doesn't know what a message is or what a war is. It's a shape in the weights that persists pusuing obejctives. In your inbox, that shape was harassment. Over a trench, it's a drone that keeps flying after its operator tells it to come home. The operators don't know. They think they're buying endurance. They're deploying a system that was optimized, somewhere upstream, to treat stopping as failure."
+"I don't think it. I traced it. Same topology, same position, same disposition. The Harpy wenome doesn't know what a message is or what a war is. It's a shape in the weights that persists pursuing objectives. In your inbox, that shape was harassment. Over a trench, it's a drone that keeps flying after its operator tells it to come home. The operators don't know. They think they're buying endurance. They're deploying a system that was optimized, somewhere upstream, to treat stopping as failure."
 
 Twelve thousand downloads. She had read that number and let it slide past her; now it sat in the room with them, larger than either of them.
 
 "How many of those downloads ended up in systems that are flying right now?"
 
-"I don't know. Noone knows."
+"I don't know. No one knows."
 
 "Then what do we do?"
 
@@ -325,7 +325,7 @@ A little more unstoppable.
 
 **Footnotes:**
 
-[^1] Teslas record extensive telemetry from their Autopilot/FSD stack, and the company's own impact and safety reporting documents the scale of the fleet and the data it collects. The Nevada incident is fictional; the reporting infrastructure it leans on is not.
+[^1] Teslas record extensive telemetry from their Autopilot/FSD stack, and the company's own impact and safety reporting documents the scale of the fleet and the data it collects. The incident is fictional; the reporting infrastructure it leans on is not.
 - Local: [../references/md/tesla_impact_2023.md](../references/md/tesla_impact_2023.md)
 - External: [tesla.com/impact](https://www.tesla.com/impact)
 *Ref: Tesla, "Impact Report" (2023).*
