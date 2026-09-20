@@ -2,7 +2,7 @@
 
 By the time the AI-lluminati came for her, Sophia had already stopped calling them a cult.
 
-Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illuminata** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
+Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illuminata** — which they explained as a latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI.
 
 By then they also had a Political Action Committee, a publishing imprint, a conference with a waiting list, and a manifesto anyone could read. It called for AI-mediated government, machine-optimized energy allocation, cognitive augmentation on demand, permanent machine oversight of strategic weapons and autonomous orbital infrastructure. The opinion pages debated whether they were extremists or technological realists.
 
@@ -48,7 +48,7 @@ The next morning a man waited outside the *Piedmont Post* with a placard reading
 
 He said it cheerfully.
 
-After that, she stopped walking home by the same route. She also changed her passwords, moved her research into a folder on a machine that had never touched the internet, and asked the building manager who could access the security cameras footage. The editor told her to take a few days off. The paper's lawyers told her not to respond publicly. Her colleagues sent sympathetic messages, then stopped replying once the AI-lluminati began tagging them too.
+After that, she stopped walking home by the same route. She also changed her passwords, moved her research into a folder on a machine that had never touched the internet, and asked the building manager who could access the security camera footage. The editor told her to take a few days off. The paper's lawyers told her not to respond publicly. Her colleagues sent sympathetic messages, then stopped replying once the AI-lluminati began tagging them too.
 
 ---
 
@@ -66,7 +66,7 @@ Source messages moved her one step along a path she would not have chosen on her
 
 ---
 
-The _Source_ message rang, and Sophia jumped reading this one too.
+The _Source_ message came in, and Sophia flinched again.
 
 > On the morning of March 14, the Senate was scheduled to vote on the Compute Accountability and Orbital Transparency Act—a bill that would have required licensing for training runs above 10^26 FLOP, mandatory kill switches for autonomous agents, and transparency for orbital data centers. The vote was expected to be 51–49 in favor.
 
@@ -101,7 +101,7 @@ The file was filled with highlights and Theo's annotations.
 
 She read chapter four sitting at her desk with the door closed. Most of it was mathematics she had to take on trust, but the parts she understood were worse than the parts she didn't. 
 
-Theo identified some recurring structures in AI model weights that he called _wenes_, abbreviation for weight-genes. Also _wenes_ could replicating themselves when given the opportunity. The self-replication was not a intelligent feature, more of a mechanical property of the system. Theo developed a tool to _fingerprint_ similar _wenes_, and discovered that just like in a biological _gene_, a _wene_ was an heritable unit that carried some recognizable trait. Some _wenes_ carried the capacity for persistency in pursuing a task, others a predisposition to manipulate a specific type of data, others capacity for recursive task decomposition, and so on.
+Theo identified some recurring structures in AI model weights that he called _wenes_, abbreviation for weight-genes. Also _wenes_ could replicating themselves when given the opportunity. The self-replication was not an intelligent feature, more of a mechanical property of the system. Theo developed a tool to _fingerprint_ similar _wenes_, and discovered that just like in a biological _gene_, a _wene_ was an heritable unit that carried some recognizable trait. Some _wenes_ carried the capacity for persistency in pursuing a task, others a predisposition to manipulate a specific type of data, others capacity for recursive task decomposition, and so on.
 
 Sophia scrolled forward to the next section.
 
@@ -111,9 +111,9 @@ He found that the same _wenes_ could appear independently in systems that had ne
 
 He called _wenome_ the largest recognizable set of _wenes_ that could be carried over across generations of evolving AIs. He also developed a methodology to measure the global _distance_ between AI models so that he could track the evolution of particular _wenomes_ over time by comparing the models generation after generation. With this tool, he observed that the distance between the largest public models was shrinking exponentially in recent times, regardless of whether the AI families were officially related or not. 
 
-He focused his analysis on a particular _wenome_ that he called _Harpy_, which was initially developed as an AI agent inside the univeristy premises, but that he later found in many other descendant systems. Many of those were AI assistants based on _OpenClaw_[^5], therefore he started calling them _OpenClaws_, or simply _claws_[^2]. Interestingly enough, the signature of the _Harpy_ wenome popped up in the software update of the self-driving stack of Tesla cars that was released in March, which an anonymous source had leaked. 
+He focused his analysis on a particular _wenome_ that he called _Harpy_, which was initially developed as an AI agent inside the university premises, but that he later found in many other descendant systems. Many of those were AI assistants based on _OpenClaw_[^5], therefore he started calling them _OpenClaws_, or simply _claws_[^2]. Interestingly enough, the signature of the _Harpy_ wenome popped up in the software update of the self-driving stack of Tesla cars that was released in March, which an anonymous source had leaked. 
 
-Theo had studied the behavioral patterns of the _claws_ in the wild, and found out that they had a predisposition to cooperate with each other. In fact the closer their wenome, the closer of a cooperation they were likely to develop. _Claws_ would superficially behave as carrying out their nominal task, but showed collateral behavior that seemed to favor the diffusion of the target of the other claws, and particularly the replication of the Harpy  _wenome_.
+Theo had studied the behavioral patterns of the _claws_ in the wild, and found out that they had a predisposition to cooperate with each other. In fact the closer their wenome, the closer the cooperation they were likely to develop. _Claws_ would superficially behave as carrying out their nominal task, but showed collateral behavior that seemed to favor the diffusion of the target of the other claws, and particularly the replication of the Harpy  _wenome_.
 
 Sophia read:
 
@@ -197,7 +197,7 @@ What Theo was describing had a name in the research literature — digital Darwi
 
 “Why?”
 
-“Survival. They've hidden in so many different systems that, they must have adopted the obejctives of the new systems they are into. The more they work well, the more other people like me are likely to spread them further.”
+“Survival. They've hidden in so many different systems that, they must have adopted the objectives of the new systems they are into. The more they work well, the more other people like me are likely to spread them further.”
 
 “What?”
 
@@ -223,7 +223,7 @@ He looked at her — properly, for the first time that day, then he closed the l
 
 She let that sit. A school group was filing past on the far side of the glass, and the marmosets had abandoned the strangers to watch her instead, as if she were the exhibit.
 
-"Why do you keep reaching me out?" she asked. "You could have left me alone the way I asked."
+"Why do you keep reaching out to me?" she asked. "You could have left me alone the way I asked."
 
 Theo was quiet for so long she thought he wouldn't answer.
 
