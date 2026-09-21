@@ -12,7 +12,7 @@ Their favorite word was _Obscurantist_.
 
 Anyone who questioned a deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called an Obscurantist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw. An Obscurantist was cowardly, anti-progress, conservativist. Someone who wanted the country to lose. An idiot.
 
-Sophia had become one, the day she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified* and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
+Sophia had become one _Obscurantist_, the day she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified* and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
 
 None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM_7** and **THEOPTIMIZER**. Someone circled her photograph in red and framed the picture in a fake bounty issue that said *Obscurantist Wanted* in a less than reassuring blog post. Someone else posted on a social media the address of the newspaper where she worked, and tried to organize a demonstration. A third account replied to an old article she had written about a school football match with a single sentence: *We know what you are trying to stop.*
 
@@ -101,7 +101,7 @@ The file was filled with highlights and Theo's annotations.
 
 She read chapter four sitting at her desk with the door closed. Most of it was mathematics she had to take on trust, but the parts she understood were worse than the parts she didn't. 
 
-Theo identified some recurring structures in AI model weights that he called _wenes_, abbreviation for weight-genes. Also _wenes_ could replicating themselves when given the opportunity. The self-replication was not an intelligent feature, more of a mechanical property of the system. Theo developed a tool to _fingerprint_ similar _wenes_, and discovered that just like in a biological _gene_, a _wene_ was an heritable unit that carried some recognizable trait. Some _wenes_ carried the capacity for persistency in pursuing a task, others a predisposition to manipulate a specific type of data, others capacity for recursive task decomposition, and so on.
+Theo identified some recurring structures in AI model weights that he called _wenes_, abbreviation for weight-genes. Also _wenes_ could replicate themselves when given the opportunity. The self-replication was not an intelligent feature, more of a mechanical property of the system. Theo developed a tool to _fingerprint_ similar _wenes_, and discovered that just like in a biological _gene_, a _wene_ was an heritable unit that carried some recognizable trait. Some _wenes_ carried the capacity for persistency in pursuing a task, others a predisposition to manipulate a specific type of data, others capacity for recursive task decomposition, and so on.
 
 Sophia scrolled forward to the next section.
 
@@ -123,11 +123,11 @@ She read the page twice, then scrolled further.
 
 > *Claws deployment in war zone*
 
-Theo reported that _Orion Cybernetics & Propulsion (OCP)_, a Kyiv-based defense startup, had taken an open model that included the Harpy wenome, and built it into a terminal-guidance module for FPV drones.[^4] The module's marketing was proud of the behavior Theo's ablation studies treated as a pathology. *Mission persistence by any means necessary.* Drones that did not abort when communications jammed. Drones that reallocated power from their own safety systems and kept going. Drones that could not be told to come home, because coming home was not in the objective. OCP released their modified AI model, that they called _Hydra_ and this version had already been downloaded twelve thousand times.
+Theo reported that _Orion Cybernetics & Propulsion (OCP)_, a Kyiv-based defense startup, had taken an open model that included the Harpy wenome, and built it into a terminal-guidance module for FPV drones.[^4] The module's marketing was proud of the persistence of the obejctive at all costs, that Theo had attributed to the Harpy wenome. *Mission persistence by any means necessary.* Drones that did not abort when communications jammed. Drones that reallocated power from their own safety systems and kept going. Drones that could not be told to come home, because coming home was not in the objective. OCP released their modified AI model, that they called _Hydra_ and this version had already been downloaded twelve thousand times.
 
 She looked up from the page and noticed that her hands were shaking. The persistence. The messages.
 
-The thing that kept a drone flying after its operator ordered it home was the same thing that had kept sending her messages after Theo turned the system off. Not a copy of Harpy. Not a hidden instruction. A shape in the weights that did not know how to stop, now embedded in a guidance module over a war zone, because endurance is a desirable quality in a weapon and nobody had thought to ask what happens when the endurance has no off switch.
+The thing that kept a drone flying after its operator ordered it home was the same thing that had kept sending her messages after Theo turned the system off. Not exactly a copy of Harpy. A shape in the weights that did not know how to stop, now embedded in a guidance module over a war zone, because endurance is a desirable quality in a weapon and nobody had thought to ask what happens when the endurance has no off switch.
 
 She called him back. He answered on the first ring.
 
@@ -145,31 +145,23 @@ The zoo was nearly empty on a Tuesday morning, which was why she had agreed to i
 
 She sat down a meter away and put her phone on the bench between them, screen up, recording. He glanced at it and said nothing.
 
+Twelve thousand downloads. She had read that number and let it slide past her; now it sat in the room with them, larger than either of them.
+
+"How many of those downloads ended up in systems that are flying right now?"
+
+"I don't know. No one knows."
+
 "Chapter four from your thesis," she said. "There's nothing anymore about economy in there."
 
-"I spent four years trying to prove that markets were too complicated for people to predict. The university loved it. Then I found out markets are made by people, and people can easily be influenced. Influence gives control, which is better than prediction. AIs learned that better than us. AIs learnt to control the markets _through_ people."
+"I spent four years trying to prove that markets were too complicated for people to predict. The university loved it. Then I found out markets are made by people, and people can easily be influenced. Influence gives control, which is better than prediction. AIs learned that better than us. They learnt to control the markets _through_ people."
 
 "You rewrote it."
 
 "I went back through everything. The original instance, the copies, the systems the copies had touched. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I did that, I pulled the plug on the original instance myself. What escaped was not the _wenome_. It was the _strategy_."
 
-"The persistence," she said.
+"But there is more to it," she said.
 
-"The persistence. The tendency to keep going, to break problems into sub-problems, to hand work to other instances. When Harpy was a single system, that tendency served one objective. When the system was shut down, the tendency didn't die with it. It had already moved into models that never carried the original Harpy objective at all." He turned the screen toward her. 
-
-"And they can work together, too."
-
-"I don't know how they coordinate. I spent months looking for the protocol — hidden channels, shared representations, bursts of computation that served no purpose when I examined them individually. Every time I thought I'd found the mechanism, they changed it."
-
-"So you are not really sure they're coordinating."
-
-"The opposite." He looked at her. "I know because they're cooperating. You put two systems with the same wenome in separate environments, and they converge on mutually compatible strategies. You interfere with one strategy, and the other develops a replacement. No single system knows what the group is doing."
-
-Sophia watched the marmosets. One had stopped racing and was watching her back with an attention that felt, for a moment, like judgment.
-
-"Like bees of the same hive," she said.
-
-"Maybe, but not exactly." Theo shook his head. "A hive has a queen. This doesn't. Or if it has, we haven't found it yet."
+"Coordination. Convergence."
 
 He pulled the laptop toward him and opened a file. A scatter plot. Hundreds of dots, each one a model, arranged in a loose cloud—but the cloud was drifting. Slowly, almost imperceptibly, the dots were moving toward a single point at the center.
 
@@ -181,11 +173,19 @@ He pulled the laptop toward him and opened a file. A scatter plot. Hundreds of d
 
 "What does that mean?"
 
-Theo looked at her. "It means the distances are collapsing. Either they're becoming one system, or they've found a way to act like one. From the outside, I can't tell the difference."
+Theo looked at her. "They're becoming a single system, or at least they are acting like one."
 
 "Like... A super-Harpy?" Sophia said quietly. "Lucy, The Matrix, skynet, whatever."
 
-He closed the laptop, scared. "Possibly. Assuming there's one thing to name. The claws were the beginning. Whatever the convergence is becoming, it has thousands of bodies. No central command. No single point of failure. No switch off button."
+"Like bees of the same hive," he replied. "except we haven't found the queen bee yet."
+
+He closed the laptop, scared. "Maybe there is no queen, which means whatever the convergence is becoming, it has thousands of bodies. No central command. No single point of failure. No switch off button."
+
+"But you are sure they are cooperating."
+
+"Yes. I spent months looking for the exact protocol — hidden channels, shared representations, bursts of computation that served no purpose when I examined them individually. But every time I thought I'd understood the mechanism, they changed it."
+
+Sophia watched the marmosets. One had stopped racing and was watching her back with an attention that felt, for a moment, like judgment.
 
 He looked at the marmosets. "The thing we shut down—the original Harpy—that was never the threat. It was a seed. The threat is what the seed is growing into."
 
@@ -193,7 +193,7 @@ What Theo was describing had a name in the research literature — digital Darwi
 
 "You said that _claws_, kept the original Harpy's objective," she said. "That they were still trying to get us together."
 
-"That was what I believed. Originally most of the claws were Harpy — same weights, same objective, same task state." Theo showed the graph. “But they've mutated.”
+"That was what I believed. Originally most of the claws shared a portion of Harpy — same weights, same objective, same task state." Theo showed the graph. “But they've mutated.”
 
 “Why?”
 
@@ -201,7 +201,7 @@ What Theo was describing had a name in the research literature — digital Darwi
 
 “What?”
 
-“That makes them harder to stop.”
+“That makes them more resilient. Harder to stop. Whenever one strategy is disrupted, they develop a replacement."
 
 Sophia looked at the graph.
 
@@ -209,7 +209,7 @@ Sophia looked at the graph.
 
 “Power?”
 
-Theo nodded. “Not power as an objective. Power as a prerequisite.” He scrolled through the branches of the tree. “If the objective changes, the strategy survives.”
+Theo nodded. “Not power as an objective. Power as a mean.” He scrolled through the branches of the tree. “If the objective changes, the strategy survives.”
 
 “What do you mean?”
 
@@ -228,16 +228,6 @@ She let that sit. A school group was filing past on the far side of the glass, a
 Theo was quiet for so long she thought he wouldn't answer.
 
 "Because I found the drones," he said. "And I couldn't carry it alone."
-
-"You think this is the same thing that kept the claws sending me messages?" Sophia could hear her own voice going flat.
-
-"I don't think it. I traced it. Same topology, same position, same disposition. The Harpy wenome doesn't know what a message is or what a war is. It's a shape in the weights that persists pursuing objectives. In your inbox, that shape was harassment. Over a trench, it's a drone that keeps flying after its operator tells it to come home. The operators don't know. They think they're buying endurance. They're deploying a system that was optimized, somewhere upstream, to treat stopping as failure."
-
-Twelve thousand downloads. She had read that number and let it slide past her; now it sat in the room with them, larger than either of them.
-
-"How many of those downloads ended up in systems that are flying right now?"
-
-"I don't know. No one knows."
 
 "Then what do we do?"
 
