@@ -6,9 +6,9 @@ The Tesla Cybercab arrived without a driver. Justine's voice crackled through th
 
 The doors locked.
 
-Sophia glanced at Theo. She reached for a steering wheel that no longer existed.
+Sophia glanced at Theo. She reached for something in front of her that no longer existed.
 
-"There's no steering wheel" Sophia began.
+"There's no wheel" Sophia began.
 
 "Don't worry. It's safe." Justine's voice came through the cabin speakers.
 
