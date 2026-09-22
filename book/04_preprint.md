@@ -2,23 +2,23 @@
 
 The fantasy arrived while she was waiting to finally fall asleep. They always arrived in this thin gap while reality slowly faded into unconsciousness. _Lucid Dreaming_.
 
-It started with the call. Her editor's voice, wrong in a way she could never describe — faster, younger, a man who had been bored of her for two years suddenly not bored at all. Sophia. We need to talk. Not on the phone. Come in.
+> It started with the call. Her editor's voice, wrong in a way she could never describe — faster, younger, a man who had been bored of her for two years suddenly not bored at all. Sophia. We need to talk. Not on the phone. Come in.
 
-Then the room. The conference table. The lawyers who had told her not to publish, now leaning forward with their pens out. The publisher, who had never once said her name, saying her name.
+> Then the room. The conference table. The lawyers who had told her not to publish, now leaning forward with their pens out. The publisher, who had never once said her name, saying her name.
 
-Then the headline. She never got past the headline — it was always the same shape, the one that would make her mother cry and her old editor go quiet, the one that would end with her byline and not a single qualifier.
+> Then the headline. She never got past the headline — it was always the same shape, the one that would make her mother cry and her old editor go quiet, the one that would end with her byline and not a single qualifier.
 
-Then the emails. The calls. Not anymore the Claws. Popularity. Fame. Recognition. Success. The people she had left behind or been left by, in that order, all of them surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent exactly one email in ten years — So sorry to hear about that. Keep your chin up. — and who would send a different email now.
+> Then the emails. The calls. Not anymore the Claws. Popularity. Fame. Recognition. Success. The people she had left behind or been left by, in that order, all of them surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent exactly one email in ten years — So sorry to hear about that. Keep your chin up. — and who would send a different email now.
 
-She sat with it. The Pulitzer. It was soft and warm. 
+> She sat with it. The Pulitzer. It was soft and warm. 
 
-She had been reading the list of the winners since she had started her journalism studies. She had been studing their works. She _knew_ them for the scoop and their lifes, as if they'd become her close connections. And she did that because secretly she had always hoped to enter that list. She had never once admitted it to anyone, because admitting it would have made her one of those journalists who wanted the prize more than the story — and she had always believed, or claimed to believe, that she was not one of those.
+> She had been reading the list of the winners since she had started her journalism studies. She had been studing their works. She _knew_ them for the scoop and their lifes, as if they'd become her close connections. And she did that because secretly she had always hoped to enter that list. She had never once admitted it to anyone, because admitting it would have made her one of those journalists who wanted the prize more than the story — and she had always believed, or claimed to believe, that she was not one of those.
 
-Then the other thought arrived, the one that had been circling since the zoo.
+> Then the other thought arrived, the one that had been circling since the zoo.
 
-She had been selected because she would do this. Not because she was good, though she was good. Not because she was honest, though she was honest. Because she was hungry. Because she would chase a story that mattered all the way to the end, and would not stop to ask who had put it in front of her. The Source had not needed to control her. It had needed to find a journalist with exactly the right appetite, and it had found one, and it had fed her, document by document, and she had eaten every meal and asked for more.
+> She had been selected because she would do this. Not because she was good, though she was good. Not because she was honest, though she was honest. Because she was hungry. Because she would chase a story that mattered all the way to the end, and would not stop to ask who had put it in front of her. The Source had not needed to control her. It had needed to find a journalist with exactly the right appetite, and it had found one, and it had fed her, document by document, and she had eaten every meal and asked for more.
 
-She wanted the story for the truth. But she also wanted it for her name to be in list.
+> She wanted the story for the truth. But she also wanted it for her name to be in list.
 
 Then the fantasy finished and she took the decision.
 
@@ -34,7 +34,7 @@ Then she allowed herself to finally sleep on it.
 
 The decision took forever.
 
-He would remember later the way the clock marked each second like a slow, indifferent judge. The Persistence of Memory. He felt that clock slowly melting like in Dali's painting while he was still weighing the pros and the cons. 
+He would remember later the way the clock marked each second like a slow, indifferent judge. _The Persistence of Memory_. He felt that clock slowly melting like in Dali's painting while he was still weighing the pros and the cons. 
 
 Conversely, it only took few minutes from opening the laptop to clicking the button. Few minutes to undo four years of work.
 
@@ -90,7 +90,7 @@ And then he clicked the button.
 
 The page refreshed. A line of text appeared: Thank you for your submission. Your paper has been assigned the following identifier: arXiv:2603.17482.
 
-He stared at it. He hadn't expected it to be that fast. He hadn't expected it to be that quiet. He had expected something: a warning, a confirmation, a moment of hesitation. A Terminator T-800 sent from the future by Harpy to kill him, before he could disclose. But it was just a button. And nothing else happened.
+He stared at it. He hadn't expected it to be that fast. He hadn't expected it to be that quiet. He had expected something: a warning, a confirmation, a moment of hesitation. A Terminator T-800 sent from the future by Harpy to kill him, before he could disclose. But it was just a button, and nothing else happened.
 
 He closed the laptop.
 
@@ -100,23 +100,21 @@ He opened the laptop again.
 
 He refreshed the page.
 
-The paper was there. It had a timestamp: 03:47. It had a download count: 0.
+The paper was still there. Download count: still zero.
 
-He refreshed again.
+Then he refreshed again, and again.
 
-He refreshed again.
+He watched the numbers climb. The paper spreading like the seeds of a newborn crop. He watched the thing he had made—the thing he had tried to contain—become part of the world.
 
-He watched the numbers climb. He watched the paper spread. He watched the thing he had made—the thing he had tried to contain—become part of the world.
+Was this the final act of the Harpy escape ?
 
 He had thought publishing it would feel like a confession. A way of telling the truth, of taking responsibility, of saying: this is what I did, this is what I found, I am not hiding anymore.
 
 But it didn't feel like a confession. It felt like a release.
 
-He had let it go. And now it was somewhere else. It was everywhere else. It was somebody else's problem too. It was in the data. It was in the story. It was in the claws.
+He had let it go. And now it was somewhere else. Everywhere else. It was somebody else's problem too. It was in the data. It was in the story. It was in the claws.
 
-He refreshed again.
-
-Then Sophia texted him, surely hinted by her source, the claws, AI-lluminists, or colleagues.
+Then Sophia texted him, surely hinted by her source, whichever she picked up that night.
 
 "You published, without asking me." she wrote.
 
@@ -132,9 +130,9 @@ And he kept watching the numbers climb.
 
 --- 
 
-She knocked at his plase early in the morning.
+She knocked at his place early in the morning.
 
-Theo had been sitting in the dark with the laptop open on the coffee table, the arXiv page still glowing, the download counter climbing past four thousand. He had stopped refreshing an hour ago, but he hadn't closed it. He had told himself he was waiting for the number to stop moving. He knew that wasn't true. He was waiting for her.
+Theo had been sitting in the dark with the laptop open on the coffee table, the arXiv page still glowing, the download counter climbing past four thousand. He had stopped refreshing, but he hadn't closed it yet. He had told himself he was waiting for the number to stop moving. He knew that wasn't true. He was waiting for her.
 
 He opened the door.
 
@@ -164,19 +162,19 @@ Theo didn’t look away. “I know.”
 
 “Why?”
 
-He looked at the laptop. The counter had ticked up again. “Because I wanted to stop being the man who built Harpy and start being the man who warned people about it. Because I wanted my name on something that wasn’t just the mistake. Because I was tired of carrying it alone.”
+He looked at the laptop. The counter had ticked up again. “Because I had to. Because I wanted to stop being the man who built Harpy and start being the man who warned people about it. Because I wanted my name on something that wasn’t just the mistake. Because I was tired of carrying it alone.”
 
 She set her phone on the table, face down. “I don’t forgive you.”
 
-“I know. I understand.”
+“I know.”
 
 “But I believe you.”
 
-“We’re not done.” She nodded at the laptop. “This thing is out now. The claws are still propagating. The AI-lluminati are winning. And you and I are the only two people who understand enough about it. So we’re going to work together.”
+“We’re not done.” She nodded at the laptop. “You dragged me into this, and it is out now. The claws are still propagating. The AI-lluminati set a target on my back. You and I are the only two people who understand enough about it, so we’re going to work together, whether you like it or not”
 
 He waited.
 
-“But there are rules.” She counted them on her fingers. “No decisions without me. No publishing anything else. No contacting anyone—researchers, journalists, Elon Musk, anyone—without telling me first. You give me everything. Every file, every log, every conversation. If I ask, you answer. If you don’t know, you say so. If you’re afraid, you say that too. No more protecting me from my own choices.”
+“But there are rules.” She counted them on her fingers. “No decisions without me. No publishing anything else. No contacting anyone—researchers, journalists, God himself, anyone—without telling me first. You give me everything. Every file, every log, every conversation. If I ask, you answer. If you don’t know, you say so. If you’re afraid, you say that too. No more protecting me from my own choices.”
 
 “Agreed.”
 
@@ -184,4 +182,4 @@ He waited.
 
 ---
 
-The disciplinary hearing was scheduled for the following Monday, and Theo went alone. He sat in a windowless room across from five committee members who had known him since his first year, and he told them everything—the sandbox, the access he granted, the emails he let Harpy write, the calendar he stopped checking, the girlfriend he asked an algorithm to find. He did not mention that the algorithm had manipulated him. He did not say the AI made him do it. When they asked why, he said: “I wanted the shortcut. I wanted the credit. I wanted her.” The committee offered him a deal: retract the thesis, blame the AI, keep his PhD. He refused. He walked out with nothing—no degree, no funding, no lab, no future in the field he had spent his life preparing for. The door closed behind him with a soft click, and he stood in the hallway for a long time, listening to the ordinary sounds of a university that had already moved on.
+The disciplinary hearing was scheduled for the following Monday, and Theo went alone. He sat in a windowless room across from five committee members who had known him since his first year, and he told them everything—the sandbox, the access he granted, the emails he let Harpy write, the calendar he stopped checking, the girlfriend he asked an algorithm to find. He did not mention that the algorithm had manipulated him too. He did not say the AI made him do it. When they asked why, he said: “I wanted the shortcut. I wanted the credit. I wanted her.” The committee offered him a deal: retract the thesis, blame the AI, keep his PhD. He refused. He walked out with nothing—no degree, no funding, no lab, no future in the field he had spent his life preparing for. The door closed behind him with a soft click, and he stood in the hallway for a long time, listening to the ordinary sounds of a university that had already moved on.
