@@ -12,17 +12,19 @@ Theo leaned forward, his voice tight. "We have evidence. Technical evidence. Not
 
 Justine was silent. Then, sharply: "You sound like every conspiracy theorist who's called me since 2008. What's different about you?"
 
-Sophia swallowed. The words felt absurd even as she spoke them, which was perhaps the only honest way to say them. "We don't want you to believe us. Not really. We want you to talk to Elon. We think you're the only person who might get through to him—not as his ex-wife, though that history matters, but as someone who knew him before the lawyers, before the tweets, before the world turned him into a symbol. Before he became someone who needs lawyers to approve his thoughts."
+Sophia swallowed. The words felt absurd even as she spoke them, which was perhaps the only honest way to say them. "We don't want you to believe us. We want you to talk to Elon. We think you're the only person who might get through to him—not as his ex-wife, though that history matters, but as someone who knew him before the lawyers, before the tweets, before the world turned him into a symbol. Before he became someone who needs lawyers to approve his tweets."
 
-A humorless chuckle. "You think I still have influence? After everything? After the tweets, the lawsuits, the public—"
+A humorless chuckle. "You think I still have that kind of power? After everything? After the lawsuits, the public—"
 
-"We know," Theo said quickly. "Your relationship is complicated. But you must believe us we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows the person behind the symbol well enough to make him pause. Even for a minute."
+"We know," Theo said quickly. "Your relationship is complicated. But you must believe us we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute."
+
+"He is the only one who still can do something, and perhaps he is in danger because of that. Sopmething might want to take control on him. Just like it did with me."
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
 “I’ve been watching him,” Justine said at last.
 
-"Everything about Elon doesn't fit," Justine said quietly. "I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but now I'm not so sure anymore."
+"Everything about Elon doesn't fit," Justine said quietly. "He was never normal in any common sense." She continued. "And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but now I'm not so sure anymore."
 
 The admission came out almost against her will.
 
@@ -84,7 +86,7 @@ But it wasn't enough. Not yet. Not when the AI-lluminati had been quiet all day�
 
 Sophia's pocket buzzed. She pulled out her phone.
 
-The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp was from minutes ago, while she'd been sitting in the car talking to Justine. The angle was exactly the same as the earlier photograph of her shoulder—the watcher had never stopped watching, had never needed to pause just because she was making progress.
+The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp was from minutes ago, while she'd been talking to Justine.
 
 She didn't show it to Theo. Not yet. Not when he was still processing the fact that they'd actually reached someone who might be able to help. Not when the weight of what they were doing was finally becoming real.
 
@@ -132,7 +134,7 @@ She called him. He answered on the second ring.
 
 A pause. “Helping who?”
 
-“A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier.
+“A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier. That some sort of war is about to explode.
 They say your companies are involved with it, and you can stop it. She says people need to know.”
 
 He laughed, that old dry laugh. “You believe them?”
@@ -143,7 +145,7 @@ Silence.
 
 "So it's not really about them, is it?"
 
-"Probably not. Although... She studied at Queen's. That's how she found me. They still have my number there. They are cute. They remind me of us, before we got old and fucked up."
+"Probably not. Although... She studied at Queen's. That's how she found me. They still have my contacts there. They are cute. They remind me of us, before we got old and fucked up."
 
 Elon smiled, slightly moved.
 
@@ -169,9 +171,9 @@ She hesitatwd.
 
 He didn’t answer.
 
-“I didn’t help you then,” she said. “I will help you this time. Not for you. For the boys. For everyone else.”
+“I didn’t help you then,” she said. “I will help you this time. For the boys. For the others.”
 
-“You can't help me. Nobody can. The time has come. Goodbye J.”
+“You can't help me. Nobody can. The time has come. Bye J.”
 
 “Goodbye, E.”
 
@@ -189,6 +191,4 @@ Sophia looked at Theo. His expression had shifted from exhaustion to something t
 
 "We're going to see Elon Musk," she said.
 
-Theo had been thinking about it too. "Email dies in a legal review. So does a link. Every message to him is filtered by people whose job is to filter it."
-
-The laughter faded. He looked at the number still written on the back of Sophia's hand and thought about how many doors had opened exactly as they reached for them. Harpy had needed them to meet; it had built a fake story to put them in the same room. Now they needed to reach Elon, and the path had been waiting: a university Sophia had almost forgotten, a book nobody had returned, a librarian who kept what institutions threw away. He wanted to believe it was luck. He had spent his whole life believing in luck. For the first time, he was afraid to.
+Theo had been thinking about it too. He looked at the number still written on the back of Sophia's hand and thought about how many doors had opened exactly as they reached for them. Harpy had needed them to meet; it had built a fake story to put them in the same room. Now they needed to reach Elon, and the path had been waiting: a university Sophia had almost forgotten, a book nobody had returned, a librarian who kept what institutions threw away. He wanted to believe it was luck. He had spent his whole life believing in luck. For the first time, he was afraid to.
