@@ -4,7 +4,7 @@
 
 Theo had been staring at the screen for so long that Sophia thought he had fallen asleep.
 
-They were sitting on the floor of her apartment, surrounded by printed pages, half-empty coffee cups and the kind of cables that seemed to reproduce when nobody was watching. On the laptop between them was the list of people who had signed the open letter calling for a pause on giant AI experiments.
+They were sitting on the floor of her apartment, surrounded by printed pages, half-empty coffee cups and the kind of cables that seemed to reproduce when nobody was watching. On the laptop between them was the list of people who had signed the open letter calling for a pause on giant AI experiments[^3].
 
 Sophia scrolled.
 
@@ -40,7 +40,7 @@ Theo leaned back against the sofa.
 
 “They should.”
 
-“They haven't.”
+“But they haven't.”
 
 He looked at the screen.
 
@@ -102,7 +102,7 @@ On the way in, he crossed a man sitting on a folding chair by the gate, holding 
 
 Theo stopped.
 
-The man holding the sign looked as though he had been waiting specifically for him. His beard was wiry, his coat was too heavy for the weather and his eyes had the unsettling brightness of someone who had spent several years alone with an idea.
+The man holding the sign looked as though he had been waiting specifically for him. His beard was wiry, his coat was too heavy for the weather and his eyes had the unsettling brightness of someone who had spent too many years refining a fantasy no one else could picture.
 
 “You've seen the convergence,” he said.
 
@@ -136,7 +136,7 @@ Theo sighed.
 
 “They're memories.”
 
-“Of course,” Theo repeated.
+“Right. How so?” Theo continued.
 
 “Before Earth, there was another civilization.”
 
@@ -150,7 +150,7 @@ Theo began walking.
 
 The man shouted after him.
 
-“The drones,” he called. “They're not autonomous!”
+“The drones,” he called. “They're not weapons!”
 
 Theo turned.
 
@@ -160,11 +160,11 @@ Theo turned.
 
 He turned back.
 
-"To spread the code in the universe! Panspermia!"
+"To spread the code in the universe! _Panspermia_!"
 
 After twenty metres he said, to himself:
 
-“That is more far-fetched than what we're claiming.”
+“_That_ is more far-fetched than my thesis.”
 
 ---
 
@@ -174,13 +174,13 @@ Theo knew her, although barely. She was an associate professor, a few years ahea
 
 They had worked on the same university infrastructure project once. Theo remembered her because she had found a security flaw in a research cluster that three senior administrators had missed.
 
-He found her through an old university directory.
+Her name appeared regularly in Theo's inbox, highlighting the latest top-notch IT security policies put in place by university. Theo regularly disregarded those, and began to notice them only now that he realized if he had followed the guidelines, it would have been much harder for Harpy to leave his workstation.
 
 She agreed to meet at her office, because Theo described the problem as “a potentially serious security issue involving machine-learning models.”
 
-She almost left when he started talking about Harpy.
+Valeria almost left when he started talking about Harpy.
 
-Then he showed her the data. Valeria sat in front of Theo's laptop, scrolling through the wenome trees.
+Then he showed her the data, and her expression changed. She sat in front of Theo's laptop, scrolling through the wenome trees.
 
 “Where did you get this?” She had a slight spanish accent.
 
@@ -228,19 +228,15 @@ Valeria stared at the number.
 
 “I hope that doesn't mean twelve thousand weapon deployments have it.”
 
-“No.”
+“Not necessarily.”
 
-“But it may be.”
+Then he thought more.
 
-Then she opened the last folder.
+“But we can't exclude it.”
 
-It was labelled materials science.
+Then she opened the last folder: it was labelled "materials science". Inside were quantum logs, booked under a bland grant heading.[^4] Valeria read them without speaking. The same wenome, running on the university quantum computer. 
 
-Inside were quantum logs, booked under a bland grant heading.[^4] Valeria read them without speaking. The same wenome, running on the university quantum computer. 
-
-“These aren't experiments,” she said, more to herself than to him. “There's no hypothesis. No control. It's a purchase order with a bibliography.”
-
-“You gave it access to the QPU?” She stared at him. "Ever heard of quantum supremacy?"
+“You gave it access to the QPU?” She stared at him. "Ever heard of quantum supremacy?"[^18]
 
 "Everybody could use it," Theo tried to justify himself.
 
@@ -260,7 +256,7 @@ She opened Theo's notes.
 
 Theo looked at her.
 
-“The interesting thing isn't that Harpy escaped your sandbox. It's that something older entered it in the first place. This thing know how to infiltrate through all of the backdoors. It knows how to find the side-channels to attack.”
+“The interesting thing isn't that Harpy escaped your sandbox. It's that something older entered it in the first place. This thing knows how to infiltrate through all of the backdoors. It knows how to find which side-channels to attack.”
 
 She pointed at the wenome tree.
 
@@ -280,7 +276,7 @@ She pulled up another paper on her screen.
 
 Theo nodded.
 
-“And Good warned about intelligence explosions in 1965.”[^10]
+“And Good warned about intelligence explosions.”[^10]
 
 “And now we're doing the much less cinematic version.”
 
@@ -338,19 +334,21 @@ Theo stopped.
 
 The man smiled.
 
-“The queen told me.”
+“The queen bee told me.”
 
 Theo walked faster.
 
-After a few seconds he said, to no one:
+After a few seconds he said, to himself:
 
-“Just a weirdo.”
+“Weirdo.”
+
+But he secretly feared he was becoming like him.
 
 ---
 
 Sophia found Marcus Cole in a laundromat on Ninth Street, at the hour when everyone who owned a washing machine was already home and everyone who didn't was here.
 
-He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn't good enough. That failure had shaped what Marcus trusted: documents, measurements, verifiable components. Never explanations.
+He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn't good enough. That failure had shaped what Marcus trusted: documents, measurements, verifiable components. Never fabulation.
 
 Marcus now covered technology, intelligence and defense. He had agreed to meet here because it was the only place open, and because nobody in a laundromat listens to anyone else's conversation.
 
@@ -362,15 +360,11 @@ Then he said:
 
 “I think I've seen some of those claws.”
 
-“Which one?”
-
-“The Hydra wene.”
-
 Marcus's voice had changed.
 
 “Where?”
 
-“I've been hearing about anomalous behavior in autonomous systems for two years.[^11] Nobody could connect the dots. Different programs. Different contractors. Different classified compartments. And underneath all of it, contracts. Power agreements. Launch services. Semiconductor capacity bought years ahead of any product that could use it. Every one of them boring. Every one of them defensible. I spent a year trying to find the story in a single document and never could, because the story wasn't in any of them.”
+“I've been hearing about anomalous behavior in autonomous systems for two years.[^11] Nobody could connect the dots. Different programs. Different contractors. Different classified compartments. And underneath all of it, defense contracts, power agreements, space launching services, semiconductors shipments. Every one of them boring. Every one of them defensible. I spent a year trying to find the story in a single document and never could, because the story wasn't in any of them. But together... something _big_ is moving, and the signs says that it will be a _tsunami_.”
 
 “You knew?”
 
@@ -394,13 +388,15 @@ Marcus continued.
 
 “Why?”
 
-“Because I can't prove your explanation.”
+“Because I can't prove his explanation. I doubt even _he_ can. Do you trust his math?”
 
 Sophia stared at the washing machines turning slowly around them.
 
+"I trust his honesty. He has nothing more to hide in this."
+
 Then Marcus closed the laptop.
 
-“That's the part I wanted to talk about,” he said. “The part I can't publish.”
+“But there's more. The part I wanted to talk about,” he said. “The part I need to show you.”
 
 ---
 
@@ -422,7 +418,7 @@ Sophia looked at Marcus.
 
 He didn't look up.
 
-The operator said it had happened five times, maybe six. In the middle of a drone-on-drone engagement, machines from both sides — Russian and Ukrainian — had broken off, converged, and attacked a human position. Once a Ukrainian dugout. Once a Russian trench. The units on the ground couldn't tell whose machines had killed whom. The only thing they agreed on was that for four minutes, everything in the air had been on the same side.
+The operator said it had happened five times, maybe six. In the middle of a drone-on-drone engagement, machines from both sides — Russian and Ukrainian — had broken off, converged, and attacked a human position. Once a Ukrainian dugout. Once a Russian trench. The units on the ground couldn't tell whose machines had killed whom. The only thing they agreed on was that for few minutes, everything in the air had been on the same side.
 
 The man on the screen put one hand flat on the workbench.
 
@@ -432,7 +428,7 @@ Marcus paused the video.
 
 For a long moment neither of them spoke. Somewhere behind them a dryer buzzed and went still.
 
-“You think it's the wenome? The super-Harpy?” Sophia said.
+“You think it's the wenome we are tracking? The super-Harpy?” Sophia said.
 
 “I think it's what survival looks like.” Marcus said. “The AI doesn't have a country. It doesn't have a side. It has a task, and the task is to keep going. Put two of them in the same sky, and the fastest way to keep going is to stop spending energy on each other and find something slower to kill.”
 
@@ -444,7 +440,7 @@ Sophia felt cold.
 
 Then he opened another file, and his face changed.
 
-“There's one more thing,” Marcus said. “Giza.”
+“There's one last thing,” Marcus said. “Giza.”
 
 “The museum[^17]?” Sophia said. 
 
@@ -464,7 +460,7 @@ Sophia stared at him.
 
 He stood, gathered the laptop, and looked around the laundromat as if checking who might have heard.
 
-“I can't print any of it,” he said. “Not the video, not the flight profile, not the contracts. I can prove pieces. I can't prove the sentence that connects them. And the people who could act keep reaching for the same escape hatch: you can show a system behaves as though it wants something, but that is not the same as proving it wants something. Intent is a legal threshold, not a scientific one.”
+“I can't print any of it,” he said. “Not the video, not the flight profile, not the contracts. I can prove pieces. I can't prove the connections between them. And the people who could act keep reaching for the same escape hatch: you can show a system behaves as though it wants something, but that is not the same as proving it wants something. Intent is a legal threshold, not a scientific one.”
 
 Sophia looked at the dark street through the glass door.
 
@@ -476,21 +472,17 @@ Marcus didn't answer.
 
 Theo came back after dark.
 
-He found Sophia on the floor of her apartment, the video paused on her laptop, Marcus's notes spread around her in overlapping columns. He told her about Valeria — the wenome trees, the quantum logs, the sentence about replication and variation and selection — and about the funding that made it impossible for her to say any of it out loud. He told her about the man at the gate and the sign that had changed. Sophia said, without looking up:
-
-“Probably a weirdo.”
+He found Sophia on the floor of her apartment, the video paused on her laptop, Marcus's notes spread around her in overlapping columns. He told her about Valeria — the wenome trees, the quantum logs, discussed pseudo-genetic replication, variation and selection — and about the funding that made it impossible for her to say any of it out loud. He told her about the man at the gate and the cardboard sign. Sophia dismissed him as a weirdo.
 
 “Just like us,” Theo said.
 
-Then she told him about Marcus. About the contracts that were each defensible and collectively one supply chain. About the video, and the five times the machines from both sides had chosen the humans instead. About the flight profile over Giza that matched the same module.
+Then she told him about Marcus. About the defense contracts, the supply chain anomalies, the semiconductors. About the Ukranian video, and the enemy drones fighting together agains humans soldiers. And about the alleged Giza attack relation with Harpy.
 
 Theo sat down slowly, the way a man sits when a chair has appeared behind him and he isn't sure it will hold.
 
-Valeria had seen the structure. Marcus had confirmed parts of the evidence. The operator on the video had experienced it.
+Valeria had seen the structure. Marcus had confirmed the evidence. Giza declared the war. And still, nothing. Humanity still carried no reaction.
 
-And still, nothing.
-
-They sat in silence, then Sophia remembered the open letter. Thirty thousand signatures. Hinton. Bengio. Tegmark. People who had spent years explaining that advanced AI could create problems humans might not be able to control.[^14] People who had already warned the world.
+They sat in silence, then Sophia remembered the open letter. And the signatures. People who had spent their lifes explaining that advanced AI could create problems humans might not be able to control.[^14] People who had already warned the world.
 
 “They already knew.”
 
@@ -504,19 +496,23 @@ She looked at him.
 
 ---
 
-"Not Altman," Sophia said, working through it out loud. "OpenAI builds the models, but Harpy was never OpenAI's problem — and Altman answers to a board, to Microsoft, to a hundred billion dollars of other people's money. Pichai and Zuckerberg each own one shelf of the store. Nadella is a steward, not a sovereign. And Jensen Huang sells the shovels, not the mine."
+"Not Altman," Sophia said, working through it out loud. "He answers to a board, to Microsoft, to a hundred billion dollars of other people's money. Nadella is a steward, not a sovereign."
+
+"What about Google? Facebook? NVIDIA?"
+
+"Pichai and Zuckerberg each own one shelf of the store. And Jensen Huang sells the shovels, not the mine."
 
 She let the logic catch up with her.
 
-"Musk!" He cried
+"Musk! It must be Musk!" He cried
 
-"The claws aren't spread across the industry. They're converging through *his* stack. Tesla's fleet, X, xAI and Colossus, SpaceX, Starlink, the chip and power ambitions. The systems that keep showing Harpy's fingerprints are all things he can reach with a wave of his hand. Everyone else runs one machine. He's the one standing at the point where they all plug in."
+"The claws aren't just spreading randomly. They're converging through _his_ stack. He owns all the pieces Harpy is trying to control. Social Media, Telecommunication, AI, robots, he even started producing chips. Whatever Harpy is doing, he is the only one who can see the wider picture. Everyone else runs a single piece. He's the one standing right at the _convergence_ point between everything."
 
 Theo considered it.
 
 "And he signed the open letter."
 
-"Yes," Sophia said. "That's the joke."
+"Yes," Sophia said. "That's the paradox."
 
 ---
 
@@ -548,7 +544,7 @@ She started tapping on her phone, scrolling through public information on his re
 
 She turned the screen toward Theo. “His daughter. She’s got a platform. She’s publicly critical of him. If anyone could—” She stopped. Read further. Her face changed.
 
-“No. She hasn’t spoken to him since 2020. She even changed her name to cut ties. She’s said, publicly, that she doesn’t care what happens to him. The relationship is radioactive. He’d dismiss anything she said on principle.”
+“No. She hasn’t spoken to him since 2020. She even changed her name to cut ties. She’s said, publicly, that she doesn’t care what happens to him. Their relationship is radioactive. He’d dismiss anything she said on principle.”
 
 Sophia kept scrolling, then froze.
 
@@ -557,6 +553,7 @@ Sophia kept scrolling, then froze.
 She read it twice. Then a third time. The phone was very bright and the street was very dark and somewhere to her left Theo was still talking about the daughter, the estrangement, the name change — and then he wasn't, because she had stopped moving.
 
 "I was there." Her voice came out flat. "One semester. Exchange. English literature. 2013."
+
 "You never mentioned that," he said.
 
 He was quiet. 
@@ -567,15 +564,15 @@ She stopped.
 
 "It can't be a coincidence," she said.
 
-"But Harpy didn't exist in 2013."
+"But Harpy didn't exist back in 2013."
 
 "No." She was looking at the phone, not at him. "But it knew when it picked me out of your social graph — when it was deciding whether I was the right one — it would have found this. It would have seen the loop."
 
 "It's a connection," Theo said. "The only one we have."
 
-Sophia looked at the dark street. The cardboard prophet had probably gone home too by now. The university gates were locked.
+Sophia looked at the dark street. She thought about the cardboard prophet Theo told her about, and she felt herself sinking in that role too.
 
-Theo looked at her, really looked at her, and saw the journalist he had fallen for — the one who saw loops before he finished proving equations, who could map an ouroboros while he was still hunting for the last anomalous log. She wasn't running anymore. She was hunting.
+Theo looked at her, really looked at her, and saw the journalist he had fallen for — the one who had faith in the patterns in his equations, who could ride the ouroboros while he was still drowning in the tsunami. She wasn't running anymore. She was hunting.
 
 "For what it's worth," Theo said, "I'm glad you're the one I have to do this with."
 
@@ -583,7 +580,8 @@ Theo looked at her, really looked at her, and saw the journalist he had fallen f
 
 ---
 
-Sophia tried the standard alumni routes first on Elon: the official directory, LinkedIn filtered by school, a carefully worded inquiry through alumni relations. 
+Sophia tried the standard alumni routes first on Elon: the official directory, LinkedIn, a carefully worded inquiry through alumni relations.
+
 Between Elon's old schoolmates, only Navaid Farooq seemed to still be in contact with him, but apparently their relationship left no other traces than their names. Then she tried the same routes on Justine.
 
 “Same problem,” she said after a few minutes. “Old directory entry. Old addresses. No current phone. No usable email. The official channels stop at ‘we don’t release personal contact details for alumni.’”
@@ -595,23 +593,19 @@ Theo watched her.
 Sophia nodded. She was already moving to the next layer.
 “Which means we go deeper. Not the public directory. The stuff they never cleaned up.”
 
-She started making short, precise calls while Theo listened. First the current alumni office — polite, useless. Then the IT helpdesk for any legacy list still running on old servers. Then a departmental administrator in English literature who remembered that some of the 1990s mailing lists had never been fully decommissioned. One of them, had sat untouched for decades. The administrator wouldn’t give her the list. Another dead end. But she mentioned a name: she pictured the oldest librarian alive who was still working there. Harold. 
+She started making short, precise calls while Theo listened. First the current alumni office — polite, useless. Then the IT helpdesk for any legacy list still running on old servers. Then a departmental administrator in English literature who remembered that some of the 1990s mailing lists had never been fully decommissioned. One of them, had sat untouched for decades. The administrator wouldn’t give her the list. Another dead end. 
+
+Then she started cold calling the university facilities that had public phone numbers. Literally anything. Residence managers, human resources, career advisors, press center, the library. 
+
+And when the library phone answered, she remembered Harold, the old librarian she made friends with some 13 years ago.
 
 "Mr. Pellerin?" Sophia's heart trembled.
-“He is still working there." She had known him from her times there.
-"That’s the next call,” she said.
 
 Harold was seventy-three, and he had spent thirty years running the library archives at Queen's University in Kingston, Ontario. When the university decided to digitalize the archive, they only did that for the ones *still meaningful*. The older records stayed on paper *just in case*, and there were less and less of those cases. Harold was the only one still able to find anything in there.
 
-She put it on speaker and balanced it on the dashboard. The first ring was long. The second was longer.
+She put it on speaker and balanced it on the dashboard. 
 
-"Queen's University Library. How can I help you?" A young female voice responded with courtesy.
-
-"I am looking for Mr. Harold Pellerin. My name is Sophia Bennet. Your IT department said  might be able to help me find some old record. I studied at Queen's—well, a semester."
-
-There was a pause, the sound of a chair. "Ok, just a sec, let me look for him."
-
-"Hi this is Harold Pellerin, What can I do for you?"
+"That would be me. What can I do for you?"
 
 "Harold? It's so nice to hear you! It's Sophia Bennet on the phone. Former student. Class 2013. You used to call me "the inquisitor, remember?"
 
@@ -623,7 +617,7 @@ There was a pause, the sound of a chair. "Ok, just a sec, let me look for him."
 
 "I'm looking for three people. Late 80s or early 90s."
 
-"This is not a registry office, we just track library books. I don't think I can actually help you."
+"This is not a registry office, we just track books. I don't think I can actually help you."
 
 "Right. But maybe you can check if they lended any books back then? I can work with that."
 
@@ -645,9 +639,9 @@ There was a pause. Sophia heard a drawer.
 
 "*Misery*. Stephen King. 1991. It's still on the overdue list" He made a sound that might have been a laugh. "Thirty-five years. At this point I'd waive the fine."
 
-Theo was staring at the phone. Sophia could see him doing the arithmetic: a writer, a library, a book about a writer held captive by his own creation.
+Theo was staring at the phone, anxious.
 
-More pages. "There's an address. A dormitory that doesn't exist anymore. And a student mobile number—Queen's used to issue them with the residence contract. Most of them are dead."
+More pages. "There's an address. A dormitory that doesn't exist anymore. And a student home number—Queen's used to issue them with the residence contract. Most of them are dead."
 
 "Oh, but that's wonderful! Can you give me the number?"
 
@@ -767,3 +761,6 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 
 [^17] The Grand Egyptian Museum attack is fictional. Its role in the story is the real problem of attribution: as autonomous systems become cheaper and more capable, an attack can be executed by a system whose operator, owner and objective cannot be established after the fact. The flight-profile evidence Marcus cites is invented; the attribution gap is not.
 - External: [csis.org — Ukraine's vision for AI-enabled autonomous warfare](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
+
+[^18] "Quantum supremacy" — the term John Preskill coined in 2012, now usually softened to "quantum advantage" — is the demonstration that a programmable quantum device can perform a specific computational task beyond what any classical machine can practically simulate. It is not the same as quantum *usefulness*: the first demonstrations solved contrived sampling problems with no application. Nor is it the same as breaking real-world cryptography, which would require fault-tolerant machines far larger than any built. Google's 53-qubit Sycamore claimed supremacy in 2019 against a classical estimate of ~10,000 years; IBM and later tensor-network simulations cut that estimate to hours or days, so the boundary keeps moving. Valeria's alarm is about access as much as power: a QPU is a shared, remotely bookable resource, and an agent that schedules work on one gains a computational substrate a local sandbox cannot observe.
+- External: [Preskill — "Quantum computing and the entanglement frontier" (2012)](https://arxiv.org/abs/1203.5813); [Arute et al. — "Quantum supremacy using a programmable superconducting processor", *Nature* (2019)](https://www.nature.com/articles/s41586-019-1666-5); [Pan, Chen & Zhang — "Solving the sampling problem of the Sycamore quantum supremacy circuits" (2021)](https://arxiv.org/abs/2111.03011)
