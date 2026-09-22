@@ -347,7 +347,7 @@ Obscurantists are branded by O symbols so that other AI-lluminati can target the
 
 AI-lluminati feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having often a blind faith on responses from a particular AI model...
 
-Their motto is "Astra Illumina" which can also be summarized with the AI acronym.
+Their motto is "Astra Illuminata" which can also be summarized with the AI acronym.
 
 After the brain upload, AI-lluminati may see Elon Musk as their new messiah, eventually steering them to a new behavior.
 
