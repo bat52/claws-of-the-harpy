@@ -191,7 +191,7 @@ The message buzzed and Sophia opened it.
 
 It was Justine.
 
-"Tomorrow. 10 AM. I'll send a car. Be ready."
+"Tomorrow. 10 PM. I'll send a car. Be ready."
 
 Sophia looked at Theo. His expression had shifted from exhaustion to something that almost looked like hope—fragile, unearned, but real.
 

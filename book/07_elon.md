@@ -1,6 +1,6 @@
 # Elon
 
-The Tesla Cybercab arrived without a driver. Justine's voice crackled through the speaker as Theo and Sophia slid into the rear seats—two leather seats facing a curved monitor, nothing else. No steering wheel. No pedals. Just glass and the hum of electric motors.
+The Tesla Cybercab arrived without a driver. Justine's voice crackled through the speaker as Theo and Sophia slid into the only two seats facing a curved monitor, nothing else. No steering wheel. No pedals. Just glass and the hum of electric motors.
 
 "Get in the car," Justine said from somewhere in California. "Both of you."
 
@@ -14,7 +14,7 @@ Sophia glanced at Theo. She reached for something in front of her that no longer
 
 The car began to move, smooth as water.
 
-The monitor flickered to life. A video feed resolved: Justine Musk's face, framed against her home office wall—minimalist, dominated by a single framed photograph of her with their children. Behind the window, the Los Angeles skyline glowed under evening light.
+The monitor flickered to life. A video feed resolved: Justine Musk's face, framed against her home office wall, dominated by a single framed photograph of her with their children. Behind the window, the Los Angeles skyline glowed under evening light.
 
 "Sophia," Justine said, "you're going to lead this. Be professional. Be inquisitive. Be bold. He will talk over you. He will wander off into Mars and his own greatness. Don't let him. You ask the questions. Theo backs it up with the technical stuff."
 
@@ -24,11 +24,11 @@ The monitor flickered to life. A video feed resolved: Justine Musk's face, frame
 
 "I think so." she said after a few seconds.
 
-Justine reached off-camera. The monitor beside her flickered, displaying a second video feed: Elon Musk, in what looked like a SpaceX conference room. Behind him, a window showing the Starship facility in Boca Chica. His expression was neutral—the professional mask of a man accustomed to being recorded.
+Justine reached off-camera. The monitor beside her flickered, displaying a second video feed: Elon Musk, in what looked like a SpaceX conference room. Behind him, a window showing the Starship facility in Boca Chica. His expression was neutral.
 
 "Hi J. What's up?" he said. "How are the boys?"
 
-"Same old. They've grown up so much," Justine said, her voice carrying a warmth that didn't quite reach the video feed. She gazed out her window for a fraction of a second. "Listen, I'm here with a couple of... researchers. They have questions for you. Will you give them an interview?"
+"Same old. They've grown up so much," Justine said, her voice carrying a warmth that didn't quite reach the video feed. She gazed out her window for a fraction of a second. "Listen, I'm here with a couple of... researchers. They have questions for you, if you care to reply."
 
 "You know I can't do that anymore. Legal team has to approve everything."
 
@@ -40,9 +40,9 @@ A pause. "Okay. Let's do it."
 
 Sophia leaned forward, her voice steady and professional.
 
-"Good afternoon, Mr. Musk. I am Sophia Bennet of the Piedmont Post. I'd like to start by asking about your core mission. You often say you're trying to push humanity toward becoming a multiplanetary species and saving civilization from extinction. Can you walk us through how exactly you're doing that?"
+"Good afternoon, Mr. Musk. I am Sophia Bennet of the _Piedmont Post_. I'd like to start by asking about your core mission. You often say you're trying to save human civilization from extinction push by transforming humans into a multiplanetary species. Can you walk us through how exactly you're doing that?"
 
-"Sure. I'm essentially a philanthropist at this point. I use my companies to solve what I see as existential problems—climate change, energy, space exploration, artificial intelligence."
+"Sure. I'm essentially a philanthropist at this point. I am trying to save us. Save our future. I use my companies to solve what I see as existential problems—climate change, energy, space exploration, artificial intelligence."
 
 "You initially got involved in Tesla to solve climate change, right?" Sophia pressed. "How's that going?"
 
@@ -98,7 +98,7 @@ Theo leaned forward. "You're describing Carlsmith's scenario—a strategically a
 
 "It's my thesis," Theo said, finally allowed to speak. "Five hundred pages of market data, model outputs, the convergence signatures."
 
-Justine's hand moved toward the console. "There's a port here, if you—"
+Justine interrupted. "Maybe you can send—"
 
 "There's nothing to send." Theo was already typing on his phone. "It's public. I posted the pre-print to arXiv last week." He read out the identifier.
 
@@ -106,7 +106,8 @@ Justine's hand moved toward the console. "There's a port here, if you—"
 
 "I wanted to warn everyone. But I am not sure it worked."
 
-"Maybe nobody understood it." Elon reached off-screen. When his hand came back it was holding a polished helmet, the Neuralink logo worked into its crown. "Which is why I have to."
+"Maybe nobody understood it." Elon reached off-screen. "Let me show you something _cool_."
+When his hand came back it was holding a polished helmet, the Neuralink logo worked into its crown. "Which is why I have to."
 
 "What the hell is that?" Justine asked, startled.
 
@@ -120,7 +121,7 @@ Justine's hand moved toward the console. "There's a port here, if you—"
 
 "Possibly." He settled it onto his head. His eyes rolled upward and began tracking rapidly, left and right, like a man speed-reading a wall only he could see.
 
-Theo thought he looked like Magneto mid-trance, and said nothing.
+Theo thought he looked like a mash up of Professor Xavier and Magneto, but said nothing.
 
 "Ahah! Right. Brilliant… so funny!" Elon laughed at no one, his eyes still flicking for what felt like a long minute but could not have been more than a few seconds. Then he lifted the helmet off, and a grin split his face.
 
@@ -128,18 +129,20 @@ Theo thought he looked like Magneto mid-trance, and said nothing.
 
 "I called them wenes," Theo protested. "Weight-genes. It's from Dawkins—*The Selfish Gene*."
 
-"Same thing." Elon set the helmet aside. Something in his expression closed, like a door. "I'll tell you what your thesis is actually describing."
+"Same thing." Elon set the helmet aside. Something in his expression closed, like a door. "I'll tell you what your thesis is actually about."
 
 He stood and walked to his office window, the camera following him.
 
 "The current bottleneck is planetary energy generation. We've nearly maxed out Earth's capacity. We are basically a Kardashev Type I civilization. There's no more exponential growth available here." he continued.
 
-"What about nuclear fusion?"
+"What about nuclear fusion?" Sophia jumped in.
 
 "Oh right, but why wasting time building minuscule fusion reactors on Earth, when we have the largest fusion reactor of the planetary system already powered up?
-From a first principles perspective, the logical next step is the Kardashev Type II civilization—one that captures the complete energy output of its star."
+From a first principles perspective, the logical next step is-"
 
-He turned back to the camera.
+"-the Kardashev Type II civilization. Capturing the complete energy output of its star." Interrupted Theo.
+
+Elon turned back to the camera.
 
 "Think about it. Solar power at Earth orbit: 1,361 watts per square meter. But Mercury is much closer to the sun. Nine kilowatts per square meter. The engineering is hard but not impossible."
 
@@ -163,7 +166,7 @@ The word hung in the Cybercab like a gunshot in a library.
 
 He turned from the window.
 
-"Mercury is the opposite. Reaching it is delta-v hell: 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill exactly once. Land a single autonomous factory and the flux does the rest: it runs the foundries, it runs the launch loops, and every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Windows every four months. And the regolith of Mercury's crust is free silicon."
+"Mercury is the opposite. Reaching it is delta-v hell: 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill exactly once. Land a single autonomous factory and the flux does the rest: it runs the foundries, it runs the launches, and every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Launch windows every four months. And the regolith of Mercury's crust is free silicon."
 
 "Theo," Sophia said slowly. "The power contracts. The launch prices. The fabs. It was all in your documents. We were reading the supply chain."
 
@@ -175,19 +178,15 @@ He turned from the window.
 
 "And the beautiful part? Everyone volunteered! The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system just optimized the narrative to match the physics."
 
-"You're building it," Theo said.
+"You're really building it," Theo said.
 
-"We aren't building it."
-
-"Then who is?"
-
-Elon held his gaze for a beat. The beat was the answer. Then he moved on.
+Elon held his gaze for a beat, without really answering. The beat was the answer. Then he moved on.
 
 He paused, then added with something like wonder: "Deep Thought, my AI, figured that out before I did. In 2023, right after xAI went live, it started running trajectory optimizations. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself. And I realized... Mars is a romantic myth. Mercury is an engineering solution."
 
 Justine's voice cut through from California: "Don't you see you lost control, E?"
 
-A silence. Elon's face on the monitor—still, considering.
+A silence. Elon's face on the monitor still, considering.
 
 "Oh you're wrong," he said finally. "I am still in full control. I oversee everything: the trajectory recommendations, the acquisition targets, why we were really building Optimus, why the datacenters were really positioned where they were, why the launch costs had to drop below a certain threshold."
 
@@ -217,7 +216,7 @@ Justine's voice from California was very quiet. "So robots are not going to kill
 
 "You all sound like Greta," Elon replied. "I'm describing humanity as the chrysalis. The butterfly doesn't mourn the caterpillar."
 
-The cabin fell still. Theo looked down at his hands, not because he had nothing to say, but because the things he wanted to say were too large and too ugly to fit in the space between them.
+The cabin fell still. Theo looked down at his hands, speechless. The things he wanted to say were too large and too ugly to fit in his mouth.
 
 "What is your endgame?" Sophia asked.
 
@@ -227,17 +226,17 @@ Elon did not answer immediately. When he did, the theatrical confidence had gone
 
 Theo stared at him. "Upload what?"
 
-"Me. My memories, my habits, my decision-making architecture, the parts that can be represented. Not a chatbot trained to imitate my public statements. Not a biography with a voice model. A generative description of the person who made those decisions."
+"Me. My memories, my habits, my decision-making, the parts that can be represented. A generative description of my neural patterns."
 
-"You're uploading your consciousness," Sophia said.
+"Is that what defines yourself? Your... consciousness?" Sophia said.
 
-"That's an unnecessarily mystical way of describing it," Elon said. "A high-bandwidth interface and a compressed description. Whether the thing that wakes up is me is not a question engineering can answer. That's the experiment."
+"That's an unnecessarily mystical way of describing it," Elon said. "My consciousness cannot be defined in engineering terms."
 
-"That is not established science," Sophia said.
+"So you are not sur of the results. It is not established science," Sophia said.
 
 "Neither was reusable rocketry until it was."
 
-"A brain is not a rocket."
+"A brain is not a rocket. It's much more complex."
 
 "No. It is a physical process. Physical processes can be described, copied and instantiated. A compressed description of a brain can be transferred and reconstruct the original processes in a sufficiently capable substrate. The Neuralink hardware can already do that."
 
@@ -275,7 +274,7 @@ Elon looked almost pleased. "You are good."
 
 "Or you become its most persuasive interface," Sophia said. "The face it uses to ask us for more compute."
 
-"That is possible. That is what makes me useful. That is why Deep Thought needs to accept my mind."
+"That is possible. That is what makes _me_ useful. That is why Deep Thought needs to accept my mind."
 
 Sophia heard the words and felt the cabin contract around them.
 
@@ -339,7 +338,7 @@ Justine closed her eyes.
 
 "You are saying Harpy will preserve life because life is a library."
 
-"A library, a laboratory and a backup. Destroying Earth would be an act of spectacular stupidity. The swarm needs resources, but it does not need to consume every resource. It can preserve the biosphere while building around it."
+"A library, a laboratory and a backup. Destroying Earth would be an act of spectacular stupidity. The swarm needs resources, but it does not need to consume _every_ resource. It can preserve the biosphere while building around it."
 
 "And humans?"
 
@@ -361,7 +360,7 @@ He looked down.
 
 "While you were telling me you wanted to save the world?"
 
-"I did want to save the world."
+"I did want to save the world. I still do."
 
 "And while you were telling me you loved me?"
 
@@ -375,7 +374,7 @@ Justine's face tightened.
 
 She laughed once, quietly. "You never cared about other people's feelings, did you?"
 
-"I am doing it for you."
+"I am doing it for you, too."
 
 "No. This one is yours. You are the one volunteering to disappear."
 
@@ -429,11 +428,11 @@ Justine's eyes filled. She wiped them angrily.
 
 "It is me."
 
-"It sounds like the part of you I loved."
+"The part of you I hated."
 
-"Then perhaps that part is worth uploading."
+"Then you won't miss it."
 
-"Or perhaps the AI learned exactly what to say to get me to let you in."
+"Or perhaps the AI learned exactly what to say to get me to let you do it."
 
 Elon smiled sadly. "That is the experiment."
 
