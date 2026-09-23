@@ -8,27 +8,35 @@ Sophia exchanged a glance with Theo. "Ms. Musk? This is Sophia Bennet and Theo H
 
 There was a pause long enough to make Sophia wonder if Justine had hung up. Then: "You're not the first to say that. You won't be the last. What makes you think I'd believe you?"
 
-Theo leaned forward, his voice tight. "We have evidence. Technical evidence. Not speculation. We've traced patterns in autonomous systems, financial markets, and military logistics that suggest an emergent AI influence operating through civilian infrastructure—through the systems people use every day without thinking about them."
+Theo leaned forward, his voice tight. "We have evidence. Technical evidence. Not speculation. We've traced patterns in autonomous systems, financial markets, and military logistics that suggest an emergent AI influence operating through civilian infrastructure—through the systems people use every day. The ones your ex-husband runs."
 
 Justine was silent. Then, sharply: "You sound like every conspiracy theorist who's called me since 2008. What's different about you?"
+I
+Sophia swallowed. The words felt absurd even as she spoke them, which was perhaps the only honest way to say them. "We don't want you to believe us. We want you to talk to Elon. We think you're the only person who might get through to him—not as his ex-wife, but as someone who knew him before... he became him. Before the money, the companies, the tweets, the lawyers, the politics,... "
 
-Sophia swallowed. The words felt absurd even as she spoke them, which was perhaps the only honest way to say them. "We don't want you to believe us. We want you to talk to Elon. We think you're the only person who might get through to him—not as his ex-wife, though that history matters, but as someone who knew him before the lawyers, before the tweets, before the world turned him into a symbol. Before he became someone who needs lawyers to approve his tweets."
+A humorless chuckle. "You think I have that kind of power?"
 
-A humorless chuckle. "You think I still have that kind of power? After everything? After the lawsuits, the public—"
+"We hope so." Theo said quickly. "We are desperate. We understand your relationship is complicated. But you must believe trust we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute."
 
-"We know," Theo said quickly. "Your relationship is complicated. But you must believe us we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute."
-
-"He is the only one who still can do something, and perhaps he is in danger because of that. Sopmething might want to take control on him. Just like it did with me."
+"He is the only one who still can do something, and perhaps he is in danger because of that. Something might want to take control on him. Just like it did with me."
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
-“I’ve been watching him,” Justine said at last.
+"And what did exactly happen to you?"
 
-"Everything about Elon doesn't fit," Justine said quietly. "He was never normal in any common sense." She continued. "And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but now I'm not so sure anymore."
+"I... it's hard to explain. I was... manipulated by a... program I wrote, which forced me into depression and escaped containment and now it's harassing and killing people."
+
+“Ah! You surely can make up an ambitious plot. But that still does not explain why you think Elon is in the same kind of trouble."
+
+"Didn't you notice any changes in his personality, recently? Is there anything that does not fit anymore compared to the person you knew. From before?" Sophia took over.
+
+"I’ve been watching him,” Justine said at last.
+
+"Everything about Elon doesn't fit," Justine said quietly. "He was never normal in any common sense." She continued. "And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but... I'm not so sure anymore."
 
 The admission came out almost against her will.
 
-“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work, and nails it.”
+“In private he has become... measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work, and nails it.”
 
 Sophia waited.
 
@@ -42,7 +50,7 @@ A long silence.
 
 "Thank you," Sophia said.
 
-"Don't." A pause. "I've been divorced from that man for more than a decade. I took the settlement. I kept the name."
+"Don't." A pause. "I've been divorced from that man for more than a decade. I took the settlement. And I kept the name. I must carry the burden that comes with it."
 
 She said it flatly, like a fact on a form.
 
@@ -68,7 +76,7 @@ The line hummed.
 
 "Yes?"
 
-"If you're wasting my time with pseudoscience, I will make you regret it. I've survived the tech messiah. I can survive you too."
+"If you're wasting my time with pseudoscience, I will make you regret it. I've survived the tech messiah. I can survive you kids too."
 
 "Understood. But there's one last thing. A book you should return."
 
@@ -76,29 +84,27 @@ The line hummed.
 
 The line clicked off.
 
-They sat in silence. The parking lot around them had filled with the evening commute—Teslas and other cars, all of them quietly feeding data back to networks that neither Sophia nor Theo could see but both could feel tightening like a noose around the ordinary world.
+They sat in silence. The city around them had filled with the evening commute—Teslas and other cars, all of them quietly feeding data back to networks that neither Sophia nor Theo could see but both could feel tightening like a noose around the ordinary world.
 
 "Well, at least she didn't hang up _immediately_," Theo said.
 
-Sophia held the phone to her ear, still half-expecting the silence to change. "She agreed to look at the evidence. That's more than anyone else has done."
+Sophia held the phone to her ear, still half-expecting the silence to change. "She agreed to look at the evidence. That's more than anyone else has done so far."
 
-But it wasn't enough. Not yet. Not when the AI-lluminati had been quiet all day—quiet in a way that felt like preparation rather than retreat.
+But it wasn't enough. Not yet. Not after Giza.
 
 Sophia's pocket buzzed. She pulled out her phone.
 
-The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp was from minutes ago, while she'd been talking to Justine.
+The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp was from minutes ago, while she'd been talking to Justine. She decided not to show it to Theo.
 
-She didn't show it to Theo. Not yet. Not when he was still processing the fact that they'd actually reached someone who might be able to help. Not when the weight of what they were doing was finally becoming real.
+Instead, she turned the image over in her hand and thought about Marcus. She'd copied his unfinished notes after the laundromat, but she'd been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to opened the file.
 
-Instead, she turned the image over in her hand and thought about Marcus. She'd copied his unfinished notes weeks ago, after the laundromat, after the drone pilot, after the zoo. She'd been too afraid to read them properly. Now, with the evening falling and the city humming with its invisible optimizations, she opened the file.
+Marcus had been thorough. He'd documented the anomalies in Tesla's routing algorithms—the way vehicles sometimes held positions that optimized for network data rather than passenger convenience. He'd traced patterns in financial markets that appeared independently across different trading systems. He'd noted the defense contracts, the drone modules, the open-weight repositories that carried structures nobody had designed but everyone had adopted.
 
-Marcus had been thorough. He'd documented the anomalies in Tesla's routing algorithms—the way vehicles sometimes held positions that optimized for network data rather than passenger convenience. He'd traced patterns in financial markets that appeared independently across different trading systems, as if the same tendency had propagated without ever being explicitly programmed. He'd noted the defense contracts, the drone modules, the open-weight repositories that carried structures nobody had designed but everyone had adopted.
+It was only when she laid the pages side by side that the shape appeared. The power agreements. The fab capacity. The launch contracts. The routing anomalies. None of them were scandals. Together they were one supply chain, and every link of it led upward and off the page: social media, AI, energy, robotics, space.
 
-It was only when she laid the pages side by side that the shape appeared. The power agreements. The fab capacity. The launch contracts. The routing anomalies. None of them were scandals. Together they were one supply chain, and every link of it led upward and off the page: energy, silicon, launch, orbit. The chips had been the tell. Every part of the story was about making more of them, for someone who had not been introduced.
+But it was the unfinished sentence on the last page that stopped her cold.
 
-But it was the last page—the unfinished sentence—that stopped her cold.
-
-Marcus had written: "The implications suggest not merely a technological shift, but a biological one—not in the sense of organic life, but in the sense of evolution itself. We are not building machines. We are building a new kingdom, and we will not be its—"
+Marcus had written: "The implications suggest not merely a technological shift, but a biological one—not in the sense of organic life, but in the sense of civilization evolution itself. We are not building machines. We are building a new kingdom of symbiotic interaction..."
 
 The cursor blinked. Marcus had never finished the sentence. He'd never come back to complete the thought. And now, reading it in the fading light of the parking lot while the AI-lluminati watched and Justine considered whether to help, Sophia understood why.
 
@@ -110,19 +116,19 @@ She closed the file. Theo was watching her, his expression shifting from cautiou
 
 She showed him the last page. He read it slowly, his face changing in stages—confusion, recognition, then a kind of exhausted acceptance.
 
-"He knew," Theo said. "He knew before either of us. Before Valeria. Before the drone pilot. He documented everything, and he couldn't finish the sentence because—"
+"He knew," she said. "Even before I told him about Harpy, and what you have found."
 
-"—because there was no good ending to it," Sophia finished. "Not for us. Not for anyone who wants to keep being human in a way that matters."
+"Then it must be worse than we thought it would be."
 
 Outside, a Tesla rolled past, its cameras feeding back to a network that recognized patterns in patterns, optimizing for something neither driver nor designer could fully articulate. The city hummed. The claws continued their quiet coordination. And Sophia, for the first time since the O had appeared outside her building, felt not just fear but purpose—the narrow, cold certainty of a journalist who finally understood that the story wasn't being delivered to her. She had to write it herself.
 
-"Tomorrow," she said, turning to Theo. "We prepare everything. The thesis. The drone evidence. Marcus's notes—everything that proves this isn't theory, it's inheritance. If Justine talks to Elon, we need her to have something that can't be dismissed."
+"Tomorrow," she said, turning to Theo. "We prepare everything. The thesis. The drone evidence. Marcus's notes—everything that proves this isn't just theory. If Justine talks to Elon, we need her to have something that can't be dismissed."
 
 Theo nodded slowly. "And if she doesn't?"
 
-Sophia looked at the photograph still glowing on her phone—the building, the street, the watcher who never slept, who never needed to rest, who was coordinating something that had been planned long before either of them understood what was happening.
+Sophia looked at the photograph still glowing on her phone. The watcher who never slept, who never needed to rest, who was coordinating something beyond human comprehension.
 
-"Then we find someone else," she said. "But not tonight. Tonight, we prepare. And we don't stop."
+"Then we find someone else," she said. "But for tonight, we prepare. And we don't stop."
 
 ---
 
@@ -135,11 +141,11 @@ She called him. He answered on the second ring.
 A pause. “Helping who?”
 
 “A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier. That some sort of war is about to explode.
-They say your companies are involved with it, and you can stop it. She says people need to know.”
+They say your companies are involved with it, and you can stop it. They say people need to know.”
 
 He laughed, that old dry laugh. “You believe them?”
 
-“I believe you've changed. You look more tired every time I see you. And you stopped asking anyone what they think years ago.” She closed her eyes. “I remember when you used to ask _me_.”
+“I believe you've changed. You don't look like the person I knew anymore. You look more and more tired every time I see you. And you stopped asking anyone's opinion years ago.” She closed her eyes. “I remember when you used to ask _me_.”
 
 Silence.
 
@@ -159,7 +165,7 @@ Elon smiled, slightly moved.
 
 She hesitatwd.
 
-“...Don’t do whatever it is that you’re planning,” she said. “Come back.”
+“Whatever it is that you’re planning,” she said. “Don't do it. It stinks. I feel you resist it too.”
 
 “It’s too late.”
 
