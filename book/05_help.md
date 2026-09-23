@@ -601,7 +601,7 @@ And when the library phone answered, she remembered Harold, the old librarian sh
 
 "Mr. Pellerin?" Sophia's heart trembled.
 
-Harold was seventy-three, and he had spent thirty years running the library archives at Queen's University in Kingston, Ontario. When the university decided to digitalize the archive, they only did that for the ones *still meaningful*. The older records stayed on paper *just in case*, and there were less and less of those cases. Harold was the only one still able to find anything in there.
+Harold was sixty-two by now, and he had spent thirty-plus years running the library archives at Queen's University in Kingston, Ontario. When the university decided to digitalize the archive, they only did that for the ones *still meaningful*. The older records stayed on paper *just in case*, and there were less and less of those cases. Harold was the only one still able to find anything in there.
 
 She put it on speaker and balanced it on the dashboard. 
 
@@ -641,23 +641,130 @@ There was a pause. Sophia heard a drawer.
 
 Theo was staring at the phone, anxious.
 
-More pages. "There's an address. A dormitory that doesn't exist anymore. And a student home number—Queen's used to issue them with the residence contract. Most of them are dead."
+More pages.
 
-"Oh, but that's wonderful! Can you give me the number?"
+“There’s an address. Peterborough, Ontario. Probably her parents.”
 
-"Miss... for how much I love your voice, but I am not supposed to give personal information to strangers."
+“Probably?”
 
-"But the number is dead, right? And this particular information was supposed to have been destroyed, so if anybody checked, how could you have possibly given it to me?"
+“It's a student record, Sophia. We weren't that strict in 1991.”
 
-She sounded convincing enough, and he read it out. Sophia wrote it on the back of her hand.
+She smiled despite herself.
+
+“What else?”
+
+Harold was silent for a moment.
+
+"There are several notices were sent over the years.”
+
+He turned another page.
+
+“1996. Notice sent to the permanent address. Then another one. Returned.”
+
+“Returned?”
+
+“Moved, apparently.”
+
+“Where?”
+
+“Nothing here. Wait.”
+
+The pages moved more quickly now.
+
+“There's a forwarding address. California.”
+
+Sophia looked at Theo.
+
+“California?”
+
+“That's what it says.”
+
+“Any telephone number?”
+
+“An old one. Landline.”
+
+“Does it still work?”
+
+Harold gave a dry laugh.
+More paper.
+
+“But there's another entry.”
+
+He stopped.
+
+“1998. Someone from the library contacted her again. The book was still outstanding.”
+
+“And?”
+
+“And she gave them a number.”
+
+“What kind?”
+
+“I don't know yet.”
+
+The sound of paper.
+
+“Ah.”
+
+“What?”
+
+“Mobile.”
+
+Sophia sat up.
+
+Sophia reached for the pen in the console.
+
+“Read it.”
+
+“Miss Bennet—”
+
+“Harold.”
+
+“You know I'm not supposed to give personal information to strangers.”
+
+"But the number is surely dead, right? And how could possibly anybody know about this conversation?"
+
+“That doesn't make it legal.”
+
+“It makes it... historical.”
+
+He laughed.
+
+“You haven't changed.”
+
+“Neither have you.”
+
+A pause.
+
+“Fine. But if she answers, tell her about the book.”
+
+He read the number slowly.
+
+Sophia wrote it on the back of her hand.
+
+When he finished, she looked at the digits again.
+
+“So this is really hers?”
+
+Harold sighed.
+
+“It was hers when the university last asked.”
+
+Sophia looked at Theo.
 
 "Thank you," she said. "Really. You rock."
 
-"Don't thank me." Harold's voice changed. "You're going to call her?"
+“Don't thank me.”
 
-"Yes."
+His voice changed.
 
-"Just, tell her to return the book, will you?"
+“Tell her about the book, will you?”
+
+Sophia smiled.
+
+“I will. Bye Harold.”
+
+"Bye Bye, Inquisitor. Good luck with your historical hunt."
 
 ---
 
@@ -685,7 +792,7 @@ She looked at him.
 
 Theo said.
 
-Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. Researchers, university, newspapers, even the soldiers on the video couldn't help us. Maybe a billionaire's ex-wife can."
+Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. Researchers, university, newspapers, even the soldiers couldn't help us. Maybe a billionaire's ex-wife can."
 
 ---
 
