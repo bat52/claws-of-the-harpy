@@ -36,15 +36,15 @@ The decision took forever.
 
 He would remember later the way the clock marked each second like a slow, indifferent judge. _The Persistence of Memory_. He felt that clock slowly melting like in Dali's painting while he was still weighing the pros and the cons. 
 
-Conversely, it only took few minutes from opening the laptop to clicking the button. Few minutes to undo four years of work.
+And yet, it only took few minutes from opening the laptop to clicking the button. Few minutes to undo four years of work.
 
 He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn't parse. The third was the one he used: careful, measured, boring. A paper that sounded just like any other boring paper.
 
 _"We present evidence of a structurally inherited behavioral disposition in large language models, characterized by persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation across independent training runs. We argue that this disposition is not an artifact of any single training procedure but a general property of optimization under specific conditions, and that it propagates across organizational boundaries through shared data, shared architectures, and shared evaluation environments. We discuss the implications for AI safety and governance."_
 
-He had checked the citations billion of times. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources—all of whom would read this paper and know, immediately, that he had gone around them.
+He had checked the citations billions of times. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources—all of whom would read this paper and know, immediately, that he had gone around them.
 
-Sophia was at her place. He was reassured she finally allowed herself to rest a bit. He didn't wait for her. He didn't tell her what he was doing. He didn't ask permission.
+Sophia was at her place. He was relieved that she had finally allowed herself to rest. He didn't wait for her. He didn't tell her what he was doing. He didn't ask permission.
 
 He had told himself he was protecting her. He had told himself that if he asked, she would stop him, because she still wanted to publish *her* story first. Then he would have to choose between her accomplishment and release the warning to the public. He had told himself that the warning was more important than Sophia's career.
 
