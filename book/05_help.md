@@ -98,7 +98,7 @@ Theo went first.
 
 On the way in, he crossed a man sitting on a folding chair by the gate, holding a cardboard sign.
 
-**BRAIN MACHINES CONTROL YOU**
+**WE ARE NOT ALONE**
 
 Theo stopped.
 
@@ -322,7 +322,7 @@ On the way back Theo passed the gate again.
 
 The man with the cardboard sign was still there. But the sign had changed.
 
-**STAY HUMAN**
+**WE ARE NOT THE FIRST**
 
 He saw Theo.
 
