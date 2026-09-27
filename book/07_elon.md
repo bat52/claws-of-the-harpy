@@ -154,7 +154,7 @@ He stopped.
 
 His eyes went somewhere. Not off-screen, not to Justine's feed. Somewhere in the room that wasn't on camera. Half a second or less.
 
-"—or me," he said. "The swarm becomes self-sustaining.""
+"—or me," he said. "The swarm becomes self-sustaining."
 
 Sophia's voice was sharp. "Mars. Starship. Multiplanetary species. Your entire public narrative is a lie. You're not actually going to Mars."
 
