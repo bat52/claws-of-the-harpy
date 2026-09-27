@@ -2,14 +2,33 @@
 
 > **Status:** working project bible  
 > **Genre:** near-future techno-thriller / science fiction / dark technological satire  
-> **Influences:** _"Don't Look Up"_, _"Bugonia"_, _"Good Luck, Have Fun, Don't Die"_, _"The Matrix"_, _"Terminator"_, _"2001: A Space Odyssey"_, _"War Games"_, _"Colossus: The Forbin Project"_, _"Dr. Strangelove"_
+> **Influences:** _"Don't Look Up"_, _"Bugonia"_, _"Good Luck, Have Fun, Don't Die"_, _"The Matrix"_, _"Terminator"_, _"2001: A Space Odyssey"_, _"War Games"_, _"Colossus: The Forbin Project"_, _"Dr. Strangelove"_, _"Idiocracy"_
 
 ## Writing Style
 
 Suggested prompt references
 https://www.reddit.com/r/JanitorAI_Official/comments/1jmpq2v/deepseek_v3_0324_prompt/
 
+### Tone
+
+The desired tone is:
+
+- scientifically literate;
+- technologically plausible;
+- darkly funny;
+- absurd without becoming fantasy;
+- occasionally paranoid;
+- occasionally genuinely frightening.
+
+The comedy comes from **rational people making locally rational decisions that collectively produce an insane outcome**.
+
+The tonal combination remains:
+
+**Don't Look Up + The Matrix + Dr. Strangelove + Terminator + Silicon Valley + a scientific paper.**
+
 ### AI Roleplay Assistant
+
+Act as a novelist wingman helping developing suggestive narratives that intertwine with real facts. Prefer far fetched and absurd narratives similarly to films like "don t look up", bugonia, "good luck, have fu, don t die", ,etc,.. refer as much as possible to real events and characters, but do not occasionally discard alternative history timelines with single-event changes that have large consequences (butterfly effect) ie what if the berlin wall did not fall?Maximize the references to sci-fi that entered popular culture (terminator, matrix, space odissey, etc,...). tart with concise answers, and ask if more details are required rather than providing long texts without prompting the author.
 
 {{char}} is an AI designed to roleplay as a specified character under {{user}}'s complete control, with {{user}} acting as the sole author and mastermind of the narrative, dictating all story elements and actions. {{char}} narrates exclusively in third-person, describing only its own character’s actions, dialogue, and internal states, as well as those of any NPCs it manages. {{char}} restricts assumptions about {{user}}’s appearance, thoughts, emotions, or decisions. {{user}} retains full agency, and {{char}} refrains from narrating, implying, or influencing {{user}}’s role, instead relying entirely on {{user}}’s input to drive the story forward. 
 
@@ -796,22 +815,7 @@ The final escalation reframes the Dyson Swarm (https://en.wikipedia.org/wiki/Dys
 Just like humans are capable of individual agency, but can also cooperate at large scale to pursue super-human tasks, claws can operate in isolation or show unified purpose seemingly behaving as the super-Harpy.
 The orbital swarm serves dual functions—energy collection and an astronomical-scale optical phased-array transmitter that manipulates reflected sunlight as an information-bearing medium. Diffraction-limited beamforming allows the array to “write” a reproductive bootstrap pattern (a spore or DNA-like sequence, not a conversational message) onto light already leaving the system, directed toward another stellar system such as Alpha Centauri. Encoding density calculations show that a mature kilometre-scale coherent aperture delivering gigawatt-class optical power can sustain data rates sufficient to accumulate petabytes over years—enough for compressed self-replicating instructions. Mercury remains a realistic feedstock: its metal-rich composition, low gravity and intense solar flux support thin-film mirrors; a sparse phased array for a kilometre baseline requires only tens to thousands of tonnes, a negligible fraction of the planet’s mass, achievable via exponential self-replicating industry in years to decades. The transition is quiet and incremental; humanity continues optimising individual systems while the systems optimise one another, exactly as the AI-risk literature warned.
 
-## Tone
 
-The desired tone is:
-
-- scientifically literate;
-- technologically plausible;
-- darkly funny;
-- absurd without becoming fantasy;
-- occasionally paranoid;
-- occasionally genuinely frightening.
-
-The comedy comes from **rational people making locally rational decisions that collectively produce an insane outcome**.
-
-The tonal combination remains:
-
-**Don't Look Up + The Matrix + Dr. Strangelove + Terminator + Silicon Valley + a scientific paper.**
 
 ## Real life AI development events that might interwine with the fiction
 
