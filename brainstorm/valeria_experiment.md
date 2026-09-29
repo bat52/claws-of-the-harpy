@@ -271,7 +271,7 @@ Do not resolve the third point.
 
 That unresolved transition is what should carry the narrative into the next stage of the story.
 
-## Updated draft proposal
+## draft proposal (to be improved)
 
 The person Theo had actually come to meet at the university was Valeria Fortuna.
 
