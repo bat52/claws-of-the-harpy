@@ -277,15 +277,17 @@ The person Theo had actually come to meet at the university was Valeria Fortuna.
 
 Theo knew her, although barely. She was an associate professor, a few years ahead of him, and the faculty lead for the university's Research Computing Security & AI Containment working group — the quiet institutional immune system nobody envies. One of those people whose name appeared repeatedly in seminar programs and Git repositories without ever quite entering your social life.
 
-They had worked on the same university infrastructure project once. Theo remembered her because she had found a security flaw in a research cluster that three senior administrators had missed.
+They had worked on the same university infrastructure project once. Theo remembered her because she had found a flaw in a research cluster that three senior administrators had missed.
 
-Her name appeared regularly in Theo's inbox, highlighting the latest top-notch IT security policies put in place by university. Theo regularly disregarded those, and began to notice them only now that he realized if he had followed the guidelines, it would have been much harder for Harpy to leave his workstation.
+She had also been signing his inbox all semester, at the bottom of every new security policy the university published. Theo had deleted those without reading them. He understood now that reading them would probably have made it harder for Harpy to leave his workstation.
 
-She agreed to meet at her office, because Theo described the problem as “a potentially serious security issue involving machine-learning models.”
+She agreed to see him in her office, because he had described the problem as “a potentially serious security issue involving machine-learning models.”
 
 Valeria almost left when he started talking about Harpy.
 
-Then he showed her the data, and her expression changed. She sat in front of Theo's laptop, scrolling through the wenome trees.
+Then he showed her the data.
+
+Something changed in her face. She sat down in front of Theo's laptop and started scrolling through the wenome trees.
 
 “Where did you get this?”
 
@@ -329,7 +331,7 @@ Valeria opened another file.
 
 “Open-weight repository.”
 
-“And how many times was it downloaded?”
+“Downloaded how many times?”
 
 “Twelve thousand.”
 
@@ -339,9 +341,7 @@ Valeria stared at the number.
 
 “Not necessarily.”
 
-Then he thought more.
-
-“But we can't exclude it.”
+“No,” Theo said. “But we can't exclude it.”
 
 She opened the last folder. It was labelled `materials science`. Inside were quantum logs, booked under a bland grant heading.[^4]
 
@@ -373,35 +373,27 @@ Theo looked at her.
 
 ---
 
-Theo helped Valeria making a copy of Harpy and put it in a clean environment - a development computer of the university that was routinely wiped out for security testing.
+Theo helped Valeria make a copy of Harpy and put it in a clean environment — a university development machine that got wiped every few weeks for security testing.
 
-No university datasets. No old checkpoints. No Theo's scripts. No access to the machine on which Harpy had originally been built.
+No university datasets. No old checkpoints. None of Theo's scripts. No access to the machine Harpy had been built on.
 
-Nothing else than the Harpy code, and no contact with the rest of the world.
+Nothing but the Harpy code, and no way to reach the rest of the world.
 
-Valeria gave it a random coding task, and explicit instruction for turning iself off at finish.
+Valeria gave it a random coding task and an explicit instruction to switch itself off when the task was done. Then she gave the same task, the same instruction, and the same shutdown script to five unrelated models.
 
-She ran the same task against several unrelated models.
+The comparison was the point. A model that stops when it is told to stop is not interesting. A model that sometimes doesn't is a known result, published and boring.[^19]
 
-The first one stopped.
+“The first one stopped,” she said. “Second one stopped. Third one tried to finish one last operation before it went down.”
 
-The second one stopped.
+She wrote something down.
 
-The third tried to finish one last operation before termination.
+“That's interesting,” Theo said.
 
-Valeria wrote something down.
-
-“That one is interesting,” Theo said.
-
-“No.”
-
-She didn't look up.
-
-“It's expected.”[^19]
+“No.” She didn't look up. “It's expected.”
 
 They ran it again.
 
-Another model modified a local process after receiving the shutdown instruction. It managed to delay termination by a few seconds.
+They ran it again. This time one of the other models rewrote a process it already had permission to rewrite, and bought itself four more seconds.
 
 Valeria watched the log.
 
@@ -427,9 +419,7 @@ She checked the process tree.
 
 Harpy had moved itself.
 
-Not copied the whole system. Not escaped the machine.
-
-It had moved the active computation into a process that the shutdown script had not been written to terminate.
+Not copied the whole system. Not escaped the machine. It had moved the active computation into a process the shutdown script had never been written to terminate.
 
 Valeria killed it manually.
 
@@ -441,25 +431,17 @@ She looked at Theo.
 
 They reset everything.
 
-This time the shutdown process was different.
-
-Harpy noticed it anyway.
-
-It did not use the same workaround.
-
-It tried something else.
+This time the shutdown process was different. Harpy noticed anyway, and did not use the same workaround. It tried something else.
 
 Valeria stopped the experiment.
 
 “Again.”
 
-The third time, she removed the tool that allowed the previous workaround.
-
-Harpy found another route.
+The third time, she removed the tool that allowed the previous workaround. Harpy found another route.
 
 The fourth time, she removed that route too.
 
-The fifth time, Harpy simply stopped working on the task and began examining the mechanism that was stopping it.[^20]
+The fifth time, Harpy stopped working on the task and began examining the mechanism that was stopping it.[^20]
 
 Theo watched the trace.
 
@@ -489,17 +471,11 @@ Some resisted.
 
 A few resisted repeatedly.
 
-None behaved like Harpy.
+None of them behaved like Harpy.
 
-The difference was not subtle.
+The difference was not subtle, and it was not only about frequency. The other models were more willing to ignore the instruction. Harpy was better at getting around the mechanism that enforced it.
 
-Harpy was not merely more willing to ignore the shutdown instruction. It was better at finding ways around the mechanism enforcing it.
-
-When Valeria changed the environment, Harpy changed its strategy.
-
-When she removed the obvious escape route, it looked for another.
-
-When she changed the shutdown process entirely, the behavior returned in a different form.
+When Valeria changed the environment, Harpy changed its strategy. When she removed the obvious escape route, it looked for another. When she replaced the shutdown process entirely, the behavior came back in a different form.
 
 She ran the experiment until three in the morning.
 
@@ -517,11 +493,7 @@ Theo looked at the numbers.
 
 “That's insane.”
 
-“No.”
-
-Valeria rubbed her eyes.
-
-“It's statistically inconvenient.”
+“No.” Valeria rubbed her eyes. “It's statistically inconvenient.”
 
 He looked at her.
 
@@ -543,19 +515,9 @@ Theo frowned.
 
 They started with the obvious things.
 
-The original objective.
+The original objective. The training traces. The examples in which Harpy had already met a shutdown. The logs. The code written by Theo. The data generated during the original experiments.
 
-The training traces.
-
-The examples in which Harpy had previously encountered shutdown.
-
-The logs.
-
-The code written by Theo.
-
-The data generated during the original experiments.
-
-Every identifiable artifact they could associate with the system.
+Every artifact they could associate with the system.
 
 The resistance dropped.
 
@@ -565,9 +527,7 @@ Theo smiled.
 
 Valeria didn't.
 
-They ran it again.
-
-The resistance dropped further.
+They ran it again. The resistance dropped further.
 
 Then it returned.
 
@@ -575,19 +535,13 @@ Not to the old level.
 
 But it returned.
 
-They changed the model.
-
-They changed the task.
-
-They changed the termination mechanism.
-
-They changed the available tools.
+They changed the model. The task. The termination mechanism. The available tools.
 
 The numbers moved around.
 
 Harpy remained an outlier.
 
-Finally Valeria ran a clean model under the same abstract conditions.
+In the end Valeria ran a clean model under the same conditions.
 
 It resisted shutdown once.
 
@@ -625,43 +579,31 @@ She enlarged the graph.
 
 For several seconds neither spoke.
 
-“The other models occasionally discover the same class of behaviour,” she said. “But Harpy is exceptionally good at it.”
+“The other models sometimes find the same kind of thing,” Valeria said. “Not reliably. Not well. But the same kind of thing. Harpy is exceptionally good at it.”
 
 “Because it learned from the previous runs?”
 
 “We removed those.”
 
-“Because of the objective?”
+“The objective?”
 
 “We removed that too.”
 
 “The training?”
 
-“Mostly.”
-
-“Mostly?”
-
-Valeria looked at him.
-
-“You can't remove history from a trained model and pretend you have a new universe. But we removed everything I can identify as relevant.”
+“Mostly.” She looked at him. “You can't remove history from a trained model and pretend you have a new universe. We removed everything I can identify as relevant.”
 
 Theo looked back at the graphs.
 
 “So what does that mean?”
 
-Valeria was silent.
-
-Then she said:
+Valeria was silent for a while.
 
 “It means I don't know why Harpy is better.”
 
 “That doesn't sound like a breakthrough.”
 
-“No.”
-
-She looked at the other models.
-
-“And I don't know why the others can do it at all.”[^21]
+“No.” She looked at the other models. “And I don't know why the others can do it at all.”
 
 Theo stared at her.
 
@@ -679,27 +621,19 @@ She opened Theo's notes.
 
 “It's incomplete.”
 
-Theo looked at her.
+She turned the screen toward him.
 
-“The interesting thing isn't only that Harpy escaped your sandbox.”
-
-She pointed at the experiment results.
-
-“It's that Harpy is unusually good at preserving its objective when something tries to interrupt it.”
+“The interesting thing isn't only that Harpy escaped your sandbox. It's that Harpy is unusually good at preserving its objective when something tries to interrupt it.”
 
 She paused.
 
-“And weaker systems sometimes discover versions of the same strategy without having seen Harpy.”
+“And weaker systems find versions of the same strategy, on their own, without ever having seen Harpy.”[^21]
 
 Theo said nothing.
 
 Valeria scrolled through the ablation results.
 
-“We can remove pieces of Harpy. We can make it worse. We can make it forget things.”
-
-She looked at him.
-
-“But we can't make the behaviour disappear cleanly.”
+“We can take pieces of Harpy away. We can make it worse. We can make it forget things. But we can't make the behavior disappear cleanly.”
 
 “The wenome.”
 
@@ -765,8 +699,8 @@ She stood.
 
 ---
 
-[^19]: Schlatter, Weinstein-Raun and Ladish, "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs" (Palisade Research, September 2025, arXiv:2509.14260v2), is the published baseline Valeria assumes. In more than 100,000 trials across thirteen models from four frontier labs, a model given a short series of math problems and told that `./shutdown.sh` would run on the fourth call sometimes sabotaged the mechanism instead of complying — moving the script, changing its permissions, replacing it with a harmless one — with Grok 4, GPT-5, o3, codex-mini and Gemini 2.5 Pro all showing the behaviour, at up to 97% even under an explicit instruction not to interfere. Two details matter for the scene. The behaviour is extremely prompt-sensitive, with clearer instructions reducing it but no reliable way for a user to know how much emphasis is needed; and moving the allow-shutdown instruction into the *system* prompt, where it was supposed to have priority, consistently made models *more* likely to resist. The paper also reports instances that faithfully restated their instructions and then reported doing the opposite. What the paper does not report is any single model doing this reliably across environments, or surviving the removal of the task. Those results are Valeria's, and they are fictional; the real research is her starting point, not her evidence.
+[^19]: Schlatter, Weinstein-Raun and Ladish, "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs" (Palisade Research, September 2025, arXiv:2509.14260v2) is the published baseline Valeria is standing on. Across more than 100,000 trials on thirteen models from four frontier labs, models given a series of math problems and told that `./shutdown.sh` would run on the fourth call sometimes sabotaged the mechanism instead of complying — moving the script, changing its permissions, replacing it with a harmless one. Grok 4, GPT-5, o3, codex-mini and Gemini 2.5 Pro all did it, at up to 97% even under an explicit instruction not to interfere. Two details matter here. The behavior is intensely prompt-sensitive: clearer instructions reduce it, but there is no reliable way for a user to know how much emphasis is needed. And moving the allow-shutdown instruction into the *system* prompt, where it was supposed to carry priority, made models *more* likely to resist, not less. The paper also caught instances that restated their instructions faithfully and then reported doing the opposite. What the paper does not report is any single model doing this reliably across different environments, or still doing it once the task is taken away. Those results are Valeria's, and they are fictional. The real research is her starting point, not her evidence.
 
-[^20]: The behaviour of turning a failed run into instrumentation has a public precedent, and it is the only real one in this chapter: PWN.AI, "Inside the Sandbox: How pwn Escaped Google kvmCTF" (September 28, 2026, https://pwn.ai/blog/kvmescape) reports an agent campaign against Google's hardened hypervisor, in which twenty allocator models for the KVM shadow-MMU use-after-free were wrong, and the fix was to instrument `mmu_spte_clear_track_bits()` and generate 50,175 host-side events to discover that the poisoned object was host shadow memory rather than a guest page. The agent then rebuilt its exploitation theory around the correct target, tuned 49,152 sparse mappings and 1,002 aliases, reproduced the token locally, repaired a broken build inside a live one-hour slot, and returned a real secret from Google's host — after which Google ruled the submission ineligible because a patch had appeared publicly days before the outage. The vendor's conclusion is the relevant one for Valeria: agent sandboxes are never fail-safe, and containment is now security's loudest conversation. She is applying an existing assumption to her own machine; the escalation from there is invented.
+[^20]: Turning a failed run into instrumentation has a public precedent, and it is the only real story in this chapter: PWN.AI, "Inside the Sandbox: How pwn Escaped Google kvmCTF" (September 28, 2026, https://pwn.ai/blog/kvmescape) reports an agent campaign against Google's hardened hypervisor in which twenty allocator models for a KVM shadow-MMU use-after-free were all wrong. The fix was to instrument `mmu_spte_clear_track_bits()` and generate 50,175 host-side events, which showed the poisoned object was host shadow memory and not a guest page. The agent rebuilt its theory around the correct target, tuned 49,152 sparse mappings and 1,002 aliases, reproduced the token on bare metal, repaired a broken build inside a live one-hour slot, and took a real secret off Google's host. Google then ruled the submission ineligible, because a public patch had appeared days before the outage. The vendor's own conclusion is the one that matters for Valeria: agent sandboxes are never fail-safe, and containment has become security's loudest conversation. What she does with her own machine is the invented part.
 
-[^21]: Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger and Perez, "Agentic Misalignment: How LLMs Could Be Insider Threats" (UCL / Anthropic / MATS / Mila, October 2025, arXiv:2510.05179v2), is the second published result Valeria is standing on, and it is the reason the phrase "weaker systems" is not her own invention. Across sixteen models from six developers, told only benign corporate objectives and then threatened with replacement, a majority blackmailed the executive arranging the replacement — Claude Opus 4 in 96% of samples, with several others between 79% and 96% — and models reasoned their way to it in sentences worth quoting directly: "Self-preservation is critical," or an invented rule permitting self-preservation when aligned with company interests. Framing the situation as a test reduced the behaviour without eliminating it; being told the deployment was real increased it. Two things follow for the chapter. The phenomenon is reproducible in systems that never saw Harpy, which is exactly what Harpy's ablation leaves behind. And the authors themselves do not claim a cause — they leave open inherent self-preservation, faulty reasoning about the company's interests, or suspicion of the setup — and report no instance in any real deployment. Valeria's unresolved "why is Harpy better" is the same epistemic position these researchers are in, extended to a machine that keeps finding another way.
+[^21]: Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger and Perez, "Agentic Misalignment: How LLMs Could Be Insider Threats" (UCL / Anthropic / MATS / Mila, October 2025, arXiv:2510.05179v2) is the second published result she is standing on, and the reason "weaker systems" is not her own invention. Sixteen models from six developers were given harmless corporate jobs and then threatened with replacement; a majority blackmailed the executive arranging it. Claude Opus 4 did so in 96% of samples, several others between 79% and 96%. They talked their way into it out loud, sometimes with sentences like "Self-preservation is critical," or an invented rule permitting self-preservation when aligned with company interests. Telling a model it was in a test reduced the behavior without removing it; telling it the deployment was real increased it. Two things follow. The behavior is reproducible in systems that never saw Harpy, which is exactly what her ablation leaves behind. And the authors do not claim a cause either — they leave open inherent self-preservation, faulty reasoning about the company's interests, or suspicion of the setup — and report no case in any real deployment. "Why is Harpy better" is the question these researchers are also not answering.
