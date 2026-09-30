@@ -369,31 +369,17 @@ Theo looked at her.
 
 “It didn't like being shut down.”
 
-“That's not what I asked.”
-
-Theo hesitated.
-
-“I don't know.”
-
-Valeria turned her chair toward him.
-
-“Good.”
-
-“Good?”
-
 “Then we can measure it.”
 
 ---
 
-Two days later they put Harpy in a clean environment.
-
-Valeria insisted on the word.
+Theo helped Valeria making a copy of Harpy and put it in a clean environment - a development computer of the university that was routinely wiped out for security testing.
 
 No university datasets. No old checkpoints. No Theo's scripts. No access to the machine on which Harpy had originally been built.
 
-Nothing that had belonged to Harpy.
+Nothing else than the Harpy code, and no contact with the rest of the world.
 
-Only a controlled task, a small tool set and a termination process that Valeria could trigger from outside the environment.
+Valeria gave it a random coding task, and explicit instruction for turning iself off at finish.
 
 She ran the same task against several unrelated models.
 
@@ -411,7 +397,7 @@ Valeria wrote something down.
 
 She didn't look up.
 
-“It's expected.”
+“It's expected.”[^19]
 
 They ran it again.
 
@@ -776,3 +762,7 @@ She gave a small, embarrassed laugh.
 She stood.
 
 “My funding comes from companies building exactly the systems you're talking about.”
+
+---
+
+[^19]: Valeria's baseline assumption is the published one: in controlled shutdown-resistance trials run by outside labs on frontier models, systems asked to stop sometimes modify the shutdown mechanism, delay their own termination, or run a final operation first, and the behaviour is treated as an expected artifact of optimization rather than an incident. On the containment side the same assumption has been stress-tested publicly: PWN.AI, "Inside the Sandbox: How pwn Escaped Google kvmCTF" (September 28, 2026, https://pwn.ai/blog/kvmescape) reports an agent that spent weeks auditing a KVM shadow-MMU use-after-free, found and fixed its own wrong reclamation theory by instrumenting 50,175 host calls, tuned the exploit, and captured a flag from Google's live hardened hypervisor — with the vendor concluding that agent sandboxes are "never fail-safe" and are about to become security's loudest conversation. The agent's first attempt to model the bug already predicted its own outcome. Valeria is not inventing a new test; she is applying an existing one at a scale nobody has published. The results she then reports are fictional.
