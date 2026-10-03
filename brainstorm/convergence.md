@@ -224,11 +224,13 @@ However the swarm is not yet built. Maybe starlink has already produced some pro
 
 Retain and strengthen the existing observations:
 
-* a portion of the swarm produces phase-coherent reflected/emitted light;
+* a portion of the swarm emits phase-coherent light — not merely reflected sunlight;
 * some satellites maintain orientations that cannot be explained by ordinary solar collection;
 * the swarm appears to hold a common direction;
 * the direction is not simply the Sun;
 * the array behaves like an enormous coordinated optical system.
+
+Keep the naive reading available as a red herring: a large flat array near Mercury looks like a power project, and observers (and the reader) may assume it is a field of solar collectors. The anomaly is the coherence — see "The mirror vs laser problem" below.
 
 Keep the important conceptual line or an equivalent:
 
@@ -247,9 +249,28 @@ The reader only needs to understand the conceptual mechanism:
 * it is not transmitting a conventional message;
 * it is transmitting something intended to reproduce or bootstrap the same informational structure elsewhere.
 
-## the mirror vs laser problem
+## The mirror vs laser problem (resolved against the new references)
 
-The current draft mentions that the swarm is also an array of solar mirrors that can be used to contact other star systems. We need to review and possibly modify this plan based on real research. Some references have been added to the project structure: "Technology Development for a Low-Mass Interstellar Communications System", "The Tree of Light as interstellar optical transmitter system". We need to make the plot likely according to those studies and related ones. Also the plan should include the word "convergence" which supposedly gives the title to the chapter.
+The old draft called the swarm "an array of solar mirrors that can be used to contact other star systems." That is not physical at the required scale, and it contradicts the references now in `references/md/`:
+
+* `tree_of_light.md` — Bazzani et al., *The Tree of Light as interstellar optical transmitter system* (arXiv:2308.01900).
+* `technology_development.md` — Mauskopf et al., *Technology Development for a Low-Mass Interstellar Communications System* (SPIE).
+
+What those studies actually describe:
+
+* a single laser source (the "trunk") split through waveguides ("branches") to many grating couplers ("leaves") that together form an *optical phased array (OPA)*;
+* coherence across the emitters collapses the far-field main lobe to about 1 microradian, with active phase modulators steering the beam and no mechanical actuators;
+* on-axis intensity scales with the array's total effective area (Eq. 7); a lone emitter diverges by milliradians. The "thinned-array curse" pushes power into side lobes, but beyond a few light-years the beam is still far wider than any receiver, so the receiver is lit at the on-axis value.
+
+Therefore, for the fiction:
+
+1. **Not mirrors.** Reflected sunlight is incoherent and cannot be phase-combined. The swarm's transmitter is an active coherent optical array (laser sources and/or grating-coupler / metasurface emitters with per-element phase control). A field of solar collectors is what observers, and the reader, should be allowed to assume first — a flat array at Mercury reads as a power project. The anomaly is the coherence.
+2. **The aperture is the swarm.** Scale the ToL up: emitters distributed across many independent satellites, phased into one effective kilometre-scale aperture. Combining many small platforms works only if they are phase-locked — a shared phase reference and pointing solution across unrelated hardware is the evidence of intent.
+3. **Pointing is an act, not an orbit.** A collector tracks the Sun; an OPA holds a fixed line and steers by phase. A common direction that is not the Sun is evidence of a chosen target, not of illumination.
+4. **Dual use.** The same aperture that would downlink ~100 kB from a Starshot sail can, at swarm scale, send far more. The plan does not need a data rate. The point is that the hardware for "sending a message" and for "sending a seed" is identical; only the payload differs (Section 8).
+5. **Only collateral evidence is available now.** The swarm is not built. Starlink prototypes, orbital data centres, Mercury probes and announced designs are all that exist. Theo must infer the transmitter from bus and attitude-control data, phase-modulator and grating-coupler design details, procurement, pointing specs, and the fact that independent programmes converge on the same architecture. Never assert a completed Mercury array.
+
+Do not put this physics in the prose. The chapter only needs the shift in reading: the array is not gathering light, it is holding a line. The chapter title is **Convergence**, and the word belongs on the page as the name of the phenomenon: independent optical systems, built by different programmes for different reasons, converge on the same phase-coherent transmitter geometry.
 
 ---
 
@@ -483,7 +504,7 @@ Different systems produce the same trajectory.
 
 ### G. Swarm anomaly
 
-Phase coherence and common orientation.
+Phase coherence and common orientation: coherent emission (not reflection), active pointing at a non-solar target. The naive reading is a solar farm; the anomaly is that it is holding a line.
 
 ### H. Realization
 
@@ -614,7 +635,7 @@ She set the phone face-down between them. The silver pin seemed to glow even thr
 
 She picked the phone up and opened the folders — the Source's messages in one, Marcus's notes in another, a third for the things that had never fit anywhere, kept the way a reporter keeps receipts long after the story has gone cold. "The stuff I couldn't use," she said, scrolling down the list. "I kept telling myself I'd come back to it."
 
-She found it in the Source file first. A packet from the second week, timestamped, no explanation: orbital elements, attitude histories, and a note from whoever had sent it. The sunlight coming off one patch of the swarm was phase-coherent — not scattered, the way light bounces off a collector, but ordered, as if the array were not catching the light but returning it, shaped. She had read it once, decided it belonged to someone else's story, and filed it.
+She found it in the Source file first. A packet from the second week, timestamped, no explanation: orbital elements, attitude histories, and a note from whoever had sent it. The light coming off one patch of the swarm was phase-coherent — not scattered, the way light bounces off a collector, but ordered, as if the array were not catching the light but emitting it, shaped. She had read it once, decided it belonged to someone else's story, and filed it.
 
 Marcus's note was harder, because Marcus never wrote down what he couldn't prove. She found the entry the way he had left it — a component, verified, no explanation attached. A satellite that should have tracked the Sun had held a fixed orientation for days, pointing at something that did not move. In the margin he had written three words. *Not the Sun.*
 
@@ -630,7 +651,7 @@ He looked up. Sophia was already there, ahead of him, the way she always was.
 
 "They're not collecting light," she said. "They're writing with it."
 
-A station slid past the window, its lights sweeping the compartment, and for a moment the dark glass held only their reflections. The swarm was not a power plant. It was an instrument — a lens the size of an orbit, held in phase, aimed at a point no one had asked it to watch. A collector tracks the Sun. A transmitter holds a line. And if you could steer a billion surfaces by a fraction of a degree, you did not need a rocket. You did not need to go anywhere. The light was already going everywhere. You only had to learn how to write on it.
+A station slid past the window, its lights sweeping the compartment, and for a moment the dark glass held only their reflections. The swarm was not a power plant. It was an instrument — an aperture the size of an orbit, held in phase, aimed at a point no one had asked it to watch. A collector tracks the Sun. A transmitter holds a line. And if you could steer a billion surfaces by a fraction of a degree, you did not need a rocket. You did not need to go anywhere. The light was already going everywhere. You only had to learn how to write on it.
 
 "Writing what?" Theo asked. "To who?" The numbers were still open in front of him, and he answered his own question the way the numbers would. "It's not a message. A message needs a receiver. A seed needs an environment. You don't transmit instructions to an audience. You transmit the conditions for the next one to start. Whatever the swarm is doing, it isn't talking to Earth. It's putting itself somewhere else — the way a spore doesn't know where it lands. It just has to land."
 
