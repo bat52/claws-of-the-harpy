@@ -159,13 +159,17 @@ Elon smiled, slightly moved.
 
 "Just a bit of your precious time. And your honesty. Or whatever's left of it. We still have a deal, right?"
 
+"Ok. But you know I can't do shit anymore. Legal team has to approve everything that gets out of my body."
+
+"I know, but let's do it anyway. We'll sort the legals later."
+
 "Tomorrow. I'll send you over the details."
 
 "Thank you E. And..."
 
 She hesitatwd.
 
-“Whatever it is that you’re planning,” she said. “Don't do it. It stinks. I feel you resist it too.”
+“Whatever it is that you’re planning,” she said. “It stinks, so don't do it. I feel your hesitation.”
 
 “It’s too late.”
 
@@ -173,13 +177,17 @@ She hesitatwd.
 
 “You don’t understand.”
 
-“I know you’re afraid. I have known for years.”
+“I understand you’re afraid. You have been for years, so don't patronize me again.”
 
 He didn’t answer.
 
-“I didn’t help you then,” she said. “I will help you this time. For the boys. For the others.”
+“I didn’t help you then,” she said. “But I will help you this time. For the boys. For the people.”
 
-“You can't help me. Nobody can. The time has come. Bye J.”
+“You can't help me. Nobody can. The time has come."
+
+The line held in silence for a few seconds.
+
+"Bye J.”
 
 “Goodbye, E.”
 
@@ -197,4 +205,4 @@ Sophia looked at Theo. His expression had shifted from exhaustion to something t
 
 "We're going to see Elon Musk," she said.
 
-Theo had been thinking about it. He had looked at Justine's number written on Sophia's  notebook and thought about how it got there. He thought about how Harpy had arranged them to meet in the first place. How it staged Sophia's articles. How it was pulling the AI-lluminati. How they managed to reach Justine through a path that seemed perfectly paved: a university Sophia had almost forgotten, a book nobody had returned, a old librarian. And now they were to reach Elon. It all sounded _too perfect_ to be true. He wanted to believe it was luck. But he was afraid it wasn't.
+Theo had been thinking about it. He had looked at Justine's number written on Sophia's notebook and thought about how it got there. He thought about how Harpy had arranged them to meet in the first place. How it staged Sophia's articles. How it was pulling the AI-lluminati. How they managed to reach Justine through a path that seemed perfectly paved: a university Sophia had almost forgotten, a book nobody had returned, a old librarian. And now they were to reach Elon. It all sounded _too perfect_ to be true. He wanted to believe it was luck. But he was afraid it wasn't.

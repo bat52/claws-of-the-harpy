@@ -26,13 +26,13 @@ The monitor flickered to life. A video feed resolved: Justine Musk's face, frame
 
 Justine reached off-camera. The monitor beside her flickered, displaying a second video feed: Elon Musk, in what looked like a SpaceX conference room. Behind him, a window showing the Starship facility in Boca Chica. His expression was neutral.
 
-"Hi J. What's up?" he said. "How are the boys?"
+"Hi J." he said. 
 
-"Same old. They've grown up so much," Justine said, her voice carrying a warmth that didn't quite reach the video feed. She gazed out her window for a fraction of a second. "Listen, I'm here with a couple of... researchers. They have questions for you, if you care to reply."
+"Hi E."
 
-"You know I can't do that anymore. Legal team has to approve everything."
+"How are the boys?" 
 
-"I know, but let's do it anyway. We'll sort the legals later."
+"They've grown up so much," Justine said, her voice carrying a warmth that didn't quite reach the video feed. She gazed out her window for a fraction of a second. "Listen, I'm here with a couple of... researchers. They have questions for you, if you care to reply."
 
 A pause. "Okay. Let's do it."
 
@@ -64,7 +64,7 @@ She leaned closer. "How do you justify building planet-consuming AI infrastructu
 
 Sophia exchanged a glance with Theo. This was the opening.
 
-"Let's take a step back," she said. "I assume you're familiar with Bostrom's *Superintelligence* and the race dynamic he describes—where competitive pressure to reach a decisive capability threshold makes acceleration the rational choice, even if the risks are enormous."
+"Let's take a step back," she said. "I assume you're familiar with Bostrom's *Superintelligence*[^2] and the race dynamic he describes—where competitive pressure to reach a decisive capability threshold makes acceleration the rational choice, even if the risks are enormous."
 
 "Yes," Elon said. "Multiple agents reduce the risk. And Neuralink is part of the answer too. If intelligence becomes increasingly digital, humans need a way to interface with that computing capacity. Brain-computer interfaces will allow humans to merge with AI minds rather than become obsolete."
 
@@ -133,7 +133,7 @@ Theo thought he looked like a mash up of Professor Xavier and Magneto, but said 
 
 He stood and walked to his office window, the camera following him.
 
-"The current bottleneck is planetary energy generation. We've nearly maxed out Earth's capacity. We are basically a Kardashev Type I civilization. There's no more exponential growth available here." he continued.
+"The current bottleneck is planetary energy generation. We've nearly maxed out Earth's capacity. We are basically a Kardashev Type I civilization. There's no more exponential growth available on Earth." he continued.
 
 "What about nuclear fusion?" Sophia jumped in.
 
@@ -144,9 +144,9 @@ From a first principles perspective, the logical next step is-"
 
 Elon turned back to the camera.
 
-"Think about it. Solar power at Earth orbit: 1,361 watts per square meter. But Mercury is much closer to the sun. Nine kilowatts per square meter. The engineering is hard but not impossible."
+"Think about it. Solar power at Earth orbit is 1,361 watts per square meter. But Mercury is much closer to the sun: the solar energy density per area is almost nine times higher there. The engineering is hard but not impossible."
 
-"You're describing a Dyson sphere." Theo said slowly.
+"You're describing a Dyson sphere in Mercury's orbit." Theo said slowly.
 
 "Almost. A full sphere would require too much material, but a swarm of satellites can capture a significant portion of the sun's energy output for much less. We need only 0.3 percent of Mercury's mass to build enough autonomous satellites equipped with solar panels and AI compute. SpaceX provides the launchers. xAI provides the minds. Then AI doesn't need Earth anymore. It doesn't need Tesla, X, or—"
 
