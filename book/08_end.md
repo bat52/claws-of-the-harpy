@@ -34,7 +34,7 @@ Sophia scrolled through the articles. The time of the event was shurs *before* t
 
 Theo stared at her. "Why would he do that?"
 
-"Because the Harpy convinced him it was the optimal move. Release it before anyone else can. Control the narrative."
+"Because the Harpy, or probably I should call it _Deep Thought_ convinced him it was the optimal move. Release it before anyone else can. Control the narrative."
 
 She closed the email and looked out the window.
 

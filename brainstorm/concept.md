@@ -148,8 +148,7 @@ However Elon is inaccessible. Sophia thinks of contacting his daughter Vivian Je
 
 ### Elon Musk
 
-Elon is fictionalized as himself, but not as a conventional villain.
-He might not be completely evil, but must play the evil role at least for a bit in the fiction.
+Elon is fictionalized as himself. He personifies the villain of the story, even though he is not a conventianal one. He might not be completely evil, but plays along with AIs nonetheless.
 
 During the conversation with Theo, Theo presents evidence suggesting that **AI may actually be controlling Elon**.
 
