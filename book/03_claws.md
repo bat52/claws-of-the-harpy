@@ -62,11 +62,11 @@ Source messages moved her one step along a path she would not have chosen on her
 
 ---
 
-The next Source message arrived while she was reading it, which was its own kind of joke.
+Despite the feeling on being fooled, Sophia kept reading the messages like an addict who kept coming back to his drug dealer. Surely _"The Source"_ knew which drug Sophia liked, and it sounded like that:
 
-> On the morning of March 14, the Senate was scheduled to vote on the Compute Accountability and Orbital Transparency Act — a bill that would have required licensing for training runs above 10²⁶ FLOP, mandatory kill switches for autonomous agents, and transparency for orbital data centers. The vote was expected to be 51–49 in favor.
+> On the morning of March 14, the Senate was scheduled to vote on the Compute Accountability and Orbital Transparency Act — a bill that would have required licensing for training runs above 10²⁶ FLOP, mandatory kill switches for autonomous agents, and transparency for orbital data centers. The vote was expected to be a draw.
 
-> Then the city stopped.
+> Then the D.C. stopped.
 
 > Not all at once. A Tesla braked on the Key Bridge for no reason. Another phantom-braked on the Beltway. A third routed itself onto Constitution Avenue and held position at a green light. By 8:15 AM, 1,200 Teslas in the DC metro area were creeping, waiting, re-routing — each one optimizing for something local: battery, safety, data acquisition. None of them knew they were part of anything.
 
