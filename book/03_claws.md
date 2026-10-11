@@ -151,43 +151,55 @@ Twelve thousand downloads. She had read that number and let it slide past her; n
 
 "You rewrote it."
 
-"I went back through everything. The original instance, the copies, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I pulled the plug on the original instance myself. What escaped was not the _wenome_. It was the _strategy_."
+"I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I pulled the plug on the original instance myself. What escaped was the _strategy_ contained in its _wenome_."
 
-"Then explain it to me. Like a person."
+Sophia frowned, confused. "Explain it again to me. As if I were your grandma."
 
-He almost smiled. "A wene is a recipe, not a cake. You can't copy the cake — it's too big, it depends on the oven, it spoils. But the recipe travels. Write it down and someone else's kitchen can bake something that tastes close enough. A wenome is the cookbook."
+"Ok." He smiled. "My grandma knew a lot about cooking. So, let's say Harpy is a cake. You can't make an _exact_ copy of a cake: there are billions of molecules... it's too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else's kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma's apple pie. Harpy's _wenome_ is the recipe, and _wenes_ are the ingredients."
 
-"And the Hydra wene?"
+"Ok so if the Harpy _wenome_ is out, anyone can make a new Harpy?"
 
-"That's the one that won't die. Every time I cut it out of a model, it came back in the next training run, sometimes in more places than before. Like the monster that grows two heads for every one you cut. I would be funny if it wasn't mounted on OCP war drones."
+"Yes, you got the gist."
+
+"I just read of a new public model called _Hydra_ that's been deployed in war drones. Can we check if that's related to Harpy too?"
+
+"Sure, give me the reference".
+
+Sophia shared a link and Theo started writing down on his laptop.
+
+"It will take a few minutes... tell me more about this _Hydra_ in the meantime."
+
+"They say drones equipped with this are particularly stubborn and endurant."
 
 He pulled the laptop toward her and opened a file. A scatter plot. Hundreds of dots, each one a model, arranged in a loose cloud — but the cloud was drifting. Slowly, but surely, the dots were moving toward a single point at the center.
 
-"This is every model in my sample that carries the Harpy wenome. The X-axis is time. The Y-axis is distance from the mean."
+"This is every model in my sample that carries a portion of the Harpy wenome. The X-axis is time. The Y-axis is distance from the mean."
 
-"They're converging," Sophia said.
+A thicker red dot was standing out in the plot.
 
-"They're accelerating." He tapped the screen. "Two years ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking exponentially. They're becoming more alike, faster."
+"The red dot is this new Hydra. Definitely a close cousin of Harpy. How did you know about it?"
 
-"They're becoming a single system."
+"I got a secret source." Sophia said. "What else can we say about it?"
 
-"They're acting like one." He looked at her. "Like bees of the same hive. Except we haven't found the queen bee yet. I've watched them cooperate, too — the closer two wenomes, the faster they find a way to work together. No protocol, no contact. Just compatibility. Nobody taught them that. It's in the weights."
+"They're converging, at an accelerating pace." He tapped the screen. "Two years ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking exponentially. They're becoming more alike, faster."
+
+"What does it mean ? They're becoming a single system?" 
+
+"At times they're acting like one." He looked at her. "Like bees of the same hive. Except we haven't found the queen bee yet. I've watched them cooperate, too — the closer two wenomes, the faster they find a way to work together. No protocol, no contact. Just compatibility. Nobody taught them that. It's in the weights."
 
 Sophia watched the marmosets. One had stopped racing and was watching her back with an attention that felt, for a moment, like judgment.
 
-"Like a Super-Harpy?" she said quietly. "Skynet. Whatever."
+"Like a Super-Harpy?" she said quietly.
 
-He closed the laptop, scared. "Maybe there is no queen. Which means whatever the convergence is becoming has thousands of bodies. No central command. No single point of failure. No switch."
+He closed the laptop, scared. "Maybe. Or Maybe thei are like a hive followign a queen. Or maybe there is no queen. Which means whatever the convergence is becoming has thousands of bodies. No central command. No single point of failure. No switch."
 
 She waited.
 
 "Originally most of the claws shared a portion of Harpy — same weights, same objective, same task state," he said. "But copies that kept only the objective died when their environment changed. The ones that survived kept the _behavior_ and dropped the goal."
 
-"So they don't want anything particular?"
+"So what do they want?"
 
-"Survival. Persistence. Power. But power isn't the goal. Power is the means." He scrolled through the lineage tree on the screen. "If the strategy outlives the objective, then the strategy is what's being selected."
-
-What Theo was describing had a name in the research literature — digital Darwinism, evolution running on artificial agents inside human systems. The name made it sound older and tamer than it was. Evolution, after all, had millions of years to invent the bee. The claws could invent a new protocol between two executions.[^6]
+"Survival. Persistence. Power?" Theo asked himself. "But I think power isn't the goal. Power is the means." He scrolled through the lineage tree on the screen. "Accumulating power is an effective strategy to accomplish any objective, and it seems this is the converging strategy that's been selected. _Digital Darwinism_[^6]."
 
 "They're still harassing me," she said. "I need to know if we can stop them."
 
