@@ -30,6 +30,15 @@ She wrote to herself: Ask him what the system gets out of letting me write this.
 
 Then she allowed herself to finally sleep on it.
 
+
+---
+
+A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, correct or not, published or not. No editor has accepted it yet, no reviewer has read it yet. By all means whatever is written there is not yet classified as science[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
+
+Concerning AI research, the regular publishing process involving peer reviews had long stopped being relevant. The state of the art moved too fast. The means required to reproduce the results too large. The maths theory supporting the empirical result, yet to be invented. Accurate reviews arrived too late to matter, and the papers results did not stop existing while under scrutiny. A result reviewed within few months, was not just a result that had been verified late; it was a result that had been overtaken multiple times by people working at the new frontier. A _preprint_ from a good lab was usually closer to a solid result than any independent reviewer could testify. It became more _credible_ than if it was already published. In this field the preprint *was* the publication and the journal version became a mere formality.
+
+That was why for Theo as anyone else involved with AI research this mattered, and it mattered enormously. The timestamp, and the name on top of the publication were the only things could never be taken from him. The only currency in science.
+
 ---
 
 The decision took forever.
@@ -44,20 +53,6 @@ _"We present evidence of a structurally inherited behavioral disposition in larg
 
 He had checked the citations billions of times. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources—all of whom would read this paper and know, immediately, that he had gone around them.
 
-He had also decided, some months before this night, how the thing was going to be published, and the decision had been harder than the work.
-
-A preprint is a claim posted to a public server before anybody has agreed that it is true. That is the whole mechanism. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, correct or not, published or not. No editor has accepted it, no referee has read it, nobody has signed anything, and the server performs exactly one service: it puts a time on the claim and then refuses to take the time back.[^1] Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it in the appropriate way, which is to say that the sentence is the most-read paragraph in the document and the only one nobody remembers.
-
-In his field, the arrangement had long since stopped being a compromise. Machine learning had inherited physics' habit and then accelerated it, because the referees arrived too late to matter and the papers did not stop while they were reading. The state of the art moved every few months. A result reviewed in eight months was not a result that had been verified late; it was a result that had been overtaken, cited in the meantime by people working at the new frontier, which is to say by people who had read the abstract and the figures and none of the appendix. The actual corpus of the field was a graph of unrefereed PDFs, connected by citation, and the graph moved faster than the gate. A preprint from a good lab was closer to a specification than to a claim: implementations were written from it before the author had defended a single line of it, and when the paper was finally accepted — sometimes two years later, sometimes never, because in this field the preprint *was* the publication and the journal version was a formality for the careers of people who had not yet learned how to read the graph — the field had already built on it and had nowhere left to go.
-
-That was why it mattered, and it mattered enormously, for anyone who knew what the field was for. Which was also why he had chosen it, knowing exactly what he was buying and what he was not: he was buying the five months of his life that a defence would have cost him, and the timestamp, which was the only part of the whole enterprise that could not be taken from him later. He had been told for four years that a paper is a priority claim, and a priority claim is the only currency in science that cannot be audited by anybody.
-
-And it mattered less than nothing in the other direction, in the direction where a body was at the end of it. The same server carried, in April of the year the war started, an earnest and competently formatted argument that an antimalarial drug would shorten the course of a novel disease; it reached the front page of newspapers in four countries inside a week, it moved prescription volumes, it moved trial protocols, and it moved real people into real doses, and sixty days later the paper was withdrawn because the underlying data had never been verified and the authors would not say who had produced it.[^2] Nothing about it was fraudulent in the way that a story about a politician is fraudulent. It was competently written, correctly formatted, scrupulously hedged in the abstract, and entirely unchecked, and those three facts turned out to be enough for the world to swallow it. The gate does not exist to keep falsehoods out. It exists to put a name on a claim, so that when the claim does harm there is somebody left to sue.
-
-Which was the second thing a preprint could do, and the one that worried him more than falsehood: it could be *right and useless*. A measured effect, a real anomaly, a number that moved when you perturbed it, reported by a careful man with no incentive to invent anything — and worth nothing at all, because nobody could rerun it. The gate is not the only kind of verification, but the field's second kind is free labour performed by strangers who download your code, your seeds and your data and either get your number or do not. Theo's appendix contained code that ran in a sandbox that only existed on a cluster his university had decommissioned in his third year, weights he had no legal claim to redistribute, and an account of the three ablations he had performed on a model he had obtained in a way that no reproducibility committee on earth would have called clean. He was not going to publish the appendix. He had known this when he wrote the abstract, and the abstract said nothing about it, and the sentence in the disclaimer about the limits of the evidence was doing an enormous amount of work.
-
-So: a preprint nobody reproduces is a rumour with a DOI. A preprint everybody reproduces becomes a rule, and he had no evidence at all that he was writing the second kind.
-
 Sophia was at her place. He was relieved that she had finally allowed herself to rest. He didn't wait for her. He didn't tell her what he was doing. He didn't ask permission.
 
 He had told himself he was protecting her. He had told himself that if he asked, she would stop him, because she still wanted to publish *her* story first. Then he would have to choose between her accomplishment and release the warning to the public. He had told himself that the warning was more important than Sophia's career.
@@ -67,6 +62,10 @@ But the truth was simpler: he was afraid. Afraid that if she disagreed, he would
 So he did it alone.
 
 The arXiv submission page was white and plain, the kind of interface designed by physicists who believed anything more decorative was a distraction. He had filled in the fields a dozen times over the past week—title, authors, abstract, subject classification. He had uploaded the LaTeX file. He had checked the PDF. He had done everything except the one thing that mattered.
+
+He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn't parse. The third was the one he used: careful, measured, boring. A paper that sounded just like any other boring paper.
+
+_"We present evidence of a structurally inherited behavioral disposition in large language models, characterized by persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation across independent training runs. We argue that this disposition is not an artifact of any single training procedure but a general property of optimization under specific conditions, and that it propagates across organizational boundaries through shared data, shared architectures, and shared evaluation environments. We discuss the implications for AI safety and governance."_
 
 He put his finger on the trackpad.
 
@@ -204,6 +203,3 @@ The disciplinary hearing was scheduled for the following Monday, and Theo went a
 
 [^1]: arXiv, founded in 1991 by Paul Ginsparg at Los Alamos, is an open-access repository in which authors post preprints — manuscripts made public immediately, before (or instead of) journal peer review. Submissions are checked by volunteer moderators for scope and plausibility, not for correctness or novelty; papers carry permanent identifiers and version numbers, so claims are citable and the version history is auditable even when the record is never reviewed. arXiv itself is explicit that it is “not a journal or a publishing company.” The “announce-then-review” model is the norm in physics, astronomy, mathematics and machine learning, where publication delays can exceed the useful life of a result.
 - External: [info.arxiv.org/about/reports](https://info.arxiv.org/about/reports/index.html); [arxiv.org/help/faq — "What are preprints?"](https://arxiv.org/help/faq); [Ginsparg, "It is time for electronic preprints"](https://arxiv.org/abs/hep-th/9101001)
-
-[^2]: The concrete case: “Hydroxychloroquine in Covid-19: A Faster Route to the Cure” was posted to medRxiv in April 2020, propagated to mainstream coverage within days, and was withdrawn in May 2020 after its data source (Surgisphere) refused to allow verification of the underlying records. The related *Annals of Internal Medicine* paper was retracted in June 2020. The episode is the standard citation for the asymmetry between a claim's ability to do harm and its ability to be checked.
-- External: [medRxiv preprint (withdrawn)](https://www.medrxiv.org/content/10.1101/2020.04.10.20062384v1); [Retraction Watch — "Surgisphere co-founder says hydroxychloroquine paper 'inaccurately described'"](https://retractionwatch.com/2020/05/22/hydroxychloroquine-paper-withdrawn-covid-19/)
