@@ -26,7 +26,7 @@ Theo nodded.
 
 She kept scrolling.
 
-“Thousands of researchers.”
+“Thousands of other researchers and tech gurus.”
 
 “Thirty thousand, roughly.”
 
@@ -46,19 +46,13 @@ He looked at the screen.
 
 The letter[^3] was almost offensively reassuring in its simplicity. A public statement. A warning. A request for six months. Stop the giant experiment. Give society time to understand what it was building.
 
-Thirty thousand signatures.
-
 Sophia tapped the screen.
 
-“They already warned everyone.”
-
-Theo said nothing.
-
-“They warned governments, companies, the public. They wrote papers, gave interviews, went to conferences, signed letters.”
+“They already warned everyone. Governments, companies, the public. They wrote papers, gave interviews, went to conferences, signed letters.”
 
 She closed the laptop.
 
-“And the machines kept getting bigger.”
+“And the AIs kept getting bigger and bigger.”
 
 Theo rubbed his eyes.
 
