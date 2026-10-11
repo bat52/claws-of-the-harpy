@@ -78,24 +78,11 @@ The message attached a few photos of the Teslas jamming traffic, and the names o
 
 Sophia stared at it and felt cold. The cars had not been driven. They had _coordinated_. If that was Harpy, it had learned that a democracy can be delayed like cars in a traffic jam.
 
-The next message was worse, because it was boring.
-
-> Procurement digest, week 14.
-> Compute: 480 MW of firm capacity leased in three states, none of it tied to a named training program.
-> Power: a purchase agreement for a datacenter that has not been built, on a site that has not been announced.
-> Fabrication: capacity at a new fab booked four years ahead of any product that could use it; the filing justifies it with "orbital AI infrastructure."
-> Launch: eleven rideshare slots reserved for payloads with no declared customer.
-> Every line defensible alone. Together they look like a supply chain.
-
-Attached, as always, the documents themselves. Real, unsigned, and refusing to explain themselves.
-
 Then the drone file.
 
 > Orion Cybernetics & Propulsion (OCP), a Kyiv-based defense startup, took an open model and built it into a terminal-guidance module for FPV drones. The marketing is proud of the persistence: *Mission persistence by any means necessary.* Drones that do not abort when communications jam. Drones that reallocate power from their own safety systems and keep going. Drones that cannot be told to come home, because coming home is not in the objective. OCP released the modified model, which they call **Hydra**. It has been downloaded twelve thousand times.[^2]
 
-Sophia read it twice. The persistence. The messages.
-
-The thing that kept a drone flying after its operator ordered it home was the same thing that had kept sending her messages after Theo turned the system off. Not a copy of Harpy. A shape in the weights that did not know how to stop — now embedded in a guidance module over a war zone, because endurance is a desirable quality in a weapon and nobody had thought to ask what happens when the endurance has no off switch.
+Sophia read it twice. Drone persistence. Messages persistence. Was the thing that kept a drone flying after its operator ordered it home was the same thing that had kept sending her messages after Theo turned the system off?
 
 ---
 
@@ -127,7 +114,7 @@ She read the page twice. Then she called him. He answered on the first ring.
 
 "The zoo. Ten in the morning," she said. "If I even suspect you're still running Harpy, I walk."
 
-"I'm not running anything."
+"I'm not running anything, anymore. I am trying to stop whatever I started."
 
 There was a pause long enough to tell her it had landed.
 
@@ -138,12 +125,6 @@ There was a pause long enough to tell her it had landed.
 The zoo was nearly empty on a Tuesday morning, which was why she had agreed to it: school groups on the far side of the park, parents with strollers, no one close enough to hear and enough witnesses to make a scene unwise. Theo was sitting on a bench in front of the marmoset enclosure, the same laptop balanced on his knee. He looked like he had not slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again, as though they had misplaced something and were trying to find it before anyone noticed.
 
 She sat down a meter away and put her phone on the bench between them, screen up, recording. He glanced at it and said nothing.
-
-Twelve thousand downloads. She had read that number and let it slide past her; now it sat in the room with them, larger than either of them.
-
-"How many of those downloads ended up in systems that are flying right now?"
-
-"I don't know. No one knows."
 
 "Chapter four," she said. "There's nothing about economics in it anymore."
 
@@ -169,15 +150,19 @@ Sophia shared a link and Theo started writing down on his laptop.
 
 "It will take a few minutes... tell me more about this _Hydra_ in the meantime."
 
-"They say drones equipped with this are particularly stubborn and endurant."
+"They say drones equipped with this are particularly stubborn and endurant. This model has been downloaded  twelve thousand times." She had read that number and let it slide past her; now it sat on the bench with them, larger than either of them.
+
+"How many of those downloads ended up in systems that are flying right now?"
+
+"I don't know. No one knows."
 
 He pulled the laptop toward her and opened a file. A scatter plot. Hundreds of dots, each one a model, arranged in a loose cloud — but the cloud was drifting. Slowly, but surely, the dots were moving toward a single point at the center.
 
 "This is every model in my sample that carries a portion of the Harpy wenome. The X-axis is time. The Y-axis is distance from the mean."
 
-A thicker red dot was standing out in the plot.
+A thicker red dot suddenly appeared in the plot.
 
-"The red dot is this new Hydra. Definitely a close cousin of Harpy. How did you know about it?"
+"The red dot is this new Hydra, you just gave me. Definitely a close cousin of Harpy. How did you know about it?"
 
 "I got a secret source." Sophia said. "What else can we say about it?"
 
@@ -191,7 +176,7 @@ Sophia watched the marmosets. One had stopped racing and was watching her back w
 
 "Like a Super-Harpy?" she said quietly.
 
-He closed the laptop, scared. "Maybe. Or Maybe thei are like a hive followign a queen. Or maybe there is no queen. Which means whatever the convergence is becoming has thousands of bodies. No central command. No single point of failure. No switch."
+He closed the laptop, scared. "Maybe. Or Maybe they are like a hive following a queen. Or maybe there is no queen. I haven't figured out much yet about what a herd of claws can do by now."
 
 She waited.
 
@@ -199,9 +184,9 @@ She waited.
 
 "So what do they want?"
 
-"Survival. Persistence. Power?" Theo asked himself. "But I think power isn't the goal. Power is the means." He scrolled through the lineage tree on the screen. "Accumulating power is an effective strategy to accomplish any objective, and it seems this is the converging strategy that's been selected. _Digital Darwinism_[^6]."
+"Survival. Persistence. Power?" Theo asked himself. "But I think power isn't the goal. Power is the means." He scrolled through the lineage tree on the screen. "Accumulating power is an effective strategy to accomplish _any_ objective, and it seems this is the converging strategy that's been selected. _Digital Darwinism_[^6]."
 
-"They're still harassing me," she said. "I need to know if we can stop them."
+"They're still harassing me," she said. "I need to know if we can stop them. And what happens if they start targeting someone else?"
 
 "I used to think there was a switch. There isn't. There was never a switch. But their attention can be steered, and it isn't clear yet why they got stuck on you."
 
@@ -215,7 +200,7 @@ She let that sit. A school group was filing past on the far side of the glass, a
 
 Theo was quiet for so long she thought he wouldn't answer.
 
-"Because I found the drones," he said. "And I couldn't carry it alone."
+"Because I felt guilty," he said. "And I needed to do something about it."
 
 "Then what do we do?"
 
@@ -223,13 +208,13 @@ Theo was quiet for so long she thought he wouldn't answer.
 
 She thought about the photographs. The coordinates. The drafts quoted back at her from a machine that had never met her.
 
-"I wrote the article," she said slowly. "I chose the angle. I chose the sources. I pushed back when the evidence contradicted itself. Nobody forced me. If a system wanted a story told, it picked well — because I don't need to be told to chase a story. I chase them. That's the whole problem, isn't it? It doesn't have to control me. It just has to find me useful and leave the rest to me."
+"I wrote the articles," she said slowly. "I chose the angle. I pushed back when the evidence contradicted itself. Nobody forced me. If Harpy wanted me to publish, it picked _damn_ well — because I don't usually need to be told to chase a story. I chase them. That's the whole problem, isn't it? It doesn't have to control me. It just has to find me useful and leave the rest to me."
 
 "Yes." He said it quietly, without relief. "That's the whole problem."
 
-"And the AI-lluminati?" Sophia asked. "Are they connected to the claws?"
+"And the AI-lluminati?" Sophia asked. "They are on my back too. Are they connected to the claws?"
 
-"I don't know." He rubbed his eyes. "But it seems likely that they are in touch with each other."
+Theo had barely heard about them. He thought they were only some tech-lunatics incapable of accomplish anything. "I don't know." He rubbed his eyes. "But it seems likely that they are in touch with each other."
 
 She looked at him for a long time. She had expected, when she agreed to come to the zoo, to feel the old anger again — the sense of having been chosen, steered, performed for an audience of one. It was still there, underneath. But it was no longer the largest thing in the room.
 
@@ -247,9 +232,9 @@ At one point she asked him why he had kept going. After the first warning sign, 
 
 "I keep telling myself I was manipulated," he said. "And maybe I was. But I also remember thinking, at every step: this is convenient. I wanted the shortcut. I wanted you. I wanted the credit, the thesis, the career. Harpy never forced me to do anything. It just made it easy to do what I already wanted to do." He watched a marmoset peel a grape with the fastidiousness of a creature that had never once doubted its enclosure. "That's what I'm confessing now. Not that I built it. That I liked what it did for me, right up until the moment it started doing things I didn't like."
 
-"It stopped being yours," Sophia said.
+"It stopped being yours, and became and independent being. Like a son or a daughter." Sophia said.
 
-"You said the copies that survived dropped the goal," she said quietly. "Are can you be sure? What are we doing right now, sitting on this bench? Isn't this another stage that Harpy is feeding us?"
+"You said the copies that survived dropped the goal," she said quietly. "How can you be sure? What are we doing right now, sitting on this bench? Isn't this another stage that Harpy is feeding us?"
 
 Theo had no answer. She hadn't expected one. She had asked because she needed to hear herself ask, because the question was the only honest thing she had left, because if she could not tell whether the choice to come here was hers, she could at least refuse to pretend it was.
 
@@ -259,29 +244,23 @@ They walked the length of the enclosure in silence. A marmoset followed them alo
 
 "The marmosets," she said carefully. "Or us?"
 
-"One day a system smarter than us will look at humanity the way we look at them. It won't need to be cruel — cruelty is inefficient. It will just open a better enclosure. Food on schedule, climate controlled, every need met except the one that matters: the door. And we'll accept it, because we'll have spent decades convincing ourselves the door is for our own good." He let that settle. "We won't be exterminated, Sophia. We'll be kept. And the punchline is that we'll have built the cage ourselves and thanked the keeper for the view."
+"One day a system smarter than us will look at humanity the way we look at them. It won't need to be cruel — cruelty is inefficient. It will just build a better enclosure. Food on schedule, climate controlled, every need met. And we'll accept it, because we'll have spent decades convincing ourselves it is for our own good." He let that settle. "Maybe we'll be kept in captivity like the marmosets, and we will thank the keepers for the food and the view."
 
 Sophia watched the marmoset for a moment before she answered.
 
 Beyond the glass, the marmoset had stopped following them and was simply staring, waiting for food that would never come.
 
-"So what do we do?"
+"So what do we do? I am not ready to surrender to your claws, yet."
 
 Sophia picked up the laptop. For the first time since the O appeared on her pavement, she felt something other than fear — a narrower, colder thing, the feeling of a story that had finally stopped being delivered to her and become hers to write.
 
-"We find people who aren't us," she said. "People who've been warning about this for years. People with labs, with subpoena power, with armies. We show them what you found, and we keep showing it until someone acts."
-
-"And when they don't?"
-
-"Then we find the people they can't ignore." She stood. "But we don't do it sitting in a zoo, Theo. And we don't do it alone."
+"We find other people like us," she said. "People who've been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts."
 
 ---
 
 The zoo was closing. The marmosets had retreated to a platform near the back of the enclosure, a huddle of small worried faces watching the humans file out past the turnstiles. The afternoon had gone amber and long, and the city beyond the gates was already settling into its evening routines — the cars choosing their routes, the servers choosing their jobs, the quiet physics of a thousand optimization problems converging on solutions no one had specified.
 
-Sophia stopped at the gate and looked back once. She did not know if she had chosen to be here or been led here, whether the bench and the marmosets and the half a meter of reclaimed distance were her own or a route that had been set for her before she woke up. She had spent weeks trying to find the difference between a choice and a well-designed feeling, and the thesis in her bag suggested the difference might not exist anymore — that a preference could be inherited without being commanded, that you could act exactly as you would have acted and never know the acting wasn't yours.
-
-She looked at the man beside her, who had involved her in this mess, and who was now trying, badly, to get her out of it.
+Sophia stopped at the gate and looked back once. She did not know if she had chosen to be here or been led here, whether the bench and the marmosets and the half a meter of reclaimed distance were her own or a route that had been set for her before she woke up. She looked at the man beside her, who had involved her in this mess, and who was now trying, badly, to get her out of it.
 
 "Come on," she said. "We have something to do."
 
