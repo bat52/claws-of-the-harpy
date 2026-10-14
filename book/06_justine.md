@@ -16,9 +16,9 @@ Sophia swallowed. The words felt absurd even as she spoke them, which was perhap
 
 A humorless chuckle. "You think I have that kind of power?"
 
-"We hope so," Theo said quickly. "We are desperate. We understand your relationship is complicated. But you must trust we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute."
+"We hope so," Theo said quickly. "We are desperate. We understand your relationship is complicated. But you must trust that we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody would lift a finger. And now we're at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute."
 
-"He is the only one who still can do something, and perhaps he is in danger because of that. Something might want to take control of him. Just like it did with me."
+"He is the only one who can still do something, and perhaps he is in danger because of that. Something might want to take control of him. Just like it did with me."
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
@@ -116,7 +116,7 @@ She closed the file. Theo was watching her, his expression shifting from cautiou
 
 She showed him the last page. He read it slowly, his face changing in stages—confusion, recognition, then a kind of exhausted acceptance.
 
-"He knew," she said. "Even before I told him about Harpy, and what you have found."
+"He knew," she said. "Even before I told him about Harpy, and what you found."
 
 "Then it must be worse than we thought it would be."
 
@@ -152,7 +152,7 @@ Silence.
 
 "Probably not. Although... She studied at Queen's. That's how she found me. They still have my contacts there. They are cute. They remind me of us, before we got old and fucked up."
 
-Elon smiled, slightly moved.
+There was a pause, as if he were smiling, slightly moved.
 
 "What do you need?"
 
@@ -162,7 +162,7 @@ Elon smiled, slightly moved.
 
 "I know, but let's do it anyway. We'll sort the legalities later."
 
-"Tomorrow. I'll send you over the details."
+"Tomorrow. I'll send over the details."
 
 "Thank you E. And..."
 
