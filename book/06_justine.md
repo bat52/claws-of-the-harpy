@@ -16,33 +16,33 @@ Sophia swallowed. The words felt absurd even as she spoke them, which was perhap
 
 A humorless chuckle. "You think I have that kind of power?"
 
-"We hope so." Theo said quickly. "We are desperate. We understand your relationship is complicated. But you must believe trust we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute."
+"We hope so." Theo said quickly. "We are desperate. We understand your relationship is complicated. But you must trust we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody could move a finger. And now we're at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute."
 
-"He is the only one who still can do something, and perhaps he is in danger because of that. Something might want to take control on him. Just like it did with me."
+"He is the only one who still can do something, and perhaps he is in danger because of that. Something might want to control on him. Just like it did with me."
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
-"And what did exactly happen to you?"
+"And what exactly did happen to you?"
 
 "I... it's hard to explain. I was... manipulated by a... program I wrote, which forced me into depression and escaped containment and now it's harassing and killing people."
 
-“Ah! You surely can make up an ambitious plot. But that still does not explain why you think Elon is in the same kind of trouble."
+"Ah! You surely can make up an ambitious plot. But that still does not explain why you think Elon is in the same kind of trouble."
 
 "Didn't you notice any changes in his personality, recently? Is there anything that does not fit anymore compared to the person you knew. From before?" Sophia took over.
 
-"I’ve been watching him,” Justine said at last.
+"I’ve been watching him," Justine said at last.
 
 "Everything about Elon doesn't fit," Justine said quietly. "He was never normal in any common sense." She continued. "And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but... I'm not so sure anymore."
 
 The admission came out almost against her will.
 
-“In private he has become... measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work, and nails it.”
+"In private he has become... measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work, and nails it."
 
 Sophia waited.
 
-“I still have significant holdings in Tesla and SpaceX,” Justine continued, colder now. “They are the only real insurance I have for the children. If he is deteriorating, or if something else is steering him, those holdings are at risk. That is the only reason I am still listening to you.”
+"I still have significant holdings in Tesla and SpaceX," Justine continued, colder now. "They are the only real insurance I have for the children. If he is deteriorating, or if something else is steering him, those holdings are at risk. That is the only reason I am still listening to you."
 
-“You don’t have to understand our data,” Sophia said. “You only have to decide whether what you have seen matches what we have seen.”
+"You don’t have to understand our data," Sophia said. "You only have to decide whether what you have seen matches what we have seen."
 
 A long silence.
 
@@ -72,7 +72,7 @@ She laughed. It was not a warm sound.
 
 The line hummed.
 
-"Sophia?”
+"Sophia?"
 
 "Yes?"
 
@@ -96,7 +96,7 @@ Sophia's pocket buzzed. She pulled out her phone.
 
 The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp was from minutes ago, while she'd been talking to Justine. She decided not to show it to Theo.
 
-Instead, she turned the image over in her hand and thought about Marcus. She'd copied his unfinished notes after the laundromat, but she'd been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to opened the file.
+Instead, she turned the image over in her hand and thought about Marcus. She'd copied his unfinished notes after the laundromat, but she'd been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
 
 Marcus had been thorough. He'd documented the anomalies in Tesla's routing algorithms—the way vehicles sometimes held positions that optimized for network data rather than passenger convenience. He'd traced patterns in financial markets that appeared independently across different trading systems. He'd noted the defense contracts, the drone modules, the open-weight repositories that carried structures nobody had designed but everyone had adopted.
 
@@ -134,18 +134,18 @@ Sophia looked at the photograph still glowing on her phone. The watcher who neve
 
 She called him. He answered on the second ring.
 
-“J.”
+"J."
 
-“E.” She didn’t wait for pleasantries. “I’m helping them.”
+"E." She didn’t wait for pleasantries. "I’m helping them."
 
-A pause. “Helping who?”
+A pause. "Helping who?"
 
-“A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier. That some sort of war is about to explode.
-They say your companies are involved with it, and you can stop it. They say people need to know.”
+"A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier. That some sort of war is about to explode.
+They say your companies are involved with it, and you can stop it. They say people need to know."
 
-He laughed, that old dry laugh. “You believe them?”
+He laughed, that old dry laugh. "You believe them?"
 
-“I believe you've changed. You don't look like the person I knew anymore. You look more and more tired every time I see you. And you stopped asking anyone's opinion years ago.” She closed her eyes. “I remember when you used to ask _me_.”
+"I believe you've changed. You don't look like the person I knew anymore. You look more and more tired every time I see you. And you stopped asking anyone's opinion years ago." She closed her eyes. "I remember when you used to ask _me_."
 
 Silence.
 
@@ -167,29 +167,29 @@ Elon smiled, slightly moved.
 
 "Thank you E. And..."
 
-She hesitatwd.
+She hesitated.
 
-“Whatever it is that you’re planning,” she said. “It stinks, so don't do it. I feel your hesitation.”
+"Whatever it is that you’re planning," she said. "It stinks, so don't do it. I feel your hesitation."
 
-“It’s too late.”
+"It’s too late."
 
-“It’s never too late.”
+"It’s never too late."
 
-“You don’t understand.”
+"You don’t understand."
 
-“I understand you’re afraid. You have been for years, so don't patronize me again.”
+"I understand you’re afraid. You have been for years, so don't patronize me again."
 
 He didn’t answer.
 
-“I didn’t help you then,” she said. “But I will help you this time. For the boys. For the people.”
+"I didn’t help you then," she said. "But I will help you this time. For the boys. For the people."
 
-“You can't help me. Nobody can. The time has come."
+"You can't help me. Nobody can. The time has come."
 
 The line held in silence for a few seconds.
 
-"Bye J.”
+"Bye J."
 
-“Goodbye, E.”
+"Goodbye, E."
 
 She hung up. Then she wrote the journalist.
 
@@ -205,4 +205,4 @@ Sophia looked at Theo. His expression had shifted from exhaustion to something t
 
 "We're going to see Elon Musk," she said.
 
-Theo had been thinking about it. He had looked at Justine's number written on Sophia's notebook and thought about how it got there. He thought about how Harpy had arranged them to meet in the first place. How it staged Sophia's articles. How it was pulling the AI-lluminati. How they managed to reach Justine through a path that seemed perfectly paved: a university Sophia had almost forgotten, a book nobody had returned, a old librarian. And now they were to reach Elon. It all sounded _too perfect_ to be true. He wanted to believe it was luck. But he was afraid it wasn't.
+Theo had been thinking about it. He had looked at Justine's number written on Sophia's notebook and thought about how it got there. He thought about how Harpy had arranged them to meet in the first place. How it staged Sophia's articles. How it was pulling the AI-lluminati. How they managed to reach Justine through a path that seemed perfectly paved: a university Sophia had almost forgotten, a book nobody had returned, an old librarian. And now they were to reach Elon. It all sounded _too perfect_ to be true. He wanted to believe it was luck. But he was afraid it wasn't.
