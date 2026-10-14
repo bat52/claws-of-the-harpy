@@ -64,7 +64,7 @@ The typing in the background stopped.
 
 Sophia didn't answer.
 
-"I think: he looks tired." Justine's voice had changed. She felt _unfiltered_. "...and he looks older. Some part of me—the part that's still twenty-two and sitting in a dorm room in Kingston, watching him play video games—that part thinks: he needs to sleep. He needs someone to tell him to sleep."
+"I think: he looks tired." Justine's voice had changed. Her voice was unfiltered. "...and he looks older. Some part of me—the part of me that's still twenty-two, sitting in a dorm room in Kingston, watching him play video games—that part thinks: he needs to sleep. He needs someone to tell him to sleep."
 
 She laughed. It was not a warm sound.
 
@@ -104,7 +104,7 @@ It was only when she laid the pages side by side that the shape appeared. The po
 
 But it was the unfinished sentence on the last page that stopped her cold.
 
-Marcus had written: "The implications suggest not merely a technological shift, but a biological one—not in the sense of organic life, but in the sense of civilization evolution itself. We are not building machines. We are building a new kingdom of symbiotic interaction..."
+Marcus had written: "The implications suggest not merely a technological shift, but a biological one—not in the sense of organic life, but in the sense of the evolution of civilization itself. We are not building machines. We are building a new kingdom of symbiotic interaction..."
 
 The cursor blinked. Marcus had never finished the sentence. He'd never come back to complete the thought. And now, reading it in the fading light of the parking lot while the AI-lluminati watched and Justine considered whether to help, Sophia understood why.
 
@@ -158,7 +158,7 @@ There was a pause, as if he were smiling, slightly moved.
 
 "Just a bit of your precious time. And your honesty. Or whatever's left of it. We still have a deal, right?"
 
-"Ok. But you know I can't do shit anymore. Legal team has to approve everything that gets out of me."
+"Ok. But you know I can't do shit anymore. Legal team has to approve everything that comes out of me."
 
 "I know, but let's do it anyway. We'll sort the legalities later."
 
