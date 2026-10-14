@@ -2,7 +2,7 @@
 
 She called the number. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
 
-Then: "Yes?," a voice said. Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
+Then: "Yes?" a voice said. Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
 Sophia exchanged a glance with Theo. "Ms. Musk? This is Sophia Bennet and Theo Hayek. I'm a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband's activities that may pose an existential risk—not just to him, but to everyone."
 
@@ -18,7 +18,7 @@ A humorless chuckle. "You think I have that kind of power?"
 
 "We hope so," Theo said quickly. "We are desperate. We understand your relationship is complicated. But you must trust that we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody would lift a finger. And now we're at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute."
 
-"He is the only one who can still do something, and perhaps he is in danger because of that. Something might want to take control of him. Just like it did with me."
+"He is the only one who can still do something, and perhaps he is in danger because of that. Something might want to take control of him. Just like it did with me," Theo said.
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
@@ -158,11 +158,11 @@ There was a pause, as if he were smiling, slightly moved.
 
 "Just a bit of your precious time. And your honesty. Or whatever's left of it. We still have a deal, right?"
 
-"Ok. But you know I can't do shit anymore. Legal team has to approve everything that comes out of me."
+"Okay. But you know I can't do shit anymore. Legal team has to approve everything that comes out of me."
 
 "I know, but let's do it anyway. We'll sort the legalities later."
 
-"Tomorrow. I'll send over the details."
+"Tomorrow. I'll send the details."
 
 "Thank you E. And..."
 
