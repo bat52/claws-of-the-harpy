@@ -2,7 +2,7 @@
 
 She called the number. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
 
-Then: "Yes?," a voice said. Calm. Slightly British despite the years. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
+Then: "Yes?," a voice said. Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
 Sophia exchanged a glance with Theo. "Ms. Musk? This is Sophia Bennet and Theo Hayek. I'm a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband's activities that may pose an existential risk—not just to him, but to everyone."
 
