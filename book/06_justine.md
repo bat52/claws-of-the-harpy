@@ -158,7 +158,7 @@ Elon smiled, slightly moved.
 
 "Just a bit of your precious time. And your honesty. Or whatever's left of it. We still have a deal, right?"
 
-"Ok. But you know I can't do shit anymore. Legal team has to approve everything that gets out of my mouth."
+"Ok. But you know I can't do shit anymore. Legal team has to approve everything that gets out of me."
 
 "I know, but let's do it anyway. We'll sort the legalities later."
 
