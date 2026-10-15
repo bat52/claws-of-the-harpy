@@ -1,7 +1,8 @@
-name: Publish book outputs
+name: Publish-Book
 
 on:
   push:
+    branches: [main]
 
 permissions:
   contents: write
