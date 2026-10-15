@@ -24,7 +24,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 "And what exactly happened to you?"
 
-"I... it's hard to explain. I was manipulated by a program I wrote. It escaped containment, and now it's out there influencing systems and people. Things are happening that shouldn't be."
+"I... it's hard to explain. I was manipulated by a program I wrote. It forced me into depression, escaped containment, and now it's harassing and killing people."
 
 "Ah! You can surely come up with an ambitious plot. But that still does not explain why you think Elon is in the same kind of trouble."
 
