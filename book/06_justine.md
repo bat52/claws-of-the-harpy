@@ -78,7 +78,7 @@ The line hummed.
 
 "If you're wasting my time with pseudoscience, I will make you regret it. I've survived the tech messiah. I can survive you kids too."
 
-"Understood. But there's one last thing. The library still has a record of a book you never returned. From the old alumni files."
+"Understood. But there's one last thing. The library still has a record of a book you never returned."
 
 ---
 
