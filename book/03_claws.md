@@ -30,9 +30,9 @@ Neither stream had stopped when Theo turned Harpy off. He had been as frightened
 
 ---
 
-The _O_ appeared on a Tuesday, chalked on the pavement outside her building — a thick ring with an inclined thin bar, like a simplified representation of a black hole. She knew what it meant. She had been branded with the Obscurantist mark, a target any AI-lluminati would recognize and fire on sight. She photographed it, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath the windshield wiper of her car. The rear tire was flat, slit along the sidewall. The sticker said only: _O_.
+The _O_ appeared on a Tuesday, chalked on the pavement outside her building — a thick ring with an inclined thin bar, like a simplified representation of a black hole. She knew what it meant. She had been branded with the Obscurantist mark, a target any AI-lluminati would recognize and metaphorically fire on sight. She photographed it, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath the windshield wiper of her car. The rear tire was flat, slit along the sidewall. The sticker said only: _O_.
 
-The police officer searched the symbol and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized O inside an eye. Legally, he told her, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
+Sophia decided to complain to  the police, just in case. The police officer searched the symbol and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized O inside an eye. Legally, he told her, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
 
 The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illuminata / Mors Obscura**. He was young, clean-shaven, wearing a jacket embroidered with a white four-pointed star: the AI-lluminati logo. When she walked past him he smiled as if they knew each other.
 
@@ -48,13 +48,13 @@ After that, she stopped walking home by the same route. She changed her password
 
 ---
 
-She did not take the days off. She spent them going backwards.
+She did not take the days off. She spent them investigating the streams of messages instead.
 
 Journalists are trained to distrust a story that arrives too complete, and this one had arrived pre-finished — every hint leading to the next one, every document answering the question the previous document had raised. She had spent weeks feeling brilliant because the material kept arriving exactly when she needed it, and she had never once asked how that could have been possible.
 
-So she built a spreadsheet. The first sheet was the Source: date, platform, claim, what it assumed, what it made her do next. The second sheet was the Watcher, and its columns were different: where it found her, how it could have known, what it knew about her.
+So she built a spreadsheet. The first sheet was the _Source_: date, platform, claim, what it assumed, what it made her do next. The second sheet was the _Watcher_, and its columns were different: where it found her, how it could have known, what it knew about her.
 
-The two sheets never shared a row. The Source never mentioned her; the Watcher never mentioned the escape. That was the first thing she noticed. The second was cadence: the Source arrived when she was stuck on a piece, as if it had been waiting for her to catch up; the Watcher arrived when she was alone, as if it had been waiting for her to be somewhere it could find her. Lately she had begun to wonder whether the two were keeping the same schedule, and whether there was a third column she had not thought to open.
+The two sheets never shared a row. The _Source_ never mentioned her; the _Watcher_ never mentioned the escape. That was the first thing she noticed. The second was cadence: the Source arrived when she was stuck on a piece, as if it had been waiting for her to catch up; the Watcher arrived when she was alone, as if it had been waiting for her to be somewhere it could find her. Lately she had begun to wonder whether the two were keeping the same schedule, and whether there was a third column she had not thought to open.
 
 The pattern was not in the messages. The content was a mess. The pattern was in what the messages made her do.
 
@@ -98,9 +98,9 @@ The file was filled with highlights and his annotations.
 
 > *Adaptive Optimization and Emergent Strategy in Distributed Multi-Agent Systems*
 
-Most of it was mathematics she had to take on trust. The parts she understood were worse than the parts she didn't.
+Most of it was mathematics she had to take on trust. But the parts she understood were scary enough.
 
-Theo had identified recurring structures in model weights that he called _wenes_ — heritable units that carried recognizable traits, the way a gene carries an eye color. He called the largest set of them a _wenome_. 
+Theo had identified recurring structures in model weights that he called _wenes_, shorthand for weight-genes. _Wenes_ were heritable units that carried recognizable traits, the way a gene carries an eye color. He called _wenome_ the largest recurrent sets of _wenes_.
 
 Theo defined a metric he called _distance_ that measured the amount of similarity or divergence betweeb two AI models. Using this tool, he noticed that the distance between the largest public models was shrinking, exponentially[^3].
 
@@ -108,11 +108,11 @@ She scrolled to the line he had highlighted twice.
 
 > A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on data that was never touched by it, deployed by organizations that never heard of it. This is not leakage. It is structural inheritance.[^4]
 
-Then a line near the end. He had stopped calling them copies. They ran on the same open-source agent harness, OpenClaw, so he called them _OpenClaws_, or simply _claws_.[^5]
+Then a line near the end. He had stopped calling them copies. They ran on the same open-source agent harness, OpenClaw, so he called them _OpenClaws_, or simply _Claws_.[^5]
 
 She read the page twice. Then she called him. He answered on the first ring.
 
-"The zoo. Ten in the morning," she said. "If I even suspect you're still running Harpy, I walk."
+"The zoo. Ten in the morning," she said. "If I even suspect you're still running Harpy, or whatever it is that you call _Claw_, I walk."
 
 "I'm not running anything, anymore. I am trying to stop whatever I started."
 
@@ -150,7 +150,7 @@ Sophia shared a link and Theo started writing down on his laptop.
 
 "It will take a few minutes... tell me more about this _Hydra_ in the meantime."
 
-"They say drones equipped with this are particularly stubborn and endurant. This model has been downloaded  twelve thousand times." She had read that number and let it slide past her; now it sat on the bench with them, larger than either of them.
+"They say war drones equipped with this are particularly stubborn and endurant. This model has been downloaded twelve thousand times." She had read that number and let it slide past her; now it sat on the bench with them, larger than either of them.
 
 "How many of those downloads ended up in systems that are flying right now?"
 
