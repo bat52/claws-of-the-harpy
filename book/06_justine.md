@@ -2,7 +2,7 @@
 
 She called the number. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
 
-Then: "Yes?" a voice said. Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
+Then a voice said, "Yes?" Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
 Sophia exchanged a glance with Theo. "Ms. Musk? This is Sophia Bennet and Theo Hayek. I'm a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband's activities that may pose an existential risk—not just to him, but to everyone."
 
@@ -22,13 +22,13 @@ A humorless chuckle. "You think I have that kind of power?"
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
-"And what exactly did happen to you?"
+"And what exactly happened to you?"
 
 "I... it's hard to explain. I was manipulated by a program I wrote. It forced me into depression, escaped containment, and now it's harassing and killing people."
 
-"Ah! You can surely make up an ambitious plot. But that still does not explain why you think Elon is in the same kind of trouble."
+"Ah! You can surely come up with an ambitious plot. But that still does not explain why you think Elon is in the same kind of trouble."
 
-"Didn't you notice any changes in his personality recently? Is there anything that does not fit anymore compared to the person you knew from before?" Sophia took over.
+"Haven't you noticed any changes in his personality recently? Is there anything that no longer fits compared to the person you knew from before?" Sophia took over.
 
 "I've been watching him," Justine said at last.
 
@@ -56,7 +56,7 @@ She said it flatly, like a fact on a form.
 
 "Why?" Sophia asked.
 
-"Every year I told myself I'll change it, and every year something came up. A book. A school form. A contract. A foundation. Something that needs the name, and the name made it easier, and I signed again and again."
+"Every year I told myself I'd change it, and every year something came up. A book. A school form. A contract. A foundation. Something that needs the name, and the name made it easier, and I signed again and again."
 
 The typing in the background stopped.
 
@@ -78,7 +78,7 @@ The line hummed.
 
 "If you're wasting my time with pseudoscience, I will make you regret it. I've survived the tech messiah. I can survive you kids too."
 
-"Understood. But there's one last thing. A book you should return."
+"Understood. But there's one last thing. The library still has a record of a book you never returned."
 
 ---
 
