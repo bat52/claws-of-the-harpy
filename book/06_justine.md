@@ -32,7 +32,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 "I've been watching him," Justine said at last.
 
-"Everything about Elon doesn't fit," Justine said quietly. "He was never normal in any common sense." She continued. "And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but... I'm not so sure anymore."
+"Everything about Elon doesn't fit," Justine said quietly. "He was never normal in any conventional sense." She continued. "And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but... I'm not so sure anymore."
 
 The admission came out almost against her will.
 
@@ -50,7 +50,7 @@ A long silence.
 
 "Thank you," Sophia said.
 
-"Don't." A pause. "I've been divorced from that man for more than a decade. I took the settlement. And I kept the name. I must carry the burden that comes with it."
+"Don't." A pause. "I've been divorced from that man for more than a decade. I took the settlement. And I kept the name. I still carry the burden that comes with it."
 
 She said it flatly, like a fact on a form.
 
@@ -64,7 +64,7 @@ The typing in the background stopped.
 
 Sophia didn't answer.
 
-"I think: he looks tired." Justine's voice had changed. Her voice was unfiltered. "...and he looks older. Some part of me—the part of me that's still twenty-two, sitting in a dorm room in Kingston, watching him play video games—that part thinks: he needs to sleep. He needs someone to tell him to sleep."
+"I think: he looks tired." Justine's voice had changed. It was unfiltered now. "...and he looks older. Some part of me—the part of me that's still twenty-two, sitting in a dorm room in Kingston, watching him play video games—that part thinks: he needs to sleep. He needs someone to tell him to sleep."
 
 She laughed. It was not a warm sound.
 
@@ -190,7 +190,7 @@ The line held in silence for a few seconds.
 
 "Goodbye, E."
 
-She hung up. Then she wrote the journalist.
+She hung up. Then she wrote to the journalist.
 
 ---
 
