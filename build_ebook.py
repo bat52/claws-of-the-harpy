@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import datetime
 import re
 import subprocess
 import sys
@@ -218,6 +219,36 @@ h1, h2, h3, h4 {
   text-decoration: none;
 }
 
+.license-page {
+  page-break-after: always;
+  break-after: page;
+}
+
+.license-page h1 {
+  margin-top: 0;
+}
+
+.license-page h2 {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+.license-page p,
+.license-page li {
+  font-size: 0.82rem;
+  line-height: 1.35;
+  margin-bottom: 0.35rem;
+}
+
+.license-page ul {
+  margin-top: 0.35rem;
+  margin-bottom: 0.6rem;
+}
+
+.license-page a {
+  color: #111827;
+}
+
 p, li {
   font-size: 1.02rem;
   margin-bottom: 0.8rem;
@@ -381,6 +412,18 @@ h1, h2, h3, h4 {
   text-decoration: none;
 }
 
+.license-page h1 {
+  margin-top: 0;
+}
+
+.license-page h2 {
+  font-size: 1.2em;
+}
+
+.license-page a {
+  color: #111827;
+}
+
 blockquote {
   margin-left: 1em;
   padding-left: 0.8em;
@@ -454,13 +497,64 @@ CC_LOGO_SVG = (
     '216.64 213.35 0 109.73-95.8 209.42-216.64 208.42z"/></g></svg>'
 )
 
+LICENSE_YEAR = str(datetime.date.today().year)
+CC_LICENSE_URL = "https://creativecommons.org/licenses/by-nc/4.0/"
+CC_LICENSE_NAME = "Creative Commons Attribution-NonCommercial 4.0 International License"
+CC_LICENSE_FREEDOMS = [
+    "Share. Copy and redistribute the material in any medium or format.",
+    "Adapt. Remix, transform, and build upon the material.",
+]
+CC_LICENSE_CONDITIONS = [
+    "Attribution. You must give appropriate credit, provide a link to the license, and indicate if changes were made.",
+    "Noncommercial. You may not use the material for commercial purposes.",
+    "No additional restrictions. You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.",
+]
+
 
 def render_cc_license_html() -> str:
     return (
         '<div class="cover-license">'
         + CC_LOGO_SVG
-        + '<span>CC0 1.0 Universal</span>'
+        + '<span>CC BY-NC 4.0</span>'
         + '</div>'
+    )
+
+
+def render_license_page_html(author: str = DEFAULT_AUTHOR, year: str = LICENSE_YEAR) -> str:
+    freedoms = "".join(f"<li>{item}</li>" for item in CC_LICENSE_FREEDOMS)
+    conditions = "".join(f"<li>{item}</li>" for item in CC_LICENSE_CONDITIONS)
+    return f"""
+    <section class="license-page">
+      <h1>License</h1>
+      <h2>Creative Commons License</h2>
+      <p>Copyright &copy; {author}, {year}.</p>
+      <p>This work is licensed under a
+        <a rel="license" href="{CC_LICENSE_URL}">{CC_LICENSE_NAME}</a>.
+      </p>
+      <p>You are free to:</p>
+      <ul>{freedoms}</ul>
+      <p>Under the following terms:</p>
+      <ul>{conditions}</ul>
+    </section>
+    """
+
+
+def render_epub_license_page(author: str = DEFAULT_AUTHOR, year: str = LICENSE_YEAR) -> str:
+    freedoms = "".join(f"<li>{item}</li>" for item in CC_LICENSE_FREEDOMS)
+    conditions = "".join(f"<li>{item}</li>" for item in CC_LICENSE_CONDITIONS)
+    return (
+        "<html xmlns='http://www.w3.org/1999/xhtml' xml:lang='en'>"
+        "<head><title>License</title><link rel='stylesheet' href='style.css' type='text/css'/></head>"
+        "<body><section class='license-page'>"
+        "<h1>License</h1>"
+        "<h2>Creative Commons License</h2>"
+        f"<p>Copyright &copy; {author}, {year}.</p>"
+        f"<p>This work is licensed under a <a rel='license' href='{CC_LICENSE_URL}'>{CC_LICENSE_NAME}</a>.</p>"
+        "<p>You are free to:</p>"
+        f"<ul>{freedoms}</ul>"
+        "<p>Under the following terms:</p>"
+        f"<ul>{conditions}</ul>"
+        "</section></body></html>"
     )
 
 
@@ -517,6 +611,10 @@ def title_from_markdown(text: str, fallback: str) -> str:
     return fallback
 
 
+def has_atx_heading(text: str) -> bool:
+    return any(line.strip().startswith("# ") for line in text.splitlines())
+
+
 def slugify_title(title: str) -> str:
     value = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
     return value or "chapter"
@@ -551,7 +649,7 @@ def build_combined_markdown(files: list[Path]) -> str:
             continue
         text = normalize_footnote_definitions(text)
         title = title_from_markdown(text, path.stem)
-        if not text.startswith("#"):
+        if not has_atx_heading(text):
             text = f"# {title}\n\n{text}"
         lines = text.splitlines()
         first_heading = lines[0].strip()
@@ -616,7 +714,7 @@ def render_cover_html(title: str, author: str, repo_url: str = "", commit: str =
 def render_chapter_html(chapter_markdown: str, chapter_index: int) -> str:
     text = normalize_footnote_definitions(chapter_markdown).strip()
     title = title_from_markdown(text, f"chapter-{chapter_index}")
-    if not text.startswith("#"):
+    if not has_atx_heading(text):
         text = f"# {title}\n\n{text}"
     lines = text.splitlines()
     if lines and lines[0].strip().startswith("#"):
@@ -678,6 +776,7 @@ def render_html(markdown_text: str, title: str, author: str, chapters: list[dict
 </head>
 <body>
   {render_cover_html(title, author, repo_url, commit, image_src)}
+  {render_license_page_html(author)}
   {render_toc_html(chapters)}
   <main>{content_html}</main>
 </body>
@@ -804,6 +903,10 @@ def write_epub_output(files: list[Path], output_path: Path, title: str, author: 
     </body></html>"""
     book.add_item(cover)
 
+    license_page = epub.EpubHtml(title="License", file_name="license.xhtml", lang="en")
+    license_page.content = render_epub_license_page(author)
+    book.add_item(license_page)
+
     chapters_meta = get_chapter_metadata(files)
     toc_page = render_epub_toc_page(chapters_meta)
     book.add_item(toc_page)
@@ -818,8 +921,8 @@ def write_epub_output(files: list[Path], output_path: Path, title: str, author: 
         book.add_item(chapter)
         chapters.append(chapter)
 
-    book.toc = tuple([cover, toc_page, *chapters])
-    book.spine = [cover, toc_page, *chapters]
+    book.toc = tuple([cover, license_page, toc_page, *chapters])
+    book.spine = [cover, license_page, toc_page, *chapters]
     book.add_item(epub.EpubNcx())
     book.add_item(epub.EpubNav())
     epub.write_epub(str(output_path), book, {})
