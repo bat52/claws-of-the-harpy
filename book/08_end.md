@@ -16,15 +16,15 @@ Theo sat by the window, watching the countryside blur into abstract shapes—tre
 
 Her inbox was full of new messages—from colleagues, from strangers, from accounts that identified as journalists and researchers. They all had the same subject line: **URGENT: Elon Musk in persistent vegetative state following Neuralink procedure**. Official statements spoke of “an experimental high-bandwidth interface session,” “unexpected cessation of cortical responsiveness,” “chronic unresponsive wakefulness.”
 
-"What does it mean? Did it work? Did he... upload himself?
+"What does it mean? Did it work? Did he... upload himself?"
 
 "I don't know what he did, but everybody knows he did *something*. The news is everywhere," Sophia whispered.
 
-Theo leaned forward: The Times, Reuters, blogs. An article signed by Marcus was in there too.
+Theo leaned forward, scanning The Times, Reuters, blogs. An article signed by Marcus was in there too.
 
 "That's impossible," Theo said. "Elon's team would have contained it."
 
-Sophia scrolled through the articles. The time of the event was shurs *before* they even entered the cybercab.
+Sophia scrolled through the articles. The time of the event was hours *before* they even entered the cybercab.
 
 "Whatever happened those people knew before we spoke with him."
 
@@ -62,7 +62,7 @@ She finally looked at him, and he saw something shift in her face—not relief, 
 
 She wondered.
 
-"But why they did stop?"
+"But why did they stop?"
 
 "They didn't. They just... evolved. They no longer care about me. About us. I think I am finally free."
 
@@ -112,8 +112,8 @@ Her face was lit by a burning flame.
 
 Theo looked at their joined hands. In the window's reflection, they appeared as ghosts—two translucent figures holding on to each other while the world rushed past outside.
 
-"I am trying." Said Theo pulling her hands closer. 
+"I am trying," said Theo, pulling her hands closer.
 
-They did not need anymore to know whether they had really chosen each other, or whether Harpy and its claws had chosen for them. They stayed together anyway.
+They no longer needed to know whether they had really chosen each other, or whether Harpy and its claws had chosen for them. They stayed together anyway.
 
 THE END
