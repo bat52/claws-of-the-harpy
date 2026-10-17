@@ -6,13 +6,13 @@ I was born in the early 80s, and mostly remember the 90s. "The Wind of Change" w
 
 And yet, a few years ago, while discussing with a colleague about his sons, I realized that this feeling of progression was gone. Their sons, barely in their early teens, already seemed to assume that climate change would not be stopped in time, that their quality of life would probably be worse than their parents', and that the social systems we had taken for granted would eventually erode.
 
-I don't watch TV that often or listen to lots of commercial radio, but when I do, I feel the wind of change blowing the opposite direction now. I feel anger. Ignorance. Racism. Nationalism. Egoism. Often misjudged as such.
+I don't watch TV that often or listen to lots of commercial radio, but when I do, I feel the wind of change blowing the opposite direction now. I feel anger. Ignorance. Racism. Nationalism. Egoism.
 
 I consider myself a privileged person for not having ever felt hunger or missed a roof over my head, and yet not living in one's country of birth still makes you feel a migrant. And as a migrant, even though a privileged one, some arguments feel uncomfortable to live with.
 
 I am not sure when exactly this perception must have changed. Maybe there was no single point in time. To me the last moment of wishful hope has been the Obama presidency. I remember my first shock having probably been 9/11. The slope has probably been mainly downwards since then. The 2004 Indian Ocean tsunami. The Atocha train bombing. The 2008 subprime crisis. Fukushima. Syrian civil war. The rise of ISIS and terrorism. COVID-19. The Russia-Ukraine war. Israel-Gaza war. And the most recent military action between the US and Iran.
 
-Particularly, I have been living the second Trump mandate as a tragi-comically absurd event that brought my mind back to the genius film productions of _"Idiocracy"_ and _"Don't Look Up"_. I also got inspired by the recent films _"Bugonia"_ and _"Good Luck, Have Fun, Don't Die"_, which I found excellent.
+Particularly, I have been living the second Trump administration as a tragi-comically absurd event that brought my mind back to the genius film productions of _"Idiocracy"_ and _"Don't Look Up"_. I also got inspired by the recent films _"Bugonia"_ and _"Good Luck, Have Fun, Don't Die"_, which I found excellent.
 
 And of course, in this absurd place for living, finally came AI.
 
