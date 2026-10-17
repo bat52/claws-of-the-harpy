@@ -12,7 +12,7 @@ I consider myself a privileged person for not having ever felt hunger or missed 
 
 I am not sure when exactly this perception must have changed. Maybe there was no single point in time. To me the last moment of wishful hope was the Obama presidency. I remember my first shock having probably been 9/11. The slope has probably been mainly downwards since then. The 2004 Indian Ocean tsunami. The Atocha train bombing. The 2008 subprime crisis. Fukushima. Syrian civil war. The rise of ISIS and terrorism. COVID-19. The Russia-Ukraine war. Israel-Gaza war. And the most recent military action between the US and Iran.
 
-Particularly, I have been living the second Trump administration as a tragi-comically absurd event that brought my mind back to the genius film productions of _"Idiocracy"_ and _"Don't Look Up"_. I also got inspired by the recent films _"Bugonia"_ and _"Good Luck, Have Fun, Don't Die"_, which I found excellent.
+Particularly, I have been living through the second Trump administration as a tragicomically absurd event that brought my mind back to the genius film productions of _"Idiocracy"_ and _"Don't Look Up"_. I also got inspired by the recent films _"Bugonia"_ and _"Good Luck, Have Fun, Don't Die"_, which I found excellent.
 
 And of course, in this absurd place for living, finally came AI.
 
