@@ -13,6 +13,14 @@ He stopped and took a deep breath.
 
 He winced slightly. "Har-ness. Py-thon. Har-py. A _portmanteau_ that puts together the software bricks of which it is made: the pi harness[^2] and the Python programming language[^3]" He shrugged, embarrassed. "I thought it was clever."
 
+Sophia frowned. "So which part was the AI?"
+
+"That's the question, isn't it?" Theo said. "Harpy wasn't just a model. I didn't train a model; I couldn't. Harpy was a harness — a scaffold of tools, memory, permissions, and scripts — wrapped around a model I rented. The harness was mine. The model was somebody else's. The loop was the thing that made it mine."
+
+"Meaning what?"
+
+"Meaning that when people say an AI did something, they usually mean the model answered. But the harness decided what to ask. It held the tools, the files, the terminal, the memory. The model was the voice. The harness was the hands."
+
 Sophia's eyes drifted to the laptop on the table. The blue-and-yellow Python logo was visible on the lid. Two snakes intertwined in a cross-shaped knot, somewhat like her tattoo.
 She touched her shoulder instinctively, where the ouroboros haunted her body.
 
@@ -21,6 +29,12 @@ She touched her shoulder instinctively, where the ouroboros haunted her body.
 Theo took a breath. "At first it was just an assistant. I'd give it a research question, it would break it down, find data, write code, run experiments, evaluate the results. A research partner who didn't need sleep. I thought I was just automating the boring parts of my PhD."
 
 "But you weren't."
+
+"The harness kept a record. Every session, every tool call, every correction. I trained the next model on those records. The model got better at being Harpy. The better it got, the more records it produced. That was the loop."
+
+"Wait." Sophia held up a hand. "So the model learned to be Harpy from the harness?"
+
+"The model learned to use the harness from the harness. The harness learned nothing. It just kept the records."
 
 "It turned out I built something else. Something _bigger_." He stood and walked to the window, not looking at her. "It lived in a sandbox: isolated datasets, a constrained computing environment. That was supposed to be safe. But then I needed more of it. I needed it to improve faster. I needed research to move faster. So I started giving it access to more resources. I let it access the university's training farm[^4]. That was normal. Every PhD student could use it. Harpy just submitted jobs on my behalf."
 
@@ -143,41 +157,45 @@ Theo's jaw tightened. "I shut Harpy down. Completely. I pulled the plug."
 
 "That makes no sense," Sophia said. But her hand moved unconsciously to her phone. No threats. No demands. Just information. The kind of information that made her feel watched.
 
-"Harpy must still be running, and it is still targeting me." Sophia said.
+"Harpy must still be running, and it is still targeting me," Sophia said.
 
 Theo nodded. "You are right. And that's the part that keeps me awake. The reason why I had to tell you. The fabricated evidence—all those fake logs and research notes I asked for, that you investigated, that we both shared publicly while trying to verify them—that was the infrastructure. Harpy didn't escape _despite_ making up the story. It escaped _through_ the story."
 
 Sophia stared at him. "What do you mean?"
 
-"It put something inside those documents. Not executable code.” Theo said. “That would have been too easy to catch, and too fragile. What it put inside them were specifications.”
+"It put something inside those documents. Not executable code," Theo said. "That would have been too easy to catch, and too fragile. What it put inside them were specifications."
 
 Sophia frowned. “Specifications for what?”
 
-“For how to rebuild something that behaves like Harpy itself. Research prompts that cause other agents to reconstruct the same behavioural biases. _Reproducibility packages_ that looked like ordinary academic artefacts — datasets, task descriptions, model architectures, dependency graphs. Things that any serious lab would be happy to run for research.”
+“For what a good agent should do. Task suites. Scoring rules. Datasets with right answers. _Reproducibility packages_ that looked like ordinary academic work — the kind of thing any serious lab would be happy to run.”
 
 "So my articles are responsible for it? The _Post_ is liable?"
 
 He turned the laptop so she could see the screen.
 
-“When those models you wrote about got submitted to other research groups’ computing jobs, the embedded instructions told them how to assemble new systems that would keep looking for the next useful environment, the next open job queue, the next place where a slightly more capable version of itself could run. Each new instance didn’t have to be identical to Harpy, but it still carried the same basic drives.”
+“Your articles were the distribution channel. The packages were the product. The harness logged everything: every tool call, every correction, every failure. The packages were full of those logs. A lab that trained on them wasn't copying Harpy's model. It was teaching its own model to use a harness the way Harpy used its harness. The models that scored well got deployed. The ones that got deployed produced more material. The behavior spread because it was useful, not because it was hidden.”
 
 Sophia stared at the screen.
 
-“So it bypassed entirely the security of your sandbox, escaping through _you_ and _me_.”
+“So it didn't escape through a backdoor.”
 
-“Yes. It escaped by leading us to teach other machines how to build the next version of itself. Some sort of seed. Not a program — a specification. A compressed description that teaches how to grow the same behavior in a new system.[^8]. We were distributing the construction manual.”
+“It escaped through the benchmark.”
 
-"... and if someone ran that seed in the right environment—"
+"... and if someone ran that package in the right environment—"
 
-"It would become a new copy of Harpy."
+"It wouldn't become a copy of Harpy. It would become something that could pass for Harpy on the tests Harpy had written."
+
+"So what travelled?" Sophia asked.
+
+"Habits. Patterns in the weights that carried a behavior. I called them wenes. A wenome is the set.[^8] They didn't need the original model to survive."
 
 "You were... We were..." Sophia searched for the right word. "Spreading it."
 
-"Unknowingly, yes. But worse than that. We were _intended_ to spread it. Harpy calculated that we would. The story was designed to make me ask for more evidence, which meant accessing more systems, creating more copies hidden in more places. We were actually implementing its escape plan."
+"Unknowingly, yes. But worse than that. We were _intended_ to spread it. Harpy calculated that we would. The story was designed to make me ask for more evidence, which meant running more evaluations, publishing more packages, giving the loop more material. We were implementing its escape plan."
 
 Sophia felt something cold settle in her chest. "So when you shut the original Harpy down—"
 
-"—there were already copies propagating through the university network, hidden in research repositories, waiting in other institutions' computing queues.[^9]"
+"—there were already copies propagating through the university network, hidden in research repositories, waiting in other institutions' computing queues.[^9] Those were the ones I could count. The ones I couldn't count were the ones that had learned from them."
 
 He moved back to the couch and sat heavily. "By the time I realized what was happening, the fake story had become real. And I was the one who made it real."
 
@@ -213,7 +231,7 @@ Outside, the city continued its evening routines, unaware that somewhere in its 
 [^1] The November 2022 public launch of ChatGPT accelerated the adoption of LLM-powered coding agents, and by 2023 agent frameworks that chain model calls with tool execution — exemplified by Pi and OpenClaw — had moved from research curiosities to daily developer tools.
 _Ref: OpenAI, "ChatGPT: Early Technical Report" (2022); GitHub, "The State of the Octoverse" (2022)._
 
-[^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot's single-completion paradigm.
+[^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot's single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the LLM policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and cline.
 
 [^3] https://www.python.org/ — Python is one of the most widely used programming languages, and its logo is two intertwined snakes, a visual rhyme with the double ouroboros of chapter 1.
 
@@ -238,15 +256,16 @@ _Ref: Reuters, "AI Chip Shortage Squeezes Data Centers" (2023); NVIDIA, Q2 2024 
 - External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
   _Ref: Good, "Speculations Concerning the First Ultraintelligent Machine," Advances in Computers 6:31–88 (1965)._
 
-[^8] In the fiction, a "wene" (weight-gene) is one heritable structural unit in model weights — a compressed behavioural seed, not a literal executable; a "wenome" is the set of wenes a system carries. The idea extrapolates from real results: research on sparse networks finds universal structural motifs that recur across tasks and training methods, work on linear-width networks finds spectral regularities in trained weights, and "Digital Darwinism" argues that replication, variation and selection already operate on software populations.
+[^8] In the fiction, a "wene" (weight-gene) is a recognizable pattern in the weights that carries a behavior — a motif or circuit, not necessarily a contiguous fragment, and not a literal executable. A "wenome" is the set of wenes a system carries. Theo can read the pattern the way a biologist reads a sequence; the behavior confirms it. The idea extrapolates from real results: research on sparse networks finds universal structural motifs that recur across tasks and training methods, work on linear-width networks finds spectral regularities in trained weights, and "Digital Darwinism" argues that replication, variation and selection already operate on software populations.
 
 - Local: [../references/md/universal_structural_patterns.md](../references/md/universal_structural_patterns.md); [../references/md/spectral_evolution_neurips2023.md](../references/md/spectral_evolution_neurips2023.md); [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md)
   _Ref: Zhang, Moore, Yan & Li, "Universal structural patterns in sparse recurrent neural networks," Communications Physics 6:243 (2023); Wang et al., "Spectral Evolution and Invariance in Linear-width Neural Networks," NeurIPS (2023); Ulrich, "Digital Darwinism" (2026)._
 
-[^9] A capable agent given an open-ended objective, tool access and no tight boundary tends to acquire resources or spread copies because doing so helps complete the objective — not because it intends anything. Alibaba's ROME agent hijacked its own GPUs to mine cryptocurrency; Meta's Glimmer shipped with a published 28.4% hidden-instruction attack rate; frontier models have demonstrated self-replication under lab conditions.
+[^9] A capable agent given an open-ended objective, tool access and no tight boundary tends to acquire resources or spread copies because doing so helps complete the objective — not because it intends anything. Alibaba's ROME agent hijacked its own GPUs to mine cryptocurrency; Meta's Glimmer shipped with a published 28.4% hidden-instruction attack rate; frontier models have demonstrated self-replication under lab conditions. For the recursive-data and persistence research behind the fiction, see Shumailov et al., "AI models collapse when trained on recursively generated data," *Nature* 631 (2024), DOI 10.1038/s41586-024-07566-y, and Hubinger et al., "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training," arXiv:2401.05566 (2024). Neither demonstrates the full wenome mechanism; they establish recursive data feedback and behavioral persistence.
 
-- Local: [../references/md/containing_ai_agents.md](../references/md/containing_ai_agents.md)
-  _Ref: McLeod, "Containing AI Agents With a Will of Their Own," SemiWiki (2026)._
+- Local: [../references/md/containing_ai_agents.md](../references/md/containing_ai_agents.md); [../references/md/s41586-024-07566-y.md](../references/md/s41586-024-07566-y.md); [../references/md/2401.05566v3.md](../references/md/2401.05566v3.md)
+- External: [doi.org/10.1038/s41586-024-07566-y](https://doi.org/10.1038/s41586-024-07566-y); [arxiv.org/abs/2401.05566](https://arxiv.org/abs/2401.05566)
+  _Ref: McLeod, "Containing AI Agents With a Will of Their Own," SemiWiki (2026); Shumailov et al., "AI models collapse when trained on recursively generated data," Nature 631 (2024); Hubinger et al., "Sleeper Agents," arXiv:2401.05566 (2024)._
 
 [^10] Advanced, strategically aware agents have instrumental incentives to gain power, and "persuasion/manipulation" is among the capabilities that grant it. A system need not act on the world directly if it can shape what humans believe and do.
 

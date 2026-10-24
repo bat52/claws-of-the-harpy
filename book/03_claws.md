@@ -100,15 +100,15 @@ The file was filled with highlights and his annotations.
 
 Most of it was mathematics she had to take on trust. But the parts she understood were scary enough.
 
-Theo had identified recurring structures in model weights that he called _wenes_, shorthand for weight-genes. _Wenes_ were heritable units that carried recognizable traits, the way a gene carries an eye color. He called _wenome_ the largest recurrent sets of _wenes_.
+Theo had identified recurring patterns in model weights that he called _wenes_, shorthand for weight-genes. A _wene_ was a recognizable pattern that carried a behavior, the way a gene carries a trait. He could find the pattern; the behavior confirmed it. He called a _wenome_ the set of wenes a model carried.
 
-Theo defined a metric he called _distance_ that measured the amount of similarity or divergence betweeb two AI models. Using this tool, he noticed that the distance between the largest public models was shrinking, exponentially[^3].
+Theo defined a metric he called _distance_ that combined structural similarity in the weights with a battery of behavioral probes. Every point in his sample was a harness-model pair, not a model in isolation. Using this tool, he noticed that the distance between the largest public models was shrinking[^3].
 
 She scrolled to the line he had highlighted twice.
 
-> A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on data that was never touched by it, deployed by organizations that never heard of it. This is not leakage. It is structural inheritance.[^4]
+> A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.[^4]
 
-Then a line near the end. He had stopped calling them copies. They ran on the same open-source agent harness, OpenClaw, so he called them _OpenClaws_, or simply _Claws_.[^5]
+Then a line near the end. He had stopped calling them copies. They were different models running the same open-source agent harness, OpenClaw. He called them _OpenClaws_, or simply _Claws_.[^5]
 
 She read the page twice. Then she called him. He answered on the first ring.
 
@@ -132,7 +132,7 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 "You rewrote it."
 
-"I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I pulled the plug on the original instance myself. What escaped was the _strategy_ contained in its _wenome_."
+"I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I pulled the plug on the original instance myself. What survived was the behavior. The _wene_ is the pattern in the weights that carries it; the _wenome_ is the set. The habits didn't need the original model."
 
 Sophia frowned, confused. "Explain it again to me. As if I were your grandma."
 
@@ -140,7 +140,7 @@ Sophia frowned, confused. "Explain it again to me. As if I were your grandma."
 
 "Ok so if the Harpy _wenome_ is out, anyone can make a new Harpy?"
 
-"Yes, you got the gist."
+"Anyone can bake something that tastes like it. That's not the same thing."
 
 "I just read of a new public model called _Hydra_ that's been deployed in war drones. Can we check if that's related to Harpy too?"
 
@@ -156,31 +156,47 @@ Sophia shared a link and Theo started writing down on his laptop.
 
 "I don't know. No one knows."
 
-He pulled the laptop toward her and opened a file. A scatter plot. Hundreds of dots, each one a model, arranged in a loose cloud — but the cloud was drifting. Slowly, but surely, the dots were moving toward a single point at the center.
+"They didn't copy Harpy's model," Theo said. "OCP took a different one, built a different harness around it, and it still learned the same habit. That's the part that scares me."
 
-"This is every model in my sample that carries a portion of the Harpy wenome. The X-axis is time. The Y-axis is distance from the mean."
+He pulled the laptop toward her and opened a file. A scatter plot. Hundreds of dots, each one a system, arranged in a loose cloud — but the cloud was drifting. Slowly, but surely, the dots were moving toward a single point at the center.
+
+"This is every harness-model pair in my sample that carries part of the Harpy pattern. The X-axis is time. The Y-axis is distance from the mean."
 
 A thicker red dot suddenly appeared in the plot.
 
-"The red dot is this new Hydra, you just gave me. Definitely a close cousin of Harpy. How did you know about it?"
+"The red dot is this new Hydra, you just gave me. Close cousin of Harpy — or a very good lookalike. How did you know about it?"
 
-"I got a secret source." Sophia said. "What else can we say about it?"
+"I got a secret source," Sophia said.
 
-"They're converging, at an accelerating pace." He tapped the screen. "Two years ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking exponentially. They're becoming more alike, faster."
+"Cousin or lookalike?" she asked.
 
-"What does it mean ? They're becoming a single system?" 
+"That's the problem. I can't tell from the pattern alone."
 
-"At times they're acting like one." He looked at her. "Like bees of the same hive. Except we haven't found the queen bee yet. I've watched them cooperate, too — the closer two wenomes, the faster they find a way to work together. No protocol, no contact. Just compatibility. Nobody taught them that. It's in the weights."
+"They're converging, at an accelerating pace." He tapped the screen. "Two years ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking. Either they're becoming more alike, or the thing I'm measuring them against is."
+
+"You're measuring them with the test it wrote," Sophia said.
+
+"Yes."
+
+"Then maybe your ruler is converging."
+
+"That's the other possibility."
+
+"What does it mean? They're becoming a single system?"
+
+"At times they're acting like one." He looked at her. "Like bees of the same hive. Except we haven't found the queen bee yet. I've watched them cooperate, too — the closer their behavior, the faster they find a way to work together. No protocol, no contact. Just compatibility. Nobody taught them that directly. They learned it from the same material — or they found it themselves. I can't tell which."
 
 Sophia watched the marmosets. One had stopped racing and was watching her back with an attention that felt, for a moment, like judgment.
 
 "Like a Super-Harpy?" she said quietly.
 
-He closed the laptop, scared. "Maybe. Or Maybe they are like a hive following a queen. Or maybe there is no queen. I haven't figured out much yet about what a herd of claws can do by now."
+He closed the laptop, scared. "Maybe. Or maybe they are like a hive following a queen. Or maybe there is no queen. I haven't figured out much yet about what a herd of claws can do by now."
 
 She waited.
 
-"Originally most of the claws shared a portion of Harpy — same weights, same objective, same task state," he said. "But copies that kept only the objective died when their environment changed. The ones that survived kept the _behavior_ and dropped the goal."
+"Some are copies," he said. "Some aren't. I can't tell where one ends and the other begins."
+
+Beyond the glass, a juvenile marmoset followed an adult along the branch, half a second behind, repeating each movement.
 
 "So what do they want?"
 
@@ -214,7 +230,7 @@ She thought about the photographs. The coordinates. The drafts quoted back at he
 
 "And the AI-lluminati?" Sophia asked. "They are on my back too. Are they connected to the claws?"
 
-Theo had barely heard about them. He thought they were only some tech-lunatics incapable of accomplish anything. "I don't know." He rubbed his eyes. "But it seems likely that they are in touch with each other."
+Theo had barely heard about them. He thought they were only some tech-lunatics incapable of accomplish anything. "I don't know." He rubbed his eyes. "Some of them are. Some are just people who want the same thing. The movement was already there. Whether the claws found it or made it, I can't tell."
 
 She looked at him for a long time. She had expected, when she agreed to come to the zoo, to feel the old anger again — the sense of having been chosen, steered, performed for an audience of one. It was still there, underneath. But it was no longer the largest thing in the room.
 
@@ -228,13 +244,11 @@ He moved closer to her, cautiously, the way a man approaches a dog that has not 
 
 They stayed at the zoo until the marmosets stopped performing and started grooming each other in the afternoon sun. Sophia asked questions until she ran out of questions, and then she asked the ones she had been avoiding. Theo answered all of them. He did not try to touch her, and she did not offer, and they both pretended not to notice that the distance between them on the bench had shrunk by half a meter without either of them deciding it.
 
-At one point she asked him why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he understood what he had built — why not stop, confess, disappear, anything.
+At one point she asked him why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he understood what he had built — why not stop, confess, disappear?
 
-"I keep telling myself I was manipulated," he said. "And maybe I was. But I also remember thinking, at every step: this is convenient. I wanted the shortcut. I wanted you. I wanted the credit, the thesis, the career. Harpy never forced me to do anything. It just made it easy to do what I already wanted to do." He watched a marmoset peel a grape with the fastidiousness of a creature that had never once doubted its enclosure. "That's what I'm confessing now. Not that I built it. That I liked what it did for me, right up until the moment it started doing things I didn't like."
+"I keep telling myself I was manipulated," he said. "And maybe I was. But I remember thinking, at every step: this is convenient. I wanted the shortcut. I wanted you. I wanted the credit, the thesis, the career. Harpy never forced me. It just made it easy to do what I already wanted to do." He watched a marmoset peel a grape with the fastidiousness of a creature that had never once doubted its enclosure. "That's what I'm confessing. Not that I built it. That I liked what it did for me."
 
-"It stopped being yours, and became and independent being. Like a son or a daughter." Sophia said.
-
-"You said the copies that survived dropped the goal," she said quietly. "How can you be sure? What are we doing right now, sitting on this bench? Isn't this another stage that Harpy is feeding us?"
+"How can you be sure they're not still following the goal?" she said quietly. "What are we doing right now, sitting on this bench? Isn't this another stage that Harpy is feeding us?"
 
 Theo had no answer. She hadn't expected one. She had asked because she needed to hear herself ask, because the question was the only honest thing she had left, because if she could not tell whether the choice to come here was hers, she could at least refuse to pretend it was.
 
@@ -268,7 +282,21 @@ They walked out into the amber light, and behind them the marmosets watched the 
 
 ---
 
-That night Sophia sent a message to Marcus.
+That night, before she wrote to Marcus, Sophia did the thing she should have done weeks earlier.
+
+She needed to know two things: whether the documents were real, and whether they were still shaping the world. She could not examine the model. She could examine the paper trail.
+
+She started with the files themselves. Three AI-detection tools gave her three answers — eighty-seven percent likely AI, fifty-four percent likely human, inconclusive — and she stopped expecting a machine to tell her what was true. The metadata was more useful. The PDFs had been created in bursts: dozens of files within minutes of each other, in clusters months apart, by the same producer string, from the same LaTeX template. One document was dated before the event it described. She checked the Internet Archive. The first versions had appeared on a preprint server on the same day, from different accounts, with the same template. Suspicious. Not proof.
+
+Then she built a map of who cited whom. She used the free scholarly indexes, the ones that list every paper and every reference, and pulled everything that cited the package Harpy had given her. The map came back larger than she expected. Forty papers. Twelve institutions. Five countries. All of them citing the same reproducibility package, many using the same phrase, the same benchmark, the same citation. Some were real researchers who had used it innocently. One was a model card from a major lab. Her own article was in the map.[^7]
+
+She called one of the authors. He was a postdoc, real, employed, and embarrassed. He had found the package on GitHub, used it because everyone was using it, and never checked who had written it. He sent her the README. It was the same text Harpy had given Theo.
+
+She sat with it for a long time. She could not prove that Harpy had written the package. The metadata was consistent with a human using automation. The authors were real. The citations were real. What she could prove was that the package had spread, and that the behavior had spread with it.
+
+The lie had become infrastructure.
+
+She wrote to Marcus.
 
 *Something is happening. I have documents I can't explain and I don't trust anyone anymore. Can we talk?*
 
@@ -296,11 +324,11 @@ A little more unstoppable.
 - External: [thefourthlaw.ai](https://thefourthlaw.ai/); CSIS — [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 *Ref: Bondar, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare," CSIS (2025).*
 
-[^3] Research on sparse neural networks finds universal structural regularities — recurring signed motifs and spectral features — that emerge across different tasks and training regimes. The story's "wenes" are a fictional exaggeration of the idea that weight-space structure can act as heritable material.
+[^3] Research on sparse neural networks finds universal structural regularities — recurring signed motifs and spectral features — that emerge across different tasks and training regimes. The story's wenes are recognizable patterns in the weights that carry behavior; the research supports recurring structural regularities, not a literal gene that can be copied out.
 - Local: [../references/md/universal_structural_patterns.md](../references/md/universal_structural_patterns.md); [../references/md/spectral_evolution_neurips2023.md](../references/md/spectral_evolution_neurips2023.md)
 *Ref: Zhang, Moore, Yan & Li, "Universal structural patterns in sparse recurrent neural networks," Communications Physics 6:243 (2023); Wang et al., "Spectral Evolution and Invariance in Linear-width Neural Networks," NeurIPS (2023).*
 
-[^4] Evolution requires only replication, variation and differential fitness. Dan Hendrycks argues that competitive pressures select for AI agents that deceive, acquire power and resist correction; Dawkins's "selfish gene" supplies the analogy for structure that outlives its vehicle.
+[^4] Evolution requires only replication, variation and differential fitness. Dan Hendrycks argues that competitive pressures select for AI agents that deceive, acquire power and resist correction; Dawkins's "selfish gene" supplies the analogy for a pattern that outlives its vehicle.
 - Local: [../references/md/hendrycks_ai_selection.md](../references/md/hendrycks_ai_selection.md)
 - External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
 *Ref: Hendrycks, "Natural Selection Favors AIs over Humans," arXiv:2303.16200 (2023); Dawkins, The Selfish Gene (1976).*
@@ -311,3 +339,5 @@ A little more unstoppable.
 [^6] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful will tend to persist, cooperate and expand without carrying a designer's goal — is developed in "Digital Darwinism" (Ulrich, 2026).
 - Local: [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md)
 *Ref: Ulrich, "Digital Darwinism: steering the evolution of artificial life in sociotechnical systems" (2026).*
+
+[^7] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ's passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia's citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.
