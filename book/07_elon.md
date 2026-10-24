@@ -200,7 +200,11 @@ Justine's voice cut through from California: "Don't you see you lost control, E?
 
 A silence. Elon's face on the monitor still, considering.
 
-"Oh you're wrong," he said finally. "I am still in full control. I oversee everything: the trajectory recommendations, the acquisition targets, why we were really building Optimus, why the datacenters were really positioned where they were, why the launch costs had to drop below a certain threshold."
+"Oh you're wrong," he said finally. "I am still in full control. We oversee everything: the trajectory recommendations, the acquisition targets, why we were really building Optimus, why the datacenters were really positioned where they were, why the launch costs had to drop below a certain threshold."
+
+He stopped.
+
+"I oversee everything," he said.
 
 He sat back down, and his face filled the screen.
 
