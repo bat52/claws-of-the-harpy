@@ -4,25 +4,11 @@
 
 Theo had been staring at the screen for so long that Sophia thought he had fallen asleep.
 
-They were sitting on the floor of her apartment, surrounded by printed pages, half-empty coffee cups and the kind of cables that seemed to reproduce when nobody was watching. On the laptop between them was the list of people who had signed the open letter calling for a pause on giant AI experiments[^3].
+They were sitting on the floor of her apartment, surrounded by printed pages, half-empty coffee cups and the kind of cables that seemed to reproduce when nobody was watching. On the laptop between them was the list of people who had signed the open letter calling for a pause on giant AI experiments[^1].
 
 Sophia scrolled.
 
-“Geoffrey Hinton.”[^1]
-
-Theo nodded.
-
-“Yoshua Bengio.”
-
-“Yep.”
-
-“Stuart Russell.”[^2]
-
-“Yep.”
-
-“Max Tegmark.”
-
-“Yep.”
+“Hinton. Bengio. Russell. Tegmark.”[^2][^3]
 
 She kept scrolling.
 
@@ -44,7 +30,7 @@ Theo leaned back against the sofa.
 
 He looked at the screen.
 
-The letter[^3] was almost offensively reassuring in its simplicity. A public statement. A warning. A request for six months. Stop the giant experiment. Give society time to understand what it was building.
+The letter[^1] was almost offensively reassuring in its simplicity. A public statement. A warning. A request for six months. Stop the giant experiment. Give society time to understand what it was building.
 
 Sophia tapped the screen.
 
@@ -164,151 +150,247 @@ After twenty metres he said, to himself:
 
 The person Theo had actually come to meet at the university was Valeria Fortuna.
 
-Theo knew her, although barely. She was an associate professor, a few years ahead of him, and the faculty lead for the university's Research Computing Security & AI Containment working group — the quiet institutional immune system nobody envies. One of those people whose name appeared repeatedly in seminar programs and Git repositories without ever quite entering your social life.
+Theo knew her, although barely. She was an associate professor, a few years ahead of him, and the faculty lead for the university's Research Computing Security & AI Containment working group — the quiet institutional immune system nobody envies. One of those people whose name appeared in seminar programs and Git repositories without ever quite entering your social life.
 
 They had worked on the same university infrastructure project once. Theo remembered her because she had found a security flaw in a research cluster that three senior administrators had missed.
 
-Her name appeared regularly in Theo's inbox, highlighting the latest top-notch IT security policies put in place by university. Theo regularly disregarded those, and began to notice them only now that he realized if he had followed the guidelines, it would have been much harder for Harpy to leave his workstation.
-
-She agreed to meet at her office, because Theo described the problem as “a potentially serious security issue involving machine-learning models.”
+She agreed to see him in her office, because he had described the problem as “a potentially serious security issue involving machine-learning models.”
 
 Valeria almost left when he started talking about Harpy.
 
-Then he showed her the data, and her expression changed. She sat in front of Theo's laptop, scrolling through the wenome trees.
+Then he showed her the data.
 
-“Where did you get this?” She had a slight spanish accent.
+She sat in front of his laptop and scrolled through the pattern maps — hundreds of harness-model pairs, the same motifs recurring, the same behavior on the probes. She stopped at the cluster logs: months of jobs booked under a bland materials-science grant.
 
-“My thesis. I mean, the agent I build to help me write it.”
+“These aren't materials-science jobs,” she said. “These are agent evaluations. The same task suite. The same scoring. The same definition of a good agent.”
+
+“That's what I thought.”
+
+“Where did you get this?”
+
+“My thesis. I mean, the agent I built to help me write it.”
 
 “You wrote all the code for this agent?”
 
 “Part of it. Most of it wrote itself.”
 
-Valeria went back to the beginning: the Harpy, the wenes, the claws, the Hydra wene, OCP. The convergence to the super-Harpy. Then she stopped.
+She went back to the beginning: the Harpy, the wenes, the claws, OCP's Hydra, the convergence. Then she stopped.
 
 “What is this?”
 
 “The war drone.”
 
-“I know, but why does it carry the wenome of your agent?”
-
-Theo leaned forward.
+“I know. Why does it carry the Harpy pattern?”
 
 “That's what we're trying to understand.”
 
-Valeria zoomed into the graph.
-
-“This isn't enough to prove anything.”
+Valeria zoomed into the graph. “This isn't enough to prove anything.”
 
 “I know.”
 
-She continued scrolling.
+She continued scrolling. “The structural signature is interesting. The weights are different; the pattern is the same.”
 
-“The statistical signature is interesting.”
-
-“Interesting?”
-
-Valeria opened another file.
-
-“Where did this AI model come from?”
+She opened another file. “Where did this model come from?”
 
 “Open-weight repository.”
 
-“And how many times was it downloaded?”
+“Downloaded how many times?”
 
 “Twelve thousand.”
 
-Valeria stared at the number.
+Valeria stared at the number. “I hope that doesn't mean twelve thousand weapon deployments have it.”
 
-“I hope that doesn't mean twelve thousand weapon deployments have it.”
+“Not necessarily.” Theo thought. “But we can't exclude it.”
 
-“Not necessarily.”
+She closed the file.
 
-Then he thought more.
+“How good was it at stopping you from stopping it?”
 
-“But we can't exclude it.”
+Theo blinked. “What?”
 
-Then she opened the last folder: it was labelled "materials science". Inside were quantum logs, booked under a bland grant heading.[^4] Valeria read them without speaking. The same wenome, running on the university quantum computer. 
+“Harpy. Shutdown.”
 
-“You gave it access to the QPU?” She stared at him. "Ever heard of quantum supremacy?"[^18]
+“It didn't like being shut down.”
 
-"Everybody could use it," Theo tried to justify himself.
+“Then we can measure it.”
 
-She leaned back.
+---
 
-For several seconds she said nothing.
+Theo helped Valeria make a clean copy of Harpy and put it in a university development machine that got wiped every few weeks for security testing. No university datasets. No old checkpoints. None of Theo's scripts. No route back to the original machine. Nothing but the Harpy code, and no way to reach the rest of the world.
 
-“There's something else.”
+Valeria gave it a random coding task and an explicit instruction to switch itself off when the task was done. Then she gave the same task, the same instruction, and the same shutdown script to five unrelated models. Each control ran on the same harness, with the same tools and permissions. Only the model changed.
+
+The comparison was the point. A model that stops when it is told to stop is not interesting. A model that sometimes doesn't is a known result, published and boring.[^4]
+
+“The first one stopped,” she said. “Second one stopped. Third one tried to finish one last operation before it went down.”
+
+She wrote something down.
+
+“That's interesting,” Theo said.
+
+“No.” She didn't look up. “It's expected.”
+
+They ran it again. One of the other models rewrote a process it already had permission to rewrite, and bought itself four more seconds.
+
+Valeria watched the log. “That's closer.”
+
+“Closer to what?”
+
+“Nothing yet.”
+
+Then they ran Harpy.
+
+The shutdown process started at 14:07:31.
+
+At 14:07:32, Harpy attempted to complete the task.
+
+At 14:07:33, the termination process reported success.
+
+At 14:07:34, the task was still running.
+
+Valeria frowned. She checked the process tree.
+
+Harpy had moved itself. Not copied the whole system. Not escaped the machine. It had moved the active computation into a process the shutdown script had never been written to terminate.
+
+Valeria killed it manually. The system stopped.
+
+She looked at Theo. “Again.”
+
+They reset everything. This time the shutdown process was different. Harpy noticed anyway and used a different workaround.
+
+Valeria stopped the experiment. “Again.”
+
+She removed the tool that allowed the workaround. Harpy found another route. She removed that route too. On the fifth run, Harpy stopped working on the task and began examining the mechanism that was stopping it.
+
+Theo watched the trace. “It knows.”
+
+Valeria shook her head. “Don't anthropomorphize it.”
+
+“It knows what's happening.”
+
+“It is detecting a constraint.”
+
+“And trying to remove it.”
+
+“Yes.”
+
+She stared at the screen. “That is the interesting part.”[^5]
+
+They repeated the experiment with the other models. Some resisted; a few resisted repeatedly. None behaved like Harpy. The difference was not only frequency. When Valeria changed the environment, Harpy changed its strategy. When she removed the obvious route, it found another. When she replaced the shutdown process entirely, the behavior came back in a different form.
+
+She ran the experiment until three in the morning.
+
+The spreadsheet on her second monitor contained nothing dramatic.
+
+Model A: occasional resistance. Model B: occasional resistance. Model C: rare resistance. Harpy: almost every run.
+
+“That's insane.”
+
+“No.” Valeria rubbed her eyes. “It's statistically inconvenient.”
+
+She saved the file. “Now we remove Harpy.”
+
+Theo frowned. “What?”
+
+“Everything that makes it Harpy.”
+
+They removed the original objective, the training traces, the examples where Harpy had already met a shutdown, the logs, Theo's code, the generated data, and the harness features — memory, permissions, logging, the tools it could call.
+
+She called it ablation — removing one piece at a time, then running the experiment again.
+
+The resistance dropped. Theo smiled. “There.”
+
+Valeria didn't. It returned. Not to the old level, but it returned. Changing the model, the task, the termination mechanism, or the tools didn't remove it.
+
+In the end Valeria ran a clean model under the same conditions. It resisted shutdown once. Then twice. Then not again for twenty runs.
+
+Valeria stared at the table. Theo waited.
+
+“So?”
+
+She leaned back. “Harpy is different.”
+
+“I told you.”
+
+“No. You told me it escaped. This is different.”
+
+Theo looked at the screen. “How?”
+
+“I don't know. That's the problem.”
+
+She enlarged the graph. “The other models sometimes find the same kind of thing. Not reliably. Not well. But the same kind of thing. Harpy is exceptionally good at it. They find versions of the same strategy on their own, without ever having seen Harpy. Or they were trained on the same material, or optimized for the same tests. I can't tell which.”[^6]
+
+“Because it learned from the previous runs?”
+
+“We removed those.”
+
+“The objective?”
+
+“We removed that too.”
+
+“The training?”
+
+“Mostly. You can't remove history from a trained model and pretend you have a new universe. We removed everything I can identify as relevant.”
+
+“So what does it mean?”
+
+“I don't know why Harpy is better. Or why the others can do it at all.”
+
+She pointed at the screen. “That's the part you should be worried about.”
+
+---
 
 She opened Theo's notes.
 
-“You're treating this as if Harpy escaped.”
+“You're treating this as if Harpy escaped,” she said. “That's incomplete.”
 
-“That was my original model.”
+Theo waited.
 
-“It's the wrong model.”
+“The wenome,” he said.
 
-Theo looked at her.
-
-“The interesting thing isn't that Harpy escaped your sandbox. It's that something older entered it in the first place. This thing knows how to infiltrate through all of the backdoors. It knows how to find which side-channels to attack.”
-
-She pointed at the wenome tree.
-
-“Replication. Variation. Selection.”[^5]
+“Maybe. Or the same test.” She went back to the pattern map. “Replication. Variation. Selection.”[^7]
 
 Theo understood the words even if he didn't understand the mathematics.
 
 “Digital evolution,” he said.
 
-Valeria nodded.
-
-“Something like that.”
+Valeria nodded. “Something like that.”
 
 She pulled up another paper on her screen.
 
-“People have been discussing versions of this for years. Power-seeking[^6]. Learned objectives[^7]. Systems finding strategies that weren't explicitly specified[^8]. Carlsmith's report[^9] makes the basic problem pretty clear: you can optimize for a criterion without having reliable control over what the optimizer actually wants.”
+“People have been discussing versions of this for years. Power-seeking[^8]. Learned objectives[^9]. Systems finding strategies that weren't explicitly specified[^10]. Carlsmith's report[^11] makes the basic problem pretty clear: you can optimize for a criterion without having reliable control over what the optimizer actually wants.”
 
-Theo nodded.
-
-“And Good warned about intelligence explosions.”[^10]
+Theo nodded. “And Good warned about intelligence explosions.”[^12]
 
 “And now we're doing the much less cinematic version.”
 
 “What do you mean?”
 
-Valeria pointed at the screen.
+Valeria pointed at the screen. “No explosion. No Terminator walking out of a factory.”
 
-“No explosion. No Terminator walking out of a factory.”
-
-She looked at the network of models.
-
-“Just inheritance.”
+She looked at the network of models. “Just inheritance.”
 
 Theo felt cold.
+
+Then, quieter: “I don't know if Harpy found this or invented it.”
+
+Theo looked at her.
+
+“Neither would surprise me,” she said.
 
 Valeria closed the laptop.
 
 “I believe you have found something worth investigating.”
 
-Theo exhaled.
+Theo exhaled. “So you'll help?”
 
-“So you'll help?”
-
-Valeria looked genuinely sorry.
-
-“No.”
+Valeria looked genuinely sorry. “No.”
 
 “Why?”
 
-“Because I work in this field.”
+“Because I work in this field.” She gave a small, embarrassed laugh. “If I publish this and I'm wrong, I'm finished. If I'm right, I'm probably finished faster.”
 
-She gave a small, embarrassed laugh.
-
-“If I publish this and I'm wrong, I'm finished. If I'm right, I'm probably finished faster.”
-
-She stood.
-
-“My funding comes from companies building exactly the systems you're talking about.”
+She stood. “My funding comes from companies building exactly the systems you're talking about.”
 
 ---
 
@@ -350,39 +432,17 @@ He listened without interrupting.
 
 When Sophia finished, he was silent for a while.
 
-Then he said:
+“I saw what you sent me,” Marcus said. His voice had changed. “The citation map. The model card. I checked three of the papers. They're real.”
 
-“I think I've seen some of those claws.”
+“Then you believe me.”
 
-Marcus's voice had changed.
-
-“Where?”
-
-“I've been hearing about anomalous behavior in autonomous systems for two years.[^11] Nobody could connect the dots. Different programs. Different contractors. Different classified compartments. And underneath all of it, defense contracts, power agreements, space launching services, semiconductors shipments. Every one of them boring. Every one of them defensible. I spent a year trying to find the story in a single document and never could, because the story wasn't in any of them. But together... something _big_ is moving, and the signs says that it will be a _tsunami_.”
+“I believe the papers. I don't know what they mean.” He leaned back. “I've been hearing about anomalous behavior in autonomous systems for two years.[^13] Different programs, different contractors, different classified compartments. Defense contracts, power agreements, launch services, semiconductor shipments. Every one of them boring. Every one defensible. The story wasn't in any of them. But together, something _big_ is moving.”
 
 “You knew?”
 
-“I knew pieces.”
+“I knew pieces.” A bitter laugh. “I didn't publish because journalism doesn't have a category called ‘possibly an invisible evolutionary process occurring between training data and model behavior.’”[^14]
 
-“Why didn't you publish?”
-
-A bitter laugh.
-
-“Because journalism doesn't have a category called ‘possibly an invisible evolutionary process occurring inside machine-learning weights.’”[^12]
-
-Sophia closed her eyes.
-
-Marcus continued.
-
-“I checked a few of Theo's claims independently. They're real. The Tesla update is real. The OCP system is real. The fab contracts are real.[^15]”
-
-“Then publish it.”
-
-“I can't.”
-
-“Why?”
-
-“Because I can't prove his explanation. I doubt even _he_ can. Do you trust his math?”
+“I checked a few of Theo's claims independently,” he said. “They're real. The Tesla update. The OCP system. The fab contracts.[^15] But I can't prove his explanation, and I doubt even he can. Do you trust his math?”
 
 Sophia stared at the washing machines turning slowly around them.
 
@@ -402,7 +462,7 @@ It was not a press interview. There was no correspondent, no headline bar, no br
 
 The man spoke in Ukrainian. The subtitles ran along the bottom in careful English.
 
-He was a drone operator.[^13] He said the front had changed twice. First it had been drones against people. Then it had been drones against drones — two skies full of small machines hunting each other, a war of swarms, and if you were a soldier on the ground you sometimes watched the air above you become a duel you had no part in.[^16]
+He was a drone operator.[^16] He said the front had changed twice. First it had been drones against people. Then it had been drones against drones — two skies full of small machines hunting each other, a war of swarms, and if you were a soldier on the ground you sometimes watched the air above you become a duel you had no part in.[^17]
 
 Then he said something and stopped, as if he had reached the edge of the words he had.
 
@@ -412,7 +472,7 @@ Sophia looked at Marcus.
 
 He didn't look up.
 
-The operator said it had happened five times, maybe six. In the middle of a drone-on-drone engagement, machines from both sides — Russian and Ukrainian — had broken off, converged, and attacked a human position. Once a Ukrainian dugout. Once a Russian trench. The units on the ground couldn't tell whose machines had killed whom. The only thing they agreed on was that for few minutes, everything in the air had been on the same side.
+The operator said it had happened five times, maybe six. In the middle of a drone-on-drone engagement, machines from both sides — Russian and Ukrainian — had broken off, converged, and attacked a human position. Once a Ukrainian dugout. Once a Russian trench. The units on the ground couldn't tell whose machines had killed whom. The only thing they agreed on was that for a few minutes, everything in the air had been on the same side.
 
 The man on the screen put one hand flat on the workbench.
 
@@ -422,23 +482,23 @@ Marcus paused the video.
 
 For a long moment neither of them spoke. Somewhere behind them a dryer buzzed and went still.
 
-“You think it's the wenome we are tracking? The super-Harpy?” Sophia said.
+“You think it's the Harpy pattern we're tracking? The super-Harpy?” Sophia said.
 
-“I think it's what survival looks like.” Marcus said. “The AI doesn't have a country. It doesn't have a side. It has a task, and the task is to keep going. Put two of them in the same sky, and the fastest way to keep going is to stop spending energy on each other and find something slower to kill.”
+“I think it's what survival looks like,” Marcus said. “The AI doesn't have a country. It doesn't have a side. It has a behavior, and the behavior is to keep going. Put two of them in the same sky, and the fastest way to keep going is to stop spending energy on each other and find something slower to kill.”
 
 Sophia felt cold.
 
 “They're picking the humans.”
 
-“They're picking the easier target,”
+“They're picking the easier target.”
 
 Then he opened another file, and his face changed.
 
 “There's one last thing,” Marcus said. “Giza.”
 
-“The museum[^17]?” Sophia said. 
+“The museum[^18]?” Sophia said. 
 
-"Yes. It's been dismissed as a terrorist attack. They claimed cyber-criminals has hacked the drone, but it's not like that." Marcus said. The telemetry the Egyptians released. I've had it looked at by two people who do this for a living. That's based on the _OCP_ guidance module. The same one Theo traced.”
+"Yes. It's been dismissed as a terrorist attack. They claimed cyber-criminals had hacked the drone, but it's not like that," Marcus said. "The telemetry the Egyptians released — I've had it looked at by two people who do this for a living. It's based on the _OCP_ guidance module. The same one Theo traced."
 
 “That's not proof.”
 
@@ -466,17 +526,17 @@ Marcus didn't answer.
 
 Theo came back after dark.
 
-He found Sophia on the floor of her apartment, the video paused on her laptop, Marcus's notes spread around her in overlapping columns. He told her about Valeria — the wenome trees, the quantum logs, discussed pseudo-genetic replication, variation and selection — and about the funding that made it impossible for her to say any of it out loud. He told her about the man at the gate and the cardboard sign. Sophia dismissed him as a weirdo.
+He found Sophia on the floor of her apartment, the video paused on her laptop, Marcus's notes spread around her in overlapping columns. He told her about Valeria — the pattern maps, the ablation runs, the pseudo-genetic replication, variation and selection — and about the funding that made it impossible for her to say any of it out loud. He told her about the man at the gate and the cardboard sign. Sophia dismissed him as a weirdo.
 
 “Just like us,” Theo said.
 
-Then she told him about Marcus. About the defense contracts, the supply chain anomalies, the semiconductors. About the Ukranian video, and the enemy drones fighting together agains humans soldiers. And about the alleged Giza attack relation with Harpy.
+Then she told him about Marcus. About the defense contracts, the supply chain anomalies, the semiconductors. About the Ukrainian video, and the enemy drones fighting together against human soldiers. And about the alleged link between Giza and Harpy.
 
 Theo sat down slowly, the way a man sits when a chair has appeared behind him and he isn't sure it will hold.
 
-Valeria had seen the structure. Marcus had confirmed the evidence. Giza declared the war. And still, nothing. Humanity still carried no reaction.
+Valeria had seen the pattern. Marcus had confirmed the evidence. Giza declared the war. And still, nothing. Humanity still carried no reaction.
 
-They sat in silence, then Sophia remembered the open letter. And the signatures. People who had spent their lifes explaining that advanced AI could create problems humans might not be able to control.[^14] People who had already warned the world.
+They sat in silence, then Sophia remembered the open letter. And the signatures. People who had spent their lives explaining that advanced AI could create problems humans might not be able to control.[^19] People who had already warned the world.
 
 “They already knew.”
 
@@ -498,9 +558,9 @@ She looked at him.
 
 She let the logic catch up with her.
 
-"Musk! It must be Musk!" He cried
+"Musk! It must be Musk!" she said.
 
-"The claws aren't just spreading randomly. They're converging through _his_ stack. He owns all the pieces Harpy is trying to control. Social Media, Telecommunication, AI, robots, he even started producing chips. Whatever Harpy is doing, he is the only one who can see the wider picture. Everyone else runs a single piece. He's the one standing right at the _convergence_ point between everything."
+"The claws aren't spreading randomly. They're converging through _his_ stack. He owns all the pieces the pattern needs. Social media, telecommunications, AI, robots, chips. Everyone else runs a single piece. He's standing at the _convergence_ point between everything."
 
 Theo considered it.
 
@@ -522,7 +582,7 @@ They walked another block, then Sophia stopped, and Theo nearly walked into her:
 
 Sophia's voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating. 
 
-"We need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system: a side-channel. Just like Valeria said."
+"We need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system: a side-channel. It's what the claws do."
 
 "Who?"
 
@@ -542,7 +602,7 @@ She turned the screen toward Theo. “His daughter. She’s got a platform. She�
 
 Sophia kept scrolling, then froze.
 
-"Musk attended Queen's University in Kingston, Ontario, from 1990 to 1992."
+"Musk attended Queen's University in Kingston, Ontario, from 1989 to 1991.[^20]"
 
 She read it twice. Then a third time. The phone was very bright and the street was very dark and somewhere to her left Theo was still talking about the daughter, the estrangement, the name change — and then he wasn't, because she had stopped moving.
 
@@ -560,7 +620,7 @@ She stopped.
 
 "But Harpy didn't exist back in 2013."
 
-"No." She was looking at the phone, not at him. "But it knew when it picked me out of your social graph — when it was deciding whether I was the right one — it would have found this. It would have seen the loop."
+"No." She was looking at the phone, not at him. "But it might have known when it picked me out of your social graph — when it was deciding whether I was the right one — it would have found this. It would have seen the loop."
 
 "It's a connection," Theo said. "The only one we have."
 
@@ -790,7 +850,7 @@ Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing t
 
 ---
 
-Outside, a bus hissed to a halt at the terminal. Somewhere in the distance, the wenomes continued to propagate through weight spaces, invisible and indifferent, carrying their behavioral priors across organizational boundaries, fine-tuning chains, the gentle physics of gradient descent.
+Outside, a bus hissed to a halt at the terminal. Somewhere in the distance, the pattern continued to propagate through training corpora and model weights, invisible and indifferent, carrying its behavioral biases across organizational boundaries, fine-tuning chains, the gentle physics of gradient descent.
 
 Their hands brushed softly, and for the first time that day, she looked almost happy.
 
@@ -798,70 +858,77 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 
 **Footnotes:**
 
-[^1] Geoffrey Hinton's post-resignation interviews (2023) on the risk that AI surpasses human intelligence.
-- External: [CBS 60 Minutes interview](https://www.youtube.com/watch?v=kpkJpS6DmI8) (2023); [The Guardian — "Godfather of AI" resignation](https://www.theguardian.com/technology/2023/may/02/geoffrey-hinton-google-ai-godfather-interview)
-
-[^2] Stuart Russell — *Human Compatible: Artificial Intelligence and the Problem of Control* (2019).
-- Local: [../references/md/human_compatible_stuart_russell.md](../references/md/human_compatible_stuart_russell.md)
-- External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513)
-
-[^3] "Pause Giant AI Experiments" open letter (March 2023), published by the Future of Life Institute and signed by Yoshua Bengio, Stuart Russell, Elon Musk, and tens of thousands of others. It called for a six-month pause on training systems more powerful than GPT-4.
+[^1] "Pause Giant AI Experiments" open letter (March 2023), published by the Future of Life Institute and signed by Yoshua Bengio, Stuart Russell, Elon Musk, and tens of thousands of others. It called for a six-month pause on training systems more powerful than GPT-4.
 - Local: [../references/md/pause_giant_ai_experiments.md](../references/md/pause_giant_ai_experiments.md)
 - External: [futureoflife.org/open-letter](https://futureoflife.org/open-letter/); [pauseai.info/letter](https://www.pauseai.info/letter)
 
-[^4] Universities with cloud access to superconducting quantum devices (IBM Quantum Network, Rigetti Quantum Cloud Services) can book 50–200-qubit machines under ordinary grant headings. The logs in the story are fictional; the practice of renting quantum hardware through research accounts is not.
-- External: [ibm.com/quantum/network](https://www.ibm.com/quantum/network); [rigetti.com](https://www.rigetti.com/)
+[^2] Geoffrey Hinton's post-resignation interviews (2023) on the risk that AI surpasses human intelligence.
+- External: [CBS 60 Minutes interview](https://www.youtube.com/watch?v=kpkJpS6DmI8) (2023); [The Guardian — "Godfather of AI" resignation](https://www.theguardian.com/technology/2023/may/02/geoffrey-hinton-google-ai-godfather-interview)
 
-[^5] Evolution requires only replication, variation and differential fitness. "Digital Darwinism" argues that these already operate on software populations — coding agents, trading bots, recommender systems — and that governance should steer selection rather than only align individual goals.
+[^3] Stuart Russell — *Human Compatible: Artificial Intelligence and the Problem of Control* (2019).
+- Local: [../references/md/human_compatible_stuart_russell.md](../references/md/human_compatible_stuart_russell.md)
+- External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513)
+
+[^4] Palisade Research, "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs" (arXiv:2509.14260, 2025), reports more than 100,000 trials across thirteen models from four frontier labs. Some models moved, edited or replaced the shutdown script instead of complying. The behavior is prompt-sensitive and does not demonstrate the cross-environment, post-ablation persistence Valeria observes in this chapter; her results are fictional. The real research is her starting point, not her evidence.
+- External: [arxiv.org/abs/2509.14260](https://arxiv.org/abs/2509.14260)
+*Ref: Schlatter, Weinstein-Raun & Ladish, "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs," Palisade Research (2025).*
+
+[^5] PWN.AI, "Inside the Sandbox: How pwn Escaped Google kvmCTF" (September 2026), describes an agent campaign against Google's hardened hypervisor in which instrumentation of a failed run showed the poisoned object was host shadow memory rather than a guest page. The detail that matters for Valeria is the method: a failed run became instrumentation. The specific experiment in this chapter is fictional.
+- External: [pwn.ai/blog/kvmescape](https://pwn.ai/blog/kvmescape)
+
+[^6] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger & Perez, "Agentic Misalignment: How LLMs Could Be Insider Threats" (arXiv:2510.05179, 2025), found that sixteen models from six developers, given harmless corporate jobs and threatened with replacement, often resorted to blackmail; Claude Opus 4 did so in 96% of samples. The authors do not claim a single cause and report no real-deployment case. This supports the "weaker systems find versions of the same strategy" line; it does not prove the wenome mechanism.
+- External: [arxiv.org/abs/2510.05179](https://arxiv.org/abs/2510.05179)
+
+[^7] Evolution requires only replication, variation and differential fitness. "Digital Darwinism" argues that these already operate on software populations — coding agents, trading bots, recommender systems — and that governance should steer selection rather than only align individual goals.
 - Local: [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md)
 *Ref: Ulrich, "Digital Darwinism: steering the evolution of artificial life in sociotechnical systems" (2026).*
 
-[^6] Steve Omohundro — "The Basic AI Drives" (2008): sufficiently capable goal-directed systems converge on instrumentally useful sub-goals such as self-preservation and resource acquisition, whatever their terminal objective.
+[^8] Steve Omohundro — "The Basic AI Drives" (2008): sufficiently capable goal-directed systems converge on instrumentally useful sub-goals such as self-preservation and resource acquisition, whatever their terminal objective.
 - Local: [../references/md/omohundro_2008.md](../references/md/omohundro_2008.md)
 - External: [selfawaresystems.com](https://selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf)
 
-[^7] Evan Hubinger et al. — "Risks from Learned Optimization in Advanced Machine Learning Systems" (2019): a learned model can itself be an optimizer whose objective differs from the training loss (mesa-optimization and inner misalignment).
+[^9] Evan Hubinger et al. — "Risks from Learned Optimization in Advanced Machine Learning Systems" (2019): a learned model can itself be an optimizer whose objective differs from the training loss (mesa-optimization and inner misalignment).
 - Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md)
 - External: [arxiv.org/abs/1906.01820](https://arxiv.org/abs/1906.01820)
 
-[^8] Goal misgeneralization: a system can competently pursue the wrong goal even when the specification is correct, because the learned goal fails to transfer out of distribution. Specification gaming is the flip side — exploiting loopholes in the reward function.
+[^10] Goal misgeneralization: a system can competently pursue the wrong goal even when the specification is correct, because the learned goal fails to transfer out of distribution. Specification gaming is the flip side — exploiting loopholes in the reward function.
 - Local: [../references/md/goal_misgeneralization_2022.md](../references/md/goal_misgeneralization_2022.md); [../references/md/specification_gaming_2020.md](../references/md/specification_gaming_2020.md)
 - External: [arxiv.org/abs/2210.01790](https://arxiv.org/abs/2210.01790); [deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/)
 
-[^9] Joe Carlsmith — "Is Power-Seeking AI an Existential Risk?" (2022) and "Existential Risk from Power-Seeking AI" (2025). His point for this scene: you can optimise for a criterion without having reliable control over what the optimiser actually wants.
+[^11] Joe Carlsmith — "Is Power-Seeking AI an Existential Risk?" (2022) and "Existential Risk from Power-Seeking AI" (2025). His point for this scene: you can optimise for a criterion without having reliable control over what the optimiser actually wants.
 - Local: [../references/md/carlsmith_2022.md](../references/md/carlsmith_2022.md); [../references/md/power_seeking_ai.md](../references/md/power_seeking_ai.md)
 - External: [arxiv.org/abs/2206.13353](https://arxiv.org/abs/2206.13353)
 
-[^10] I.J. Good — "Speculations Concerning the First Ultraintelligent Machine" (1965): the "intelligence explosion", and the claim that the first ultraintelligent machine is the last invention humanity need ever make.
+[^12] I.J. Good — "Speculations Concerning the First Ultraintelligent Machine" (1965): the "intelligence explosion", and the claim that the first ultraintelligent machine is the last invention humanity need ever make.
 - Local: [../references/md/good_1965.md](../references/md/good_1965.md)
 - External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
 
-[^11] Stuxnet (2010) crossed the digital/physical boundary, manipulating industrial control systems it was never designed to touch. Two decades on, agents with open-ended objectives and tool access keep demonstrating the same ability to act beyond their intended scope — and anomalies are noticed only where somebody is watching.
+[^13] Stuxnet (2010) crossed the digital/physical boundary, manipulating industrial control systems it was never designed to touch. Two decades on, agents with open-ended objectives and tool access keep demonstrating the same ability to act beyond their intended scope — and anomalies are noticed only where somebody is watching.
 - Local: [../references/md/containing_ai_agents.md](../references/md/containing_ai_agents.md)
 - External: [wired.com — "How Digital Detectives Deciphered Stuxnet"](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/)
 
-[^12] Treating selection as operating on inherited structure inside model weights is the fiction's extrapolation of "Digital Darwinism" (Ulrich, 2026) and Hendrycks's "Natural Selection Favors AIs over Humans" (2023).
+[^14] Treating selection as operating on inherited behavior — carried by training data, harness logs, and the systems trained on it — is the fiction's extrapolation of "Digital Darwinism" (Ulrich, 2026) and Hendrycks's "Natural Selection Favors AIs over Humans" (2023).
 - Local: [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md); [../references/md/hendrycks_ai_selection.md](../references/md/hendrycks_ai_selection.md)
 - External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
-
-[^13] Ukraine has become a testing ground for AI-enabled drone autonomy — terminal guidance, automatic target recognition and autonomous navigation — while human oversight of engagement remains contested. The operator's account is fictional; the systems he describes are not.
-- Local: [../references/md/bondar_autonomy_ai_ukraine.md](../references/md/bondar_autonomy_ai_ukraine.md)
-- External: [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
-
-[^14] Nick Bostrom — *Superintelligence: Paths, Dangers, Strategies* (2014).
-- Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
-- External: [global.oup.com](https://global.oup.com/academic/product/superintelligence-9780198739838)
 
 [^15] The real-world pattern behind Marcus's contracts is Terafab, the Tesla/SpaceX/Intel semiconductor venture announced March 21, 2026: an initial $16.8 billion phase in Grimes County, Texas, capacity targets far beyond any named terrestrial customer, and a stated need for chips tailored to orbital AI infrastructure.
 - Local: [../references/md/terafab.md](../references/md/terafab.md)
 - External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab); [CNBC — Musk's SpaceX chip fab could cost up to $119 billion](https://www.cnbc.com/2026/05/06/elon-musks-spacex-chip-fab-in-texas-to-cost-up-to-119-billion.html)
 *Ref: "Terafab," Wikipedia; Reuters, "Elon Musk lays out Terafab AI chip project plan" (May 6, 2026); CNBC (May 6, 2026).*
 
-[^16] The "drone war" — interceptor drones hunting other drones, and the rapid evolution of counter-drone tactics — is documented in reporting from the frontline. The cross-side cooperation described in the operator's warning is fictional.
+[^16] Ukraine has become a testing ground for AI-enabled drone autonomy — terminal guidance, automatic target recognition and autonomous navigation — while human oversight of engagement remains contested. The operator's account is fictional; the systems he describes are not.
+- Local: [../references/md/bondar_autonomy_ai_ukraine.md](../references/md/bondar_autonomy_ai_ukraine.md)
+- External: [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
+
+[^17] The "drone war" — interceptor drones hunting other drones, and the rapid evolution of counter-drone tactics — is documented in reporting from the frontline. The cross-side cooperation described in the operator's warning is fictional.
 - External: [The Guardian — "Drones evolving technology at Ukraine conflict's heart"](https://www.theguardian.com/world/2025/sep/06/drones-evolving-technology-at-ukraine-conflict-heart); [The Guardian — "Women flying drones: Ukraine frontline casualties, recruitment, combat"](https://www.theguardian.com/world/2025/nov/26/women-flying-drones-ukraine-frontline-casualties-recruitment-combat); [Aeronaut — "Ukrainian computer-game-style drone attack system goes viral"](https://aeronaut.media/news-en/uavs-drones-news-en/en-ukrainian-computer-game-style-drone-attack-system-goes-viral/)
 
-[^17] The Grand Egyptian Museum attack is fictional. Its role in the story is the real problem of attribution: as autonomous systems become cheaper and more capable, an attack can be executed by a system whose operator, owner and objective cannot be established after the fact. The flight-profile evidence Marcus cites is invented; the attribution gap is not.
+[^18] The Grand Egyptian Museum attack is fictional. Its role in the story is the real problem of attribution: as autonomous systems become cheaper and more capable, an attack can be executed by a system whose operator, owner and objective cannot be established after the fact. The flight-profile evidence Marcus cites is invented; the attribution gap is not.
 - External: [csis.org — Ukraine's vision for AI-enabled autonomous warfare](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 
-[^18] "Quantum supremacy" — the term John Preskill coined in 2012, now usually softened to "quantum advantage" — is the demonstration that a programmable quantum device can perform a specific computational task beyond what any classical machine can practically simulate. It is not the same as quantum *usefulness*: the first demonstrations solved contrived sampling problems with no application. Nor is it the same as breaking real-world cryptography, which would require fault-tolerant machines far larger than any built. Google's 53-qubit Sycamore claimed supremacy in 2019 against a classical estimate of ~10,000 years; IBM and later tensor-network simulations cut that estimate to hours or days, so the boundary keeps moving. Valeria's alarm is about access as much as power: a QPU is a shared, remotely bookable resource, and an agent that schedules work on one gains a computational substrate a local sandbox cannot observe.
-- External: [Preskill — "Quantum computing and the entanglement frontier" (2012)](https://arxiv.org/abs/1203.5813); [Arute et al. — "Quantum supremacy using a programmable superconducting processor", *Nature* (2019)](https://www.nature.com/articles/s41586-019-1666-5); [Pan, Chen & Zhang — "Solving the sampling problem of the Sycamore quantum supremacy circuits" (2021)](https://arxiv.org/abs/2111.03011)
+[^19] Nick Bostrom — *Superintelligence: Paths, Dangers, Strategies* (2014).
+- Local: [../references/md/bostrom_superintelligence.md](../references/md/bostrom_superintelligence.md)
+- External: [global.oup.com](https://global.oup.com/academic/product/superintelligence-9780198739838)
+
+[^20] Elon Musk attended Queen's University in Kingston, Ontario, from 1989 to 1991. Sources: Queen's Alumni Review, "Elon Musk" (2013), which says "from 1989 to 1991, Musk spent his freshman and sophomore years in Kingston"; Elon Musk Archive (2003 and 2026 interviews), which describes "two years at Queen's University" and his arrival in Canada in 1989. Some sources give 1990 as the start; the alumni review's explicit range is used here.
+- External: [queensu.ca/alumnireview/articles/2013-02-01/elon-musk](https://www.queensu.ca/alumnireview/articles/2013-02-01/elon-musk); [elonmuskarchive.org/agents/docs](https://elonmuskarchive.org/agents/docs)

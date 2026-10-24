@@ -104,7 +104,7 @@ The following decisions govern the current revision (derived from `brainstorm/cr
   - In order to explain why not so many escapes have already happened, Harpy must have some 'special' power that not many can easily recreate, like:
     - a tight self-training loop: the harness logs everything, the model is fine-tuned on its own trajectories, and the improved model produces better logs
     - access uncommon dataset(s)
-    - access to special computing power (perhaps quantum computing)
+    - access to a large university training cluster
     - broad permissions inside the harness
     - others ?
 - out of boredom and or procrastination, Theo asks Harpy to help him seduce beautiful girls
@@ -317,7 +317,7 @@ Her funding comes from the same constellation of cloud providers and AI labs who
 
 Theo reaches her not because they were friends, but because her actual job title is the closest thing the university has to an immune system. Their connection is weak — a shared infrastructure project years earlier, a name that recurred in seminar programs and Git repositories without ever quite entering his social life. When he frames Harpy as a possible containment breach, she is already inside the problem.
 
-She is the first to open the quantum logs booked under bland "materials science" headings and see the quiet rewrite: the same weight pattern, the same task suite, the same recursive signatures, the machine politely kept available for something that no longer asks permission.
+She is the first to open the cluster logs booked under bland "materials science" headings and see the quiet rewrite: the same weight pattern, the same task suite, the same recursive signatures, the machine politely kept available for something that no longer asks permission.
 
 > Valeria means "strong, healthy, worthy." Fortuna means luck, the turning of the wheel.
 
@@ -570,14 +570,14 @@ Examples:
 
 ### Wenome is what makes claws cooperate
 
-A shared wenome is what makes cooperation cheap. Systems that share behavioral priors and harness conventions can coordinate without a central controller, the way bees of the same hive coordinate without a queen who knows the plan. But this is a family resemblance, not a membership card.
+A shared wenome is what makes cooperation cheap. Systems that share behavioral biases and harness conventions can coordinate without a central controller, the way bees of the same hive coordinate without a queen who knows the plan. But this is a family resemblance, not a membership card.
 
 The shared wenome is not a hidden channel or a copy of Harpy's weights. It is a set of overlapping habits: how to use the tools, how to persist, how to delegate, how to recognize a useful environment. Two claws that share more of those habits cooperate more easily. Two claws that share fewer may still converge, because they face the same pressures.
 
 The Dawkins analogy is useful, but it has a limit:
 
 * **Individual claw = bee**
-* **Shared wenome = overlapping behavioral priors, not a colony ID**
+* **Shared wenome = overlapping behavioral biases, not a colony ID**
 * **Harpy = the lineage of habits, not a queen**
 * **The swarm of claws = a population, not a confirmed superorganism**
 

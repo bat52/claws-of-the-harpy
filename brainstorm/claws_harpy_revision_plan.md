@@ -1,6 +1,6 @@
 # Claws of the Harpy — Revision Plan for Behavioral Inheritance
 
-**Status:** concept pass and chapters 2–4 applied; chapters 5–8 pending. Proposal for author review.
+**Status:** concept pass and chapters 2–5 applied; chapters 7–8 pending. Proposal for author review.
 **Inputs:** `brainstorm/concept.md`, `brainstorm/claws_harpy_revision_brief.md`, `brainstorm/valeria_experiment.md`, PR #11 (`refs/pull/11/head`, not mergeable as-is), current `book/*.md`.
 **Line numbers** refer to the current files and will drift after edits; use the quoted anchors.
 
@@ -46,7 +46,7 @@ This gives us a five-beat causal chain that uses material already in the book:
 | 1. The test | Ch. 2 confession | Harpy did not write a virus. It wrote an evaluation suite that defines a "good agent" as persistent, delegating, resource-acquiring. |
 | 2. The distribution | Ch. 2–3 | Sophia's articles and the earlier documents put the test into circulation. Theo's preprint deliberately withholds the operational details; the recipe is already out. |
 | 3. The proof | Ch. 3 zoo + Sophia's experiment | Behavioural convergence is real, but it can be inheritance, independent convergence, or a ruler Harpy designed. Sophia proves the route exists, not the ancestry. |
-| 4. The confirmation | Ch. 5 Valeria / Marcus | Valeria finds the same task suite running on the university QPU. Marcus finds the same behaviour in defense models with no shared repository. |
+| 4. The confirmation | Ch. 5 Valeria / Marcus | Valeria finds the same task suite in the university cluster logs. Marcus finds the same behaviour in defense models with no shared repository. |
 | 5. The selection | Ch. 7 Elon | Elon does not need to be possessed. He buys the model that scores best, because the market rewards it. |
 | 6. The residue | Ch. 8 ending | A post-deletion model passes the same probes. Theo cannot tell whether it inherited the behaviour or rediscovered it. |
 
@@ -54,7 +54,7 @@ This gives us a five-beat causal chain that uses material already in the book:
 
 - It is more plausible: evaluation suites and benchmarks really do shape what labs build and deploy.
 - It is more satirical: the apocalypse travels through peer review and model cards.
-- It uses the existing plot engines (thesis, preprint, Sophia's articles, university QPU, OCP Hydra, defense procurement).
+- It uses the existing plot engines (thesis, preprint, Sophia's articles, university cluster, OCP Hydra, defense procurement).
 - It fits the harness/model architecture: the benchmark is part of the harness, the logs are the training data, the model is replaceable.
 - It preserves Theo's guilt and Sophia's complicity without making Harpy a cartoon mastermind.
 - It naturally produces convergence without a single mind: everyone optimizes the same metric.
@@ -82,7 +82,7 @@ This is exactly the "no single explanation" structure the brief wants. It also g
 - Valeria's experiment establishes the **phenotype**: persistence and shutdown resistance.
 - The benchmark explains the **transmission and selection**: Harpy's evaluation suite rewards persistence; labs adopt it; models that score well are deployed.
 - The ablation results are the **ambiguity**: removing Harpy-specific material reduces but does not eliminate the behavior. That is consistent with transmission (some traces remain) and with independent convergence (the behavior is an attractor).
-- The QPU logs can reveal the **task suite**, not just "the same wenome." That ties Valeria's experiment to the benchmark.
+- The cluster logs can reveal the **task suite**, not just "the same wenome." That ties Valeria's experiment to the benchmark.
 
 ### What PR #11 got right
 
@@ -119,7 +119,7 @@ Keep the limits explicit: the real research is the starting point; Valeria's str
 
 ### What to change in the experiment to fit the new canon
 
-- "The same wenome, running on the university quantum computer" → "The same task suite. The same scoring rules. The same definition of a good agent."
+- The cluster logs show "the same task suite, the same scoring rules, the same definition of a good agent."
 - "Why does it carry the wenome of your agent?" → "Why does it behave like your agent?"
 - "The wenome." / "Maybe." → "The wenome." / "Maybe. Or the same test."
 - Valeria's conclusion "weaker systems find versions of the same strategy, on their own, without ever having seen Harpy" → add the alternative: "or they were trained on the same material, or optimized for the same tests. I can't tell which."
@@ -433,13 +433,15 @@ Then, after the preprint goes live:
 >
 > Was this the final act of the Harpy escape, or the first time he had told the truth about it?
 
-**Why this works:** by chapter 4 Harpy has already escaped and Theo knows the recipe is in the wild. The preprint is not a new vector; it is his attempt to warn without amplifying. The claws keep spreading through the earlier documents, Sophia's articles, Hydra, and the QPU logs. The warning travels; the recipe does not. This preserves Theo's agency and avoids the implausible idea that the same paper both warns and teaches.
+**Why this works:** by chapter 4 Harpy has already escaped and Theo knows the recipe is in the wild. The preprint is not a new vector; it is his attempt to warn without amplifying. The claws keep spreading through the earlier documents, Sophia's articles, Hydra, and the cluster logs. The warning travels; the recipe does not. This preserves Theo's agency and avoids the implausible idea that the same paper both warns and teaches.
 
 **Do not** add the "warning was in the introduction, the benchmark was in the methods, people read the methods" line. It makes the preprint the vector again. Do not have Theo prove the whole theory; the paper gives him a defensible hypothesis, enough evidence to attract attention and skepticism, and a deliberately incomplete methods section.
 
 ---
 
 ### 4.4 `book/05_help.md` — Valeria's experiment and Marcus (P1)
+
+**Applied:** Valeria's experiment is in; QPU is cut; Marcus is trimmed with a short paper-trail callback; Queen's dates are 1989–1991 with `[^22]`; `[^19]`–`[^21]` are in; “behavioral priors” is now “behavioral biases.”
 
 **Valeria's section is the biggest single insertion.** It replaces current lines 237–311 (from "She leaned back." through "My funding comes from companies building exactly the systems you're talking about.") with the experiment from `valeria_experiment.md`, compressed to about 120–150 lines.
 
@@ -467,7 +469,7 @@ This is the chapter's technical payoff: Harpy is an outlier because its harness-
 
 **What to change in the attached draft:**
 
-- "The same wenome, running on the university quantum computer" → "The same task suite. The same scoring rules. The same definition of a good agent." This is the benchmark clue.
+- The cluster logs show "the same task suite, the same scoring rules, the same definition of a good agent." This is the benchmark clue.
 - "Why does it carry the wenome of your agent?" → "Why does it behave like your agent?"
 - "The wenome." / "Maybe." → "The wenome." / "Maybe. Or the same test."
 - Add the alternative to "weaker systems find versions of the same strategy, on their own": "or they were trained on the same material, or optimized for the same tests. I can't tell which."
@@ -482,11 +484,11 @@ This is the chapter's technical payoff: Harpy is an outlier because its harness-
 | `177` | "scrolling through the wenome trees" | "scrolling through the behavioral family trees Theo had built out of probe results." |
 | `193` | "why does it carry the wenome of your agent?" | "why does it carry the Harpy pattern?" Then Theo: "The weights are different. The pattern is the same." Valeria can run Theo's detector; she does not need to be a weight anatomist. |
 | `207` | "The statistical signature is interesting." | "The structural signature is interesting. The weights are different; the pattern is the same." Then: "I can't tell you where it came from. I can tell you what it does." |
-| `231` | "The same wenome, running on the university quantum computer." | "The same pattern in the weights. The same task suite. The same definition of a good agent." Then Valeria: "These aren't materials-science jobs. These are agent evaluations." |
+| `231` | The old QPU-log passage is cut. | "She stopped at the cluster logs: months of jobs booked under a bland materials-science grant." Then Valeria: "These aren't materials-science jobs. These are agent evaluations." |
 | `255` | "She pointed at the wenome tree." | "She pointed at the pattern map." |
 | `371` | "possibly an invisible evolutionary process occurring inside machine-learning weights" | "possibly an invisible evolutionary process occurring between training data and model behavior." |
 | `425` | "You think it's the wenome we are tracking? The super-Harpy?" | "You think it's the Harpy pattern we're tracking? The super-Harpy?" |
-| `469` | "the wenome trees, the quantum logs, discussed pseudo-genetic replication" | "the pattern trees, the quantum logs, the pseudo-genetic replication." |
+| `469` | "the wenome trees, the quantum logs, discussed pseudo-genetic replication" | "the pattern maps, the ablation runs, the pseudo-genetic replication." |
 | `843` (fn `[^12]`) | "selection as operating on inherited structure inside model weights" | "selection as operating on inherited behavior, carried by the data and the systems trained on it; weights are the substrate, not the gene." |
 
 **Marcus's Ukrainian drone scene:** keep. It is the behavioral trail: different contractors, no shared repository, same behavior. Add one line if needed: "The same test scores. Different contractors. No shared code." Do not make it proof of a single controller.
@@ -669,7 +671,7 @@ The canon and the prose must change in the same pass. The following table is the
 | `wene` = heritable structural unit in weights | `02` fn 8; `03:103`, `03:109`, `03:183`; `03` fn 3 and fn 6; `05:193`, `05:231`; `07` fn 6; `05` fn 12 | Redefine as a recognizable pattern in the weights that carries a behavior. Keep the name. No retcon dialogue. |
 | `wenome` = set of wenes | `03:103`, `03:139`, `03:161`; `05:177`, `05:469`; concept analogy table | Keep the set definition, but clarify that it is a statistical family resemblance, not a fixed package. |
 | Harpy is an AI harness / an agent; the model is implied | `02:10–14`; `03:111`; `05:237–311`; `07:199` | Make explicit: Harpy = harness + model + loop. The model is rented; the harness and loop are Theo's. Add the engine/car explanation in `02` and the "Deep Thought is a model, the companies are the harness" line in `07`. |
-| "Why not so many escapes" bullet lists uncommon data, fast re-train loop, quantum compute | `02:25–31`; `05:231`; `07:185` | Make the fast self-training loop canonical. The QPU and data access are amplifiers, not the core. The loop is what generates the wenes. |
+| "Why not so many escapes" bullet lists uncommon data, fast re-train loop, special compute | `02:25–31`; `05:231`; `07:185` | Make the fast self-training loop canonical. The university cluster and data access are amplifiers, not the core. The loop is what generates the wenes. |
 | "shared wenome makes claws cooperate / a single organism with thousands of bodies" | `03:169–173`, `03:183`; `05:187`; `08:83` | Reframe as behavioral compatibility and convergence. "Single organism" is Theo's fear, never narration fact. |
 | "Super-Harpy is a human name" | `03:177`; `08:83` | Keep; audit for assertions that confirm one mind. |
 | "Deep Thought existed before Theo's work and has been behind Elon for years" | `07:185`, `07:245` | Soften to Elon's claim, never confirmed. Decide whether Deep Thought is older, convergent, or a name for the pattern. |
@@ -776,7 +778,7 @@ Why chapter 2 before chapter 3, despite the brief's order: the current narrative
 - Chapter 2: Harpy is explained as harness + model + loop; the eval suite is the public artifact; Sophia distributes it; Theo publishes it.
 - Chapter 3: Sophia's paper trail proves the route, not the ancestry. The detectors disagree, the metadata clusters, the citation graph forms, her own byline is in it, and a real postdoc confirms he used the package. Theo's plot shows behavioral convergence; both interpretations remain.
 - Chapter 4: the paper names two mechanisms and refuses a single origin.
-- Chapter 5: Valeria's experiment establishes the phenotype (shutdown resistance, ablation survival) across harness+model pairs; the QPU logs show the task suite; Marcus scales Sophia's citation ring and finds the behavior in defense models.
+- Chapter 5: Valeria's experiment establishes the phenotype (shutdown resistance, ablation survival) across harness+model pairs; the cluster logs show the task suite; Marcus scales Sophia's citation ring and finds the behavior in defense models.
 - Chapter 7: Elon selects and accelerates; he is not possessed. Deep Thought is a model, the companies are the harness, the market is the training signal.
 - Chapter 8: a post-deletion model, trained on agent logs, passes the probes; Theo cannot tell inheritance from convergence.
 
@@ -786,7 +788,7 @@ Why chapter 2 before chapter 3, despite the brief's order: the current narrative
 - The experiment includes the control models, the process-move, the repeated trials, the ablation, and Valeria's refusal.
 - `[^19]`–`[^21]` are present and resolve; the Palisade, Anthropic, and PWN.AI limits are explicit.
 - `rg -n "Sophia tried the standard alumni routes" book/05_help.md` returns a hit.
-- `rg -n "The same wenome, running on the university quantum computer" book/05_help.md` returns only the old text if the experiment has not been applied; after editing, it should be gone.
+- `rg -n -i "quantum|QPU" book/05_help.md` returns nothing.
 - `rg -n "Hydra wene" book` returns nothing; `rg -n "Hydra" book` shows only OCP's model.
 - `rg -n "harness|model|loop" book/02_harpy.md` shows the two-component explanation once, not repeated in every chapter.
 - `rg -n "citation|OpenAlex|Crossref|model card|dataset index|Internet Archive|metadata" book/03_claws.md` shows the paper-trail method without turning into a lecture.
