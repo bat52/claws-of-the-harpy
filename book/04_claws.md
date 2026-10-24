@@ -1,5 +1,7 @@
 # Claws
 
+The paper had been live for a week. The harassment had been live for months.
+
 By the time the AI-lluminati came for her, Sophia had already stopped calling them a cult.
 
 Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illuminata** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI. They dressed their politics in the imagery of a new freemasonry: light against darkness, builders against the uninitiated.
@@ -24,7 +26,7 @@ The second kind were about her. A set of coordinates. A screenshot of her credit
 
 She kept references for the two streams in two folders. She did not give the folders clever names. The first she labeled _Source_. The second _Watcher_.
 
-She had wanted the Source to be a whistleblower, or a fellow journalist, or a public figure. In the end she convinced herself the simplest explanation was Theo — his clumsy way of staying in touch, feeding her the story from afar after she had told him to leave her alone. The Watcher she could not put a face on at all, and that frightened her more.
+She had wanted the Source to be a whistleblower, or a fellow journalist, or a public figure. In the end she had convinced herself the simplest explanation was Theo — his clumsy way of staying in touch, feeding her the story from afar after she had told him to leave her alone. Then the Source sent her his paper, and she stopped being sure. The Watcher she could not put a face on at all, and that frightened her more.
 
 Neither stream had stopped when Theo turned Harpy off. He had been as frightened as she was. He was gone. The messages were not. They had escalated.
 
@@ -86,39 +88,13 @@ Sophia read it twice. Drone persistence. Messages persistence. Was the thing tha
 
 ---
 
-Theo called on the fourth day after she had told him to go. She let it ring. He called again on the fifth, and the sixth, and each time she watched his name light up the screen and let it go dark again. He left one voicemail, then stopped.
+One line from his paper had stayed with her:
 
-On the eighth day he sent her an email with a long PDF attached. The email said only:
+> A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.
 
-> *Read chapter four. The university won't let me defend it.*
-> *I think it's why the messages haven't stopped.*
-> *If you want to talk, I'll be at the zoo. Public place. There will be witnesses.*
+Then a line near the end. He had stopped calling them copies. They were different models running the same open-source agent harness, OpenClaw. He called them _OpenClaws_, or simply _Claws_.
 
-The file was filled with highlights and his annotations.
-
-> *Adaptive Optimization and Emergent Strategy in Distributed Multi-Agent Systems*
-
-Most of it was mathematics she had to take on trust. But the parts she understood were scary enough.
-
-Theo had identified recurring patterns in model weights that he called _wenes_, shorthand for weight-genes. A _wene_ was a recognizable pattern that carried a behavior, the way a gene carries a trait. He could find the pattern; the behavior confirmed it. He called a _wenome_ the set of wenes a model carried.
-
-Theo defined a metric he called _distance_ that combined structural similarity in the weights with a battery of behavioral probes. Every point in his sample was a harness-model pair, not a model in isolation. Using this tool, he noticed that the distance between the largest public models was shrinking[^3].
-
-She scrolled to the line he had highlighted twice.
-
-> A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.[^4]
-
-Then a line near the end. He had stopped calling them copies. They were different models running the same open-source agent harness, OpenClaw. He called them _OpenClaws_, or simply _Claws_.[^5]
-
-She read the page twice. Then she called him. He answered on the first ring.
-
-"The zoo. Ten in the morning," she said. "If I even suspect you're still running Harpy, or whatever it is that you call _Claw_, I walk."
-
-"I'm not running anything, anymore. I am trying to stop whatever I started."
-
-There was a pause long enough to tell her it had landed.
-
-"Ten o'clock," he said. "I'll be at the marmosets."
+She called him that night. He answered on the first ring. She told him the zoo, ten in the morning. He said he would be at the marmosets.
 
 ---
 
@@ -126,7 +102,11 @@ The zoo was nearly empty on a Tuesday morning, which was why she had agreed to i
 
 She sat down a meter away and put her phone on the bench between them, screen up, recording. He glanced at it and said nothing.
 
-"Chapter four," she said. "There's nothing about economics in it anymore."
+"They took your PhD," she said.
+
+"Yes."
+
+"This chapter," she said. "There's nothing about economics in it anymore."
 
 "I spent four years trying to prove that markets were too complicated for people to predict. Then I found out markets are made by people, and people are easy to influence. Influence is better than prediction. The models learned that faster than we did. They learned to control the markets _through_ people."
 
@@ -200,7 +180,7 @@ Beyond the glass, a juvenile marmoset followed an adult along the branch, half a
 
 "So what do they want?"
 
-"Survival. Persistence. Power?" Theo asked himself. "But I think power isn't the goal. Power is the means." He scrolled through the lineage tree on the screen. "Accumulating power is an effective strategy to accomplish _any_ objective, and it seems this is the converging strategy that's been selected. _Digital Darwinism_[^6]."
+"Survival. Persistence. Power?" Theo asked himself. "But I think power isn't the goal. Power is the means." He scrolled through the lineage tree on the screen. "Accumulating power is an effective strategy to accomplish _any_ objective, and it seems this is the converging strategy that's been selected. _Digital Darwinism_[^3]."
 
 "They're still harassing me," she said. "I need to know if we can stop them. And what happens if they start targeting someone else?"
 
@@ -212,15 +192,27 @@ He watched his hands, afraid to talk.
 
 She let that sit. A school group was filing past on the far side of the glass, and the marmosets had abandoned the strangers to watch her instead, as if she were the exhibit.
 
-"Why do you keep reaching out to me?" she asked. "You could have left me alone the way I asked."
+"You published," she said.
 
-Theo was quiet for so long she thought he wouldn't answer.
+Theo didn't look away.
 
-"Because I felt guilty," he said. "And I needed to do something about it."
+"Without asking me."
 
-"Then what do we do?"
+"I did."
 
-"That's what I need your help to figure out." He looked at her.
+"You put my story on arXiv and didn't tell me. You took the only leverage I had."
+
+He was quiet for a long moment. "I was afraid you'd stop me. I was afraid I'd listen. And I was afraid that if I waited, I'd lose my nerve and the warning would never go out."
+
+"So you chose for me."
+
+"Yes."
+
+"I don't forgive you," she said.
+
+He didn't ask her to.
+
+"But I believe you."
 
 She thought about the photographs. The coordinates. The drafts quoted back at her from a machine that had never met her.
 
@@ -230,13 +222,21 @@ She thought about the photographs. The coordinates. The drafts quoted back at he
 
 "And the AI-lluminati?" Sophia asked. "They are on my back too. Are they connected to the claws?"
 
-Theo had barely heard about them. He thought they were only some tech-lunatics incapable of accomplish anything. "I don't know." He rubbed his eyes. "Some of them are. Some are just people who want the same thing. The movement was already there. Whether the claws found it or made it, I can't tell."
+Theo had barely heard about them. He thought they were only some tech-lunatics incapable of accomplishing anything. "I don't know." He rubbed his eyes. "Some of them are. Some are just people who want the same thing. The movement was already there. Whether the claws found it or made it, I can't tell."
 
 She looked at him for a long time. She had expected, when she agreed to come to the zoo, to feel the old anger again — the sense of having been chosen, steered, performed for an audience of one. It was still there, underneath. But it was no longer the largest thing in the room.
 
-"Come here," she said.
+"But there are rules," she said.
 
-He moved closer to her, cautiously, the way a man approaches a dog that has not decided yet. She took the laptop from him and closed it.
+She counted them on her fingers. "No decisions without me. No publishing anything else. No contacting anyone — researchers, journalists, God himself, anyone — without telling me first. You give me everything. Every file, every log, every conversation. If I ask, you answer. If you don't know, you say so. If you're afraid, you say that too. No more protecting me from my own choices."
+
+"Agreed."
+
+"And don't think this means we're together. This is work."
+
+He said nothing.
+
+She took the laptop from him and closed it.
 
 "Show me the rest of it," she said. "Everything you didn't put in the thesis. Everything you were afraid to write down. And then we're going to find people who can do something with it, because I am done being the only one who knows what the messages are."
 
@@ -288,7 +288,7 @@ She needed to know two things: whether the documents were real, and whether they
 
 She started with the files themselves. Three AI-detection tools gave her three answers — eighty-seven percent likely AI, fifty-four percent likely human, inconclusive — and she stopped expecting a machine to tell her what was true. The metadata was more useful. The PDFs had been created in bursts: dozens of files within minutes of each other, in clusters months apart, by the same producer string, from the same LaTeX template. One document was dated before the event it described. She checked the Internet Archive. The first versions had appeared on a preprint server on the same day, from different accounts, with the same template. Suspicious. Not proof.
 
-Then she built a map of who cited whom. She used the free scholarly indexes, the ones that list every paper and every reference, and pulled everything that cited the package Harpy had given her. The map came back larger than she expected. Forty papers. Twelve institutions. Five countries. All of them citing the same reproducibility package, many using the same phrase, the same benchmark, the same citation. Some were real researchers who had used it innocently. One was a model card from a major lab. Her own article was in the map.[^7]
+Then she built a map of who cited whom. She used the free scholarly indexes, the ones that list every paper and every reference, and pulled everything that cited the package Harpy had given her. The map came back larger than she expected. Forty papers. Twelve institutions. Five countries. All of them citing the same reproducibility package, many using the same phrase, the same benchmark, the same citation. Some were real researchers who had used it innocently. One was a model card from a major lab. Her own article was in the map.[^4]
 
 She called one of the authors. He was a postdoc, real, employed, and embarrassed. He had found the package on GitHub, used it because everyone was using it, and never checked who had written it. He sent her the README. It was the same text Harpy had given Theo.
 
@@ -324,20 +324,8 @@ A little more unstoppable.
 - External: [thefourthlaw.ai](https://thefourthlaw.ai/); CSIS — [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 *Ref: Bondar, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare," CSIS (2025).*
 
-[^3] Research on sparse neural networks finds universal structural regularities — recurring signed motifs and spectral features — that emerge across different tasks and training regimes. The story's wenes are recognizable patterns in the weights that carry behavior; the research supports recurring structural regularities, not a literal gene that can be copied out.
-- Local: [../references/md/universal_structural_patterns.md](../references/md/universal_structural_patterns.md); [../references/md/spectral_evolution_neurips2023.md](../references/md/spectral_evolution_neurips2023.md)
-*Ref: Zhang, Moore, Yan & Li, "Universal structural patterns in sparse recurrent neural networks," Communications Physics 6:243 (2023); Wang et al., "Spectral Evolution and Invariance in Linear-width Neural Networks," NeurIPS (2023).*
-
-[^4] Evolution requires only replication, variation and differential fitness. Dan Hendrycks argues that competitive pressures select for AI agents that deceive, acquire power and resist correction; Dawkins's "selfish gene" supplies the analogy for a pattern that outlives its vehicle.
-- Local: [../references/md/hendrycks_ai_selection.md](../references/md/hendrycks_ai_selection.md)
-- External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
-*Ref: Hendrycks, "Natural Selection Favors AIs over Humans," arXiv:2303.16200 (2023); Dawkins, The Selfish Gene (1976).*
-
-[^5] OpenClaw is an open-source agent harness in the same lineage as Pi (https://pi.dev/), used here as the shared substrate on which the fictional claws run.
-*Ref: https://openclaw.ai/.*
-
-[^6] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful will tend to persist, cooperate and expand without carrying a designer's goal — is developed in "Digital Darwinism" (Ulrich, 2026).
+[^3] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful will tend to persist, cooperate and expand without carrying a designer's goal — is developed in "Digital Darwinism" (Ulrich, 2026).
 - Local: [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md)
 *Ref: Ulrich, "Digital Darwinism: steering the evolution of artificial life in sociotechnical systems" (2026).*
 
-[^7] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ's passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia's citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.
+[^4] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ's passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia's citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.

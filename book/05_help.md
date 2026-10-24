@@ -180,13 +180,13 @@ She went back to the beginning: the Harpy, the wenes, the claws, OCP's Hydra, th
 
 “The war drone.”
 
-“I know. Why does it carry the Harpy pattern?”
+“Then why does it carry the Harpy pattern?”
 
 “That's what we're trying to understand.”
 
 Valeria zoomed into the graph. “This isn't enough to prove anything.”
 
-“I know.”
+“I'm not claiming it is.”
 
 She continued scrolling. “The structural signature is interesting. The weights are different; the pattern is the same.”
 

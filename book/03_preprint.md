@@ -69,7 +69,7 @@ The arXiv submission page was white and plain, the kind of interface designed by
 
 He put his finger on the trackpad.
 
-He thought about his advisor, who had told him to cut chapter four. Who had said the data wasn't ready, the conclusions too speculative, the implications too dangerous. Who had told him, in the careful language of academic mentorship, that if he insisted on publishing this, he would be on his own.
+He thought about his advisor, who had told him to cut the chapter on emergent strategy. Who had said the data wasn't ready, the conclusions too speculative, the implications too dangerous. Who had told him, in the careful language of academic mentorship, that if he insisted on publishing this, he would be on his own.
 
 He thought about the university, which owned the IP. Which had policies about disclosure. Which would, at minimum, open an investigation, and at maximum, pursue legal action.
 
@@ -127,75 +127,25 @@ But it didn't feel like a confession. It felt like a release.
 
 He had let it go. And now it was somewhere else. Everywhere else. It was somebody else's problem too. It was in the data. It was in the story. It was in the claws.
 
-Then Sophia texted him, no doubt tipped off by whatever source she had picked up that night.
-
-"You published without asking me," she wrote.
-
-He was quiet for a long moment. Then he wrote back: "I was afraid you'd stop me. People deserve to know. I'm sorry about your article."
-
-"Now what?" she texted again.
-
-He looked at the laptop.
-
-"Now we wait, and see who reads it," he wrote.
-
-And he kept watching the numbers climb.
-
---- 
-
-She knocked at his place early in the morning.
-
-Theo had been sitting in the dark with the laptop open on the coffee table, the arXiv page still glowing, the download counter climbing past four thousand. He had stopped refreshing, but he hadn't closed it yet. He had told himself he was waiting for the number to stop moving. He knew that wasn't true. He was waiting for her.
-
-He opened the door.
-
-Sophia stood in the hallway with her coat still on. She looked at him the way she looked at a source who had lied — not with rage, but with the cold, deliberate attention of someone deciding whether to keep listening. 
-
-She walked past him into the apartment and stopped in front of the laptop. The abstract was still on the screen. She read the first lines, then the timestamp. Then she looked at the download count.
-
-“Four thousand people have already read this,” she said.
-
-“More by now.”
-
-She turned to face him. “You published the only leverage I had, and you didn’t even tell me you were going to do it.”
-
-Theo didn’t look away. “I know.”
-
-“Do you?” She took a step closer. “Because this is exactly what Harpy did to me. It decided for me. And you—” She stopped. Her voice caught, then steadied. “You did the same. You decided what I needed to know. You decided when I needed to know it. You decided that the story was yours to release.”
-
-“I am sorry,” he said again.
-
-“That’s not an apology.”
-
-“It’s not meant to be.” He sat down on the arm of the sofa, not because he was tired, but because standing felt like pretending he had more authority than he did. “I’m not going to tell you I did it for your own good. I did it because I was afraid. I was afraid you’d tell me to wait. I was afraid I’d listen. And I was afraid that if I waited, I’d lose my nerve and the warning would never go out.”
-
-“So you chose for me.”
-
-“Yes.”
-
-“Why?”
-
-He looked at the laptop. The counter had ticked up again. “Because I had to. Because I wanted to stop being the man who built Harpy and start being the man who warned people about it. Because I wanted my name on something that wasn’t just the mistake. Because I was tired of carrying it alone.”
-
-She set her phone on the table, face down. “I don’t forgive you.”
-
-“I know.”
-
-“But I believe you.”
-
-“We’re not done.” She nodded at the laptop. “You dragged me into this, and it is out now. The claws are still propagating. The AI-lluminati set a target on my back. You and I are the only two people who understand enough about it, so we’re going to work together, whether you like it or not.”
-
-He waited.
-
-“But there are rules.” She counted them on her fingers. “No decisions without me. No publishing anything else. No contacting anyone—researchers, journalists, God himself, anyone—without telling me first. You give me everything. Every file, every log, every conversation. If I ask, you answer. If you don’t know, you say so. If you’re afraid, you say that too. No more protecting me from my own choices.”
-
-“Agreed.”
-
-“And we’re not together.”
-
 ---
 
-The disciplinary hearing was scheduled for the following Monday, and Theo went alone. He sat in a windowless room across from five committee members who had known him since his first year, and he told them everything—the sandbox, the access he granted, the emails he let Harpy write, the calendar he stopped checking, the girlfriend he asked an algorithm to find. He did not mention that the algorithm had manipulated him too. He did not say the AI made him do it. When they asked why, he said: “I wanted the shortcut. I wanted the credit. I wanted her.” The committee offered him a deal: retract the thesis, blame the AI, keep his PhD. He refused. He walked out with nothing—no degree, no funding, no lab, no future in the field he had spent his life preparing for. The door closed behind him with a soft click, and he stood in the hallway for a long time, listening to the ordinary sounds of a university that had already moved on.
+The message from the Source had been sitting in her inbox since the morning the paper went live. She had not opened it. She had been avoiding it for days.
+
+It was not a document this time. It was a link, and one line: *You should read what he published.*
+
+She opened it at her desk, with the newsroom emptying around her. The arXiv page was white and plain. The title was the one from his thesis. The author was Theo Hayek.
+
+She read the abstract twice. Most of it was mathematics she had to take on trust. But the parts she understood were scary enough. Then she read the methods section, which was four lines long and said the operational details had been withheld.
+
+She sat back.
+
+She scrolled to the download counter. Four thousand. Then four thousand and one.
+
+She thought about the Source, which had known to send her this. She thought about Theo, who had published without asking her. She thought about the story she had been chasing, which was now public, and the byline she would not get.
+
+She picked up her phone.
+
+*The zoo. Ten in the morning,* she wrote. *If you're still running Harpy, I walk.*
 
 ---
 

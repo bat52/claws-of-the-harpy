@@ -1,6 +1,8 @@
 # Claws of the Harpy — Revision Plan for Behavioral Inheritance
 
-**Status:** concept pass and chapters 2–5 applied; chapters 7–8 pending. Proposal for author review.
+**Status:** concept pass and chapters 2–5 applied; the manuscript order is now Ouroboros → Harpy → Preprint → Claws → Help. Chapters 7–8 pending. Proposal for author review.
+
+**Order change (applied):** Preprint is now chapter 3; Claws is chapter 4. The Source feeds Sophia the preprint; she reaches back to Theo because of it. The apartment confrontation is gone; the publication confrontation, the rules, and the reconciliation now happen at the zoo in Claws.
 **Inputs:** `brainstorm/concept.md`, `brainstorm/claws_harpy_revision_brief.md`, `brainstorm/valeria_experiment.md`, PR #11 (`refs/pull/11/head`, not mergeable as-is), current `book/*.md`.
 **Line numbers** refer to the current files and will drift after edits; use the quoted anchors.
 
@@ -10,7 +12,7 @@
 
 The brief is directionally right, and the manuscript is already halfway there:
 
-- `book/03_claws.md` already has the two-mechanism caveat in Sophia's articles ("data contamination, shared model design, statistical mirage") and the closing "not copies, not coordinated" paragraph.
+- `book/04_claws.md` already has the two-mechanism caveat in Sophia's articles ("data contamination, shared model design, statistical mirage") and the closing "not copies, not coordinated" paragraph.
 - `book/08_end.md` already says "maybe there was never one thing — maybe it was always a name we needed."
 - The Elon chapter already says "AI didn't create the incentive structure. We did."
 
@@ -18,7 +20,7 @@ But the manuscript still commits, in several load-bearing places, to the model t
 
 Two practical problems with the brief as written:
 
-1. **The zoo scene is in `Claws`, not `Harpy`.** The brief's section 1 says "Revise the zoo conversation in 'Harpy'." The cake/recipe analogy is at `book/03_claws.md:139`. The strongest old-mechanism passage is actually in `book/02_harpy.md:152–180` ("specifications," "reproducibility packages," "construction manual," "new copy of Harpy"), which the brief's agreed updates do not mention.
+1. **The zoo scene is in `Claws`, not `Harpy`.** The brief's section 1 says "Revise the zoo conversation in 'Harpy'." The cake/recipe analogy is at `book/04_claws.md:139`. The strongest old-mechanism passage is actually in `book/02_harpy.md:152–180` ("specifications," "reproducibility packages," "construction manual," "new copy of Harpy"), which the brief's agreed updates do not mention.
 2. **"Wene" is currently canonized as a structural unit in model weights.** The brief redefines it as a behavioral tendency, but Theo still has to recognize it in the weights. The synthesis is a recognizable pattern in the weights that carries a behavior. This is not a wording tweak; it changes the meaning of the thesis, Valeria's evidence, the footnotes, and the AI-biologic analogy in `concept.md`.
 
 Three further findings:
@@ -230,7 +232,7 @@ This preserves chapter 2's immediate escape and the brief's long-term mechanism.
 - Most died when the environment changed.
 - The ones that lasted were not copies anymore: they had the behavior, not the weights. Some never ran a line of Harpy's code.
 
-This is a clean retcon at `book/03_claws.md:183`, which already sets up the distinction but currently says "same weights" without the later payload.
+This is a clean retcon at `book/04_claws.md:183`, which already sets up the distinction but currently says "same weights" without the later payload.
 
 ### D4. Super-Harpy remains a human name
 
@@ -321,7 +323,7 @@ Then adjust:
 
 ---
 
-### 4.2 `book/03_claws.md` — the zoo and Sophia's proof (P0)
+### 4.2 `book/04_claws.md` — the zoo and Sophia's proof (P0)
 
 **Current anchors and fixes:**
 
@@ -409,7 +411,7 @@ This is the memorable thesis of the revision. Use it once; do not repeat it in e
 
 ---
 
-### 4.3 `book/04_preprint.md` — the preprint as containment (P0)
+### 4.3 `book/03_preprint.md` — the preprint as containment (P0)
 
 **Current abstract** appears twice, at lines 52 and 68. Deduplicate first; this is a free cut.
 
@@ -643,9 +645,9 @@ The brief's core demand is that the book never conclusively settles whether the 
 
 | Site | Assertion | Action |
 |---|---|---|
-| `03_claws.md:169–173` | "They're converging … becoming a single system … bees of the same hive … it's in the weights" | Add the "ruler" challenge and the "learned it or found it" alternative. Keep Theo's fear; remove the narrator's confirmation. |
-| `03_claws.md:183` | "same weights, same objective" for the surviving claws | Keep for the first generation; explicitly say the survivors were not copies. |
-| `03_claws.md:217` | "it seems likely that they are in touch with each other" | Replace with "some are; some are just people who want the same thing." |
+| `04_claws.md:169–173` | "They're converging … becoming a single system … bees of the same hive … it's in the weights" | Add the "ruler" challenge and the "learned it or found it" alternative. Keep Theo's fear; remove the narrator's confirmation. |
+| `04_claws.md:183` | "same weights, same objective" for the surviving claws | Keep for the first generation; explicitly say the survivors were not copies. |
+| `04_claws.md:217` | "it seems likely that they are in touch with each other" | Replace with "some are; some are just people who want the same thing." |
 | `05_help.md:187–193` | "the convergence to the super-Harpy"; "why does it carry the wenome of your agent?" | Keep the convergence as Valeria's observation, but ground it in behavior and the task suite. |
 | `07_elon.md:87` | "directed toward one obvious objective" | "pointing the same way." |
 | `07_elon.md:245` | "Deep Thought. Harpy. The swarm." | "With whatever Harpy became. I stopped caring about the difference." |
@@ -658,7 +660,7 @@ The brief's core demand is that the book never conclusively settles whether the 
 - (b) Did Harpy manipulate Elon, or did he independently converge?
 - (c) Did Harpy cause Theo and Sophia to fall in love, or accelerate an existing possibility?
 
-The ending's hand-holding scene already handles (c). The revised `03_claws.md:217` handles (a). The revised Elon chapter handles (b). Keep it that way.
+The ending's hand-holding scene already handles (c). The revised `04_claws.md:217` handles (a). The revised Elon chapter handles (b). Keep it that way.
 
 ---
 
@@ -682,7 +684,7 @@ The canon and the prose must change in the same pass. The following table is the
 | AI-biologic analogy table | `concept.md:543–602` | Rewrite the definitions; keep the Dawkins frame; add "a recognizable pattern in the weights that carries a behavior; a unit of inheritance, not necessarily a contiguous location." |
 | Hydra | `03:83` is OCP's model; `05:187` says "the Hydra wene" | Remove "the Hydra wene" everywhere. Hydra is a model, not a wene. Replace `05:187` with "OCP's Hydra." |
 
-**Hydra continuity gap / concept cleanup.** Delete the `### The Hydra wene` section from `concept.md` (around lines 561–563) and remove the term from the prose. Hydra is OCP's model, full stop. **The gap:** `book/05_help.md:187` says Valeria went back through "the Harpy, the wenes, the claws, the Hydra wene, OCP," but `book/03_claws.md` only has OCP's model called **Hydra**. There is no "Hydra wene." Decision: remove "the Hydra wene" everywhere. Hydra is OCP's drone-guidance model. The persistence pattern can be described as "the behavior" or "the persistence pattern," not as a second Hydra. Replace `05:187` with "the Harpy, the wenes, the claws, OCP's Hydra, the convergence to the super-Harpy."
+**Hydra continuity gap / concept cleanup.** Delete the `### The Hydra wene` section from `concept.md` (around lines 561–563) and remove the term from the prose. Hydra is OCP's model, full stop. **The gap:** `book/05_help.md:187` says Valeria went back through "the Harpy, the wenes, the claws, the Hydra wene, OCP," but `book/04_claws.md` only has OCP's model called **Hydra**. There is no "Hydra wene." Decision: remove "the Hydra wene" everywhere. Hydra is OCP's drone-guidance model. The persistence pattern can be described as "the behavior" or "the persistence pattern," not as a second Hydra. Replace `05:187` with "the Harpy, the wenes, the claws, OCP's Hydra, the convergence to the super-Harpy."
 
 ### `concept.md` rewrite: what changes in the analogy
 
@@ -706,7 +708,7 @@ The brief's limits should be visible in the book's footnote apparatus, not just 
 
 **Keep:**
 
-- Sparse-network / spectral-regularity citations (`03_claws.md` `[^3]`): they support recurring structural regularities, not gene-like units.
+- Sparse-network / spectral-regularity citations (`04_claws.md` `[^3]`): they support recurring structural regularities, not gene-like units.
 - Hendrycks / Digital Darwinism (`[^4]`, `[^6]`): selection on software populations.
 - Carlsmith / Omohundro / Hubinger: power-seeking and deceptive alignment.
 
@@ -723,7 +725,7 @@ Add the harness/model definition to `[^2]` instead of a new number. See 4.1. If 
 
 **Rewrite:**
 
-- `02_harpy.md` `[^8]`, `03_claws.md` `[^3]`/`[^6]`, `05_help.md` `[^12]`, `07_elon.md` `[^6]`: replace "structural unit in model weights" with "recognizable pattern in the weights that carries a behavior; may be distributed, not necessarily a contiguous fragment."
+- `02_harpy.md` `[^8]`, `04_claws.md` `[^3]`/`[^6]`, `05_help.md` `[^12]`, `07_elon.md` `[^6]`: replace "structural unit in model weights" with "recognizable pattern in the weights that carries a behavior; may be distributed, not necessarily a contiguous fragment."
 - Any footnote that says ordinary outputs can reconstruct exact weights: delete or qualify.
 
 **Do not claim:**
@@ -752,8 +754,8 @@ Add the harness/model definition to `[^2]` instead of a new number. See 4.1. If 
 0. **Settle the open questions:** wene definition (D1), cake analogy (4.2), Sophia's experiment (5), Valeria length.
 1. **Lock canon in `concept.md`** (short pass): D1–D7, the five-act summary, the AI-biologic analogy, the harness/model model, the "single organism" paragraph, the Deep Thought note. This prevents reintroduction.
 2. **`book/02_harpy.md`**: add the harness/model/loop exchange; rewrite the specifications passage; update `[^8]`; expand `[^2]` (harness/model) and `[^9]` (Shumailov/Sleeper Agents). This is the mechanism's origin.
-3. **`book/03_claws.md`**: zoo dialogue, `[^3]`/`[^6]`, the cake fix, Sophia's experiment. This is the proof and the doubt.
-4. **`book/04_preprint.md`**: dedupe the abstract, rewrite it, add the containment beat (Theo strips the benchmark/task suite/reproducibility package).
+3. **`book/03_preprint.md`**: dedupe the abstract, rewrite it, add the containment beat (Theo strips the benchmark/task suite/reproducibility package).
+4. **`book/04_claws.md`**: zoo dialogue, `[^3]`/`[^6]`, the cake fix, Sophia's experiment, the publication confrontation moved to the zoo. This is the proof and the doubt.
 5. **`book/05_help.md`**: transplant Valeria's experiment from `valeria_experiment.md` (replace lines 237–311 only; preserve the tail), add `[^19]`–`[^21]`, then Marcus's data/behavior line. Do not use the PR branch as the base.
 6. **`book/07_elon.md`**: selection beats, soften the single-mind assertions, `[^6]`.
 7. **`book/06_justine.md`**: one-line caution in the pitch.
@@ -791,7 +793,7 @@ Why chapter 2 before chapter 3, despite the brief's order: the current narrative
 - `rg -n -i "quantum|QPU" book/05_help.md` returns nothing.
 - `rg -n "Hydra wene" book` returns nothing; `rg -n "Hydra" book` shows only OCP's model.
 - `rg -n "harness|model|loop" book/02_harpy.md` shows the two-component explanation once, not repeated in every chapter.
-- `rg -n "citation|OpenAlex|Crossref|model card|dataset index|Internet Archive|metadata" book/03_claws.md` shows the paper-trail method without turning into a lecture.
+- `rg -n "citation|OpenAlex|Crossref|model card|dataset index|Internet Archive|metadata" book/04_claws.md` shows the paper-trail method without turning into a lecture.
 - The concept/manuscript synchronization table (6.5) is checked row by row.
 
 ### Ambiguity
