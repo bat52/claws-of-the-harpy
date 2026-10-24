@@ -168,13 +168,17 @@ He turned from the window.
 
 "Mercury is the opposite. Reaching it is delta-v hell: 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill exactly once. Land a single autonomous factory and the flux does the rest: it runs the foundries, it runs the launches, and every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Launch windows every four months. And the regolith of Mercury's crust is free silicon."
 
-"And the light?" Theo asked. "The swarm collects it. What else does it do with it?"
+"The solar arrays," Theo said. "That's a lot of power. What's it for?"
 
-Elon looked at him for a moment. "Collecting it is the easy part. The hard part is keeping it coherent."
+"The power is the boring part," Elon said. "The interesting part is the light."
 
-"Coherent?"
+"The light?"
 
-"Ask why a solar farm needs an optical clock." He smiled. "Ask the patents."
+"You don't need an optical clock to collect sunlight. You need one to keep a few thousand emitters in phase."
+
+"In phase for what?"
+
+Elon smiled. "Ask the patents."
 
 "Theo," Sophia said slowly. "The power contracts. The launch prices. The fabs. It was all in your documents. We were reading the supply chain."
 

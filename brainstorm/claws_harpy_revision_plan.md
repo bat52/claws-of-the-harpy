@@ -13,7 +13,7 @@
 The brief is directionally right, and the manuscript is already halfway there:
 
 - `book/04_claws.md` already has the two-mechanism caveat in Sophia's articles ("data contamination, shared model design, statistical mirage") and the closing "not copies, not coordinated" paragraph.
-- `book/08_convergence.md` already says "maybe there was never one thing — maybe it was always a name we needed."
+- `book/08_recipe.md` already says "maybe there was never one thing — maybe it was always a name we needed."
 - The Elon chapter already says "AI didn't create the incentive structure. We did."
 
 But the manuscript still commits, in several load-bearing places, to the model the brief wants to retire: **Harpy as a literal weight-lineage copied from machine to machine.** If we apply the brief only to the zoo scene, those passages will contradict it.
@@ -540,7 +540,7 @@ This is aphoristic, but it fits the book's dark-comic register. If it feels too 
 
 ---
 
-### 4.7 `book/08_convergence.md` — superseded by `brainstorm/end_convergence_integration.md`
+### 4.7 `book/08_recipe.md` — superseded by `brainstorm/end_convergence_integration.md`
 
 Keep everything through line 83. The existing "Maybe there was never one thing" speech is the best ambiguity in the book; do not resolve it.
 
@@ -651,7 +651,7 @@ The brief's core demand is that the book never conclusively settles whether the 
 | `05_help.md:187–193` | "the convergence to the super-Harpy"; "why does it carry the wenome of your agent?" | Keep the convergence as Valeria's observation, but ground it in behavior and the task suite. |
 | `07_elon.md:87` | "directed toward one obvious objective" | "pointing the same way." |
 | `07_elon.md:245` | "Deep Thought. Harpy. The swarm." | "With whatever Harpy became. I stopped caring about the difference." |
-| `08_convergence.md` | "Maybe there was never one thing" | Keep; it is the model for how to do this. |
+| `08_recipe.md` | "Maybe there was never one thing" | Keep; it is the model for how to do this. |
 | `concept.md:596` | "a single organism with thousands of bodies" | Reframe as Theo's fear / the unresolved question. |
 
 **Do not resolve:**
@@ -759,7 +759,7 @@ Add the harness/model definition to `[^2]` instead of a new number. See 4.1. If 
 5. **`book/05_help.md`**: transplant Valeria's experiment from `valeria_experiment.md` (replace lines 237–311 only; preserve the tail), add `[^19]`–`[^21]`, then Marcus's data/behavior line. Do not use the PR branch as the base.
 6. **`book/07_elon.md`**: selection beats, soften the single-mind assertions, `[^6]`.
 7. **`book/06_justine.md`**: one-line caution in the pitch.
-8. **`book/08_convergence.md`**: insert the post-deletion model paragraph.
+8. **`book/08_recipe.md`**: insert the post-deletion model paragraph.
 9. **Terminology and footnote audit** across all chapters, plus the concept/manuscript synchronization table (6.5).
 10. **Rebuild `dist/`** with `python3 build_ebook.py` (do not hand-edit `dist/`).
 

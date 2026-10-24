@@ -1,7 +1,7 @@
-# End / Convergence — Integration Plan
+# End / Recipe — Integration Plan
 
-**Status:** Convergence rewrite applied to `book/08_convergence.md`; Elon light hint applied in chapter 7. Justine detail, Elon slip, Help trim, and the relationship-scene decision are still pending. The relationship scene was retained but moved before the swarm climax, as requested (“keep on hold”).
-**Inputs:** `brainstorm/critique.md`, `brainstorm/convergence.md`, `brainstorm/mobius.md`, current `book/08_convergence.md`, current chapters 5–7.
+**Status:** Recipe rewrite applied to `book/08_recipe.md`; Elon light hint applied in chapter 7. Justine detail, Elon slip, Help trim, and the relationship-scene decision are still pending. The relationship scene was retained but moved before the swarm climax, as requested (“keep on hold”).
+**Inputs:** `brainstorm/critique.md`, `brainstorm/convergence.md`, `brainstorm/mobius.md`, current `book/08_recipe.md`, current chapters 5–7.
 **Current order:** Ouroboros → Harpy → Preprint → Claws → Help → Justine → Elon → End.
 
 ---
@@ -21,20 +21,20 @@ The critique was written against an older manuscript. Several of its live points
 | **Ending aftermath is short / over-summarized** | **Still open.** The current End is the old explanatory version. | Full rewrite per `convergence.md`. See §2. |
 | **Wenome needs a stronger lay metaphor** | **Addressed.** The cake/recipe analogy and the gene-parallel definition are in Claws. | No action. |
 | **AI-lluminati are cartoonish** | **Partially addressed.** The sponsored post and comments help, but there is no persuasive believer. | Add one concrete believer in the End. See §2.C. |
-| **Footnotes interrupt flow** | **Still true**, and the Convergence rewrite adds physics notes. | Keep the new notes minimal; afterword migration remains optional. |
+| **Footnotes interrupt flow** | **Still true**, and the Recipe rewrite adds physics notes. | Keep the new notes minimal; afterword migration remains optional. |
 
 **Net:** the critique’s top priority is now the ending. Theo and Sophia are in better shape than the critique assumes. Justine, Elon, and the AI-lluminati need small human beats, not structural surgery.
 
 ---
 
-## 2. The new End chapter: **Convergence**
+## 2. The new End chapter: **Recipe**
 
-`convergence.md` is the governing plan. The current `08_convergence.md` should be rebuilt, not polished.
+`convergence.md` is the governing brief. The chapter is now `book/08_recipe.md`.
 
 ### 2.0 Name and setting
 
-- Rename the chapter title from **End** to **Convergence**.
-- Rename the file `book/08_convergence.md` → `book/08_convergence.md`; update `build_ebook.py` and the plan references.
+- Rename the chapter title from **End** to **Recipe**.
+- Rename the file `book/08_end.md` → `book/08_recipe.md`; update `build_ebook.py` and the plan references.
 - Keep the **Cybercab**. Remove the train imagery (“wheels clacked over a junction,” “platform,” “carriage”). A Cybercab has front seats, no wheel, no pedals; the car can drive through a larger field of action in the fiction.
 - The chapter should end immediately after the final image. No explanatory epilogue.
 
@@ -55,7 +55,7 @@ Cut:
 
 The point is not “Elon was secretly an AI.” The point is that the categories — authentic human decision, generated content, strategic manipulation — no longer cleanly separate.
 
-**Bridge to the analysis:** the transcript gives them the Elon contradiction, not a data package. Theo remembers Elon’s hint about the light — “ask why a solar farm needs an optical clock; ask the patents.” In Convergence, he follows the public paper and patent trail.
+**Bridge to the analysis:** the transcript gives them the Elon contradiction, not a data package. Theo remembers Elon’s hint about the light — “ask why a solar farm needs an optical clock; ask the patents.” In Recipe, he follows the public paper and patent trail.
 
 ### 2.B Stalking stops — very short
 
@@ -246,7 +246,7 @@ The critique is right: she is a facilitator, not yet a player. Add two small bea
 
 ### 4.2 Elon (chapter 7)
 
-Add the light hint. After Elon describes Mercury’s solar flux and the swarm’s compute, Theo asks what else the light is for. Elon says the light is the easy part; the hard part is keeping it coherent. “Ask why a solar farm needs an optical clock. Ask the patents.” This is the seed for Theo’s Convergence investigation.
+Add the light hint. After Elon describes Mercury’s solar flux and the swarm’s compute, Theo asks what else the light is for. Elon says the light is the easy part; the hard part is keeping it coherent. “Ask why a solar farm needs an optical clock. Ask the patents.” This is the seed for Theo’s investigation in Recipe.
 
 Add one slip/uncertainty that keeps ambiguity ledger (b) alive.
 
@@ -284,7 +284,7 @@ Keep the notes at the end; do not interrupt the scene.
 
 ## 6. Work order
 
-1. `book/08_convergence.md` → `book/08_convergence.md`; update `build_ebook.py`.
+1. `book/08_end.md` → `book/08_recipe.md`; update `build_ebook.py`.
 2. Rebuild the End per §2.A–J.
 3. Add the Justine beats (§4.1).
 4. Add the Elon slip (§4.2).
@@ -296,9 +296,9 @@ Keep the notes at the end; do not interrupt the scene.
 
 ## 7. Decisions needed
 
-1. **Title/file:** rename the chapter to **Convergence** and the file to `08_convergence.md`. **Decided: yes.**
-2. **Data source:** no authenticated data package. Elon gives Theo a hint about the light; Theo follows the public paper/patent trail in Convergence. **Decided: yes.**
+1. **Title/file:** rename the chapter to **Recipe** and the file to `08_recipe.md`. **Decided: yes.**
+2. **Data source:** no authenticated data package. Elon gives Theo a hint about the light; Theo follows the public paper/patent trail in Recipe. **Decided: yes.**
 3. **Swarm scale:** keep it as prototypes/designs/collateral data, not a completed Mercury array. **Decided: yes.**
-4. **Relationship:** the agency speech and the hand-hold decision are **on hold**. Do not cut the current relationship scene in this pass; revisit it after the Convergence rewrite.
+4. **Relationship:** the agency speech and the hand-hold decision are **on hold**. Do not cut the current relationship scene in this pass; revisit it after the Recipe rewrite.
 5. **Help:** trim the power-seeking paragraph and some Harold back-and-forth **after** the End is done.
 6. **Möbius:** keep only the “merely compatible” cadence and a silent visual; no Möbius explanation, no relationship speech.

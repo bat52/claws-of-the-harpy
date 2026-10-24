@@ -28,7 +28,7 @@ CHAPTER_SEQUENCE = [
     "05_help.md",
     "06_justine.md",
     "07_elon.md",
-    "08_convergence.md",
+    "08_recipe.md",
 ]
 
 

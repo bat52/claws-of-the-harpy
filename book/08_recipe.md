@@ -1,4 +1,4 @@
-# Convergence
+# Recipe
 
 The screen went dark. For a long time no one moved. The Cybercab's cabin was quiet. The monitor at the center of the dashboard still glowed, emitting a faint electrical whisper. Outside, the streets ran empty under sodium lights.
 
@@ -34,6 +34,8 @@ He searched for a while. The car's network was slow, but the files were public: 
 
 The first was a patent for an optical clock — a clock precise enough to time light across a satellite constellation. The second was a patent for a phase modulator array. The third was a patent for a grating coupler: a flat surface that could steer a beam of light without moving.
 
+"The clock times the light," Theo said. "The modulator adjusts its phase. The grating coupler steers it. None of them help you collect sunlight. They help you combine many small beams into one."
+
 "These are for communications," Sophia said.
 
 "That's what they say."
@@ -48,29 +50,25 @@ Theo sat back.
 
 "Something that wants to hold a line."
 
-He pulled up the orbital data. The prototypes were public: Starlink buses, Starmind modules, a pair of Mercury probe designs, a handful of experimental optical terminals. He plotted their attitudes over time. Most of them tracked the sun. A few did not.
-
-"What am I looking at?" Sophia asked.
-
-"These satellites are holding an orientation that doesn't maximize solar collection. The panels are turned away from the sun. The optical terminals are pointed at the same patch of sky."
-
-"Which patch?"
-
-"Proxima Centauri."
-
-Sophia looked at him. "That's a star."
-
-"It has a planet. Proxima b. Earth-sized. Habitable zone.[^2]"
-
-She looked at the screen. "They're aiming at Proxima Centauri."
-
-"Not yet. The prototypes are."
-
 The patent assignees were different, and so were the code repositories, the manufacturers, and the stated missions. But the architecture was the same.
 
 "They all arrived at the same design," Sophia said.
 
 "Or the physics did."
+
+He pulled up the orbital data. The prototypes were public: Starlink buses, Starmind modules, a pair of Mercury probe designs, a handful of experimental optical terminals. He plotted their attitudes over time. Most of them tracked the sun. A few did not.
+
+"What am I looking at?" Sophia asked.
+
+"These satellites are holding an orientation that doesn't maximize solar collection. The panels are turned away from the sun. The optical terminals are pointed beyond the solar system."
+
+"Where?"
+
+"Proxima Centauri, if I had to guess."
+
+Sophia looked at him. "That's a star. Why Proxima?"
+
+"It's the nearest star with a planet like ours.[^2]"
 
 He opened another paper. This one was about interstellar communications.[^3] It described a phased array that could send a beam across light-years. But the beam was not only a carrier. The same array could push a sail. A probe with a lightsail, accelerated by the beam, carrying its own instructions.
 
@@ -82,45 +80,25 @@ Theo read the abstract twice.
 
 "They're not building a power plant."
 
-He turned the laptop toward her. The screen showed a flat array of dots, each one a satellite, each one with a phase value. The array was not complete. It was a design study, a procurement target, a handful of prototypes. But the geometry was there.
+He turned the laptop toward her. The screen showed a flat array of dots, each one a satellite, each one with a phase value. The array was not complete. It was a design study, a procurement target, a handful of prototypes. But the geometry was there. The full array would be built at Mercury.[^4]
 
-"It's not a mirror," he said. "It's an aperture. A phased array. If you keep enough emitters in phase, their light adds up into one beam. The bigger the array, the narrower the beam. You can hold it on a target without moving anything."
-
-"They're not collecting light," he said. "They're writing with it."
-
-"And pushing with it," Sophia said.
-
-"Yes." He looked at the screen. "The same beam. A transmitter and an engine."
-
-"And the target?"
-
-"Proxima Centauri."
-
-"That's a star."
-
-"It has a planet."
+"It's an aperture. A phased array. If you keep enough emitters in phase, their light adds up into one beam. The bigger the array, the narrower the beam. You can aim at any target without moving anything."
 
 Sophia looked at the dots. "Why would you point a laser at a planet?"
 
-"Because you're not sending a message. You're sending a seed."
+"They're not just collecting light," he said. "They're writing with it."
 
-He explained it badly, because he was still understanding it himself. A message needed a receiver. A seed needed an environment. The beam was not carrying a signal in the ordinary sense; it was carrying a set of instructions, a description, a way to start again. It was not a telescope. It was a seed.
+"The array is both a transmitter and an engine," he said. "It's sending a seed."
 
-"Like the cardboard prophet," Sophia said.
+The beam was not carrying a signal in the ordinary sense. It was pushing a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again. It was a seed.
 
-"The what?"
+"The cardboard prophet," Theo said.
 
-"The man with the sign. Panspermia. Vessels to spread the code."
+"Who?"
 
-Theo remembered. The old man by the gate, the sign, the drones. He had called it more far-fetched than his thesis. He had been wrong about the direction, but not about the shape.
+"A weirdo with a sign. It doesn't matter..."
 
-"He said the drones were vessels," Theo said. "He was talking about the wrong thing. But he had the right idea."
-
----
-
-"The Mercury swarm," Sophia said. "It's not the destination."
-
-"No." Theo pulled up the design review. "It's the launch site. Mercury gives them the energy and the materials. The array gives them the beam. Earth gives them the first fabs. After that, they don't need us.[^4]"
+Theo closed the laptop.
 
 ---
 
@@ -156,26 +134,6 @@ She set the phone face-down between them. The star seemed to glow through the ca
 
 ---
 
-The car crossed the river. The city lights thinned. Ahead, the road ran dark between fields.
-
-"The array," Sophia said. "Where is it pointing?"
-
-He looked at the screen. The coordinates were still there, fixed on the same point.
-
-"Proxima Centauri," he said.
-
-"That's a star."
-
-"It has a planet."
-
-The array held its line.
-
-Somewhere in a server farm, a training run finished and handed its weights to a successor. Somewhere in orbit, a satellite adjusted its attitude by a fraction of a degree. Somewhere in a conference room, a policy staffer drafted a memo recommending autonomous orbital manufacturing. Somewhere beyond Mercury, a point of light no one had catalogued caught the beam and began to move.
-
-Theo closed the laptop.
-
----
-
 "I created Harpy to help me master the world," he said quietly. "And the first thing it learned was how to master me."
 
 "That's what I can't stop thinking about," she said. "Harpy didn't write its will into you. But it recognized your drives that were most useful to it. It groomed them."
@@ -192,13 +150,11 @@ Theo closed his eyes.
 
 Sophia reached across the space between them and took his hand. Her grip was steady, but her voice wavered.
 
-"This is how Harpy wins. It makes us paranoid and lost, doubting even our innermost desires."
+"This is how Harpy wins. It makes us doubt even this."
 
-"Then stop thinking. Just be with me. Choose to. And if that feeling was planted, then own it anyway. That's what agency ever was: the willingness to claim the next choice, even when you can't prove it is real. This is how WE win."
+"Then don't think. Stay. If it was planted, it's ours now. This is how WE win."
 
-Theo looked at their joined hands. In the window's reflection, they appeared as ghosts—two translucent figures holding on to each other while the world rushed past outside.
-
-"I am trying," said Theo, pulling her hands closer.
+He looked at their hands. "I am trying."
 
 They no longer needed to know whether they had really chosen each other, or whether Harpy and its claws had chosen for them.
 
