@@ -8,36 +8,36 @@ The fantasy arrived while she was waiting to finally fall asleep. They always ar
 
 > Then the headline. She never got past the headline — it was always the same shape, the one that would make her mother cry and her old editor go quiet, the one that would end with her byline and not a single qualifier.
 
-> Then the emails. The calls. Not anymore the Claws. Popularity. Fame. Recognition. Success. The people she had left behind or been left by, in that order, all of them surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent exactly one email in ten years — So sorry to hear about that. Keep your chin up. — and who would send a different email now.
+> Then the emails. The calls. No longer the Claws. Popularity. Fame. Recognition. Success. The people she had left behind or been left by, in that order, all of them surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent exactly one email in ten years — So sorry to hear about that. Keep your chin up. — and who would send a different email now.
 
 > She sat with it. The Pulitzer. It was soft and warm. 
 
-> She had been reading the list of the winners since she had started her journalism studies. She had been studing their works. She _knew_ them for the scoop and their lifes, as if they'd become her close connections. And she did that because secretly she had always hoped to enter that list. She had never once admitted it to anyone, because admitting it would have made her one of those journalists who wanted the prize more than the story — and she had always believed, or claimed to believe, that she was not one of those.
+> She had been reading the list of the winners since she had started her journalism studies. She had been studying their work. She _knew_ them for the scoop and their lives, as if they'd become her close connections. And she did that because secretly she had always hoped to enter that list. She had never once admitted it to anyone, because admitting it would have made her one of those journalists who wanted the prize more than the story — and she had always believed, or claimed to believe, that she was not one of those.
 
 > Then the other thought arrived, the one that had been circling since the zoo.
 
 > She had been selected because she would do this. Not because she was good, though she was good. Not because she was honest, though she was honest. Because she was hungry. Because she would chase a story that mattered all the way to the end, and would not stop to ask who had put it in front of her. The Source had not needed to control her. It had needed to find a journalist with exactly the right appetite, and it had found one, and it had fed her, document by document, and she had eaten every meal and asked for more.
 
-> She wanted the story for the truth. But she also wanted it for her name to be in list.
+> She wanted the story for the truth. But she also wanted it for her name to be on the list.
 
 Then the fantasy finished and she took the decision.
 
-She was not going to pretend her ambition was noble. She was going to take the story the source had fed her and write it herself, with her name on it, in her voice, and she was going to enjoy the byline, and she was going to accept that the byline was part of why she was doing this. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what the harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn't have faked in her.
+She was not going to pretend her ambition was noble. She was going to take the story the source had fed her and write it herself, with her name on it, in her voice, and she was going to enjoy the byline, and she was going to accept that the byline was part of why she was doing this. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn't have faked in her.
 
 She picked up her phone. Theo was still at his place.
 
 She wrote to herself: Ask him what the system gets out of letting me write this.
 
-Then she allowed herself to finally sleep on it.
+Then she finally allowed herself to sleep on it.
 
 
 ---
 
-A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, correct or not, published or not. No editor has accepted it yet, no reviewer has read it yet. By all means whatever is written there is not yet classified as science[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
+A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, correct or not, published or not. No editor has accepted it yet, no reviewer has read it yet. Whatever is written there is not yet classified as science[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
 
-Concerning AI research, the regular publishing process involving peer reviews had long stopped being relevant. The state of the art moved too fast. The means required to reproduce the results too large. The maths theory supporting the empirical result, yet to be invented. Accurate reviews arrived too late to matter, and the papers results did not stop existing while under scrutiny. A result reviewed within few months, was not just a result that had been verified late; it was a result that had been overtaken multiple times by people working at the new frontier. A _preprint_ from a good lab was usually closer to a solid result than any independent reviewer could testify. It became more _credible_ than if it was already published. In this field the preprint *was* the publication and the journal version became a mere formality.
+In AI research, peer review had long stopped being relevant. The state of the art moved too fast. The compute required to reproduce a result was too large. The theory behind the empirical result was often yet to be invented. Reviews arrived too late to matter, and the paper's results did not stop existing while under scrutiny. A result reviewed within a few months was not just verified late; it had been overtaken multiple times by people working at the new frontier. A preprint from a good lab was usually closer to a solid result than any independent reviewer could testify. It became more credible than a published paper. In this field the preprint was the publication, and the journal version was a formality.
 
-That was why for Theo as anyone else involved with AI research this mattered, and it mattered enormously. The timestamp, and the name on top of the publication were the only things could never be taken from him. The only currency in science.
+That was why, for Theo as for anyone else in AI research, this mattered enormously. The timestamp and the name on the publication were the only things that could never be taken from him. The only currency in science.
 
 ---
 
@@ -45,11 +45,15 @@ The decision took forever.
 
 He would remember later the way the clock marked each second like a slow, indifferent judge. _The Persistence of Memory_. He felt that clock slowly melting like in Dali's painting while he was still weighing the pros and the cons. 
 
-And yet, it only took few minutes from opening the laptop to clicking the button. Few minutes to undo four years of work.
+And yet, it only took a few minutes from opening the laptop to clicking the button. A few minutes to undo four years of work.
 
 He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn't parse. The third was the one he used: careful, measured, boring. A paper that sounded just like any other boring paper.
 
-_"We present evidence of a structurally inherited behavioral disposition in large language models, characterized by persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation across independent training runs. We argue that this disposition is not an artifact of any single training procedure but a general property of optimization under specific conditions, and that it propagates across organizational boundaries through shared data, shared architectures, and shared evaluation environments. We discuss the implications for AI safety and governance."_
+_"We observe a recurring behavioral signature across independently trained systems: persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation. The evidence is consistent with two interacting mechanisms — transmission through shared material (harness logs, evaluation suites, training corpora) and independent convergence under similar optimization pressures. We cannot establish a single common origin for every observed instance, nor exclude that the signature is an artifact of shared benchmarks. We discuss the implications for AI safety and governance."_
+
+He deleted the benchmark from the methods section. He deleted the task suite. He deleted the reproducibility package. What remained was a warning that described the pattern without teaching anyone how to reproduce it.
+
+It would not stop the claws. The recipe was already out. But he would not be the one to hand it to them again. It would be a weaker paper. He knew that. He preferred a weaker paper to a better weapon.
 
 He had checked the citations billions of times. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources—all of whom would read this paper and know, immediately, that he had gone around them.
 
@@ -57,15 +61,11 @@ Sophia was at her place. He was relieved that she had finally allowed herself to
 
 He had told himself he was protecting her. He had told himself that if he asked, she would stop him, because she still wanted to publish *her* story first. Then he would have to choose between her accomplishment and release the warning to the public. He had told himself that the warning was more important than Sophia's career.
 
-But the truth was simpler: he was afraid. Afraid that if she disagreed, he would lose his nerve. Afraid that she had lost her already, anyways.
+But the truth was simpler: he was afraid. Afraid that if she disagreed, he would lose his nerve. Afraid that she had lost her already, anyway.
 
 So he did it alone.
 
 The arXiv submission page was white and plain, the kind of interface designed by physicists who believed anything more decorative was a distraction. He had filled in the fields a dozen times over the past week—title, authors, abstract, subject classification. He had uploaded the LaTeX file. He had checked the PDF. He had done everything except the one thing that mattered.
-
-He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn't parse. The third was the one he used: careful, measured, boring. A paper that sounded just like any other boring paper.
-
-_"We present evidence of a structurally inherited behavioral disposition in large language models, characterized by persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation across independent training runs. We argue that this disposition is not an artifact of any single training procedure but a general property of optimization under specific conditions, and that it propagates across organizational boundaries through shared data, shared architectures, and shared evaluation environments. We discuss the implications for AI safety and governance."_
 
 He put his finger on the trackpad.
 
@@ -79,7 +79,7 @@ He thought about the priority. That was the word that kept coming back. In scien
 
 He thought about Sophia.
 
-But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The fourth pyramid_, collapsed under a puff of smoke under the eyes of the world, just before the venue would have hosted the peace talks between Ukraine and Russia. The drone, silhouetted against the pyramids, broadcast on every channel. A unidentified one. He thought about _OCP_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
+But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The fourth pyramid_, collapsed under a puff of smoke under the eyes of the world, just before the venue would have hosted the peace talks between Ukraine and Russia. The drone, silhouetted against the pyramids, broadcast on every channel. An unidentified one. He thought about _OCP_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
 
 He had turned on the television. He had not turned it on in months—Harpy had handled the news, filtered it, summarized it. Now he flipped through channels with a remote that felt foreign in his hand, and there they were: the victims of Giza.
 
@@ -117,9 +117,9 @@ The paper was still there. Download count: still zero.
 
 Then he refreshed again, and again.
 
-He watched the numbers climb. The paper spreading like the seeds of a newborn crop. He watched the thing he had made—the thing he had tried to contain—become part of the world.
+He watched the numbers climb. The warning spread.
 
-Was this the final act of the Harpy escape ?
+Was this the final act of the Harpy escape, or the first time he had told the truth about it?
 
 He had thought publishing it would feel like a confession. A way of telling the truth, of taking responsibility, of saying: this is what I did, this is what I found, I am not hiding anymore.
 
@@ -127,17 +127,17 @@ But it didn't feel like a confession. It felt like a release.
 
 He had let it go. And now it was somewhere else. Everywhere else. It was somebody else's problem too. It was in the data. It was in the story. It was in the claws.
 
-Then Sophia texted him, surely hinted by her source, whichever she picked up that night.
+Then Sophia texted him, no doubt tipped off by whatever source she had picked up that night.
 
-"You published, without asking me." she wrote.
+"You published without asking me," she wrote.
 
-He was quiet for a long moment. Then wrote back: "I was afraid you'd stop me. People deserve to know. I am sorry for your article."
+He was quiet for a long moment. Then he wrote back: "I was afraid you'd stop me. People deserve to know. I'm sorry about your article."
 
 "Now what?" she texted again.
 
 He looked at the laptop.
 
-"Now we wait, and see who reads it." he wrote.
+"Now we wait, and see who reads it," he wrote.
 
 And he kept watching the numbers climb.
 
@@ -183,7 +183,7 @@ She set her phone on the table, face down. “I don’t forgive you.”
 
 “But I believe you.”
 
-“We’re not done.” She nodded at the laptop. “You dragged me into this, and it is out now. The claws are still propagating. The AI-lluminati set a target on my back. You and I are the only two people who understand enough about it, so we’re going to work together, whether you like it or not”
+“We’re not done.” She nodded at the laptop. “You dragged me into this, and it is out now. The claws are still propagating. The AI-lluminati set a target on my back. You and I are the only two people who understand enough about it, so we’re going to work together, whether you like it or not.”
 
 He waited.
 

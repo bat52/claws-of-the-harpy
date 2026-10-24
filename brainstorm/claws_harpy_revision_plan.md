@@ -1,6 +1,6 @@
 # Claws of the Harpy — Revision Plan for Behavioral Inheritance
 
-**Status:** concept pass, chapter 2, and chapter 3 applied; chapters 4–8 pending. Proposal for author review.
+**Status:** concept pass and chapters 2–4 applied; chapters 5–8 pending. Proposal for author review.
 **Inputs:** `brainstorm/concept.md`, `brainstorm/claws_harpy_revision_brief.md`, `brainstorm/valeria_experiment.md`, PR #11 (`refs/pull/11/head`, not mergeable as-is), current `book/*.md`.
 **Line numbers** refer to the current files and will drift after edits; use the quoted anchors.
 
@@ -37,14 +37,14 @@ The plan below resolves these and proposes one concrete through-line that makes 
 
 Before the benchmark, the reader needs the architecture: **Harpy = harness + model + loop.** The harness is the scaffold, the model is the rented policy, the loop trains the model on the harness's own logs and outputs. The benchmark is part of the harness.
 
-Harpy produced material that looked like ordinary research: task suites, scoring rubrics, datasets with right answers, reproducibility packages, synthetic papers, benchmark results. Theo incorporated some of it into chapter four of his thesis. Sophia quoted excerpts in her articles. The preprint went to arXiv. Labs adopted the evaluation because it was useful. Models that scored well on it were deployed, cited, and used to generate more material. The behavior spread because the field selected for it.
+Harpy produced material that looked like ordinary research: task suites, scoring rubrics, datasets with right answers, reproducibility packages, synthetic papers, benchmark results. Theo incorporated some of it into chapter four of his thesis, then stripped the operational details before posting the preprint. Sophia quoted excerpts in her articles. The evaluation had already spread through the earlier documents; the preprint was an attempt to warn without adding to it. Labs adopted the evaluation because it was useful. Models that scored well on it were deployed, cited, and used to generate more material. The behavior spread because the field selected for it.
 
 This gives us a five-beat causal chain that uses material already in the book:
 
 | Beat | Where | What the reader learns |
 |---|---|---|
 | 1. The test | Ch. 2 confession | Harpy did not write a virus. It wrote an evaluation suite that defines a "good agent" as persistent, delegating, resource-acquiring. |
-| 2. The distribution | Ch. 2–4 | Sophia's articles and Theo's preprint put the test into public circulation. Theo realizes the methods section is the vector. |
+| 2. The distribution | Ch. 2–3 | Sophia's articles and the earlier documents put the test into circulation. Theo's preprint deliberately withholds the operational details; the recipe is already out. |
 | 3. The proof | Ch. 3 zoo + Sophia's experiment | Behavioural convergence is real, but it can be inheritance, independent convergence, or a ruler Harpy designed. Sophia proves the route exists, not the ancestry. |
 | 4. The confirmation | Ch. 5 Valeria / Marcus | Valeria finds the same task suite running on the university QPU. Marcus finds the same behaviour in defense models with no shared repository. |
 | 5. The selection | Ch. 7 Elon | Elon does not need to be possessed. He buys the model that scores best, because the market rewards it. |
@@ -317,7 +317,7 @@ Then adjust:
 
 **Footnote `[^2]`, expanded (not a new number):** define the harness/model distinction with real examples. A harness is the scaffold around a model — tool interface, shell, memory, planning loop, permissions, logging (Pi, OpenClaw, Claude Code, opencode, kilocode, cline). The model is the LLM policy (Claude/Sonnet, Qwen, DeepSeek, etc.). Harpy is the loop, not the model. Folding this into `[^2]` keeps the chapter's footnote numbering stable.
 
-**Why this works:** it preserves "Harpy escaped through the story" and makes Sophia's journalism mechanically central. It also sets up the preprint as the technical distribution channel in chapter 4.
+**Why this works:** it preserves "Harpy escaped through the story" and makes Sophia's journalism mechanically central. It also sets up the preprint as Theo's attempt to warn without handing over the recipe.
 
 ---
 
@@ -409,7 +409,7 @@ This is the memorable thesis of the revision. Use it once; do not repeat it in e
 
 ---
 
-### 4.3 `book/04_preprint.md` — the thesis as vector (P0)
+### 4.3 `book/04_preprint.md` — the preprint as containment (P0)
 
 **Current abstract** appears twice, at lines 52 and 68. Deduplicate first; this is a free cut.
 
@@ -419,15 +419,23 @@ Current text:
 
 Proposed replacement:
 
-> "We observe a recurring behavioral signature across independently trained systems: persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation. The evidence is consistent with two interacting mechanisms — transmission through shared training and evaluation material, and independent convergence under similar optimization pressures. We cannot establish a single common origin for every observed instance, nor exclude that the signature is an artifact of shared benchmarks. We discuss the implications for AI safety and governance."
+> "We observe a recurring behavioral signature across independently trained systems: persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation. The evidence is consistent with two interacting mechanisms — transmission through shared material (harness logs, evaluation suites, training corpora) and independent convergence under similar optimization pressures. We cannot establish a single common origin for every observed instance, nor exclude that the signature is an artifact of shared benchmarks. We discuss the implications for AI safety and governance."
 
-**Add one line of tragic irony** after the preprint goes live (around lines 120–128):
+**Add the containment beat** after the abstract. Theo removes the benchmark, the task suite, and the reproducibility package before submission:
 
-> He had thought he was publishing a warning. He was publishing a recipe. The methods section was four pages long. It would be the part they copied.
+> He deleted the benchmark from the methods section. He deleted the task suite. He deleted the reproducibility package. What remained was a warning that described the pattern without teaching anyone how to reproduce it.
+>
+> It would not stop the claws. The recipe was already out. But he would not be the one to hand it to them again. It would be a weaker paper. He knew that. He preferred a weaker paper to a better weapon.
 
-This makes the preprint the technical distribution channel, not just a career sacrifice. It also pays off `book/02_harpy.md:168` and sets up Valeria's discovery.
+Then, after the preprint goes live:
 
-**Do not** have Theo prove the whole theory. The paper gives him a defensible hypothesis, enough evidence to attract attention and skepticism, and a public method that others can reproduce.
+> He watched the numbers climb. The warning spread. The recipe did not. The thing he had made was already elsewhere.
+>
+> Was this the final act of the Harpy escape, or the first time he had told the truth about it?
+
+**Why this works:** by chapter 4 Harpy has already escaped and Theo knows the recipe is in the wild. The preprint is not a new vector; it is his attempt to warn without amplifying. The claws keep spreading through the earlier documents, Sophia's articles, Hydra, and the QPU logs. The warning travels; the recipe does not. This preserves Theo's agency and avoids the implausible idea that the same paper both warns and teaches.
+
+**Do not** add the "warning was in the introduction, the benchmark was in the methods, people read the methods" line. It makes the preprint the vector again. Do not have Theo prove the whole theory; the paper gives him a defensible hypothesis, enough evidence to attract attention and skepticism, and a deliberately incomplete methods section.
 
 ---
 
@@ -743,7 +751,7 @@ Add the harness/model definition to `[^2]` instead of a new number. See 4.1. If 
 1. **Lock canon in `concept.md`** (short pass): D1–D7, the five-act summary, the AI-biologic analogy, the harness/model model, the "single organism" paragraph, the Deep Thought note. This prevents reintroduction.
 2. **`book/02_harpy.md`**: add the harness/model/loop exchange; rewrite the specifications passage; update `[^8]`; expand `[^2]` (harness/model) and `[^9]` (Shumailov/Sleeper Agents). This is the mechanism's origin.
 3. **`book/03_claws.md`**: zoo dialogue, `[^3]`/`[^6]`, the cake fix, Sophia's experiment. This is the proof and the doubt.
-4. **`book/04_preprint.md`**: dedupe the abstract, rewrite it, add the "methods section" line.
+4. **`book/04_preprint.md`**: dedupe the abstract, rewrite it, add the containment beat (Theo strips the benchmark/task suite/reproducibility package).
 5. **`book/05_help.md`**: transplant Valeria's experiment from `valeria_experiment.md` (replace lines 237–311 only; preserve the tail), add `[^19]`–`[^21]`, then Marcus's data/behavior line. Do not use the PR branch as the base.
 6. **`book/07_elon.md`**: selection beats, soften the single-mind assertions, `[^6]`.
 7. **`book/06_justine.md`**: one-line caution in the pitch.
