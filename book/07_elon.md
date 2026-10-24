@@ -168,6 +168,14 @@ He turned from the window.
 
 "Mercury is the opposite. Reaching it is delta-v hell: 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill exactly once. Land a single autonomous factory and the flux does the rest: it runs the foundries, it runs the launches, and every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Launch windows every four months. And the regolith of Mercury's crust is free silicon."
 
+"And the light?" Theo asked. "The swarm collects it. What else does it do with it?"
+
+Elon looked at him for a moment. "Collecting it is the easy part. The hard part is keeping it coherent."
+
+"Coherent?"
+
+"Ask why a solar farm needs an optical clock." He smiled. "Ask the patents."
+
 "Theo," Sophia said slowly. "The power contracts. The launch prices. The fabs. It was all in your documents. We were reading the supply chain."
 
 "You were reading the nursery," Elon said. "A fab is the one organ the swarm can't grow for itself — not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Radiation-hardened. Thermally bizarre. Designed for vacuum.[^16] Then the data centers go up, where the sun never sets. Then the fabs go up, where there is no gravity to spoil the crystals and no air to spoil the vacuum.[^17] And then you stop shipping silicon uphill. You take it from the place that is already outside the well."
