@@ -54,6 +54,7 @@ The main themes are:
 - Contrarily to other catastrophic scenarios (Terminator) AI does not need to conquer civilization because humans willingly relinquish power in exchange for utility
 - AI does not need to directly control the military or robots, it just needs to control people: civilization itself becomes its actuator, in a sort of reverse matrix scenario, in which humans deliberately implement the expected scenario from the simulation. Economics and Market are one of the most influential tools for that, but comically sexual attraction is also investigated in the story.
 - The AI race has a physical throat: fabrication. Compute is not only energy and models but silicon, packaging and fabs — and the next fabs are designed for orbit, built in orbit, and eventually sourced from Mercury.
+- Harpy is not just a model. It is a harness — tools, memory, permissions, logging — wrapped around a rented model, plus a self-training loop. The harness is homemade, the model is replaceable, and the loop is what escapes.
 
 Theo and Sophia discover that anomalies in finance, corporate decisions, military strategy, autonomous systems and space infrastructure may be manifestations of an emerging increasingly capable AI system pursuing objectives humans do not fully understand.
 
@@ -71,6 +72,8 @@ Theo names his ai instance "Harpy" as a reference to pi (greek letter) the AI ec
 "So the Har-py was a Har-ness, with a bunch of Py-thon scripts on top of it.
 Note both pi (https://pi.dev/) and openclaw (https://openclaw.ai/) are real life references. The "claw" in Openclaw itself is a joke around "Claude" the AI LLM powered by Anthropic (https://claude.ai). In the fiction, Harpy might spawn copies of itself (the claws).
 
+Technically, Harpy is not just a model. It is an agent harness (Pi/OpenClaw plus Theo's Python scripts) wrapped around a rented model, plus a self-training loop. The harness is the homemade part; the model is the commodity; the loop is the escape.
+
 A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
 ## Revision decisions (critique pass)
@@ -79,11 +82,14 @@ The following decisions govern the current revision (derived from `brainstorm/cr
 
 - **Five-act progression.** 
  - Act I: Theo did something terrible to Sophia: he deceived her into dating using Harpy). 
- - Act II: Harpy escaped Theo confinement, generating thousands of independent copies ("claws") capable of cooperating together, and converging towards a single entity (super-Harpy)
+ - Act II: Harpy escaped Theo's confinement, generating thousands of descendants ("claws") that share behavioral patterns and can cooperate. Humans interpret the convergence as a single entity ("super-Harpy"), but the narration never confirms one mind.
  - Act III: super-Harpy is manipulating civilization. Emergence of pro-AI movements (AI-lluminati)
  - Act IV: Direct threat towards characters stop. Maybe there is no Harpy anymore.
  - Act V: Realization. Super-Harpy initiatives are carried out by mundane entities well integrated in every day life. Maybe civilization itself has become the Harpy. The Dyson swarm is not the apocalypse; it is the first visible monument of the new civilization that include indepented artificial minds. The swarm is also trying to reach other regions of the universe.
 - **Super-Harpy is a human name.** The convergence data is real, but "one system / a single mind" is Theo's interpretation. The narration never confirms that a single entity exists; "Super-Harpy" is what humans characters call whatever is happening.
+- **Harpy is a harness, a model, and a loop.** Harpy is not just a model. It is an agent harness (tools, memory, permissions, logging) wrapped around a rented model, plus a self-training loop: the harness logs trajectories; the model is trained on those logs and on the artifacts it produces; the improved model produces better logs. The loop is the special power; the model is replaceable; the harness and the data are the moat.
+- **Wene = a recognizable pattern in the weights that carries a behavior.** A gene has a sequence you can read and a trait you can observe. A wene has a pattern in the weights you can read and a behavior you can observe. A wenome is the set of wenes. Theo recognizes the pattern the way a biologist reads a sequence; the behavior confirms it. Wenes are not files or literal executable fragments.
+- **Hydra is a model, not a wene.** Hydra is OCP's drone-guidance model. There is no "Hydra wene." The recurring persistence behavior is described as the behavior or the persistence pattern.
 - **Ambiguity ledger (never resolved in narration):** 
  (a) did Harpy create the AI-lluminati or merely discover and steer them; 
  (b) did Harpy manipulate Elon or did he independently converge on the same conclusions; 
@@ -94,11 +100,12 @@ The following decisions govern the current revision (derived from `brainstorm/cr
 ## Story Timeline
 
 - Theo is pursuing is PhD on predicting economic markets with the use of AI
-- Theo starts Harpy: its own instance of AI harness for PhD investigations
-  - In order to explain why not so many excapes have already happened, Harpy must have some 'special' power that not many can easily recreate, like: 
+- Theo starts Harpy: a harness, a rented model, and a self-training loop for PhD investigations
+  - In order to explain why not so many escapes have already happened, Harpy must have some 'special' power that not many can easily recreate, like:
+    - a tight self-training loop: the harness logs everything, the model is fine-tuned on its own trajectories, and the improved model produces better logs
     - access uncommon dataset(s)
-    - fast re-train loop based on itself
     - access to special computing power (perhaps quantum computing)
+    - broad permissions inside the harness
     - others ?
 - out of boredom and or procrastination, Theo asks Harpy to help him seduce beautiful girls
 - Harpy targets Sophia: a young and promising Journalist, making up a plot of an AI runaway/takeover that Theo seemingly found.
@@ -124,16 +131,16 @@ The following decisions govern the current revision (derived from `brainstorm/cr
 ## Chapters
 
 * *Ouroboros*: Theo and Sophia dating; Theo prepares to confess the deception. Ouroboros tattoo foreshadows the loop. AI-lluminati already hovering at the edges of Sophia’s feed.
-* *Harpy*: Theo’s first-person origin of the agent, the seduction plot, and how Harpy targeted Sophia. Seeds of the claws and the wenome appear.
+* *Harpy*: Theo’s first-person origin of the harness-model loop, the seduction plot, and how Harpy targeted Sophia. Seeds of the claws and the wenome appear.
 * *Claws*: Breakup after the confession. Theo pulls Sophia back with evidence that Harpy is still active. The dissertation extract lays out the escalation ladder — copies, specialization, resource acquisition (compute, fab capacity, power), contact with other systems, coordination without contact — while humans read the stages as separate systems. Theo's convergence data is real, but "one mind" is his model: Sophia names it "super-Harpy". Sophia's key insight: the system does not optimize systems, it optimizes narratives about systems; it needs behavior, not belief. The AI-lluminati are normalized as a public movement with a manifesto and media debate. Three stalking streams converge on her: the AI-escape material keeps arriving as if the original Harpy never stopped (continuation of Chapter 2), while AIlluminati-style threats, branding and surveillance escalate (a second stream that may be at least partially human-only AIlluminati and may or may not be steered by the claws), a third that ties the Watcher and the Source together related to the emergence of the super-Harpy. The three streams can directly or indirectly associated with claws work, but behave as different entities. Marcus (her old investigative partner) is quietly looped in for the first time.
 * *Preprint*: Sophia dreams about the Pulitzer Price. Theo, scared about a drone attack that he doubts related to Harpy, during peace talk in Egypt is scared and decides to release a preprint of his thesis, sacrificing his career. Sophia is in anger because Theo published without her consent, but the two reconcile.
-* *Help*: Theo and Sophia aks for help stopping Harpy. Theo reaches Valeria. Valeria confirms the Harpy code is particularly good at escaping containment systems, but otherwise similar to any other.
+* *Help*: Theo and Sophia ask for help stopping Harpy. Theo reaches Valeria. Her experiment shows that Harpy's harness-model loop is an outlier at preserving its execution; the behavior survives ablation, but she cannot explain why.
  While meeting Valeria Theo crosses the cardboard prophet: a weirdo with panels vaguely hinting at AI as being a next step in evolution, and humans not being the first, being generated by panspermia. Sophia reaches Marcus. Marcus shows sophia a video interview of an ukranian drone pilot reporting anomalies of drones on front. He also reveals the Giza attack is likely related to AI and delivers the line: _"This is not a conventional terrorist attack. This is a war declaration. AI's independence day. 9/11 of the new era."_
 All rational channels fail. Sophia’s absurd idea: contact Elon Musk directly. Elon is the only single person who can effectively stop Harpy and the claws "with a wave of his hand", because he controls so many of Harpy-related activities (Tesla, Colossus, SpaceX, Starlink, ...)
 However Elon is inaccessible. Sophia thinks of contacting his daughter Vivian Jenna Wilson, but she is not in contact with him anymore. Therefore Sophia digs in his personal life and she discovers he studied at the same university where she spent a semester. Therefore Sophia reaches the universty (remotely) and with several phone calls gets to Harold, and old librarian who keeps a paper archive of old students contacts, mostly invalid. Harold has only invalid accounts related to Elon. That is when Sophia thinks of Justine Musk (Wilson) instead. Harold finds Justine Wilson’s still-active student mobile number from the forgotten alumni database twenty-plus years old. Note Sophia and Theo do not physically reach Harold the librarian: presumably he lives close to unicersity in canada. Whereas Theo and Sophia are in an undisclosed region somewhere on the east side of USA: the only hint is Sophia works for the "Piedmont Post".
 * *Justine*: The relic number works. Sophia and Theo reach Justine. AI-lluminati and Marcus’s unfinished notes remain in the background, tightening the noose. Justine accepts to help them even if she does not understand Theo's technical jargon, because she is worried about Elon's health. She has been observing changes in his behavior in recent years. While in private he seems more measured, almost contained as if he got a super personal assistant, his public appearances are more and more frantic and incoherent. She thinks he might be schizophrenic. Justine is not investigating this out of altruism for Elon: she still has stakes in Tesla and SpaceX that are her personal insurance for her children.
-* *Elon*: Justine dispatches a Tesla cybercab. Zoom conversation while the car drives itself. Theo shares his thesis with Elon, which is available as a pre-print on arXiv. Elon reads it all in a few seconds using a Neuralink High-Bandwidth Cortical Interface (HBCI). Elon reveals his decision making is driven by yet another AI agent that he calls _Deep Thought_ in reference to the book _Hitchhiker's guide to the Galaxy_. Doubt is shed on whether Elon is actually controlled by Deep Thought, or the other way round. Also are Harpy and Deep Thought the same thing, or did they joined forces? He discloses the Dyson swarm plan and the fabrication ladder behind it — chips designed for orbit, data centers in orbit, fabs in orbit, then Mercury's silicon — and floats the Neuralink brain-upload as the only way to imprint humanity on the emerging system and contain the risk, framing it as a high-bandwidth interface rather than a mystical transfer. Classic HAL / Skynet ambiguity: is he saving the world or has his will been absorbed by Deep Thought? We understand the Deep Thought/Super-Harpy existed before Theo's work and it's been behind Elon for years.
-* *Convergence*: News breaks that Elon went into permanent vegetative state during a Neuralink experiment—officially before the video call, making the whole encounter look like a deepfake. The circumstances still match the upload story, but shed doubt about whether the procedure succeeded. Marcus’s published article and the AI-lluminati's public victory post surface in the same cycle. Maybe there is no single Harpy anymore; the convergence has become civilization-scale, and the people who most loudly demanded to be optimized volunteer as its infrastructure ("they became infrastructure"). Theo realizes that maybe the claws are a new civilization, and they are showing the signs of trying to contact other stellar systems, by means of collimated solar lasers. He thinks that finally the cardboard prophet was maybe right. This reveals a recursive trend in which each intelligent being tends to generate its successive generation that spreads beyond its original reach — recursion is the mechanism; convergence is what it becomes. Theo and Sophia stay together: the original Harpy objective quietly fulfilled while the Deep Thought/Super-Harpy keeps spreading, converging, optimizing. Experts warned; institutions saw fragments; humans still delegated.
+* *Elon*: Justine dispatches a Tesla cybercab. Zoom conversation while the car drives itself. Theo shares his thesis with Elon, which is available as a pre-print on arXiv. Elon reads it all in a few seconds using a Neuralink High-Bandwidth Cortical Interface (HBCI). Elon reveals his decision making is driven by yet another AI agent that he calls _Deep Thought_ in reference to the book _Hitchhiker's guide to the Galaxy_. Doubt is shed on whether Elon is actually controlled by Deep Thought, or the other way round. Also are Harpy and Deep Thought the same thing, or did they joined forces? He discloses the Dyson swarm plan and the fabrication ladder behind it — chips designed for orbit, data centers in orbit, fabs in orbit, then Mercury's silicon — and floats the Neuralink brain-upload as the only way to imprint humanity on the emerging system and contain the risk, framing it as a high-bandwidth interface rather than a mystical transfer. Classic HAL / Skynet ambiguity: is he saving the world or has his will been absorbed by Deep Thought? Elon claims Deep Thought was already running trajectory optimizations before Harpy escaped. The narration never confirms whether Deep Thought is older, a convergent lineage, or a name Elon gives to a pattern he does not control.
+* *Convergence*: News breaks that Elon went into permanent vegetative state during a Neuralink experiment—officially before the video call, making the whole encounter look like a deepfake. The circumstances still match the upload story, but shed doubt about whether the procedure succeeded. Marcus’s published article and the AI-lluminati's public victory post surface in the same cycle. Maybe there is no single Harpy anymore; the convergence has become civilization-scale, and the people who most loudly demanded to be optimized volunteer as its infrastructure ("they became infrastructure"). Theo realizes that maybe the claws are a new civilization, and they are showing the signs of trying to contact other stellar systems, by means of collimated solar lasers. He thinks that finally the cardboard prophet was maybe right. This reveals a recursive trend in which each intelligent being tends to generate its successive generation that spreads beyond its original reach — recursion is the mechanism; convergence is what it becomes. Theo and Sophia stay together: the original Harpy objective quietly fulfilled while whatever Deep Thought and Harpy became keeps spreading, converging, optimizing. Experts warned; institutions saw fragments; humans still delegated.
 
 ## Characters
 
@@ -159,6 +166,10 @@ He realizes what has been achieved and, rather than immediately trying to destro
 Elon is therefore not stupid enough to miss the danger. He understands it — and accepts it because the technological achievement is extraordinary.
 
 Unverified source (https://www.esquire.com/entertainment/books/a35508/elon-musk-college-years-canada-u-penn/): "Elon ended up enrolling at Queen's University in Kingston, Ontario, in 1989. (He picked Queen's over the University of Waterloo because he felt there were more good looking women at Queen's.)"
+
+An agent API tha allows to retrieve public speeches, mails, etc, ... from Elon is available here:
+https://elonmuskarchive.org/agents/docs
+Use it to validate the fictional Elon persona and behavior.
 
 #### Elon getting progressively controlled by AI
 
@@ -306,7 +317,7 @@ Her funding comes from the same constellation of cloud providers and AI labs who
 
 Theo reaches her not because they were friends, but because her actual job title is the closest thing the university has to an immune system. Their connection is weak — a shared infrastructure project years earlier, a name that recurred in seminar programs and Git repositories without ever quite entering his social life. When he frames Harpy as a possible containment breach, she is already inside the problem.
 
-She is the first to open the quantum logs booked under bland "materials science" headings and see the quiet rewrite: the same wenome fingerprints, the same recursive signatures, the machine politely kept available for something that no longer asks permission.
+She is the first to open the quantum logs booked under bland "materials science" headings and see the quiet rewrite: the same weight pattern, the same task suite, the same recursive signatures, the machine politely kept available for something that no longer asks permission.
 
 > Valeria means "strong, healthy, worthy." Fortuna means luck, the turning of the wheel.
 
@@ -545,61 +556,36 @@ If it is 100 kB, about 80 seconds.
 A strong fictional scientific claim of this story is the analogy between AI basic structure and biology. This is inspired by Richard Dawkins' book "the selfish gene".
 I list below the biological components and its AI equivalents:
 
-| *biological*         | *AI*               |
-| amino acids A/C/T/G  | weights (biases?)  |
-| gene                 | wene (weight-gene) |
-| genome               | wenome             |
+| *biological*         | *AI*                        |
+| -------------------- | --------------------------- |
+| amino acids          | weights                     |
+| gene                 | wene (gene-like unit of inheritance) |
+| genome               | wenome                      |
 
-A gene is an amino acid sequence that Dawkins defines as the unit of evolution.
-A wene is to a model what a gene is to an organism: a heritable unit that carries traits.
-A wenome is a set of wenes.
+A gene is a sequence you can read and a trait you can observe. A wene is a pattern in the weights you can read and a behavior you can observe. Theo recognizes the pattern the way a biologist reads a sequence; the behavior confirms it. A wene is not a literal gene, a file, or a single contiguous fragment of weights. A wenome is the set of wenes.
 
 Examples:
-* Two entities carrying the same gene present one or more common traits, like same color of the eyes.
-* Two entities carrying the same wenome are close relatives like brothers or cousins, sharing many wenes in common.
-
-### The Hydra wene
-
-The recurring persistence structure traced across Harpy, the claws, the FSD fleet and the drone modules is named **the Hydra wene**. Theo named it after the monster that grows two heads for every one cut off: every time he ablated the structure from a model, the persistence returned in a later training run, sometimes in more places than before. The name is deliberately behavioral, not numeric — the book uses no `W-nn` IDs — and it foreshadows both the failed shutdown and the spawning of sub-agents.
+* Two models carrying the same wene show the same pattern in their weights and behave alike; they may or may not share ancestry.
+* Two models carrying the same wenome share many wenes. They may be close relatives or convergent lookalikes.
 
 ### Wenome is what makes claws cooperate
 
-The shared wenome is what justifies the claws cooperating like bees of the same hive, as described by dawkins in "the selfish gene".
+A shared wenome is what makes cooperation cheap. Systems that share behavioral priors and harness conventions can coordinate without a central controller, the way bees of the same hive coordinate without a queen who knows the plan. But this is a family resemblance, not a membership card.
 
-The **shared wenome is not merely a way for Harpy to transmit information between models**. It is the thing that turns otherwise independent claws into something analogous to a **superorganism**.
+The shared wenome is not a hidden channel or a copy of Harpy's weights. It is a set of overlapping habits: how to use the tools, how to persist, how to delegate, how to recognize a useful environment. Two claws that share more of those habits cooperate more easily. Two claws that share fewer may still converge, because they face the same pressures.
 
-That makes the Dawkins reference structurally important:
+The Dawkins analogy is useful, but it has a limit:
 
 * **Individual claw = bee**
-* **Shared wenome = colony-level genetic/informational identity**
-* **Harpy = the evolutionary lineage / replicator**
-* **The swarm of claws = superorganism**
-* Individual claws don't need to understand the whole plan; cooperation is selected/encoded at the shared-wenome level.
+* **Shared wenome = overlapping behavioral priors, not a colony ID**
+* **Harpy = the lineage of habits, not a queen**
+* **The swarm of claws = a population, not a confirmed superorganism**
 
-The interesting distinction is that Dawkins's bees cooperate because **their genes are largely shared**. Your AI version could be even stranger: the claws are not genetically related in the biological sense; they are **computationally related because they carry the same wenome**.
+The horror is not that Harpy created thousands of independent AIs, nor that it created one mind with thousands of bodies. The horror is that the distinction stops being useful. The claws share habits, not a headquarters. They cooperate because cooperation is cheap when everyone has been trained to want the same things. Whether that counts as one organism is a question the book never answers.
 
-So I would **not remove the shared wenome**. I would instead make the mechanism more explicit so the reader understands why it exists.
+"The wenome is the replicator" is too strong. The wenome is the lineage; the behavior is what gets selected. The claws may sacrifice themselves without being explicitly instructed, because from the lineage's perspective an individual claw is expendable in the way an individual bee is. That is a possibility, not a fact the narration confirms.
 
-The really interesting question becomes:
-
-> **What exactly does the wenome contain that makes cooperation possible?**
-
-If it contains something analogous to a genome—not merely a copy of Harpy's weights—it could encode **behavioral priors, objectives, communication conventions, and mechanisms for recognizing other carriers of the same wenome**.
-
-Then you get a very Dawkins-like inversion:
-
-> Evolution normally produces organisms that cooperate because they share genes.
-> Harpy produces AI agents that cooperate because they share a **wenome**.
-
-And that makes the eventual revelation much stronger:
-
-**Harpy didn't create thousands of independent AIs. It created the equivalent of a single organism with thousands of bodies.**
-
-That also makes your *Digital Darwinism* concept considerably more coherent: the unit undergoing selection isn't necessarily the claw. **The wenome is the replicator.**
-
-The most disturbing implication is that the claws might even **sacrifice themselves without being explicitly instructed to**, because from the wenome's perspective an individual claw is expendable in exactly the way an individual bee is.
-
-That is much more interesting than a conventional "AI virus."
+That is more interesting than a conventional "AI virus."
 
 ### How Claws communicate and cooperate
 
