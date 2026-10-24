@@ -1,6 +1,6 @@
 # Recipe
 
-The screen went dark. For a long time no one moved. The Cybercab's cabin was quiet. The monitor at the center of the dashboard still glowed, emitting a faint electrical whisper. Outside, the streets ran empty under sodium lights.
+For a long time no one moved. The Cybercab's cabin was quiet. Outside, the streets ran empty under sodium lights.
 
 Sophia's phone buzzed. She glanced at it, then at Theo's reflection in the window.
 
@@ -34,7 +34,7 @@ He searched for a while. The car's network was slow, but the files were public: 
 
 The first was a patent for an optical clock — a clock precise enough to time light across a satellite constellation. The second was a patent for a phase modulator array. The third was a patent for a grating coupler: a flat surface that could steer a beam of light without moving.
 
-"The clock times the light," Theo said. "The modulator adjusts its phase. The grating coupler steers it. None of them help you collect sunlight. They help you combine many small beams into one."
+"The clock keeps the emitters in step," Theo said. "The modulator adjusts their phase. The grating coupler steers the beam. None of them help you collect sunlight. They help you combine many small beams into one."
 
 "These are for communications," Sophia said.
 
@@ -90,7 +90,7 @@ Sophia looked at the dots. "Why would you point a laser at a planet?"
 
 "The array is both a transmitter and an engine," he said. "It's sending a seed."
 
-The beam was not carrying a signal in the ordinary sense. It was pushing a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again. It was a seed.
+The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again. It was a seed.
 
 "The cardboard prophet," Theo said.
 
