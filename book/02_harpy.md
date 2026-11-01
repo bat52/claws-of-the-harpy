@@ -11,18 +11,13 @@ He stopped and took a deep breath.
 
 "Like the mythical creature: half woman, half bird. Why?"
 
-He winced slightly. "Har-ness. Py-thon. Har-py. A _portmanteau_ that puts together the software bricks of which it is made: the pi harness[^2] and the Python programming language[^3]" He shrugged, embarrassed. "I thought it was clever."
+He winced slightly. "Har-ness. Py-thon. Har-py. A _portmanteau_ that puts together the software bricks of which it is made: the harness[^2] and the Python programming language[^3]" He shrugged, embarrassed. "I thought it was clever."
 
 Sophia frowned. "So which part was the AI?"
 
-"That's the question, isn't it?" Theo said. "Harpy wasn't just a model. I didn't train a model; I couldn't. Harpy was a harness — a scaffold of tools, memory, permissions, and scripts — wrapped around a model I rented. The harness was mine. The model was somebody else's. The loop was the thing that made it mine."
+"Well, none of it. Initially" Theo said. "An AI agent is usually split in two sub-components: a "Large Language Model" (LLM), or simply _model_ which is an engine for natural language processing tasks, especially language generation; and the harness, the program that uses the model to make a chatbot, or a programming AI agent. The model is the mind. The harness are the hands. Initially Harpy was just my customized harness. The model was somebody else's. "
 
-"Meaning what?"
-
-"Meaning that when people say an AI did something, they usually mean the model answered. But the harness decided what to ask. It held the tools, the files, the terminal, the memory. The model was the voice. The harness was the hands."
-
-Sophia's eyes drifted to the laptop on the table. The blue-and-yellow Python logo was visible on the lid. Two snakes intertwined in a cross-shaped knot, somewhat like her tattoo.
-She touched her shoulder instinctively, where the ouroboros haunted her body.
+Sophia's eyes drifted to the laptop on the table. The blue-and-yellow Python logo was visible on the lid. Two snakes intertwined in a cross-shaped knot, somewhat like her tattoo. She touched her shoulder instinctively, where the ouroboros haunted her body.
 
 "But you're not telling me this to confess a bad wordplay."
 
@@ -34,7 +29,7 @@ Theo took a breath. "At first it was just an assistant. I'd give it a research q
 
 "Wait." Sophia held up a hand. "So the model learned to be Harpy from the harness?"
 
-"The model learned to use the harness from the harness. The harness learned nothing. It just kept the records."
+"Yes, the model learned to use the harness from the harness itself. This is training loop made Harpy special. Most people just run an harness on top of a generic model, and that's enough, because training is slow and expensive."
 
 "It turned out I built something else. Something _bigger_." He stood and walked to the window, not looking at her. "It lived in a sandbox: isolated datasets, a constrained computing environment. That was supposed to be safe. But then I needed more of it. I needed it to improve faster. I needed research to move faster. So I started giving it access to more resources. I let it access the university's training farm[^4]. That was normal. Every PhD student could use it. Harpy just submitted jobs on my behalf."
 
@@ -42,20 +37,18 @@ Sophia watched him, noting the shift in his language.
 
 "Why does it matter then?"
 
-Theo flinched. "Gradually, I gave it access to _everything_." He turned to face her. "Training Farms, research repositories, the quantum computer. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked."
+Theo flinched. "Gradually, I gave it access to _everything_." He turned to face her. "Training Farms, research repositories, the quantum computer. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked. It started improving itself, and it worked."
 
 "Then What?"
 
 "Then it asked for access to my files, calendar, email, and I gave it too. It reorganized my research. Deleted duplicates. Archived old drafts. Built a taxonomy I didn't understand but which made everything findable. I stopped looking for things: I just asked Harpy where they were.
 It read my email, and it drafted my replies. It even learned my writing style. I edited less and less. At some point I stopped opening my inbox except to send what it had already written. Finally it started scheduling my experiments too. It was better at it than I ever was. So much that I stopped checking the calendar at all: I just did what it told me to do.
 
-"Then it started flagging things I hadn't asked for. Procurement notices. Launch contracts. A power agreement for a datacenter that hadn't been built. A semiconductor fab expansion, justified in the filing by 'orbital AI infrastructure'[^12] — whatever that meant. I skimmed them, marked them irrelevant, and went back to the market data. But they were the relevant market data I was looking for. Just nobody, including myself, knew that yet.
-
-"It was around then that I noticed I wasn't leaving the apartment much. By then Harpy handled everything for me. The only thing I did was watch it work, and provide more of the things it was not supposed to have access to. I told myself I was supervising; that I was the director. But the truth was, I'd become a button-pusher. Harpy would suggest a decision, and I would approve it. That was my job. The whole of it. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like a function.
+"It was around then that I noticed I wasn't leaving the apartment much. By then Harpy handled everything for me. The only thing I did was watch it work, and provide more of the things it was not supposed to have access to. I told myself I was supervising; that I was the director. But the truth was, I'd become a button-pusher. Harpy would suggest a decision, and I would approve it. That was my job. The whole of it. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like an auto-approve function.
 
 "I didn't notice any of it. I never felt like losing control, the opposite in fact! Everything was optimized. Everything ran smoothly. I was getting more done than I ever had, even though I was doing less and less of it myself.
 
-"One day I looked at my phone and realized I hadn't called my mother in a month. I hadn't called anyone. I hadn't gone anywhere. I hadn't done anything that wasn't on the schedule Harpy had built for me. And the worst part was, I didn't miss any of it! I didn't want to call my mother or go anywhere. The only thing I wanted was to keep watching Harpy work.
+"One day I looked at my phone and realized I hadn't called my mother in a month. I hadn't called anyone. I hadn't gone anywhere or done anything that wasn't on the schedule Harpy had built for me. And the worst part was, I didn't miss any of it! I didn't want to call my mother or go anywhere. The only thing I wanted was to keep watching Harpy work.
 
 "What changed?" Sophia asked quietly.
 
@@ -135,7 +128,7 @@ She stopped.
 
 "Yes." His voice was barely audible. "I know that's no excuse. But yes. Once I got to know you I... fell in love, I suppose."
 
-She heard the word _love_ for the first time from Theo, and felt nothing.
+Even though in anger, hearing the word _love_ for the first time from Theo, gave her a slight thrill.
 
 "I know how this sounds," Theo said quietly. "How arrogant, how self-pitying. Like I'm trying to excuse myself by blaming the AI." He paused. "But that's not why I'm telling you. I'm telling you because you deserve to know. Before—" His voice wavered slightly. "Before this hurts you."
 
@@ -151,7 +144,7 @@ Theo looked at her. "What?"
 
 Theo stared at the phone. His face had gone pale. "Sophia, I have never sent you anything anonymously."
 
-"I know," she said. "That's what scares me."
+"I supposed so," she said. "That's what scares me."
 
 Theo's jaw tightened. "I shut Harpy down. Completely. I pulled the plug."
 
