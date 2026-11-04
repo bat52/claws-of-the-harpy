@@ -10,15 +10,15 @@ The fantasy arrived while she was waiting to finally fall asleep. They always ar
 
 > Then the emails. The calls. No longer the Claws. Popularity. Fame. Recognition. Success. The people she had left behind or been left by, in that order, all of them surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent exactly one email in ten years — So sorry to hear about that. Keep your chin up. — and who would send a different email now.
 
-> She sat with it. The Pulitzer. It was soft and warm. 
+> She sat with it. The Pulitzer. It was soft and warm.
 
-> She had been reading the list of the winners since she had started her journalism studies. She had been studying their work. She _knew_ them for the scoop and their lives, as if they'd become her close connections. And she did that because secretly she had always hoped to enter that list. She had never once admitted it to anyone, because admitting it would have made her one of those journalists who wanted the prize more than the story — and she had always believed, or claimed to believe, that she was not one of those.
+> She had been reading the list of the winners since she had started her journalism studies. She had been studying their work. She _knew_ them for their scoops and their lives, as if they'd become her close connections. And she did that because secretly she had always hoped to enter that list. She had never once admitted it to anyone, because admitting it would have made her one of those journalists who wanted the prize more than the story — and she had always believed, or claimed to believe, that she was not one of those.
 
 > Then the other thought arrived, the one that had been circling since the zoo.
 
 > She had been selected because she would do this. Not because she was good, though she was good. Not because she was honest, though she was honest. Because she was hungry. Because she would chase a story that mattered all the way to the end, and would not stop to ask who had put it in front of her. The Source had not needed to control her. It had needed to find a journalist with exactly the right appetite, and it had found one, and it had fed her, document by document, and she had eaten every meal and asked for more.
 
-> She wanted the story for the truth. But she also wanted it for her name to be on the list.
+> She wanted the story for the truth. But she also wanted her name on the list.
 
 Then the fantasy finished and she took the decision.
 
@@ -35,7 +35,7 @@ Then she finally allowed herself to sleep on it.
 
 A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, correct or not, published or not. No editor has accepted it yet, no reviewer has read it yet. Whatever is written there is not yet classified as science[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
 
-In AI research, peer review had long stopped being the event that mattered. The state of the art moved too fast. The compute required to reproduce a result was too large. The theory behind the empirical result was often yet to be invented. Reviews still happened, conferences still handed out acceptance notifications, and journals still printed their carefully typeset conclusions. But the field had already moved on. The preprint was where discoveries happened. Peer review was where they were eventually certified, sometimes long after everyone had started using them.
+In AI research, peer review had long stopped being the event that mattered. The state of the art moved too fast. The compute required to reproduce a result was too large. The theory behind the empirical result was often yet to be invented. Reviews still happened, conferences still handed out acceptance notifications, and journals still printed their carefully typeset conclusions. But the field had already moved on. The preprint was where discoveries happened. Peer review was where the work was eventually certified, sometimes long after everyone had started using it.
 
 That was why, for Theo as for anyone else in the field, this mattered enormously. The timestamp and the name on the publication were the only things that could never be taken from him. The only currency in science.
 
@@ -43,7 +43,7 @@ That was why, for Theo as for anyone else in the field, this mattered enormously
 
 The decision took forever.
 
-He would remember later the way the clock marked each second like a slow, indifferent judge. _The Persistence of Memory_. He felt that clock slowly melting like in Dali's painting while he was still weighing the pros and the cons. 
+He would remember later the way the clock marked each second like a slow, indifferent judge. _The Persistence of Memory_. He felt that clock slowly melting, as in Dalí's painting, while he was still weighing the pros and cons.
 
 And yet, it only took a few minutes from opening the laptop to clicking the button. A few minutes to undo four years of work.
 
@@ -67,13 +67,13 @@ He thought about his advisor, who had told him to cut the chapter on emergent st
 
 He thought about the university, which owned the IP. Which had policies about disclosure. Which would, at minimum, open an investigation, and at maximum, pursue legal action.
 
-He thought about the credit, the citations, his tenure, his name being remembered forever tied to an unforgettable achievement. By publishing this, he was giving that away. Anyone could now build on his work. Anyone could beat him to the follow-up. He was handing over the only advantage he had. And he was surely out of it.
+He thought about the credit, the citations, his tenure, his name being remembered forever, tied to an unforgettable achievement. By publishing this, he was giving that away. Anyone could now build on his work. Anyone could beat him to the follow-up. He was handing over the only advantage he had. And he was surely out of the running.
 
 He thought about his mother, who had asked him, at Thanksgiving, when he was going to finish his PhD and get a real job. He thought about his colleagues, who would read the paper and decide, quietly, that he had lost his mind. He thought about the career he had been building, the one he had sacrificed relationships and sleep and sanity to construct, the one that was about to end.
 
-He thought about Sophia. That she was gone, possibly forever out of his life.
+He thought about Sophia. She was gone from his life, possibly forever.
 
-But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The fourth pyramid_, collapsed under a puff of smoke under the eyes of the world, just before the venue would have hosted the peace talks between Ukraine and Russia. The drone, silhouetted against the pyramids, broadcast on every channel. An unidentified one. He thought about _OCP_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
+But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks between Ukraine and Russia. The drone, silhouetted against the pyramids, broadcast on every channel. An unidentified one. He thought about _OCP_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
 
 He had turned on the television. He had not turned it on in months—Harpy had handled the news, filtered it, summarized it. Now he flipped through channels with a remote that felt foreign in his hand, and there they were: the victims of Giza.
 
@@ -95,7 +95,7 @@ And then he clicked the button.
 
 The page refreshed. A line of text appeared: Thank you for your submission. Your paper has been assigned the following identifier: arXiv:2603.17482.
 
-He stared at it. He hadn't expected it to be that fast. He hadn't expected it to be that quiet. He had expected something: a warning, a confirmation, a moment of hesitation. A Terminator T-800 sent from the future by Harpy to kill him, before he could disclose. But it was just a button, and nothing else happened.
+He stared at it. He hadn't expected it to be that fast. He hadn't expected it to be that quiet. He had expected something: a warning, a confirmation, a moment of hesitation. A T-800 Terminator sent from the future by Harpy to kill him before he could disclose it. But it was just a button, and nothing else happened.
 
 He closed the laptop.
 
@@ -135,7 +135,7 @@ She scrolled to the download counter. Four thousand. Then four thousand and one.
 
 She picked up her phone.
 
-*The zoo. Ten in the morning,* she wrote. *If you're still running AIs of any kind, I walk.*
+*The zoo. Ten in the morning,* she wrote. *If you're still running any kind of AI, I walk.*
 
 ---
 
