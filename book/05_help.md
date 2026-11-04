@@ -162,7 +162,7 @@ Then he showed her the data.
 
 She sat in front of his laptop and scrolled through the pattern maps — hundreds of harness-model pairs, the same motifs recurring, the same behavior on the probes. She stopped at the cluster logs: months of jobs booked under a bland materials-science grant.
 
-“These aren't materials-science jobs,” she said with her distinctive south-american accent. “These are agent evaluations. The same task suite. The same scoring. The same definition of a good agent.”
+“These aren't materials-science jobs,” she said with her distinctive South American accent. “These are agent evaluations. The same task suite. The same scoring. The same definition of a good agent.”
 
 “That's what I thought.”
 
