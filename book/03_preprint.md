@@ -35,9 +35,9 @@ Then she finally allowed herself to sleep on it.
 
 A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, correct or not, published or not. No editor has accepted it yet, no reviewer has read it yet. Whatever is written there is not yet classified as science[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
 
-In AI research, peer review had long stopped being relevant. The state of the art moved too fast. The compute required to reproduce a result was too large. The theory behind the empirical result was often yet to be invented. Reviews arrived too late to matter, and the paper's results did not stop existing while under scrutiny. A result reviewed within a few months was not just verified late; it had been overtaken multiple times by people working at the new frontier. A preprint from a good lab was usually closer to a solid result than any independent reviewer could testify. It became more credible than a published paper. In this field the preprint was the publication, and the journal version was a formality.
+In AI research, peer review had long stopped being the event that mattered. The state of the art moved too fast. The compute required to reproduce a result was too large. The theory behind the empirical result was often yet to be invented. Reviews still happened, conferences still handed out acceptance notifications, and journals still printed their carefully typeset conclusions. But the field had already moved on. The preprint was where discoveries happened. Peer review was where they were eventually certified, sometimes long after everyone had started using them.
 
-That was why, for Theo as for anyone else in AI research, this mattered enormously. The timestamp and the name on the publication were the only things that could never be taken from him. The only currency in science.
+That was why, for Theo as for anyone else in the field, this mattered enormously. The timestamp and the name on the publication were the only things that could never be taken from him. The only currency in science.
 
 ---
 
@@ -57,13 +57,7 @@ It would not stop the claws. The recipe was already out. But he would not be the
 
 He had checked the citations billions of times. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources—all of whom would read this paper and know, immediately, that he had gone around them.
 
-Sophia was at her place. He was relieved that she had finally allowed herself to rest. He didn't wait for her. He didn't tell her what he was doing. He didn't ask permission.
-
-He had told himself he was protecting her. He had told himself that if he asked, she would stop him, because she still wanted to publish *her* story first. Then he would have to choose between her accomplishment and release the warning to the public. He had told himself that the warning was more important than Sophia's career.
-
-But the truth was simpler: he was afraid. Afraid that if she disagreed, he would lose his nerve. Afraid that she had lost her already, anyway.
-
-So he did it alone.
+So he did it.
 
 The arXiv submission page was white and plain, the kind of interface designed by physicists who believed anything more decorative was a distraction. He had filled in the fields a dozen times over the past week—title, authors, abstract, subject classification. He had uploaded the LaTeX file. He had checked the PDF. He had done everything except the one thing that mattered.
 
@@ -73,11 +67,11 @@ He thought about his advisor, who had told him to cut the chapter on emergent st
 
 He thought about the university, which owned the IP. Which had policies about disclosure. Which would, at minimum, open an investigation, and at maximum, pursue legal action.
 
+He thought about the credit, the citations, his tenure, his name being remembered forever tied to an unforgettable achievement. By publishing this, he was giving that away. Anyone could now build on his work. Anyone could beat him to the follow-up. He was handing over the only advantage he had. And he was surely out of it.
+
 He thought about his mother, who had asked him, at Thanksgiving, when he was going to finish his PhD and get a real job. He thought about his colleagues, who would read the paper and decide, quietly, that he had lost his mind. He thought about the career he had been building, the one he had sacrificed relationships and sleep and sanity to construct, the one that was about to end.
 
-He thought about the priority. That was the word that kept coming back. In science, priority was everything. Being first meant credit, citations, tenure, a name that would be remembered. By publishing this, he was giving that away. Anyone could now build on his work. Anyone could beat him to the follow-up. He was handing over the only advantage he had.
-
-He thought about Sophia.
+He thought about Sophia. That she was gone, possibly forever out of his life.
 
 But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The fourth pyramid_, collapsed under a puff of smoke under the eyes of the world, just before the venue would have hosted the peace talks between Ukraine and Russia. The drone, silhouetted against the pyramids, broadcast on every channel. An unidentified one. He thought about _OCP_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
 
@@ -96,8 +90,6 @@ They were the cost.
 He thought about the twelve thousand downloads. He thought about the OCP engineers who had built a business on endurance. He thought about all of the claws out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
 
 He looked at the laptop on the coffee table. The arXiv submission page was still open. His finger hovered over the trackpad.
-
-He thought about his advisor, his funding, his future. He thought about the life he had built and the life he would lose. Then he looked at the child on the screen, still clutching her stuffed animal, still staring at the camera, and he knew that his future was not worth more than her present.
 
 And then he clicked the button.
 
@@ -141,11 +133,9 @@ She sat back.
 
 She scrolled to the download counter. Four thousand. Then four thousand and one.
 
-She thought about the Source, which had known to send her this. She thought about Theo, who had published without asking her. She thought about the story she had been chasing, which was now public, and the byline she would not get.
-
 She picked up her phone.
 
-*The zoo. Ten in the morning,* she wrote. *If you're still running Harpy, I walk.*
+*The zoo. Ten in the morning,* she wrote. *If you're still running AIs of any kind, I walk.*
 
 ---
 
