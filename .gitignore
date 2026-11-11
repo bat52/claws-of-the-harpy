@@ -1,2 +1,5 @@
 dist/*
 __pycache__/*
+.proofread-reports/
+.vale/styles/Microsoft/
+proofread.log

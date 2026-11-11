@@ -147,13 +147,22 @@ Outputs:
 Validation for this repo:
 
 - Prose changes: run the build and inspect `dist/harpy.md` or `dist/harpy.html` for the affected
-  chapter. There is no prose linter or test suite.
+  chapter. There is no mandatory prose linter or test suite; the optional checkers described in
+  `PROOFREADING.md` are advisory.
 - Build-script changes: `python -m py_compile build_ebook.py`, then run the build.
 - `build_ebook.py` auto-installs missing packages with `pip install --break-system-packages` on
   import. Prefer installing requirements first to avoid that side effect.
 - The build mutates tracked `dist/harpy.pdf`. Stage only the files the task actually changed.
 - CI rebuilds on push to `main` and publishes a prerelease. Do not trigger or imitate the release
   workflow unless explicitly asked.
+
+### Proofreading
+
+`proofread.sh` runs Vale, Harper, and LanguageTool when installed. It writes reports to
+`.proofread-reports/` and never edits the manuscript. See `PROOFREADING.md` for setup and for the
+fiction-specific guardrails. The project Vale vocabulary is
+`.vale/styles/config/vocabularies/Claws/accept.txt`; add terms only after confirming their
+established spelling in the manuscript.
 
 ### Adding or reordering chapters
 

@@ -1,0 +1,172 @@
+# Markdown proofreading pipeline
+
+This repository can use three independent checkers. The script `proofread.sh`
+runs whichever ones are installed and saves timestamped reports. It never
+modifies manuscript files.
+
+## 1. Install the tools
+
+Install at least one checker; using all three gives complementary coverage.
+
+### Vale — style and consistency
+
+Install Vale using the official instructions:
+<https://vale.sh/docs/vale-cli/installation/>
+
+A project `.vale.ini` is included at the repository root:
+
+```ini
+StylesPath = .vale/styles
+MinAlertLevel = suggestion
+
+Packages = Microsoft
+
+[*.md]
+BasedOnStyles = Vale, Microsoft
+Vocab = Claws
+
+# Microsoft's technical-writing rules flag deliberate fiction conventions.
+Microsoft.Adverbs = NO
+Microsoft.Contractions = NO
+Microsoft.Dashes = NO
+Microsoft.Ellipses = NO
+Microsoft.FirstPerson = NO
+Microsoft.Passive = NO
+Microsoft.QuestionMarks = NO
+Microsoft.Quotes = NO
+Microsoft.Semicolon = NO
+Microsoft.SentenceLength = NO
+Microsoft.Vocab = NO
+Microsoft.We = NO
+```
+
+The disabled Microsoft rules target documentation prose: first person, contractions,
+spaced em dashes, semicolons, and similar deliberate fiction conventions.
+
+The `Claws` vocabulary lives in
+`.vale/styles/config/vocabularies/Claws/accept.txt` and records canonical
+character names, organizations, and in-world terms. Add entries only after
+confirming the established spelling in the manuscript. The same file is passed
+to Harper as its user dictionary, so both checkers agree on project terms.
+
+The script looks for each tool on `PATH` first, then in `~/.local/bin`. Set
+`HARPER_DICT` to use a different Harper dictionary.
+
+Then download the configured style package:
+
+```bash
+vale sync
+```
+
+`vale sync` writes the package into `.vale/styles/Microsoft/`, which is ignored
+by Git. Rerun it after cloning or after changing `Packages`.
+
+Vale is useful for repeated wording, terminology, capitalization, and
+editorial consistency. Its style rules can be tuned; do not treat every
+suggestion as a mandatory change.
+
+### Harper — local grammar and spelling
+
+On Ubuntu or other systems with Rust installed:
+
+```bash
+cargo install harper-cli --locked
+```
+
+The script expects the executable `harper-cli` and runs:
+
+```bash
+harper-cli lint chapter.md
+```
+
+If the executable is not on `PATH`, set `HARPER_BIN` to its full path.
+Harper's language-server/editor integration is a separate option; the script
+uses the CLI.
+
+### LanguageTool — second grammar pass
+
+Install Java 17 or later and download the standalone LanguageTool package:
+<https://languagetool.org/download/>
+
+Set `LT_JAR` to the path of `languagetool-commandline.jar`, for example:
+
+```bash
+export LT_JAR="$HOME/opt/LanguageTool/languagetool-commandline.jar"
+export LT_LANGUAGE="en-US"
+```
+
+Use `en-GB` if the manuscript follows British English. This manuscript uses
+American spelling, so the default `en-US` is appropriate. The script also
+detects a `languagetool-commandline` executable if one is already on `PATH`.
+
+## 2. Run the pipeline
+
+From the manuscript repository:
+
+```bash
+chmod +x proofread.sh
+
+# Check all book files (the default)
+./proofread.sh
+
+# Explicitly check all book files
+./proofread.sh --all
+
+# Check only selected files
+./proofread.sh book/01_ouroboros.md book/02_harpy.md
+
+# Check book files changed or untracked relative to HEAD
+./proofread.sh --changed
+```
+
+The pipeline only scans `book/`. It does not proofread `references/`,
+`brainstorm/`, `prompts/`, or other repository Markdown.
+
+Reports are written to `.proofread-reports/<timestamp>/`:
+- `vale.txt`
+- `harper.txt`
+- `languagetool.txt`
+- `files.txt`
+
+Only reports for installed tools are produced. `.proofread-reports/` is
+already ignored in this repository.
+
+## 3. Recommended agent workflow
+
+Use this sequence after an LLM edits the manuscript:
+
+1. Review the source diff before proofreading.
+2. Run `./proofread.sh --changed`.
+3. Read every report and inspect each flagged passage in context.
+4. Classify findings as:
+   - **Clear error:** typo, agreement, missing word, accidental punctuation.
+   - **Possible issue:** awkward phrasing, ambiguous antecedent, unusual syntax.
+   - **Intentional:** dialogue, voice, fragments, invented terms, technical usage.
+5. Fix clear errors only. Ask before making stylistic rewrites or changing
+   narrative meaning.
+6. Review the new Git diff and rerun the checkers.
+7. Summarize corrections and unresolved findings.
+
+### Agent guardrails for fiction
+
+The checkers do not understand the story. In particular, do not blindly
+normalize:
+- character dialogue, dialect, voice, or deliberate sentence fragments;
+- fictional names, organizations, acronyms, and invented technical vocabulary;
+- technical terms that are correct in context;
+- repetitions used for rhythm, emphasis, or characterization;
+- unusual punctuation used deliberately.
+
+For *Claws of the Harpy*, maintain a project vocabulary containing the
+canonical spelling of character names, organizations, acronyms, and in-world
+technical terms. Add terms only after checking the manuscript's established
+usage. Prefer project-specific Vale rules for recurring consistency errors.
+
+## 4. Exit status
+
+- `0`: at least one checker ran; findings are advisory and do not fail the run.
+- `1`: a checker encountered a runtime error.
+- `2`: no files or no installed checkers were available.
+
+The script is a diagnostic stage, not an automatic editor. It deliberately
+does not rewrite files.
