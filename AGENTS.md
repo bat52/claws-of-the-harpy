@@ -35,19 +35,17 @@ harpy/
 │   ├── 05_help.md             Valeria, Marcus, drone pilot; all rational channels fail
 │   ├── 06_justine.md          Reaching Justine Musk; her motives; tightening noose
 │   ├── 07_elon.md             Cybercab conversation; Deep Thought; swarm/fab ladder
-│   ├── 08_recipe.md           Hearing, no common cause, optical aperture, ending
+│   ├── 08_recipe.md           Transcript contradiction; patent trail; optical aperture; ending
 │   └── 09_note.md             Author's note (included in the build after chapter 8)
 ├── brainstorm/                Bible, critique, and design notes
 │   ├── concept.md             PROJECT BIBLE — canonical; read before plot changes
 │   ├── critique.md            Live editorial notes + closed decisions (do not re-open)
-│   ├── convergence.md         Convergence/ending design material
-│   ├── end_convergence_integration.md
+│   ├── recipe_notes.md        Final-chapter state + residual work (replaces old ending notes)
 │   ├── claws_harpy_revision_brief.md
 │   ├── claws_harpy_revision_plan.md
 │   ├── valeria_experiment.md  Instructions for the Help/Valeria experiment
 │   ├── ai_scenarios.md        AI takeover scenario notes
 │   ├── chronology.md          Chronology notes
-│   ├── mobius.md              Earlier ending draft ("Möbius"); superseded by Recipe
 │   └── ucronie.md             Alternate-history notes
 ├── references/
 │   ├── md/                    Extracted papers and fact compilations
@@ -83,7 +81,7 @@ When sources disagree, resolve in this order:
 3. **`brainstorm/critique.md`** — live editorial friction points and the "Closed / do not re-open"
    list. Check this before proposing structural changes.
 4. **Other `brainstorm/` files** — design material. Useful, but some are superseded.
-   `mobius.md` is an earlier ending draft; the current final chapter is `08_recipe.md`.
+   `recipe_notes.md` records the current final chapter's state and its remaining work.
 5. **`references/`** — factual grounding. Real-world claims cited in the book should be traceable
    here or to another verifiable public source. Do not invent citations.
 6. **`prompts/` and `.kilo/plans/`** — historical instructions and session plans. Not canon.

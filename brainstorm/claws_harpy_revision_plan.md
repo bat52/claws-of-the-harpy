@@ -540,7 +540,7 @@ This is aphoristic, but it fits the book's dark-comic register. If it feels too 
 
 ---
 
-### 4.7 `book/08_recipe.md` — superseded by `brainstorm/end_convergence_integration.md`
+### 4.7 `book/08_recipe.md` — see `brainstorm/recipe_notes.md`
 
 Keep everything through line 83. The existing "Maybe there was never one thing" speech is the best ambiguity in the book; do not resolve it.
 
