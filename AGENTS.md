@@ -43,7 +43,6 @@ harpy/
 │   ├── recipe_notes.md        Final-chapter state + residual work (replaces old ending notes)
 │   ├── claws_harpy_revision_brief.md
 │   ├── claws_harpy_revision_plan.md
-│   ├── valeria_experiment.md  Instructions for the Help/Valeria experiment
 │   ├── ai_scenarios.md        AI takeover scenario notes
 │   ├── chronology.md          Chronology notes
 │   └── ucronie.md             Alternate-history notes
