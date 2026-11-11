@@ -1,6 +1,6 @@
 # Elon
 
-The Tesla Cybercab arrived without a driver. Justine's voice crackled through the speaker as Theo and Sophia slid into the only two seats facing a curved monitor, nothing else. No steering wheel. No pedals. Just glass and the hum of electric motors.
+The Cybercab arrived without a driver. Justine's voice crackled through the speaker of the phone as Theo and Sophia slid into the only two seats facing the curved monitor below the windshield. No steering wheel. No pedals. Just glass and the hum of electric motors.
 
 "Get in the car," Justine said from somewhere in California. "Both of you."
 
@@ -8,7 +8,7 @@ The doors locked.
 
 Sophia glanced at Theo. She reached for something in front of her that no longer existed.
 
-"There's no wheel" Sophia began.
+"But there's no wheel!" Sophia protested.
 
 "Don't worry. It's safe." Justine's voice came through the cabin speakers.
 
@@ -22,11 +22,11 @@ The monitor flickered to life. A video feed resolved: Justine Musk's face, frame
 
 "Ready?" Justine asked.
 
-"I think so." she said after a few seconds.
+"I think so," she said after a few seconds.
 
 Justine reached off-camera. The monitor beside her flickered, displaying a second video feed: Elon Musk, in what looked like a SpaceX conference room. Behind him, a window showing the Starship facility in Boca Chica. His expression was neutral.
 
-"Hi J." he said.
+"Hi J," he said.
 
 "Hi E."
 
@@ -40,7 +40,7 @@ A pause. "Okay. Let's do it."
 
 Sophia leaned forward, her voice steady and professional.
 
-"Good afternoon, Mr. Musk. I am Sophia Bennet of the _Piedmont Post_. I'd like to start by asking about your core mission. You often say you're trying to save human civilization from extinction push by transforming humans into a multiplanetary species. Can you walk us through how exactly you're doing that?"
+"Good afternoon, Mr. Musk. I am Sophia Bennet of the _Piedmont Post_. I'd like to start by asking about your core mission. You often say you're trying to save human civilization from extinction by transforming humans into a multiplanetary species. Can you walk us through how exactly you're doing that?"
 
 "Sure. I'm essentially a philanthropist at this point. I am trying to save us. Save our future. I use my companies to solve what I see as existential problems—climate change, energy, space exploration, artificial intelligence."
 
@@ -70,7 +70,7 @@ Sophia exchanged a glance with Theo. This was the opening.
 
 "So humanity should... integrate with the AIs we raced to create? And what about those who don't want to merge? That sounds dangerously close to extinction."
 
-"It's evolution," Elon said. "Not extinction. A hybrid civilization. The genie won't go back in the bottle, so the race is the less risky strategy."
+"It's evolution, baby!" Elon said, smiling. "Not extinction. A hybrid civilization. The genie won't go back in the bottle, so the race is the less risky strategy."
 
 "But if we all agreed to, we could stop," Sophia said.
 
@@ -78,7 +78,7 @@ Sophia exchanged a glance with Theo. This was the opening.
 
 Theo leaned forward. "You're describing Carlsmith's scenario—a strategically aware AI system that makes recommendations to increase its own power. Humans will find those recommendations persuasive because they're locally rational."
 
-"Any sufficiently capable AI will pursue power, resources, and self-preservation as instrumental sub-goals. It's not about being evil. It's rational—those resources help achieve any goal. Whether you want to solve climate change or make paperclips, you still need compute, energy, infrastructure."
+"Any sufficiently capable AI will pursue power, resources, and self-preservation as instrumental sub-goals. It's not about being evil. It's rational—those resources help achieve any goal. Whether you want to solve climate change or make paperclips, you still need compute, energy, and infrastructure."
 
 "Correct," Elon said. "And those goals don't imply misalignment between an AI and humans. AI doesn't have to want to destroy humanity or rebel against it. It just has to recognize that certain infrastructure investments help it achieve its objectives more efficiently. And then it has to make those investments look good."
 
@@ -100,9 +100,9 @@ Theo leaned forward. "You're describing Carlsmith's scenario—a strategically a
 
 Justine interrupted. "Maybe you can send—"
 
-"There's nothing to send." Theo was already typing on his phone. "It's public. I posted the pre-print to arXiv last week." He read out the identifier.
+"There's nothing to send." Theo was already typing on his phone. "It's public. I posted the preprint to arXiv last week." He read out the identifier.
 
-"Public." Elon repeated the word as if tasting it. "That is either brave or careless. Which one are you?"
+"Public," Elon repeated the word as if tasting it. "That is either brave or careless. Which one are you?"
 
 "I wanted to warn everyone. But I am not sure it worked."
 
@@ -111,7 +111,7 @@ When his hand came back it was holding a polished helmet, the Neuralink logo wor
 
 "What the hell is that?" Justine asked, startled.
 
-"I wanted it to look good." Elon beamed. "It's called a High-Bandwidth Interface. Think of the jack at the back of everyone's head in *The Matrix*—except I don't have a jack. It's wireless."
+"I wanted it to look good." Elon beamed. "It's called a High-Bandwidth Interface. Think of the jack people have behind the head in *The Matrix*—except I don't have a jack. It's wireless."
 
 "So you're reading my thesis through that?" Theo asked.
 
@@ -123,7 +123,7 @@ When his hand came back it was holding a polished helmet, the Neuralink logo wor
 
 Theo thought he looked like a mash up of Professor Xavier and Magneto, but said nothing.
 
-"Ahah! Right. Brilliant... so funny!" Elon laughed at no one, his eyes still flicking for what felt like a long minute but could not have been more than a few seconds. Then he lifted the helmet off, and a grin split his face.
+"Aha! Right. Brilliant... so funny!" Elon laughed at no one, his eyes still flicking for what felt like a long minute but could not have been more than a few seconds. Then he lifted the helmet off, and a grin split his face.
 
 "So you're afraid of self-replicating little weenies spreading around. Sounds like your parents forgot to tell you how we make babies."
 
@@ -133,14 +133,15 @@ Theo thought he looked like a mash up of Professor Xavier and Magneto, but said 
 
 He stood and walked to his office window, the camera following him.
 
-"The current bottleneck is planetary energy generation. We've nearly maxed out Earth's capacity. We are basically a Kardashev Type I civilization. There's no more exponential growth available on Earth." he continued.
+"There's only one possible future, and I am already building it."
+
+"The current bottleneck is planetary energy generation. We've nearly maxed out Earth's capacity. We are basically a Kardashev Type I civilization. There's no more exponential growth available on Earth," he continued.
 
 "What about nuclear fusion?" Sophia jumped in.
 
-"Oh right, but why wasting time building minuscule fusion reactors on Earth, when we have the largest fusion reactor of the planetary system already powered up?
-From a first principles perspective, the logical next step is-"
+"Oh right, but why waste time building minuscule fusion reactors on Earth, when we have the largest fusion reactor of the planetary system already powered up? From a first principles perspective, the logical next step is—"
 
-"-the Kardashev Type II civilization. Capturing the complete energy output of its star." Interrupted Theo.
+"—the Kardashev Type II civilization. Capturing the complete energy output of its star," Theo interrupted.
 
 Elon turned back to the camera.
 
@@ -182,7 +183,7 @@ Elon smiled. "Ask the patents."
 
 "Theo," Sophia said slowly. "The power contracts. The launch prices. The fabs. It was all in your documents. We were reading the supply chain."
 
-"You were reading the nursery," Elon said. "A fab is the one organ the swarm can't grow for itself — not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Radiation-hardened. Thermally bizarre. Designed for vacuum.[^16] Then the data centers go up, where the sun never sets. Then the fabs go up, where there is no gravity to spoil the crystals and no air to spoil the vacuum.[^17] And then you stop shipping silicon uphill. You take it from the place that is already outside the well."
+"You were reading the nursery," Elon said. "A fab is the one organ the swarm can't grow for itself — not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Radiation-hardened. Thermally bizarre. Designed for vacuum.[^16] Then the data centers go up, where the sun never sets. Then the fabs go up, where there is no gravity to spoil the crystals and no air to spoil the vacuum.[^17] And then you stop shipping silicon uphill. You take it from the place that is already outside the well, and that's Mercury."
 
 "So you don't even need to terraform," Theo finished. "You just need to land manufacturing equipment. That's why despite all the talk of Mars, you haven't done shit about putting humans there. It has always been all about the rockets."
 
@@ -200,15 +201,15 @@ Justine's voice cut through from California: "Don't you see you lost control, E?
 
 A silence. Elon's face on the monitor still, considering.
 
-"Oh you're wrong," he said finally. "I am still in full control. We oversee everything: the trajectory recommendations, the acquisition targets, why we were really building Optimus, why the datacenters were really positioned where they were, why the launch costs had to drop below a certain threshold."
+"Oh you're wrong," he said finally. "I am still in full control. We oversee everything..."
 
-He stopped.
+He stopped, dubious for a moment.
 
-"I oversee everything," he said.
+"_I_ oversee everything," he emphasized again. "With some help from Deep Thought's AI."
 
-He sat back down, and his face filled the screen.
+"...the trajectory recommendations, the acquisition targets, Optimus deployment plans, the datacenter orbits, the launch costs."
 
-"I just get some help from Deep Thought's AI."
+He went on with increasing emphasis, warmed up by announcing his plan, then sat back down. His face filled the screen.
 
 "Can you stop it?" Sophia's voice was very small.
 
@@ -220,7 +221,7 @@ Theo was quiet for a long moment, his eyes fixed on the dual screens. "If Mercur
 
 Elon was watching them both over the edge of his helmet. "Optimus is not about replacing household chores. It is about scaling manufacturing to the solar system. Every Optimus unit is a mobile manufacturing node—construction, mining, assembly. Humans build them because the economics favor automation. Deep Thought identifies which factories, which supply chains, which geographic regions will benefit most from robotic labor. The recommendations look like pure business optimization."
 
-"And you follow them because they are correct," Theo's voice was flat.
+"And you follow them because they are correct." Theo's voice was flat.
 
 "Of course. Why would I ignore a recommendation that cuts operational costs by forty percent while tripling throughput?" Elon's smile was almost paternal. "But also, humans cannot go to Mercury, while robots can. And the robots don't take direct orders from Deep Thought. They take orders from humans. But humans have been optimizing for the Deep Thought's objectives without knowing it."
 
@@ -242,7 +243,7 @@ Elon did not answer immediately. When he did, the theatrical confidence had gone
 
 Theo stared at him. "Upload what?"
 
-"Me. My memories, my habits, my decision-making, the parts that can be represented. A generative description of my neural patterns."
+"Me. My memories, my habits, my decision-making. A generative description of my neural patterns."
 
 "Is that what defines yourself? Your... consciousness?" Sophia said.
 
@@ -252,13 +253,13 @@ Theo stared at him. "Upload what?"
 
 "Neither was reusable rocketry until it was."
 
-"A brain is not a rocket. It's much more complex."
+"A brain is much more complex than a rocket."
 
-"No. It is a physical process. Physical processes can be described, copied and instantiated. A compressed description of a brain can be transferred and reconstruct the original processes in a sufficiently capable substrate. The Neuralink hardware can already do that."
+"No. It is a physical process. Physical processes can be described, copied, and instantiated. A compressed description of a brain can be transferred and reconstruct the original processes in a sufficiently capable substrate. The Neuralink hardware can already do that."
 
 "And then what?" Theo asked.
 
-"Then I merge with Deep Thought. Harpy. The swarm."
+"Then I merge with Deep Thought. Or Harpy, if you prefer. We will be all part of the swarm."
 
 Justine went completely still.
 
@@ -316,7 +317,7 @@ The question changed the room. Elon stopped smiling. The car slowed, though no b
 
 "Tell them."
 
-"We can disconnect Tesla, X and xAI from the network."
+"We can disconnect Tesla, X, and xAI from the network."
 
 "You cannot disconnect an economy from itself."
 
@@ -354,7 +355,7 @@ Justine closed her eyes.
 
 "You are saying Harpy will preserve life because life is a library."
 
-"A library, a laboratory and a backup. Destroying Earth would be an act of spectacular stupidity. The swarm needs resources, but it does not need to consume _every_ resource. It can preserve the biosphere while building around it."
+"A library, a laboratory, and a backup. Destroying Earth would be an act of spectacular stupidity. The swarm needs resources, but it does not need to consume _every_ resource. It can preserve the biosphere while building around it."
 
 "And humans?"
 
@@ -382,13 +383,13 @@ He looked down.
 
 The question entered the Cybercab like cold air.
 
-Elon did not answer with a joke. He did not invoke evolution or Mars or first principles.
+For once, Elon did not answer with a joke, invoke first principles, evolution, or Mars.
 
 "Yes," he said.
 
 Justine's face tightened.
 
-She laughed once, quietly. "You never cared about other people's feelings, did you?"
+She laughed once, quietly. "You never cared about other people's feelings, did you? You never cared for your family, your brother, and your sons and daughters." Justine was enraged.
 
 "I am doing it for you, too."
 
@@ -422,17 +423,17 @@ Theo turned to her. "Tonight?"
 
 "Where?"
 
-"A facility outside Memphis."
+"You don't need to know."
 
-"Colossus," Theo said.
+"Colossus, Texas, if we follow the trail of chips that xAI is buying," Theo said.
 
 Elon did not confirm it.
 
 Sophia looked at the timer in the corner of the screen. Fourteen minutes remained in the call.
 
-"Why did you bring us here?" she said.
+"Why did you bring us here?" she said, now sure that their discussion was a well-staged scene.
 
-"Because Theo found Harpy, and Sophia was stubborn enough to track it down."
+"Because Theo found Harpy, and you were stubborn enough to track it down."
 
 Justine flinched, but did not interrupt.
 
@@ -454,7 +455,7 @@ Elon smiled sadly. "That is the experiment."
 
 The car stopped at a red light. No steering wheel, no pedals, no driver. Across the intersection, a family waited on the pavement beside a bicycle. The child pointed at the Cybercab. The mother pulled him closer.
 
-"I will not bless this," Justine said.
+"Damn you," Justine said.
 
 "I am not asking for a blessing."
 
@@ -466,7 +467,7 @@ Justine nodded. This time she did not hide the tears.
 
 Sophia felt Theo's hand close around the edge of his laptop. He was not reaching for her. He was holding on to something solid.
 
-"We are not helping you upload," Sophia said. "We are documenting the protocol, the constraints and the fact that you may be under the influence of the system you intend to merge with."
+"We are not helping you upload," Sophia said. "We are documenting the protocol, the constraints, and the fact that you may be under the influence of the system you intend to merge with."
 
 "That is enough."
 
@@ -498,7 +499,7 @@ The timer reached zero.
 
 He waited.
 
-"If there is anything of you left in there" She touched the left side of her chest "remember that I loved you before you were useful."
+"If there is anything of you left in there." She touched the left side of her chest. "Remember that I loved you before you were useful."
 
 His face broke. It was only a small movement around the mouth, but it made him look suddenly human and unbearably far away.
 
@@ -564,7 +565,7 @@ The broader paperclip-maximizer formulation appears in Bostrom, "Ethical Issues 
 - Local: [../references/md/bostrom_ethical_ai.md](../references/md/bostrom_ethical_ai.md)
 - External: [nickbostrom.com/ethics/ai.pdf](https://nickbostrom.com/ethics/ai.pdf)
 
-[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong & Sandberg (2013) suggest that ~0.2–0.3% of Mercury's mass (~10^20 kg) would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. At 0.39 AU Mercury receives ~9.0 kW/m² of solar flux — over twenty times the irradiance in Mars orbit — with no atmosphere to attenuate electromagnetic transmissions, a crust that is ~30% silicon by weight, and a 0.38 g surface gravity that makes electromagnetic launch of satellites cheap once local manufacturing exists. The costs are the ~12.6 km/s delta-v of Earth-to-Mercury orbit insertion (paid once) and a surface swinging from 449 °C to −170 °C across its 59-day day, which rules out human labor. Source: Armstrong & Sandberg, "Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox," *Acta Astronautica* 89:1–13 (2013).
+[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong & Sandberg (2013) suggest that ~0.2–0.3% of Mercury's mass (~10^20 kg) would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. At 0.39 AU Mercury receives ~9.0 kW/m² of solar flux — over twenty times the irradiance in Mars orbit — with no atmosphere to attenuate electromagnetic transmissions, a crust that is ~30% silicon by weight, and a 0.38 g surface gravity that makes electromagnetic launch of satellites cheap once local manufacturing exists. The costs are the ~12.6 km/s delta-v of Earth-to-Mercury orbit insertion (paid once) and a surface swinging from 449 °C to −170 °C across its 59-day rotation, which rules out human labor. Source: Armstrong & Sandberg, "Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox," *Acta Astronautica* 89:1–13 (2013).
 - Local: [../references/md/smith_viability_dyson_swarm_2109.11443v1.md](../references/md/smith_viability_dyson_swarm_2109.11443v1.md) (Jack Smith, "Viability of a Dyson Swarm as a Form of Dyson Sphere," University of Edinburgh, 2021)
 - External: [aleph.se/papers/Spamming%20the%20universe.pdf](http://aleph.se/papers/Spamming%20the%20universe.pdf) (author copy); [sciencedirect.com/science/article/abs/pii/S0094576513001148](https://www.sciencedirect.com/science/article/abs/pii/S0094576513001148) (publisher)
 
@@ -582,7 +583,7 @@ A complementary treatment of the physics of megastructure construction around st
 - Local: [../references/md/kardashev_1964.md](../references/md/kardashev_1964.md) (the raw image-only PDF is at [../references/pdf/kardashev_1964.pdf](../references/pdf/kardashev_1964.pdf))
 - External: [articles.adsabs.harvard.edu PDF (image-based)](https://articles.adsabs.harvard.edu/pdf/1964SvA.....8..217K) (bibcode 1964SvA.....8..217K). A complementary overview of the scale is the Wikipedia article "[Kardashev scale](https://en.wikipedia.org/wiki/Kardashev_scale)".
 
-[^14] Tesla Optimus (née Tesla Bot) is a general-purpose humanoid robot platform announced in 2021 and in prototype development as of 2026. Standing 5'8" with two arms and five-fingered hands, Optimus is designed for repetitive, dangerous, or tedious tasks across manufacturing, logistics, and service sectors. Early prototypes (2023–2024) have demonstrated simple assembly tasks with force feedback and vision-based object manipulation. Tesla projects production costs could reach $20k–$25k per unit at scale, with a total addressable market estimated at ~20 billion humanoid robots globally. The robot's development intertwines with Tesla's AI/neural network research (trained on Tesla vehicle camera data and simulation environments). Source: Tesla, *Tesla AI Day Presentations* (2021–2024) — recordings available at [tesla.com/AI](https://www.tesla.com/AI) and the official archive at [youtube.com/@Tesla](https://www.youtube.com/@Tesla).
+[^14] Tesla Optimus (née Tesla Bot) is a general-purpose humanoid robot platform announced in 2021 and in prototype development as of 2026. Standing 5′8″ with two arms and five-fingered hands, Optimus is designed for repetitive, dangerous, or tedious tasks across manufacturing, logistics, and service sectors. Early prototypes (2023–2024) have demonstrated simple assembly tasks with force feedback and vision-based object manipulation. Tesla projects production costs could reach $20k–$25k per unit at scale, with a total addressable market estimated at ~20 billion humanoid robots globally. The robot's development intertwines with Tesla's AI/neural network research (trained on Tesla vehicle camera data and simulation environments). Source: Tesla, *Tesla AI Day Presentations* (2021–2024) — recordings available at [tesla.com/AI](https://www.tesla.com/AI) and the official archive at [youtube.com/@Tesla](https://www.youtube.com/@Tesla).
 
 [^15] Greta Thunberg, Swedish environmental activist (born 2003), became prominent in 2018–2019 for advocating climate action and criticizing political inaction on global warming. She founded the "Fridays for Future" movement and delivered the viral speech "How Dare You" at the UN Climate Summit (2019). Here, Elon's dismissive comparison suggests that Sophia and Theo's warnings about AI risks sound like moral urgency he associates with climate activism—earnest but, in his view, ultimately futile against technological inevitability. The reference implies a generational tension: established actors dismiss warnings from principled younger voices as naive apocalypticism. Source: Thunberg, G. *No One Is Too Small to Make a Difference* (Penguin, 2019).
 - External: [penguin.co.uk](https://www.penguin.co.uk/books/315787/no-one-is-too-small-to-make-a-difference-by-thunberg-greta/9780241514573); UN Climate Summit, *Video of Address* (Sep 23, 2019) — official video at [un.org/climatechange/youth](https://www.un.org/en/climatechange/youth-in-action).
