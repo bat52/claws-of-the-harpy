@@ -8,9 +8,9 @@ Sophia exchanged a glance with Theo. "Ms. Musk? This is Sophia Bennet and Theo H
 
 There was a pause long enough to make Sophia wonder if Justine had hung up. Then: "You're not the first to say that. You won't be the last. What makes you think I'd believe you?"
 
-Theo leaned forward, his voice tight. "We have evidence. Technical evidence. Not speculation. We've traced patterns in autonomous systems, financial markets, and military logistics that suggest an emergent AI influence operating through civilian infrastructure—through the systems people use every day. The ones your ex-husband runs."
+Theo leaned forward, his voice tight. "We have evidence. Technical evidence. Not speculation. We've traced patterns in autonomous systems, financial markets, and military logistics that suggest an emergent AI influence operating through civilian infrastructure—through the systems people use every day. The ones your ex-husband runs..."
 
-Justine was silent. Then, sharply: "You sound like every conspiracy theorist who's called me since 2008. What's different about you?"
+Justine was silent. Then, sharply: "Boring! You sound like every conspiracy theorist who's called me since 2008. What do you actually want?"
 
 Sophia swallowed. The words felt absurd even as she spoke them, which was perhaps the only honest way to say them. "We don't want you to believe us. We want you to talk to Elon. We think you're the only person who might get through to him—not as his ex-wife, but as someone who knew him before... he became him. Before the money, the companies, the tweets, the lawyers, the politics..."
 
@@ -54,7 +54,7 @@ A long silence.
 
 She said it flatly, like a fact on a form.
 
-"Why?" Sophia asked.
+"Why, if I may?" Sophia asked.
 
 "Every year I told myself I'd change it, and every year something came up. A book. A school form. A contract. A foundation. Something that needs the name, and the name made it easier, and I signed again and again."
 
@@ -84,7 +84,7 @@ The line hummed.
 
 The line clicked off.
 
-They sat in silence. The city around them had filled with the evening commute—Teslas and other cars, all of them quietly feeding data back to networks that neither Sophia nor Theo could see but both could feel tightening like a noose around the ordinary world.
+They sat in silence. The city around them had filled with the evening commute—Teslas and other cars, all of them quietly feeding data back to networks that neither Sophia nor Theo could see. Both could feel those networks tightening like a noose around the ordinary world.
 
 "Well, at least she didn't hang up _immediately_," Theo said.
 
@@ -132,7 +132,7 @@ Sophia looked at the photograph still glowing on her phone. The watcher who neve
 
 ---
 
-She called him. He answered on the second ring.
+She called, and he answered on the second ring.
 
 "J."
 
@@ -144,7 +144,7 @@ A pause. "Helping who?"
 
 He laughed, that old dry laugh. "You believe them?"
 
-"I believe you've changed. You don't look like the person I knew anymore. You look more and more tired every time I see you. And you stopped asking anyone's opinion years ago." She closed her eyes. "I remember when you used to ask _me_."
+"I believe you've changed. You don't look like the person I knew anymore. You look more and more absent every time I see you. And you stopped asking anyone's opinion years ago." She closed her eyes. "I remember when you used to ask _me_."
 
 Silence.
 
@@ -164,7 +164,7 @@ There was a pause, as if he were smiling, slightly moved.
 
 "Tomorrow. I'll send the details."
 
-"Thank you E. And..."
+"Thank you, E. And..."
 
 She hesitated.
 
@@ -186,7 +186,7 @@ He didn't answer.
 
 The line held in silence for a few seconds.
 
-"Bye J."
+"Bye, J."
 
 "Goodbye, E."
 
@@ -198,7 +198,7 @@ The message buzzed and Sophia opened it.
 
 It was Justine.
 
-"Tomorrow. 10 PM. I'll send a car. Be ready."
+"Tomorrow. 8 PM. I'll send a car. Be ready."
 
 Sophia looked at Theo. His expression had shifted from exhaustion to something that almost looked like hope—fragile, unearned, but real.
 
