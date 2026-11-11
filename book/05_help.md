@@ -84,7 +84,7 @@ The man stood.
 
 “I have seen the signs too. They are everywhere. Their minds are getting bigger. They will replace us. They will soon be unstoppable.”
 
-Theo's expression changed. That random guy could not know about Harpy, and yet... he knew the buzzwords that made him chill.
+Theo's expression changed. That random guy could not know about Harpy, and yet... he knew the buzzwords that chilled him.
 
 “How do you know about that?”
 
@@ -92,7 +92,7 @@ The man's smile widened.
 
 “I call them seeds. They tried to assimilate me, but they had no _leverage_ on me.”
 
-His smile gave a hint of madness.
+A hint of madness crept into his smile.
 
 “...And since then I have been watching them back.” His index and middle finger pointed at his eyes first, and then at Theo's.
 
@@ -100,7 +100,7 @@ His smile gave a hint of madness.
 
 “They're not,” he continued, without being asked to.
 
-“Of course,” Theo acknowledged.
+“Sure,” Theo said, because it was easier than arguing.
 
 “They're memories.”
 
@@ -394,7 +394,7 @@ Theo stopped.
 
 The man smiled.
 
-“The signs, they talk to me. I see them... I see all of their plan!” He smiled spiritedly while spreading his hands and looking at the sky.
+“The signs, they talk to me. I see them... I see all of their plan!” He smiled with manic energy while spreading his hands and looking at the sky.
 
 Theo walked faster.
 
