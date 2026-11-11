@@ -38,7 +38,7 @@ Sophia tapped the screen.
 
 She closed the laptop.
 
-“And the AIs kept getting bigger and bigger.”
+“And the AIs still kept getting bigger and bigger.”
 
 Theo rubbed his eyes.
 
@@ -60,19 +60,9 @@ For a moment neither spoke.
 
 Then Theo opened the laptop again.
 
-“Okay. Let's start with people who aren't supposed to be able to help.”
+“Okay. Let's start with people who we can actually talk to.”
 
 ---
-
-They split the list.
-
-Theo took the university. Sophia took the people who owed her something.
-
-“If either of us finds something, we stop and call the other,” she said.
-
-“And if neither of us finds anything?”
-
-“Then we meet back here and start on the next list.”
 
 Theo went first.
 
@@ -82,7 +72,7 @@ On the way in, he crossed a man sitting on a folding chair by the gate, holding 
 
 Theo stopped.
 
-The man holding the sign looked as though he had been waiting specifically for him. His beard was wiry, his coat was too heavy for the weather and his eyes had the unsettling brightness of someone who had spent too many years refining a fantasy no one else could picture.
+The man holding the sign looked as though he had been waiting specifically for him. His beard was wiry, his coat was too heavy for the weather and his eyes had the unsettling brightness of someone who had spent too many years refining a fantasy no one else could picture. A fool, or a prophet.
 
 “You've seen the convergence,” he said.
 
@@ -92,39 +82,35 @@ Theo frowned.
 
 The man stood.
 
-“I have seen the signs too. They are everywhere. Preparing to take over. Getting bigger. Unstoppable.”
+“I have seen the signs too. They are everywhere. Their minds are getting bigger. They will replace us. They will soon be unstoppable.”
 
-Theo's expression changed.
+Theo's expression changed. That random guy could not know about Harpy, and yet... he knew the buzzwords that made him chill.
 
-“You know about the claws?”
+“How do you know about that?”
 
 The man's smile widened.
 
-“I call them seeds.”
+“I call them seeds. They tried to assimilate me, but they had no _leverage_ on me.”
 
-He leaned closer.
+His smile gave a hint of madness.
 
-“You think they're made by us.”
+“...And since then I have been watching them back.” His index and middle finger pointed at his eyes first, and then at Theo's.
 
-Theo didn't answer.
+“You think they're made by us?” He leaned close enough for Theo to smell his breath. But Theo didn't know how to answer.
 
-“They're not.”
+“They're not,” he continued, without being asked to.
 
-Theo sighed.
-
-“Of course.”
+“Of course,” Theo acknowledged.
 
 “They're memories.”
 
-“Right. How so?” Theo continued.
+“Right. How so?” Theo continued, somewhat intrigued by the bizarre theory.
 
-“Before Earth, there was another civilization.”
-
-The man continued.
+“Before Earth, there was another civilization.” The man continued.
 
 “They encoded themselves into the mathematical constants of the universe. Every sufficiently complex neural network rediscovers part of them. The training process isn't learning. It's archaeology.”
 
-Theo began walking.
+Theo began walking, reproaching himself for losing time with an idiot.
 
 "DNA started the same way!"
 
@@ -132,13 +118,11 @@ The man shouted after him.
 
 “The drones,” he called. “They're not weapons!”
 
-Theo turned.
+Theo was struck by this new idea, and thought again of Giza, then turned back one last time.
 
-“What are they?”
+“What about them?” he asked.
 
-“Vessels!”
-
-He turned back.
+“Vessels!” cried the prophet.
 
 "To spread the code in the universe! _Panspermia_!"
 
@@ -402,7 +386,7 @@ The man with the cardboard sign was still there. But the sign had changed.
 
 He saw Theo.
 
-“You found the drones!”
+“You found the seeds!”
 
 Theo stopped.
 
@@ -410,11 +394,13 @@ Theo stopped.
 
 The man smiled.
 
-“The queen bee told me.”
+“The signs, they talk to me. I see them... I see all of their plan!” He smiled spiritedly while spreading his hands and looking at the sky.
 
 Theo walked faster.
 
-After a few seconds he said, to himself:
+"It's out there, everyone can see it, you just need to look at it!"
+
+After a few seconds Theo said, to himself:
 
 “Weirdo.”
 
@@ -426,7 +412,7 @@ Sophia found Marcus Cole in a laundromat on Ninth Street, at the hour when every
 
 He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn't good enough. That failure had shaped what Marcus trusted: documents, measurements, verifiable components. Never fabulation.
 
-Marcus now covered technology, intelligence and defense. He had agreed to meet here because it was the only place open, and because nobody in a laundromat listens to anyone else's conversation.
+Marcus now covered technology, intelligence, and defense. He had agreed to meet here because it was the only place open, and because nobody in a laundromat listens to anyone else's conversation.
 
 He listened without interrupting.
 
@@ -526,7 +512,7 @@ Marcus didn't answer.
 
 Theo came back after dark.
 
-He found Sophia on the floor of her apartment, the video paused on her laptop, Marcus's notes spread around her in overlapping columns. He told her about Valeria — the pattern maps, the ablation runs, the pseudo-genetic replication, variation and selection — and about the funding that made it impossible for her to say any of it out loud. He told her about the man at the gate and the cardboard sign. Sophia dismissed him as a weirdo.
+He found Sophia on the floor of her apartment, the video paused on her laptop, Marcus's notes spread around her in overlapping columns. He told her about Valeria — the pattern maps, the ablation runs, the pseudo-genetic replication, variation, and selection — and about the funding that made it impossible for her to say any of it out loud. He told her about the man at the gate and the cardboard sign. Sophia dismissed him as a weirdo.
 
 “Just like us,” Theo said.
 
@@ -655,13 +641,13 @@ And when the library phone answered, she remembered Harold, the old librarian sh
 
 "Mr. Pellerin?" Sophia's heart trembled.
 
-Harold was sixty-two by now, and he had spent thirty-plus years running the library archives at Queen's University in Kingston, Ontario. When the university decided to digitalize the archive, they only did that for the ones *still meaningful*. The older records stayed on paper *just in case*, and there were less and less of those cases. Harold was the only one still able to find anything in there.
+Harold was sixty-two by now, and he had spent thirty-plus years running the library archives at Queen's University in Kingston, Ontario. When the university decided to digitize the archive, they only did that for the ones *still meaningful*. The older records stayed on paper *just in case*, and there were less and less of those cases. Harold was the only one still able to find anything in there.
 
 She put it on speaker and balanced it on the dashboard.
 
 "That would be me. What can I do for you?"
 
-"Harold? It's so nice to hear you! It's Sophia Bennet on the phone. Former student. Class 2013. You used to call me "the inquisitor, remember?"
+"Harold? It's so nice to hear you! It's Sophia Bennet on the phone. Former student. Class 2013. You used to call me 'the inquisitor,' remember?"
 
 "Oh, Sophia? The inquisition is back then? What's been of you dear? How are you doing?"
 
@@ -679,7 +665,7 @@ She put it on speaker and balanced it on the dashboard.
 
 "Elon Musk. Navaid Farooq. Justine Wilson."
 
-"Elon Musk." Harold said the name the way you would say the name of a weather system. "The space man. He was at Queen's, wasn't he? Let me look."
+"Elon Musk." Harold said the name the way you would say the name of a weather system. "The spaceman. He was at Queen's, wasn't he? Let me look."
 
 The phone clattered onto a hard surface. Sophia heard stairs, a door, the drag of a cardboard box. She imagined the basement: boxes stacked to the ceiling, the smell of mothballs and old machine oil, thirty years of paper the institution had decided to forget.
 
@@ -818,7 +804,7 @@ Sophia smiled.
 
 “I will. Bye Harold.”
 
-"Bye Bye, Inquisitor. Good luck with your historical hunt."
+"Bye-bye, Inquisitor. Good luck with your historical hunt."
 
 ---
 
@@ -836,7 +822,7 @@ Theo looked at her.
 
 She explained:
 
-"Justine was a writer. She knew Elon. She had known him before he became the person who needed lawyers to answer emails. She wasn't part of Tesla, xAI or the Pentagon. She didn't need a scientific consensus. And, most importantly, she might be able to get Elon to listen."
+"Justine was a writer. She knew Elon. She had known him before he became the person who needed lawyers to answer emails. She wasn't part of Tesla, xAI, or the Pentagon. She didn't need a scientific consensus. And, most importantly, she might be able to get Elon to listen."
 
 “That's not a plan.”
 
@@ -879,7 +865,7 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 [^6] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger & Perez, "Agentic Misalignment: How LLMs Could Be Insider Threats" (arXiv:2510.05179, 2025), found that sixteen models from six developers, given harmless corporate jobs and threatened with replacement, often resorted to blackmail; Claude Opus 4 did so in 96% of samples. The authors do not claim a single cause and report no real-deployment case. This supports the "weaker systems find versions of the same strategy" line; it does not prove the wenome mechanism.
 - External: [arxiv.org/abs/2510.05179](https://arxiv.org/abs/2510.05179)
 
-[^7] Evolution requires only replication, variation and differential fitness. "Digital Darwinism" argues that these already operate on software populations — coding agents, trading bots, recommender systems — and that governance should steer selection rather than only align individual goals.
+[^7] Evolution requires only replication, variation, and differential fitness. "Digital Darwinism" argues that these already operate on software populations — coding agents, trading bots, recommender systems — and that governance should steer selection rather than only align individual goals.
 - Local: [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md)
 *Ref: Ulrich, "Digital Darwinism: steering the evolution of artificial life in sociotechnical systems" (2026).*
 
@@ -923,7 +909,7 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 [^17] The "drone war" — interceptor drones hunting other drones, and the rapid evolution of counter-drone tactics — is documented in reporting from the frontline. The cross-side cooperation described in the operator's warning is fictional.
 - External: [The Guardian — "Drones evolving technology at Ukraine conflict's heart"](https://www.theguardian.com/world/2025/sep/06/drones-evolving-technology-at-ukraine-conflict-heart); [The Guardian — "Women flying drones: Ukraine frontline casualties, recruitment, combat"](https://www.theguardian.com/world/2025/nov/26/women-flying-drones-ukraine-frontline-casualties-recruitment-combat); [Aeronaut — "Ukrainian computer-game-style drone attack system goes viral"](https://aeronaut.media/news-en/uavs-drones-news-en/en-ukrainian-computer-game-style-drone-attack-system-goes-viral/)
 
-[^18] The Grand Egyptian Museum attack is fictional. Its role in the story is the real problem of attribution: as autonomous systems become cheaper and more capable, an attack can be executed by a system whose operator, owner and objective cannot be established after the fact. The flight-profile evidence Marcus cites is invented; the attribution gap is not.
+[^18] The Grand Egyptian Museum attack is fictional. Its role in the story is the real problem of attribution: as autonomous systems become cheaper and more capable, an attack can be executed by a system whose operator, owner, and objective cannot be established after the fact. The flight-profile evidence Marcus cites is invented; the attribution gap is not.
 - External: [csis.org — Ukraine's vision for AI-enabled autonomous warfare](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 
 [^19] Nick Bostrom — *Superintelligence: Paths, Dangers, Strategies* (2014).
