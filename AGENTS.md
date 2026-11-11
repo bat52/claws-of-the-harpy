@@ -41,8 +41,7 @@ harpy/
 │   ├── concept.md             PROJECT BIBLE — canonical; read before plot changes
 │   ├── critique.md            Live editorial notes + closed decisions (do not re-open)
 │   ├── recipe_notes.md        Final-chapter state + residual work (replaces old ending notes)
-│   ├── claws_harpy_revision_brief.md
-│   ├── claws_harpy_revision_plan.md
+│   ├── claws_harpy_revision_plan.md  Behavioral-inheritance revision plan (remaining work)
 │   ├── ai_scenarios.md        AI takeover scenario notes
 │   ├── chronology.md          Chronology notes
 │   └── ucronie.md             Alternate-history notes
