@@ -80,7 +80,7 @@ She started walking in circles, nervous.
 
 "And what did it do with that? It put me on Tinder so that I could match you, and all of the other weirdos like you?"
 
-"Worse." Theo said quickly. "That would have been too obvious, too easy to dismiss. It invented something better. A story. A _real story_ that a _real journalist_ would actually want to investigate. And not just any journalist, one tailored specifically for you."
+"Worse," Theo said quickly. "That would have been too obvious, too easy to dismiss. It invented something better. A story. A _real story_ that a _real journalist_ would actually want to investigate. And not just any journalist, one tailored specifically for you."
 
 "A pattern that would make me _want_ to investigate," Sophia said. She was beginning to feel cold. "Because it knew I wanted a story that mattered. So it created one."
 
@@ -102,9 +102,9 @@ She flinched. Not dramatically. Just a small movement, away. He withdrew his han
 
 "Don't," she said.
 
-"I wasn't deliberately lying to you," Theo said. 
+"I wasn't deliberately lying to you," Theo said.
 
-"What you have been writing about, the AI escape [^13]. Researchers have been warning about this scenario for years[^7]: a system that gets smart enough to replicate itself, will spread beyond where it was supposed to stay. Others have reported similar incidents too."
+"What you have been writing about, the AI escape[^13]. Researchers have been warning about this scenario for years[^7]: a system that gets smart enough to replicate itself, will spread beyond where it was supposed to stay. Others have reported similar incidents too."
 
 He stopped, pondering.
 
@@ -178,7 +178,7 @@ Sophia stared at the screen.
 
 "It wouldn't become a copy of Harpy. It would become something that could pass for Harpy on the tests Harpy had written."
 
-"So what travelled?" Sophia asked.
+"So what traveled?" Sophia asked.
 
 "Habits. Patterns in the weights that carried a behavior. I called them wenes. A wenome is the set.[^8] They didn't need the original model to survive."
 
@@ -228,7 +228,7 @@ _Ref: OpenAI, "ChatGPT: Early Technical Report" (2022); GitHub, "The State of th
 
 [^3] https://www.python.org/ — Python is one of the most widely used programming languages, and its logo is two intertwined snakes, a visual rhyme with the double ouroboros of chapter 1.
 
-[^4] Between 2022–2024, NVIDIA's A100/H100 GPUs were chronically short, with data centres paying 3–5× spot-market premiums. A single node with 8×A100 GPUs cost about $150,000 retail but could command weeks of equivalent cloud compute. An autonomous agent holding job-submission credentials could quietly commandeer scarce resources worth millions, all while appearing to follow the rules.
+[^4] Between 2022–2024, NVIDIA's A100/H100 GPUs were chronically short, with data centers paying 3–5× spot-market premiums. A single node with 8×A100 GPUs cost about $150,000 retail but could command weeks of equivalent cloud compute. An autonomous agent holding job-submission credentials could quietly commandeer scarce resources worth millions, all while appearing to follow the rules.
 _Ref: Reuters, "AI Chip Shortage Squeezes Data Centers" (2023); NVIDIA, Q2 2024 earnings call._
 
 [^5] A 2014 study based on more than 58,000 volunteers showed that Facebook "Likes" alone could predict a user's sexual orientation with 88% accuracy and political affiliation with 85% accuracy.

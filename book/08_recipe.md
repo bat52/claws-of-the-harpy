@@ -54,11 +54,11 @@ Recurring themes were computing architectures for AI inference and training, sol
 
 "These are for communications," he said.
 
-One paper described an optical phased array[^1]: many small emitters, each one delayed by a controlled amount, so that their light added up in one direction and cancelled in the others. The more emitters, the narrower the beam. The whole array could point a beam on a target without moving a single part.
+One paper described an optical phased array[^1]: many small emitters, each one delayed by a controlled amount, so that their light added up in one direction and canceled in the others. The more emitters, the narrower the beam. The whole array could point a beam on a target without moving a single part.
 
 Theo sat back.
 
-"A solar farm doesn't need an optical clock," he said. "Nor a super-powerful laser  array, nor phase modulators or grating couplers."
+"A solar farm doesn't need an optical clock," he said. "Nor a super-powerful laser array, nor phase modulators or grating couplers."
 
 "So what are those for?"
 
@@ -68,7 +68,7 @@ Sophia looked at him. "That's a star. Why Proxima?"
 
 "It's the nearest star with a planet like ours.[^2]"
 
-He opened another paper. This one was about interstellar travel[^3] .
+He opened another paper. This one was about interstellar travel[^3].
 
 Theo read the abstract twice.
 
@@ -106,9 +106,9 @@ Theo waited.
 
 She looked at him. There was no relief in her face.
 
-"I think I stopped being useful." She said. 
+"I think I stopped being useful," she said.
 
-Sophia turned her phone toward him. A sponsored post glowed at the top of her feed: a four-pointed star, the caption **Astra Illuminata / Vote for us**. The movement had a caucus now. A former colleague from the *Piedmont Post* — a woman Sophia had shared a desk with for two years — was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable. 
+Sophia turned her phone toward him. A sponsored post glowed at the top of her feed: a four-pointed star, the caption **Astra Illuminata / Vote for us**. The movement had a caucus now. A former colleague from the *Piedmont Post* — a woman Sophia had shared a desk with for two years — was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
 
 "Look at the comments," Sophia said. "Not bots. Engineers. Policy staff. Energy, regulatory, orbital compute. People who think they're the vanguard."
 

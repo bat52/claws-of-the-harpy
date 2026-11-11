@@ -32,7 +32,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 "I've been watching him," Justine said at last.
 
-"Everything about Elon doesn't fit," Justine said quietly. "He was never normal in any conventional sense." She continued. "And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but... I'm not so sure anymore."
+"Everything about Elon doesn't fit," Justine said quietly. "He was never normal in any conventional sense," she continued. "And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but... I'm not so sure anymore."
 
 The admission came out almost against her will.
 

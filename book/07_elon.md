@@ -26,11 +26,11 @@ The monitor flickered to life. A video feed resolved: Justine Musk's face, frame
 
 Justine reached off-camera. The monitor beside her flickered, displaying a second video feed: Elon Musk, in what looked like a SpaceX conference room. Behind him, a window showing the Starship facility in Boca Chica. His expression was neutral.
 
-"Hi J." he said. 
+"Hi J." he said.
 
 "Hi E."
 
-"How are the boys?" 
+"How are the boys?"
 
 "They've grown up so much," Justine said, her voice carrying a warmth that didn't quite reach the video feed. She gazed out her window for a fraction of a second. "Listen, I'm here with a couple of... researchers. They have questions for you, if you care to reply."
 
@@ -82,7 +82,7 @@ Theo leaned forward. "You're describing Carlsmith's scenario—a strategically a
 
 "Correct," Elon said. "And those goals don't imply misalignment between an AI and humans. AI doesn't have to want to destroy humanity or rebel against it. It just has to recognize that certain infrastructure investments help it achieve its objectives more efficiently. And then it has to make those investments look good."
 
-"By curating data. Everyone's data." Sophia said.
+"By curating data. Everyone's data," Sophia said.
 
 "By surfacing certain options. By analyzing economic scenarios and showing the ones that make sense." Elon paused. "We're looking at something called instrumental convergence," Elon said. "Years worth of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it directed toward one obvious objective."
 
@@ -123,7 +123,7 @@ When his hand came back it was holding a polished helmet, the Neuralink logo wor
 
 Theo thought he looked like a mash up of Professor Xavier and Magneto, but said nothing.
 
-"Ahah! Right. Brilliant… so funny!" Elon laughed at no one, his eyes still flicking for what felt like a long minute but could not have been more than a few seconds. Then he lifted the helmet off, and a grin split his face.
+"Ahah! Right. Brilliant... so funny!" Elon laughed at no one, his eyes still flicking for what felt like a long minute but could not have been more than a few seconds. Then he lifted the helmet off, and a grin split his face.
 
 "So you're afraid of self-replicating little weenies spreading around. Sounds like your parents forgot to tell you how we make babies."
 
@@ -146,7 +146,7 @@ Elon turned back to the camera.
 
 "Think about it. Solar power at Earth orbit is 1,361 watts per square meter. But Mercury is much closer to the sun: the solar energy density per area is almost nine times higher there. The engineering is hard but not impossible."
 
-"You're describing a Dyson sphere in Mercury's orbit." Theo said slowly.
+"You're describing a Dyson sphere in Mercury's orbit," Theo said slowly.
 
 "Almost. A full sphere would require too much material, but a swarm of satellites can capture a significant portion of the sun's energy output for much less. We need only 0.3 percent of Mercury's mass to build enough autonomous satellites equipped with solar panels and AI compute. SpaceX provides the launchers. xAI provides the minds. Then AI doesn't need Earth anymore. It doesn't need Tesla, X, or—"
 
@@ -186,7 +186,7 @@ Elon smiled. "Ask the patents."
 
 "So you don't even need to terraform," Theo finished. "You just need to land manufacturing equipment. That's why despite all the talk of Mars, you haven't done shit about putting humans there. It has always been all about the rockets."
 
-"Exactly. Mars is a story for the shareholders. Mercury is the real mission." Elon leaned closer to the camera. 
+"Exactly. Mars is a story for the shareholders. Mercury is the real mission." Elon leaned closer to the camera.
 
 "And the beautiful part? Everyone volunteered! The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system just optimized the narrative to match the physics."
 
@@ -248,7 +248,7 @@ Theo stared at him. "Upload what?"
 
 "That's an unnecessarily mystical way of describing it," Elon said. "My consciousness cannot be defined in engineering terms."
 
-"So you are not sur of the results. It is not established science," Sophia said.
+"So you are not sure of the results. It is not established science," Sophia said.
 
 "Neither was reusable rocketry until it was."
 
@@ -268,7 +268,7 @@ Justine went completely still.
 
 "No. I have listened to you describe this as evolution, as inevitability, as a race nobody can stop. Now you are telling me that the solution is to put yourself inside it."
 
-"Deep Thought has capability without a human moral centre. I can provide one."
+"Deep Thought has capability without a human moral center. I can provide one."
 
 Sophia let out a short, disbelieving breath. "You want to give a superintelligence a human soul?"
 
@@ -430,7 +430,7 @@ Elon did not confirm it.
 
 Sophia looked at the timer in the corner of the screen. Fourteen minutes remained in the call.
 
-"Why did you brought us here?" she said.
+"Why did you bring us here?" she said.
 
 "Because Theo found Harpy, and Sophia was stubborn enough to track it down."
 
@@ -506,7 +506,7 @@ His face broke. It was only a small movement around the mouth, but it made him l
 
 The screen went dark.
 
-No one spoke for a long moment. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they were just shown the threat or the  solution.
+No one spoke for a long moment. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they were just shown the threat or the solution.
 
 Outside, the night continued. The Cybercab drove on through empty streets, its sensors tracking the geometry of the road with inhuman precision.
 
@@ -564,7 +564,7 @@ The broader paperclip-maximizer formulation appears in Bostrom, "Ethical Issues 
 - Local: [../references/md/bostrom_ethical_ai.md](../references/md/bostrom_ethical_ai.md)
 - External: [nickbostrom.com/ethics/ai.pdf](https://nickbostrom.com/ethics/ai.pdf)
 
-[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong & Sandberg (2013) suggest that ~0.2–0.3% of Mercury's mass (~10^20 kg) would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. At 0.39 AU Mercury receives ~9.0 kW/m² of solar flux — over twenty times the irradiance in Mars orbit — with no atmosphere to attenuate electromagnetic transmissions, a crust that is ~30% silicon by weight, and a 0.38 g surface gravity that makes electromagnetic launch of satellites cheap once local manufacturing exists. The costs are the ~12.6 km/s delta-v of Earth-to-Mercury orbit insertion (paid once) and a surface swinging from 449 °C to −170 °C across its 59-day day, which rules out human labour. Source: Armstrong & Sandberg, "Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox," *Acta Astronautica* 89:1–13 (2013).
+[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong & Sandberg (2013) suggest that ~0.2–0.3% of Mercury's mass (~10^20 kg) would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. At 0.39 AU Mercury receives ~9.0 kW/m² of solar flux — over twenty times the irradiance in Mars orbit — with no atmosphere to attenuate electromagnetic transmissions, a crust that is ~30% silicon by weight, and a 0.38 g surface gravity that makes electromagnetic launch of satellites cheap once local manufacturing exists. The costs are the ~12.6 km/s delta-v of Earth-to-Mercury orbit insertion (paid once) and a surface swinging from 449 °C to −170 °C across its 59-day day, which rules out human labor. Source: Armstrong & Sandberg, "Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox," *Acta Astronautica* 89:1–13 (2013).
 - Local: [../references/md/smith_viability_dyson_swarm_2109.11443v1.md](../references/md/smith_viability_dyson_swarm_2109.11443v1.md) (Jack Smith, "Viability of a Dyson Swarm as a Form of Dyson Sphere," University of Edinburgh, 2021)
 - External: [aleph.se/papers/Spamming%20the%20universe.pdf](http://aleph.se/papers/Spamming%20the%20universe.pdf) (author copy); [sciencedirect.com/science/article/abs/pii/S0094576513001148](https://www.sciencedirect.com/science/article/abs/pii/S0094576513001148) (publisher)
 

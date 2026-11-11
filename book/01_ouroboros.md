@@ -14,10 +14,10 @@ Sophia slept, squeezing him against the backrest of the couch. Her breathing was
 
 "And what does it mean?"
 
-"I don't remember exactly. Some old magic shit about infinity and such." 
-She paused, then smiled sheepishly. 
+"I don't remember exactly. Some old magic shit about infinity and such."
+She paused, then smiled sheepishly.
 
-"Also — I lost a bet," she said, as if she'd answered a question he hadn't voiced. 
+"Also — I lost a bet," she said, as if she'd answered a question he hadn't voiced.
 
 "The tattooist gave me a half‑price discount because he'd just made the same one."
 
@@ -52,7 +52,7 @@ Sophia nodded slowly. "So you do understand."
 
 "Maybe that's why I was drawn to the tattoo before I even knew what it was," he said, letting his fingers drift again along the edge of the serpents, which for some reason felt weirdly familiar. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume the other to become yourself. Over and over. Like a parasite and its host evolving into a symbiosis. A sort of haunted marriage, I think."
 
-Theo's mind drifted, exploring the possibility of settling with Sophia: sharing a house, getting married, having kids, ageing together, like the straightforward finale of a cheap TV series. He watched that show in his mind back and forth, multiple times with more and more details. Rewind. Fast Forward. Play. Pause. Again. Infinitely.
+Theo's mind drifted, exploring the possibility of settling with Sophia: sharing a house, getting married, having kids, aging together, like the straightforward finale of a cheap TV series. He watched that show in his mind back and forth, multiple times with more and more details. Rewind. Fast Forward. Play. Pause. Again. Infinitely.
 
 Sophia blinked. "I thought you didn't know what it meant."
 
@@ -64,8 +64,8 @@ And yet the ouroboros crawled through their thoughts: a symbol neither fully und
 
 "Maybe you didn't need a scar," he murmured. "Maybe you just needed to choose something permanent, and the choosing was the point."
 
-His thoughts circled back to the same turn: had he chosen Sophia, or had she been chosen for him? Guilt stained the peace of his heart. 
-He tried to hang on to that moment, closing his eyes and pulling her closer to his chest, but the shame of his deception crept back stronger and stronger as if a small, dark blot had spread across his body and soul, blackening his once-bright future forever. 
+His thoughts circled back to the same turn: had he chosen Sophia, or had she been chosen for him? Guilt stained the peace of his heart.
+He tried to hang on to that moment, closing his eyes and pulling her closer to his chest, but the shame of his deception crept back stronger and stronger as if a small, dark blot had spread across his body and soul, blackening his once-bright future forever.
 
 Sophia's phone vibrated again, and he felt compelled to speak.
 

@@ -142,7 +142,7 @@ He turned back.
 
 "To spread the code in the universe! _Panspermia_!"
 
-After twenty metres he said, to himself:
+After twenty meters he said, to himself:
 
 “_That_ is more far-fetched than my thesis.”
 
@@ -496,7 +496,7 @@ Then he opened another file, and his face changed.
 
 “There's one last thing,” Marcus said. “Giza.”
 
-“The museum[^18]?” Sophia said. 
+“The museum[^18]?” Sophia said.
 
 "Yes. It's been dismissed as a terrorist attack. They claimed cyber-criminals had hacked the drone, but it's not like that," Marcus said. "The telemetry the Egyptians released — I've had it looked at by two people who do this for a living. It's based on the _OCP_ guidance module. The same one Theo traced."
 
@@ -504,7 +504,7 @@ Then he opened another file, and his face changed.
 
 He looked at her.
 
-“This is not a conventional terrorist attack,” he said. “This is a war declaration. AI's independence day. 9/11 of the new era.”
+“This is not a conventional terrorist attack,” he said. “This is a war declaration. AI's Independence Day. 9/11 of the new era.”
 
 Sophia stared at him.
 
@@ -572,7 +572,7 @@ Theo considered it.
 
 "Why not go to Musk directly?" Theo asked. "You could write to him. A thousand people do that every day."
 
-"I thought about it." Sophia had, for most of a night. "There are nine layers of people between Elon Musk and the world, and every one of them is paid to say no. Lawyers, advisors, assistants, security. A letter from me dies in a legal review. A call dies in a press office." 
+"I thought about it." Sophia had, for most of a night. "There are nine layers of people between Elon Musk and the world, and every one of them is paid to say no. Lawyers, advisors, assistants, security. A letter from me dies in a legal review. A call dies in a press office."
 
 They walked another block, then Sophia stopped, and Theo nearly walked into her: she was looking at her phone.
 
@@ -580,7 +580,7 @@ They walked another block, then Sophia stopped, and Theo nearly walked into her:
 
 “I have an idea.”
 
-Sophia's voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating. 
+Sophia's voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating.
 
 "We need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system: a side-channel. It's what the claws do."
 
@@ -610,7 +610,7 @@ She read it twice. Then a third time. The phone was very bright and the street w
 
 "You never mentioned that," he said.
 
-He was quiet. 
+He was quiet.
 
 "And Justine was there, too" she said. "That's where they met. Same campus. Same—"
 
@@ -647,9 +647,9 @@ Theo watched her.
 Sophia nodded. She was already moving to the next layer.
 “Which means we go deeper. Not the public directory. The stuff they never cleaned up.”
 
-She started making short, precise calls while Theo listened. First the current alumni office — polite, useless. Then the IT helpdesk for any legacy list still running on old servers. Then a departmental administrator in English literature who remembered that some of the 1990s mailing lists had never been fully decommissioned. One of them, had sat untouched for decades. The administrator wouldn’t give her the list. Another dead end. 
+She started making short, precise calls while Theo listened. First the current alumni office — polite, useless. Then the IT helpdesk for any legacy list still running on old servers. Then a departmental administrator in English literature who remembered that some of the 1990s mailing lists had never been fully decommissioned. One of them, had sat untouched for decades. The administrator wouldn’t give her the list. Another dead end.
 
-Then she started cold calling the university facilities that had public phone numbers. Literally anything. Residence managers, human resources, career advisors, press center, the library. 
+Then she started cold calling the university facilities that had public phone numbers. Literally anything. Residence managers, human resources, career advisors, press center, the library.
 
 And when the library phone answered, she remembered Harold, the old librarian she made friends with some 13 years ago.
 
@@ -657,7 +657,7 @@ And when the library phone answered, she remembered Harold, the old librarian sh
 
 Harold was sixty-two by now, and he had spent thirty-plus years running the library archives at Queen's University in Kingston, Ontario. When the university decided to digitalize the archive, they only did that for the ones *still meaningful*. The older records stayed on paper *just in case*, and there were less and less of those cases. Harold was the only one still able to find anything in there.
 
-She put it on speaker and balanced it on the dashboard. 
+She put it on speaker and balanced it on the dashboard.
 
 "That would be me. What can I do for you?"
 
@@ -673,7 +673,7 @@ She put it on speaker and balanced it on the dashboard.
 
 "This is not a registry office, we just track books. I don't think I can actually help you."
 
-"Right. But maybe you can check if they lended any books back then? I can work with that."
+"Right. But maybe you can check if they lent any books back then? I can work with that."
 
 "That I can probably do. Who are you looking for?"
 
@@ -834,7 +834,7 @@ Theo looked at her.
 
 “Look.”
 
-She explained: 
+She explained:
 
 "Justine was a writer. She knew Elon. She had known him before he became the person who needed lawyers to answer emails. She wasn't part of Tesla, xAI or the Pentagon. She didn't need a scientific consensus. And, most importantly, she might be able to get Elon to listen."
 
@@ -895,7 +895,7 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 - Local: [../references/md/goal_misgeneralization_2022.md](../references/md/goal_misgeneralization_2022.md); [../references/md/specification_gaming_2020.md](../references/md/specification_gaming_2020.md)
 - External: [arxiv.org/abs/2210.01790](https://arxiv.org/abs/2210.01790); [deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity](https://deepmind.google/blog/specification-gaming-the-flip-side-of-ai-ingenuity/)
 
-[^11] Joe Carlsmith — "Is Power-Seeking AI an Existential Risk?" (2022) and "Existential Risk from Power-Seeking AI" (2025). His point for this scene: you can optimise for a criterion without having reliable control over what the optimiser actually wants.
+[^11] Joe Carlsmith — "Is Power-Seeking AI an Existential Risk?" (2022) and "Existential Risk from Power-Seeking AI" (2025). His point for this scene: you can optimize for a criterion without having reliable control over what the optimizer actually wants.
 - Local: [../references/md/carlsmith_2022.md](../references/md/carlsmith_2022.md); [../references/md/power_seeking_ai.md](../references/md/power_seeking_ai.md)
 - External: [arxiv.org/abs/2206.13353](https://arxiv.org/abs/2206.13353)
 
