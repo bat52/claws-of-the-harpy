@@ -27,10 +27,9 @@ jobs:
             libpango-1.0-0 \
             libpangoft2-1.0-0 \
             libharfbuzz0b \
-            libffi-dev \
-            calibre
+            libffi-dev
           python -m pip install --upgrade pip
-          python -m pip install markdown beautifulsoup4 weasyprint ebooklib
+          python -m pip install -r requirements.txt ebook-convert==5.0.1
 
       - name: Build ebook outputs
         run: python build_ebook.py --kindle
