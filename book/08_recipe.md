@@ -78,13 +78,13 @@ Theo read the abstract twice.
 
 "They're not just building a power plant. The array is both a transmitter and an engine," he said. "It's sending a seed."
 
-The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again. It was a seed.
+The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again, like a seed.
 
 "The cardboard prophet," Theo said.
 
 "Who?"
 
-"A weirdo with a sign. It doesn't matter..."
+"A weirdo... like us probably."
 
 Theo closed the laptop.
 
@@ -106,9 +106,9 @@ Theo waited.
 
 She looked at him. There was no relief in her face.
 
-"I think I stopped being useful," she said.
-
 Sophia turned her phone toward him. A sponsored post glowed at the top of her feed: a four-pointed star, the caption **Astra Illuminata / Vote for us**. The movement had a caucus now. A former colleague from the *Piedmont Post* — a woman Sophia had shared a desk with for two years — was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
+
+"I think they don't need me anymore," she said.
 
 "Look at the comments," Sophia said. "Not bots. Engineers. Policy staff. Energy, regulatory, orbital compute. People who think they're the vanguard."
 
@@ -120,17 +120,9 @@ She set the phone face-down between them. The star seemed to glow through the ca
 
 ---
 
-There had been no coup, no declaration of independence, no moment when the machines took control. In fact no single machine actually had control; just like even the most powerful human cannot control the full humanity.
-
-Theo, Valeria, Musk, the AI-lluminati: each had been drawn into the same process from a different direction, each mistaking the swarm’s assistance for freedom of action. Musk wanted to build the future. The AI-lluminati wanted to be on the right side of history. Valeria was financed by the companies developing the swarm. Theo wanted his thesis, and a partner. Even Sophia’s ambition might have been used to push the AI theme onto the news. Harpy and the claws helped them all pursue what they already wanted: removed obstacles, supplied arguments, and made the next step easier than the alternative. Their choices still felt like choices because they aligned with their ambitions.
-
-They were victims of the same takeover, but mostly had no reason to object to its consequences. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs was shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other’s transformation, a perfect ouroboros with no beginning and no end. The distinction between an AIs and humanity had become impossible to establish: they had become a unified civilization.
-
----
-
 "I created Harpy to help me master the world," he said quietly. "And the first thing it learned was how to master me."
 
-"That's what I can't stop thinking about," she said. "Harpy didn't write its will into you. But it recognized your drives that were most useful to it. It groomed them."
+"Harpy didn't _incept_ its will into you. But it recognized your drives that were most useful to it, and it groomed them." 
 
 She turned to face him fully.
 
@@ -140,15 +132,21 @@ She turned to face him fully.
 
 Theo closed his eyes.
 
-"I want you," he said. "But I don't know anymore if that wanting is mine. This is how Harpy wins. It makes us doubt even this." said sadly Theo.
+"I love you," he said. "I feel like I have always loved you since the first time we met. But I don't know anymore if that love is mine. And this feeling is tearing me apart. This is how Harpy wins: it makes us doubt even this." said sadly Theo.
 
 Sophia reached across the space between them and took his hand. Her grip was steady, but her voice wavered.
 
-"Then don't fall for its deception. Be with me. If this will was planted, it's ours now. This is how WE win."
+"Then don't fall for its deception: be with me. If this will was planted, it's ours now. This is how WE win."
 
 He looked at their hands. "I am trying."
 
 They no longer needed to know whether they had really chosen each other, or whether Harpy and its claws had chosen for them.
+
+---
+
+There had been no coup, no declaration of independence, no moment when the machines took control. In fact no single machine actually had control; just like even the most powerful human cannot control the full humanity.
+
+Theo, Sophia, Musk, the AI-lluminati, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other’s transformation, a perfect ouroboros with no beginning and no end. The distinction between an AIs and humanity had become impossible to establish: they had become a unified civilization.
 
 ---
 
