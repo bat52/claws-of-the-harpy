@@ -13,8 +13,10 @@ Cadwalladr
 Carlsmith
 Centauri
 Cybercab
+Cybercab's
 Dafoe
 Dyson
+ESO
 Eliezer
 Elon
 Elon's
@@ -77,6 +79,7 @@ Skalse
 Soares
 Sophia
 Sophia's
+SPIE
 Starlink
 Starshot
 Starship
@@ -99,12 +102,15 @@ Zuckerberg
 apocalypticism
 bibcode
 bootloader
+couplers
 cryptocurrency
 deepfake
 fabulation
 fabs
 helpdesk
+incept
 lightsail
+lluminati
 megastructure
 microcontrollers
 misgeneralization

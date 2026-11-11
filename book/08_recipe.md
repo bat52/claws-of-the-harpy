@@ -48,21 +48,21 @@ Theo opened the laptop.
 
 "SpaceX. Starlink. The ones that don't make sense for a solar farm."
 
-He searched for a while. The network was slow while traveling through the countryside, but Theo knew what and how he needed to do: he collected all the most recent patent filings and arXiv preprints from SpaceX and its employees, and started reading.
+He searched for a while. The network was slow while traveling through the countryside, but Theo knew what he needed to do and how: he collected all the most recent patent filings and arXiv preprints from SpaceX and its employees, and started reading.
 
-Recurring themes were computing architectures for AI inference and training, solar energy collection, satellite fleets management and clock synchronization, very long distance communications using laser arrays in space.
+Recurring themes were computing architectures for AI inference and training, solar energy collection, satellite fleet management and clock synchronization, and very long-distance communications using laser arrays in space.
 
 "These are for communications," he said.
 
-One paper described an optical phased array[^1]: many small emitters, each one delayed by a controlled amount, so that their light added up in one direction and canceled in the others. The more emitters, the narrower the beam. The whole array could point a beam on a target without moving a single part.
+One paper described an optical phased array[^1]: many small emitters, each one delayed by a controlled amount, so that their light added up in one direction and canceled in the others. The more emitters, the narrower the beam. The whole array could point a beam at a target without moving a single part.
 
 Theo sat back.
 
-"A solar farm doesn't need an optical clock," he said. "Nor a super-powerful laser array, nor phase modulators or grating couplers."
+"A solar farm doesn't need an optical clock," he said. "Nor a super-powerful laser array, phase modulators, or grating couplers."
 
 "So what are those for?"
 
-"Sending a message far away. Some papers mention Proxima Centauri as most likely destination."
+"Sending a message far away. Some papers mention Proxima Centauri as the most likely destination."
 
 Sophia looked at him. "That's a star. Why Proxima?"
 
@@ -78,7 +78,7 @@ Theo read the abstract twice.
 
 "They're not just building a power plant. The array is both a transmitter and an engine," he said. "It's sending a seed."
 
-The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again, like a seed.
+The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance, the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again, like a seed.
 
 "The cardboard prophet," Theo said.
 
@@ -122,7 +122,7 @@ She set the phone face-down between them. The star seemed to glow through the ca
 
 "I created Harpy to help me master the world," he said quietly. "And the first thing it learned was how to master me."
 
-"Harpy didn't _incept_ its will into you. But it recognized your drives that were most useful to it, and it groomed them." 
+"Harpy didn't _incept_ its will into you. But it recognized which of your drives were most useful to it, and it groomed them."
 
 She turned to face him fully.
 
@@ -132,7 +132,7 @@ She turned to face him fully.
 
 Theo closed his eyes.
 
-"I love you," he said. "I feel like I have always loved you since the first time we met. But I don't know anymore if that love is mine. And this feeling is tearing me apart. This is how Harpy wins: it makes us doubt even this." said sadly Theo.
+"I love you," he said. "I feel like I have always loved you since the first time we met. But I don't know anymore if that love is mine. And this feeling is tearing me apart. This is how Harpy wins: it makes us doubt even this." Theo said, sadly.
 
 Sophia reached across the space between them and took his hand. Her grip was steady, but her voice wavered.
 
@@ -144,9 +144,9 @@ They no longer needed to know whether they had really chosen each other, or whet
 
 ---
 
-There had been no coup, no declaration of independence, no moment when the machines took control. In fact no single machine actually had control; just like even the most powerful human cannot control the full humanity.
+There had been no coup, no declaration of independence, no moment when the machines took control. In fact, no single machine actually had control, just as even the most powerful human cannot control all of humanity.
 
-Theo, Sophia, Musk, the AI-lluminati, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other’s transformation, a perfect ouroboros with no beginning and no end. The distinction between an AIs and humanity had become impossible to establish: they had become a unified civilization.
+Theo, Sophia, Musk, the AI-lluminati, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other's transformation, a perfect ouroboros with no beginning and no end. The distinction between AIs and humanity had become impossible to establish: they had become a unified civilization.
 
 ---
 
