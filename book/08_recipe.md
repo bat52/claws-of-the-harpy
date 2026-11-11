@@ -48,7 +48,7 @@ Theo opened the laptop.
 
 "SpaceX. Starlink. The ones that don't make sense for a solar farm."
 
-He searched for a while. The network was slow while traveling through the countryside, but Theo knew what and how he needed to do: he collected the all the most patent filings and arXiv preprints from SpaceX and its employees, and started reading.
+He searched for a while. The network was slow while traveling through the countryside, but Theo knew what and how he needed to do: he collected all the most recent patent filings and arXiv preprints from SpaceX and its employees, and started reading.
 
 Recurring themes were computing architectures for AI inference and training, solar energy collection, satellite fleets management and clock synchronization, very long distance communications using laser arrays in space.
 
