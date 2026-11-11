@@ -6,17 +6,37 @@ Sophia's phone buzzed. She glanced at it, then at Theo's reflection in the windo
 
 "The transcript came through," she said. "Full encoding. Signed with his authentication keys."
 
-"So it was real."
+"So it was real." Theo leaned over.
 
-Theo leaned over. The news was already everywhere: Elon Musk in a persistent vegetative state following a Neuralink procedure. Official statements spoke of an "experimental high-bandwidth interface session," "unexpected cessation of cortical responsiveness," "chronic unresponsive wakefulness."
+"But there's more." Sophia's newsfeeds were screaming out loud.
 
-The timestamp was hours before they entered the Cybercab.
+The news was already everywhere: Elon Musk in a persistent vegetative state following a Neuralink procedure. Official statements spoke of an "experimental high-bandwidth interface session," "unexpected cessation of cortical responsiveness," "chronic unresponsive wakefulness."
+
+The time of the event was hours before they entered the Cybercab.
 
 "The transcript is real. The timeline isn't."
 
-"Then what did we talk to?" Theo asked.
+"That's impossible," Theo said. "Elon's team would have contained it. A Neuralink failure at that scale—they would have had a statement ready before the ambulance."
+
+"Maybe they did," Sophia said. "Maybe they wrote it. Maybe he did."
+
+Theo looked at the blank monitor. "Then what did we talk to?"
 
 "I don't know."
+
+"You think what we saw was a show? A recording? A deepfake?"
+
+"I think the transcript is real," Sophia said. She turned the phone over in her hand. "But maybe he staged his death, or maybe he staged the upload too—the procedure, the coma, the official statements."
+
+Theo stared at her. "Why would he do that?"
+
+"Because Deep Thought convinced him it was the optimal move. Release it before anyone else can. Control the narrative. Stay ahead of the AI race."
+
+She looked out at the sodium lights sliding past.
+
+"And by the time people read it, they won't know what they're looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and consciousness uploading? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we'll be the conspiracy theorists who panic about AI."
+
+Theo said nothing as nothing seemed to make sense anymore.
 
 ---
 
