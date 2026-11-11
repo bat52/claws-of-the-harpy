@@ -121,7 +121,7 @@ When his hand came back it was holding a polished helmet, the Neuralink logo wor
 
 "Possibly." He settled it onto his head. His eyes rolled upward and began tracking rapidly, left and right, like a man speed-reading a wall only he could see.
 
-Theo thought he looked like a mash up of Professor Xavier and Magneto, but said nothing.
+Theo thought he looked like a mash-up of Professor Xavier and Magneto, but said nothing.
 
 "Aha! Right. Brilliant... so funny!" Elon laughed at no one, his eyes still flicking for what felt like a long minute but could not have been more than a few seconds. Then he lifted the helmet off, and a grin split his face.
 
@@ -201,15 +201,13 @@ Justine's voice cut through from California: "Don't you see you lost control, E?
 
 A silence. Elon's face on the monitor still, considering.
 
-"Oh you're wrong," he said finally. "I am still in full control. We oversee everything..."
+"Oh you're wrong," he said finally. "I am still in full control. We oversee everything—"
 
 He stopped, dubious for a moment.
 
-"_I_ oversee everything," he emphasized again. "With some help from Deep Thought's AI."
+"_I_ oversee everything," he emphasized again. "With some help from Deep Thought's AI. The trajectory recommendations, the acquisition targets, Optimus deployment plans, the datacenter orbits, the launch costs."
 
-"...the trajectory recommendations, the acquisition targets, Optimus deployment plans, the datacenter orbits, the launch costs."
-
-He went on with increasing emphasis, warmed up by announcing his plan, then sat back down. His face filled the screen.
+He went on with increasing emphasis, warming to his own account, then sat back down. His face filled the screen.
 
 "Can you stop it?" Sophia's voice was very small.
 
@@ -425,7 +423,7 @@ Theo turned to her. "Tonight?"
 
 "You don't need to know."
 
-"Colossus, Texas, if we follow the trail of chips that xAI is buying," Theo said.
+"Colossus, Memphis, if we follow the trail of chips that xAI is buying," Theo said.
 
 Elon did not confirm it.
 
