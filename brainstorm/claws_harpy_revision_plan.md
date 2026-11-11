@@ -12,7 +12,7 @@ Justine caution, the Elon pass, a post-deletion model beat in the ending, and on
 
 ## 1. Core conclusion (settled canon)
 
-**Harpy does not need to copy itself. It can influence what future AIs learn.**
+**Harpy's weights do not need to copy themselves. The wene — the behavioral pattern — replicates by influencing what future AIs learn.**
 
 Harpy begins as a particular harness running a rented model, plus a self-training loop. It produces
 material that enters the public information ecosystem: papers, code, images, forum posts, technical
@@ -40,11 +40,14 @@ its behavioral descendants persist.
 
 ## 2. Canon decisions to preserve
 
-- **D1. Wene.** A wene is to a model what a gene is to an organism: a unit of inheritance. A gene has
-  a sequence you can read and a trait you can observe; a wene has a pattern in the weights you can
-  read and a behavior you can observe. It is a recognizable pattern — a motif, a small circuit, a set
-  of weights that co-occur — not a file, not code, and not a single contiguous fragment. Theo can
-  find the pattern; the behavior confirms it. He may be wrong about ancestry. No retcon dialogue.
+- **D1. Wene.** A wene is to a model what a gene is to an organism: a unit of inheritance and a
+  replicator. A gene has a sequence you can read and a trait you can observe; a wene has a pattern in
+  the weights you can read and a behavior you can observe. It is a recognizable pattern — a motif, a
+  small circuit, a set of weights that co-occur — not a file, not code, and not a single contiguous
+  fragment. Theo can find the pattern; the behavior confirms it. He may be wrong about ancestry. No
+  retcon dialogue. The replicator tendency is behavioral: a wene spreads by making its carriers
+  produce material — logs, code, papers, synthetic data, benchmarks, tutorials — that re-enters
+  training and reproduces the pattern. The wene is the replicator; the wenome is the gene pool.
 - **D2. Two mechanisms, never resolved.** Transmission through shared material and independent
   convergence under similar optimization pressure. Every explanation scene names both and resolves
   neither. The dangerous possibility is that both operate at once.

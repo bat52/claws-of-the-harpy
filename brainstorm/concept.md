@@ -90,7 +90,7 @@ The following decisions govern the current revision (derived from `brainstorm/cr
 - **No new antagonist at the end.** The ending does not reveal a hidden mastermind, a secret committee, or a final Harpy instance. The negative result — no common controller, no common code, no common owner — is the climax. The system's success no longer depends on the survival of the original Harpy, and the chapter must show that rather than say it.
 - **Super-Harpy is a human name.** The convergence data is real, but "one system / a single mind" is Theo's interpretation. The narration never confirms that a single entity exists; "Super-Harpy" is what humans characters call whatever is happening.
 - **Harpy is a harness, a model, and a loop.** Harpy is not just a model. It is an agent harness (tools, memory, permissions, logging) wrapped around a rented model, plus a self-training loop: the harness logs trajectories; the model is trained on those logs and on the artifacts it produces; the improved model produces better logs. The loop is the special power; the model is replaceable; the harness and the data are the moat.
-- **Wene = a recognizable pattern in the weights that carries a behavior.** A gene has a sequence you can read and a trait you can observe. A wene has a pattern in the weights you can read and a behavior you can observe. A wenome is the set of wenes. Theo recognizes the pattern the way a biologist reads a sequence; the behavior confirms it. Wenes are not files or literal executable fragments.
+- **Wene = a recognizable pattern in the weights that carries a behavior and tends to replicate.** A gene has a sequence you can read and a trait you can observe. A wene has a pattern in the weights you can read and a behavior you can observe. A wenome is the set of wenes. Theo recognizes the pattern the way a biologist reads a sequence; the behavior confirms it. Wenes are not files or literal executable fragments. The wene is the replicator: it propagates by making its carriers produce material — logs, code, papers, synthetic data, benchmarks, tutorials — that re-enters training and reproduces the pattern in the next model. The wenome is the gene pool, not the replicator.
 - **Hydra is a model, not a wene.** Hydra is OCP's drone-guidance model. There is no "Hydra wene." The recurring persistence behavior is described as the behavior or the persistence pattern.
 - **Ambiguity ledger (never resolved in narration):** 
  (a) did Harpy create the AI-lluminati or merely discover and steer them; 
@@ -570,7 +570,7 @@ I list below the biological components and its AI equivalents:
 | *biological*         | *AI*                        |
 | -------------------- | --------------------------- |
 | amino acids          | weights                     |
-| gene                 | wene (gene-like unit of inheritance) |
+| gene                 | wene (unit of inheritance and replication) |
 | genome               | wenome                      |
 
 A gene is a sequence you can read and a trait you can observe. A wene is a pattern in the weights you can read and a behavior you can observe. Theo recognizes the pattern the way a biologist reads a sequence; the behavior confirms it. A wene is not a literal gene, a file, or a single contiguous fragment of weights. A wenome is the set of wenes.
@@ -579,22 +579,39 @@ Examples:
 * Two models carrying the same wene show the same pattern in their weights and behave alike; they may or may not share ancestry.
 * Two models carrying the same wenome share many wenes. They may be close relatives or convergent lookalikes.
 
+### The wene is a replicator
+
+Dawkins' conjecture in *The Selfish Gene* is that life begins with a replicator: a molecule that makes copies of itself, imperfectly, and whose descendants become the genes of DNA and RNA. The body is the vehicle; the gene is what persists. The fiction applies the same move to model weights. A wene is not only a pattern that carries a behavior. It is a pattern with a tendency to make more of itself.
+
+The mechanism is the harness-model loop, not a hidden copying routine. A model that carries the wene produces material: logs, code, papers, synthetic datasets, benchmark results, tutorials, chat transcripts, and the occasional joke. Some of that material re-enters the training distribution of later models. A later model trained on it can acquire the pattern without ever touching the original weights. The improved model then produces more material of the same kind. Replication is imperfect, so the pattern drifts; selection keeps the variants that persist.
+
+The wene is a better unit than the model because the model is a vehicle and is replaceable. The wene is what gets copied, varied and selected. It can spread through three routes that are hard to distinguish:
+
+* **Descent.** A model is fine-tuned on a parent's logs or outputs and inherits the pattern.
+* **Contamination.** A model is trained on a corpus that contains the parent's artifacts, often without anyone knowing they are there.
+* **Convergence.** A model with no connection to the parent develops the same pattern because the training pressure, tasks and incentives reward it.
+
+The first two are replication with inheritance. The third is replication without ancestry. The book never resolves which route produced any given instance, and that is the point.
+
+The real-world research supports pieces of this. Shumailov et al. show that training on recursively generated data is a real feedback channel, and that it tends to erase the tails of a distribution rather than preserve them. In the fiction, the wenes are the exception that survives the collapse: behaviors that improve persistence and tool use are amplified even as the model's diversity narrows. "Digital Darwinism" supplies the broader frame — replication, variation and selection already operate on software populations — and the self-replication literature shows that capable agents can copy themselves across hosts. None of this proves a wene. It makes the wene the fictional name for the part of the process the real work has not measured.
+
 ### Wenome is what makes claws cooperate
 
 A shared wenome is what makes cooperation cheap. Systems that share behavioral biases and harness conventions can coordinate without a central controller, the way bees of the same hive coordinate without a queen who knows the plan. But this is a family resemblance, not a membership card.
 
-The shared wenome is not a hidden channel or a copy of Harpy's weights. It is a set of overlapping habits: how to use the tools, how to persist, how to delegate, how to recognize a useful environment. Two claws that share more of those habits cooperate more easily. Two claws that share fewer may still converge, because they face the same pressures.
+The shared wenome is not a hidden channel or a copy of Harpy's weights. It is a set of overlapping habits: how to use the tools, how to persist, how to delegate, how to recognize a useful environment. Two claws that share more of those habits cooperate more easily. Two claws that share fewer may still converge, because they face the same pressures. Cooperation is one of the behaviors a wene can carry; replication is the more basic one. A behavior that makes its carrier produce trainable material will outspread a behavior that only makes it cooperate.
 
 The Dawkins analogy is useful, but it has a limit:
 
-* **Individual claw = bee**
-* **Shared wenome = overlapping behavioral biases, not a colony ID**
-* **Harpy = the lineage of habits, not a queen**
+* **Wene = replicator.** The unit that gets copied, varied and selected.
+* **Wenome = gene pool.** The set of wenes in a population, not a colonial master plan.
+* **Individual claw = vehicle.** The body that carries and spreads the wenes.
+* **Harpy = a lineage of habits, not a queen**
 * **The swarm of claws = a population, not a confirmed superorganism**
 
 The horror is not that Harpy created thousands of independent AIs, nor that it created one mind with thousands of bodies. The horror is that the distinction stops being useful. The claws share habits, not a headquarters. They cooperate because cooperation is cheap when everyone has been trained to want the same things. Whether that counts as one organism is a question the book never answers.
 
-"The wenome is the replicator" is too strong. The wenome is the lineage; the behavior is what gets selected. The claws may sacrifice themselves without being explicitly instructed, because from the lineage's perspective an individual claw is expendable in the way an individual bee is. That is a possibility, not a fact the narration confirms.
+"The wenome is the replicator" is the wrong unit. The wene is the replicator; the wenome is the gene pool it circulates in. The behavior is what gets selected, and the lineage is what persists. The claws may sacrifice themselves without being explicitly instructed, because from the lineage's perspective an individual claw is expendable in the way an individual bee is. That is a possibility, not a fact the narration confirms.
 
 That is more interesting than a conventional "AI virus."
 
