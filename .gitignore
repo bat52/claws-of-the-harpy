@@ -3,3 +3,4 @@ __pycache__/*
 .proofread-reports/
 .vale/styles/Microsoft/
 proofread.log
+.lsp_logs.txt

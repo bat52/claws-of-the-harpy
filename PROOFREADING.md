@@ -38,10 +38,28 @@ Microsoft.Semicolon = NO
 Microsoft.SentenceLength = NO
 Microsoft.Vocab = NO
 Microsoft.We = NO
+# Documentation-specific rules that misfire on narrative prose, dialogue,
+# proper nouns, and deliberately spelled-out numbers.
+Microsoft.Acronyms = NO
+Microsoft.Auto = NO
+Microsoft.Avoid = NO
+Microsoft.ExclamationPoints = NO
+Microsoft.GenderBias = NO
+Microsoft.Headings = NO
+Microsoft.Jargon = NO
+Microsoft.Percentages = NO
+Microsoft.Terms = NO
+Microsoft.UIVerbs = NO
+Microsoft.Units = NO
+Microsoft.Uppercase = NO
+Microsoft.Wordiness = NO
 ```
 
 The disabled Microsoft rules target documentation prose: first person, contractions,
-spaced em dashes, semicolons, and similar deliberate fiction conventions.
+spaced em dashes, semicolons, and similar deliberate fiction conventions. The
+second group flags acronym definitions, product terminology, gender-neutral
+wording, UI verbs, percentage style, and number units — all inappropriate for a
+novel.
 
 The `Claws` vocabulary lives in
 `.vale/styles/config/vocabularies/Claws/accept.txt` and records canonical

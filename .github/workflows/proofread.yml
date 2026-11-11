@@ -1,0 +1,93 @@
+name: Proofread
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "book/**"
+      - "proofread.sh"
+      - ".vale.ini"
+      - ".vale/**"
+      - ".github/workflows/proofread.yml"
+  pull_request:
+    paths:
+      - "book/**"
+      - "proofread.sh"
+      - ".vale.ini"
+      - ".vale/**"
+      - ".github/workflows/proofread.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  proofread:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install Vale
+        run: |
+          VALE_VERSION="3.26.0"
+          curl -fsSL -o /tmp/vale.tar.gz \
+            "https://github.com/errata-ai/vale/releases/download/v${VALE_VERSION}/vale_${VALE_VERSION}_Linux_64-bit.tar.gz"
+          sudo tar -xzf /tmp/vale.tar.gz -C /usr/local/bin vale
+          vale --version
+
+      - name: Install Harper CLI
+        run: |
+          HARPER_VERSION="3.1.0"
+          curl -fsSL -o /tmp/harper-cli.tar.gz \
+            "https://github.com/automattic/harper/releases/download/v${HARPER_VERSION}/harper-cli-x86_64-unknown-linux-gnu.tar.gz"
+          tar -xzf /tmp/harper-cli.tar.gz -C /tmp
+          sudo install -m 0755 /tmp/harper-cli /usr/local/bin/harper-cli
+          harper-cli --version
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Install LanguageTool
+        continue-on-error: true
+        run: |
+          curl -fsSL -o /tmp/LanguageTool.zip \
+            "https://languagetool.org/download/LanguageTool-stable.zip"
+          unzip -q /tmp/LanguageTool.zip -d "$RUNNER_TEMP/languagetool"
+          LT_JAR="$(find "$RUNNER_TEMP/languagetool" -name languagetool-commandline.jar | head -n 1)"
+          if [ -z "$LT_JAR" ]; then
+            echo "ERROR: languagetool-commandline.jar not found" >&2
+            exit 1
+          fi
+          echo "LT_JAR=$LT_JAR" >> "$GITHUB_ENV"
+
+      - name: Download Vale style packages
+        run: vale sync
+
+      - name: Run proofreading pipeline
+        run: |
+          chmod +x proofread.sh
+          ./proofread.sh --all
+
+      - name: Package report as zip
+        if: always()
+        run: |
+          if [ -d .proofread-reports ] && [ -n "$(ls -A .proofread-reports)" ]; then
+            zip -r proofread-report.zip .proofread-reports
+          else
+            echo "No proofreading reports were produced." >&2
+          fi
+
+      - name: Upload proofread report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: proofread-report
+          path: proofread-report.zip
+          if-no-files-found: warn
+          retention-days: 30
