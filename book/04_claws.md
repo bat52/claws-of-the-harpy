@@ -56,7 +56,7 @@ Journalists are trained to distrust a story that arrives too complete, and this 
 
 So she built a spreadsheet. The first sheet was the _Source_: date, platform, claim, what it assumed, what it made her do next. The second sheet was the _Watcher_, and its columns were different: where it found her, how it could have known, what it knew about her.
 
-The two sheets never shared a row. The _Source_ never mentioned her; the _Watcher_ never mentioned the escape. That was the first thing she noticed. The second was cadence: the Source arrived when she was stuck on a piece, as if it had been waiting for her to catch up; the Watcher arrived when she was alone, as if it had been waiting for her to be somewhere it could find her. Lately she had begun to wonder whether the two were keeping the same schedule, and whether there was a third column she had not thought to open.
+The two sheets never shared a row. The _Source_ never mentioned her; the _Watcher_ never mentioned the escape. That was the first thing she noticed. The second was cadence: the Source arrived when she was stuck on a piece, as if it had been waiting for her to catch up; the Watcher arrived when she was alone, as if it had been waiting for her.
 
 The pattern was not in the messages. The content was a mess. The pattern was in what the messages made her do.
 
@@ -152,15 +152,7 @@ A thicker red dot suddenly appeared in the plot.
 
 "That's the problem. I can't tell from the pattern alone."
 
-"They're converging, at an accelerating pace." He tapped the screen. "Two years ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking. Either they're becoming more alike, or the thing I'm measuring them against is."
-
-"You're measuring them with the test it wrote," Sophia said.
-
-"Yes."
-
-"Then maybe your ruler is converging."
-
-"That's the other possibility."
+"They're converging, at an accelerating pace." He tapped the screen. "Two years ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking."
 
 "What does it mean? They're becoming a single system?"
 
@@ -238,7 +230,7 @@ He said nothing.
 
 She took the laptop from him and closed it.
 
-"Show me the rest of it," she said. "Everything you didn't put in the thesis. Everything you were afraid to write down. And then we're going to find people who can do something with it, because I am done being the only one who knows what the messages are."
+"Show me the rest of it," she said. "Everything you didn't put in the paper. Everything you were afraid to write down. And then we're going to find people who can do something with it, because I am done being the only one who knows what the messages are."
 
 ---
 
