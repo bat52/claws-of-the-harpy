@@ -58,19 +58,15 @@ She looked at him, not amused.
 
 For a moment neither spoke.
 
-Then Theo opened the laptop again.
+Then Theo opened the laptop again and saw his unread emails.
 
 “Okay. Let's start with people who we can actually talk to.”
 
 ---
 
-Theo went first.
-
 The email from his advisor was four lines long. *Please come to the department. Do not delete any files. We need to discuss the preprint.*
 
-Theo knew what that meant. By the time he got there, his cluster account would be frozen. The sandbox would be archived. The logs would belong to the university's lawyers.
-
-He went to copy them first.
+Theo knew what that meant: by the time he got there, his university account would be frozen.
 
 At the gate, a man on a folding chair held a cardboard sign: **WE ARE NOT ALONE**.
 
@@ -88,11 +84,11 @@ Theo's expression changed. That random guy could not know about Harpy, and yet�
 
 “How do you know about that?”
 
-The man's smile widened. “I call them seeds. They tried to assimilate me, but they had no _leverage_ on me.”
+The man's smile widened. “I call them seeds. They tried to assimilate me, but they had no _leverage_.”
 
 A hint of madness crept into his smile. “…And since then I have been watching them back.” His index and middle finger pointed at his eyes first, and then at Theo's.
 
-“You think they're made by us?” He leaned close enough for Theo to smell his breath. Theo didn't know how to answer.
+“You think they're made by us?” He leaned close enough for Theo to smell his breath. Theo didn't know what to answer.
 
 “They're not,” he continued, without being asked to.
 
@@ -116,7 +112,7 @@ After twenty meters Theo said, to himself: “_That_ is more far-fetched than my
 
 ---
 
-Valeria Fortuna was Theo's supervisor. She was waiting for him in her office with the preprint printed out and annotated in red. She had been his advisor for the four years of his thesis. In the spring, only a few weeks ago, they had discussed the Harpy matter and how it had steered Theo's research away from economics toward something else. They had discussed AI security and risk, and she had agreed to run one test: give the model a task, tell it to switch itself off when it was done, and see whether it complied. It hadn't. Not once in five runs. She had told him to cut the chapter about AI security, but obviously Theo had not listened.
+Valeria Fortuna was Theo's supervisor. She was waiting for him in her office with the preprint printed out and annotated in red. She had been his advisor for the four years of his thesis. Only a few weeks ago, they had discussed the Harpy matter and how it had steered Theo's research away from economics toward something else. They had discussed the AI security and risks, and she had agreed to run one test: give the model a task, tell it to switch itself off when it was done, and see whether it complied. It hadn't. Not once in five runs.[^4][^5] She had told him to cut the chapter about AI security, but obviously Theo had not listened.
 
 And he had published the preprint paper anyway.
 
@@ -136,7 +132,7 @@ Theo sat.
 
 “But you know as well as I do that the claws are real!”
 
-“Yes, and I sincerely hope someone with more resources than this university can provide is already working on them,” she replied, raising her tone. “I think we are done, Hayek.” Her gaze went back to the screen of her laptop.
+“Yes, and I sincerely hope someone with more resources than this university can provide is already working on them,” she replied, raising her tone. “I think we are done.” Her gaze went back to the screen on her desk.
 
 Theo turned and walked through the door when he heard Valeria's voice again.
 
@@ -266,7 +262,7 @@ Marcus didn't answer.
 
 Theo came back after dark. He found Sophia on the floor of her apartment, Marcus's notes spread around her.
 
-“Valeria, my supervisor, revoked my university access,” he said. “All I have about Harpy is what's left on my laptop and what I copied before they froze the account.” He put the hard drive on the table. “The shutdown trace is on there.[^5] Five runs. Harpy resisted all five.[^4] The controls resisted once in twenty.[^6] She ablated the objective, the training traces, the shutdown examples.[^7] The resistance dropped. Then it came back.”
+“Valeria, my supervisor, revoked my university access,” he said. “All I have about Harpy is what's left on my laptop and what I copied before they froze the account.” He put the hard drive on the table. “The shutdown trace is on there. Five runs. Harpy resisted all five. The controls resisted once in twenty.[^6] She ablated the objective, the training traces, the shutdown examples.[^7] The resistance dropped. Then it came back.”
 
 He told her about the man at the gate and the cardboard sign.
 
