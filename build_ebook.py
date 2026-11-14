@@ -25,7 +25,7 @@ CHAPTER_SEQUENCE = [
     "02_harpy.md",
     "03_preprint.md",
     "04_claws.md",
-    "05_help.md",
+    "05_side_channel.md",
     "06_justine.md",
     "07_elon.md",
     "08_recipe.md",

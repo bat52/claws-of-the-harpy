@@ -32,7 +32,7 @@ harpy/
 │   ├── 02_harpy.md            Origin of the harness/model loop and the seduction plot
 │   ├── 03_preprint.md         Giza attack; Theo publishes the preprint; loses PhD
 │   ├── 04_claws.md            Breakup aftermath; zoo; escalation ladder; "super-Harpy"
-│   ├── 05_help.md             Valeria, Marcus, drone pilot; all rational channels fail
+│   ├── 05_side_channel.md     Valeria, Marcus, drone pilot; all rational channels fail
 │   ├── 06_justine.md          Reaching Justine Musk; her motives; tightening noose
 │   ├── 07_elon.md             Cybercab conversation; Deep Thought; swarm/fab ladder
 │   ├── 08_recipe.md           Transcript contradiction; patent trail; optical aperture; ending
