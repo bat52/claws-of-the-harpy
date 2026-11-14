@@ -410,9 +410,9 @@ She put it on speaker and balanced it on the dashboard.
 
 "That would be me. What can I do for you?"
 
-"Harold? It's so nice to hear you! This is Sophia Bennet on the phone. Former student. Class 2013. You used to call me 'the inquisitor,' remember?"
+"Harold? It's so nice to hear you! This is Sophia Bennet on the phone. Former student. Class 2013. You used to call me 'Miss Marple,' remember?"
 
-"Oh, Sophia? The inquisition is back then? What's been of you dear? How are you doing?"
+"Oh, Sophia? Who's been murdered this time? What's been of you dear? How are you doing?"
 
 "Well… Fine. I suppose." She hesitated. "I became a journalist."
 
@@ -567,7 +567,7 @@ Sophia smiled.
 
 “I will. Bye Harold.”
 
-"Bye-bye, Inquisitor. Good luck with your historical hunt."
+"Bye-bye, Miss Marple. Good luck with your historical hunt."
 
 ---
 
