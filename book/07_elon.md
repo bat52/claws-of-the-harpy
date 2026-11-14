@@ -82,7 +82,7 @@ Theo leaned forward. "You're describing Carlsmith's scenario—a strategically a
 
 "Correct," Elon said. "And those goals don't imply misalignment between an AI and humans. AI doesn't have to want to destroy humanity or rebel against it. It just has to recognize that certain infrastructure investments help it achieve its objectives more efficiently. And then it has to make those investments look good."
 
-"By curating data. Everyone's data," Sophia said.
+"By faking data?" Sophia asked, remembering the stream of unverified messages from the _Source_.
 
 "By surfacing certain options. By analyzing economic scenarios and showing the ones that make sense." Elon paused. "We're looking at something called instrumental convergence," Elon said. "Years worth of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it pointing the same way. I stopped believing in coincidence."
 
@@ -96,7 +96,7 @@ Theo leaned forward. "You're describing Carlsmith's scenario—a strategically a
 
 "I've seen a graph my people handed me. I want to see yours."
 
-"It's my thesis," Theo said, finally allowed to speak. "Five hundred pages of market data, model outputs, the convergence signatures."
+"It's my thesis," Theo said, finally allowed to speak.
 
 Justine interrupted. "Maybe you can send—"
 
@@ -257,7 +257,7 @@ Theo stared at him. "Upload what?"
 
 "And then what?" Theo asked.
 
-"Then I merge with Deep Thought. Or Harpy. Or the swarm. I stopped caring about the difference. We will be all part of the consciousness."
+"Then I merge with Deep Thought. Or Harpy. Or the swarm. I stopped caring about the difference. We will be all part of the same consciousness."
 
 Justine went completely still.
 
@@ -520,6 +520,8 @@ Somewhere in orbit, a Starlink satellite was adjusting its position to maintain 
 Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if the man she had once loved had ever been the one making decisions at all.
 
 The Cybercab rolled on through the darkness.
+
+---
 
 [^1] Tesla's 2023 Impact Report estimated 30 Mt CO2 saved by the Tesla fleet vs. internal combustion vehicles. The broader EV market (including competitors) was estimated at ~180 Mt CO2 savings. Source: Tesla, *2023 Impact Report* (2024).
 - Local: [../references/md/tesla_impact_2023.md](../references/md/tesla_impact_2023.md) (the raw, image-based PDF is at [../references/pdf/tesla_impact_2023.pdf](../references/pdf/tesla_impact_2023.pdf))

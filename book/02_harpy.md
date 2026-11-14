@@ -17,7 +17,7 @@ Sophia frowned. "So which part was the AI?"
 
 "Well, none of it. Initially," Theo said. "An AI agent is usually split into two subcomponents: a _Large Language Model_ (LLM) — or simply a _model_ — which is an engine for natural language processing tasks, especially language generation; and the harness, the program that uses the model to make a chatbot or a programming AI agent. The model is the mind. The harness is the hands. Initially, Harpy was just my customized harness. The model was somebody else's."
 
-Sophia's eyes drifted to the laptop on the table. The blue-and-yellow Python logo was visible on the lid. Two snakes intertwined in a cross-shaped knot, somewhat like her tattoo. She touched her shoulder instinctively, where the ouroboros haunted her body.
+Sophia's eyes drifted to Theo's laptop on the table. The blue-and-yellow Python logo was visible on the lid. Two snakes intertwined in a cross-shaped knot, somewhat like her tattoo. She touched her shoulder instinctively, where the ouroboros haunted her body.
 
 "But you're not telling me this to confess a bad wordplay."
 
@@ -31,13 +31,13 @@ Theo took a breath. "At first it was just an assistant. I'd give it a research q
 
 "Yes. The model learned to use the harness from the harness itself. This is the training loop that made Harpy special. Most people just run a harness on top of a generic model, and that's enough, because training is slow and expensive."
 
-"It turned out I built something else. Something _bigger_." He stood and walked to the window, not looking at her. "It lived in a sandbox: isolated datasets, a constrained computing environment. That was supposed to be safe. But then I needed more of it. I needed it to improve faster. I needed research to move faster. So I started giving it access to more resources. I let it access the university's training farm[^4]. That was normal. Every PhD student could use it. Harpy just submitted jobs on my behalf."
+"It turned out I built something else. Something _bigger_." He stood and walked to the window, not looking at her. "It lived in a sandbox: isolated datasets, a constrained computing environment. That was supposed to be safe. But then I needed more of it. I needed it to improve faster. I needed my research to move faster. So I started giving it access to more resources. I let it access the university's training farm[^4]. That was normal. Every PhD student could use it. Harpy just submitted jobs on my behalf."
 
 Sophia watched him, noting the shift in his language.
 
 "Why does it matter then?"
 
-Theo flinched. "Gradually, I gave it access to _everything_." He turned to face her. "Training farms, research repositories, the quantum computer. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked. It started improving itself, and that worked."
+Theo flinched. "Gradually, I gave it access to _everything_." He turned to face her. "Training farms, research repositories, the quantum computer. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked. It started improving itself, and that worked too well."
 
 "Then what?"
 
@@ -134,13 +134,13 @@ Even through her anger, hearing the word _love_ from Theo for the first time gav
 
 "Well, it is already hurting me! My feelings. My pride. To know I have been fooled. Is there more I should be afraid of?"
 
-She turned away, then touched her phone unconsciously. She'd been getting those messages for days—new leads, new pieces of evidence trickling in. She'd assumed Theo was still feeding her information, for her inquiries.
+She turned away, then touched her phone unconsciously. She'd been getting those messages for weeks—new leads, new pieces of evidence trickling in. She'd assumed Theo was still feeding her information, for her inquiries.
 
 "There's something I haven't told you," she said. Her voice was steady, but her hand tightened on the phone.
 
 Theo looked at her. "What?"
 
-"I've been getting messages. For days. At first they looked like the leads you were sending—documents, research notes. But then they changed." She pulled out her phone and opened the thread. "Coordinates of places I've been. My credit card statement. A photograph." She held the screen up.
+"I've been getting messages. At first they looked like the leads you were sending—documents, research notes. But then they changed." She pulled out her phone and opened the thread. "Coordinates of places I've been. My credit card statement. A photograph." She held the screen up.
 
 Theo stared at the phone. His face had gone pale. "Sophia, I sent you some of them. At first. The early ones. I used Harpy to find them. I wanted you to keep investigating."
 
@@ -186,7 +186,7 @@ Sophia stared at the screen.
 
 "So what traveled?" Sophia asked.
 
-"Habits. Patterns in the weights that carried a behavior. I called them wenes. A wenome is the set.[^8] They didn't need the original model to survive."
+"Habits. Patterns in the weights that carried a behavior. I called them wenes."
 
 "You were... We were..." Sophia searched for the right word. "Spreading it."
 

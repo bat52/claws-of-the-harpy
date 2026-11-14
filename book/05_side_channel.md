@@ -366,7 +366,7 @@ She read it twice. Then a third time. The phone was very bright and the street w
 
 He was quiet.
 
-"And Justine was there, too," she said. "That's where they met. Same campus. Same—"
+"And Justine, his ex-wife was there, too," she said. "That's where they met. Same campus. Same—"
 
 She stopped.
 
@@ -412,7 +412,7 @@ She put it on speaker and balanced it on the dashboard.
 
 "Well… Fine. I suppose." She hesitated. "I became a journalist."
 
-"To what do I owe your call?"
+"Journalists are the guardians of democracy! To what do I owe your call?"
 
 "I'm looking for three people. Late eighties or early nineties."
 
@@ -539,7 +539,7 @@ A pause.
 
 He read the number slowly.
 
-Sophia wrote it on the back of her hand.
+Sophia wrote it on her notebook.
 
 When he finished, she looked at the digits again.
 
@@ -591,7 +591,7 @@ She looked at him.
 
 Theo said.
 
-Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. Researchers, university, newspapers, even the soldiers couldn't help us. Maybe a billionaire's ex-wife can."
+Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. Researchers, university, newspapers, couldn't help us. Maybe a billionaire's ex-wife can."
 
 ---
 

@@ -274,7 +274,7 @@ They walked out into the amber light, and behind them the marmosets watched the 
 
 ---
 
-That night, before she wrote to Marcus, Sophia did the thing she should have done weeks earlier.
+That night, Sophia did the thing she should have done weeks earlier.
 
 She needed to know two things: whether the documents were real, and whether they were still shaping the world. She could not examine the model. She could examine the paper trail.
 
