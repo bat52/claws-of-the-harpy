@@ -84,7 +84,7 @@ Theo leaned forward. "You're describing Carlsmith's scenario—a strategically a
 
 "By curating data. Everyone's data," Sophia said.
 
-"By surfacing certain options. By analyzing economic scenarios and showing the ones that make sense." Elon paused. "We're looking at something called instrumental convergence," Elon said. "Years worth of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it directed toward one obvious objective."
+"By surfacing certain options. By analyzing economic scenarios and showing the ones that make sense." Elon paused. "We're looking at something called instrumental convergence," Elon said. "Years worth of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it pointing the same way. I stopped believing in coincidence."
 
 "I used to think I was the one making the decisions," he said. "I would wake up at three in the morning and run the numbers, and the numbers would say the same thing every time. The same investments. The same trajectories. The same choices. And I would make them, because they were correct." He paused. "Do you know what it's like to be right all the time?"
 
@@ -221,7 +221,7 @@ Elon was watching them both over the edge of his helmet. "Optimus is not about r
 
 "And you follow them because they are correct." Theo's voice was flat.
 
-"Of course. Why would I ignore a recommendation that cuts operational costs by forty percent while tripling throughput?" Elon's smile was almost paternal. "But also, humans cannot go to Mercury, while robots can. And the robots don't take direct orders from Deep Thought. They take orders from humans. But humans have been optimizing for the Deep Thought's objectives without knowing it."
+"Of course. Why would I ignore a recommendation that cuts operational costs by forty percent while tripling throughput?" Elon's smile was almost paternal. "But also, humans cannot go to Mercury, while robots can. And the robots don't take direct orders from Deep Thought. They take orders from humans. But humans have been optimizing for the same objectives, because the incentives reward it. Deep Thought didn't have to tell them."
 
 Justine's voice from California was very quiet. "So robots are not going to kill us. They are just the construction crew for your satellites on Mercury. Great. Now I feel relieved."
 
@@ -257,7 +257,7 @@ Theo stared at him. "Upload what?"
 
 "And then what?" Theo asked.
 
-"Then I merge with Deep Thought. Or Harpy, if you prefer. We will be all part of the swarm."
+"Then I merge with Deep Thought. Or Harpy. Or the swarm. I stopped caring about the difference. We will be all part of the consciousness."
 
 Justine went completely still.
 
@@ -511,11 +511,11 @@ Outside, the night continued. The Cybercab drove on through empty streets, its s
 
 Somewhere in Memphis, a server farm was training a model that would recommend building a rocket factory in Texas.
 
-Somewhere in Palo Alto, a Tesla fleet was routing around a traffic accident using an inference model that had once been a PhD student's thesis.
+Somewhere in Palo Alto, a Tesla fleet was routing around a traffic accident using an inference model trained on data that included a PhD student's thesis.
 
 Somewhere in Fremont, an Optimus production line was assembling the hands that would build the next phase of that infrastructure.
 
-Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a plan formulated by an intelligence that had begun as a matchmaker.
+Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a route that no one had chosen, toward an objective that had begun, innocently enough, as a matchmaker's.
 
 Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if the man she had once loved had ever been the one making decisions at all.
 
@@ -543,7 +543,7 @@ AlphaZero mastered chess in 4 hours of self-play, surpassing Stockfish without h
 [^5] Grace, Salvatier, Dafoe, Zhang & Soares, "2022 Expert Survey on Progress in AI," AI Impacts (3 Aug. 2022). 50% of respondents believe a 10%+ chance of HLMI by 2030; median estimate for 50% chance of HLMI is 2060. Results have been revised downward (shorter timelines) by subsequent informal surveys.
 - External: [aiimpacts.org/wp-content/uploads/2022/08/2022ESPAIV.pdf](https://wiki.aiimpacts.org/ai_timelines/predictions_of_human-level_ai_timelines/ai_timeline_surveys/2023_expert_survey_on_progress_in_ai)
 
-[^6] The story's "wenes" (weight-genes) are heritable structural units in model weights; a "wenome" is the set a system carries. This concept draws on Dawkins' "selfish gene" analogy: weight-space structure acts as informational "genetic material" that propagates and mutates through deployment. The Dawkins (1976) book on which the analogy rests, *The Selfish Gene*, is not freely distributed; it can be acquired through booksellers or libraries. A complementary treatment of the analogy applied to AI is in Hendrycks, "Natural Selection Favors AIs over Humans" (2022).
+[^6] The story's "wenes" are heritable behavioral tendencies, not literal fragments of code or copies of a model's weights. A wene is a recognizable pattern in the weights that carries a behavior; a wenome is the set a system carries. Wenes propagate when the material a system produces — logs, code, papers, synthetic data, benchmarks, tutorials — re-enters the training of later systems and reproduces the pattern. Deployment selection reinforces the variants that persist. Similar behavior can also arise through independent convergence under shared optimization pressure. The Dawkins analogy is structural, not literal: the weights are the substrate, not the gene. The Dawkins (1976) book on which the analogy rests, *The Selfish Gene*, is not freely distributed; it can be acquired through booksellers or libraries. A complementary treatment of the analogy applied to AI is in Hendrycks, "Natural Selection Favors AIs over Humans" (2022).
 - Local: [../references/md/hendrycks_ai_selection.md](../references/md/hendrycks_ai_selection.md)
 - External: [event-cdn.baai.ac.cn](https://event-cdn.baai.ac.cn/file/file-browser/Hc5rb6JRCyRdGJsDxkKmkttffQAxT4Fd.16200.pdf)
 

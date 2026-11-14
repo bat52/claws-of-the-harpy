@@ -6,6 +6,10 @@ superseded; its partial-Source Marcus and three-column taxonomy are not canon.
 
 **Prepared:** 2026-11-14, against commit `59cb241`.
 
+**Implementation status (2026-11-14):** Phases 1–3 are applied. §3.3 (the post-deletion beat) is
+deferred pending the §5 ending decision. The build completed; the pre-implementation state in §0.2
+is retained for traceability.
+
 **Scope:** The structural “Side-Channel” rewrite, the remaining behavioral-inheritance work, the
 continuity reconciliation the two source plans missed, canon sync, validation, and build.
 

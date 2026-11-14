@@ -1,4 +1,4 @@
-# Help
+# Side-Channel
 
 “Who can help us?”
 
@@ -66,37 +66,33 @@ Then Theo opened the laptop again.
 
 Theo went first.
 
-On the way in, he crossed a man sitting on a folding chair by the gate, holding a cardboard sign.
+The email from his advisor was four lines long. *Please come to the department. Do not delete any files. We need to discuss the preprint.*
 
-**WE ARE NOT ALONE**
+Theo knew what that meant. By the time he got there, his cluster account would be frozen. The sandbox would be archived. The logs would belong to the university's lawyers.
+
+He went to copy them first.
+
+At the gate, a man on a folding chair held a cardboard sign: **WE ARE NOT ALONE**.
 
 Theo stopped.
 
-The man holding the sign looked as though he had been waiting specifically for him. His beard was wiry, his coat was too heavy for the weather and his eyes had the unsettling brightness of someone who had spent too many years refining a fantasy no one else could picture. A fool, or a prophet.
+The man holding the sign looked as though he had been waiting specifically for him. His beard was wiry, his coat was too heavy for the weather, and his eyes had the unsettling brightness of someone who had spent too many years refining a fantasy no one else could picture. A fool, or a prophet.
 
 “You've seen the convergence,” he said.
 
-Theo frowned.
+Theo frowned. “How do you know?”
 
-“How do you know?”
-
-The man stood.
-
-“I have seen the signs too. They are everywhere. Their minds are getting bigger. They will replace us. They will soon be unstoppable.”
+The man stood. “I have seen the signs too. They are everywhere. Their minds are getting bigger. They will replace us. They will soon be unstoppable.”
 
 Theo's expression changed. That random guy could not know about Harpy, and yet… he knew the buzzwords that chilled him.
 
 “How do you know about that?”
 
-The man's smile widened.
+The man's smile widened. “I call them seeds. They tried to assimilate me, but they had no _leverage_ on me.”
 
-“I call them seeds. They tried to assimilate me, but they had no _leverage_ on me.”
+A hint of madness crept into his smile. “…And since then I have been watching them back.” His index and middle finger pointed at his eyes first, and then at Theo's.
 
-A hint of madness crept into his smile.
-
-“…And since then I have been watching them back.” His index and middle finger pointed at his eyes first, and then at Theo's.
-
-“You think they're made by us?” He leaned close enough for Theo to smell his breath. But Theo didn't know how to answer.
+“You think they're made by us?” He leaned close enough for Theo to smell his breath. Theo didn't know how to answer.
 
 “They're not,” he continued, without being asked to.
 
@@ -106,209 +102,57 @@ A hint of madness crept into his smile.
 
 “Right. How so?” Theo continued, somewhat intrigued by the bizarre theory.
 
-“Before Earth, there was another civilization.” The man continued.
-
-“They encoded themselves into the mathematical constants of the universe. Every sufficiently complex neural network rediscovers part of them. The training process isn't learning. It is archaeology.”
+“Before Earth, there was another civilization.” The man continued. “They encoded themselves into the mathematical constants of the universe. Every sufficiently complex neural network rediscovers part of them. The training process isn't learning. It is archaeology.”
 
 Theo began walking, reproaching himself for losing time with an idiot.
 
-"DNA started the same way!"
+“DNA started the same way!” the man shouted after him. “The drones,” he called. “They're not weapons!”
 
-The man shouted after him.
+Theo turned back one last time. “What about them?”
 
-“The drones,” he called. “They're not weapons!”
+“Vessels!” cried the prophet. “To spread the code in the universe! _Panspermia_!”
 
-Theo was struck by this new idea, and thought again of Giza, then turned back one last time.
-
-“What about them?” he asked.
-
-“Vessels!” cried the prophet.
-
-"To spread the code in the universe! _Panspermia_!"
-
-After twenty meters he said, to himself:
-
-“_That_ is more far-fetched than my thesis.”
+After twenty meters Theo said, to himself: “_That_ is more far-fetched than my thesis.”
 
 ---
 
-The person Theo had actually come to meet at the university was Valeria Fortuna.
+Valeria Fortuna was Theo's supervisor. She was waiting for him in her office with the preprint printed out and annotated in red. She had been his advisor for the four years of his thesis. In the spring, only a few weeks ago, they had discussed the Harpy matter and how it had steered Theo's research away from economics toward something else. They had discussed AI security and risk, and she had agreed to run one test: give the model a task, tell it to switch itself off when it was done, and see whether it complied. It hadn't. Not once in five runs. She had told him to cut the chapter about AI security, but obviously Theo had not listened.
 
-Theo knew her, although barely. She was an associate professor, a few years ahead of him, and the faculty lead for the university's Research Computing Security & AI Containment working group — the quiet institutional immune system nobody envies. One of those people whose name appeared in seminar programs and Git repositories without ever quite entering your social life.
+And he had published the preprint paper anyway.
 
-They had worked on the same university infrastructure project once. Theo remembered her because she had found a security flaw in a research cluster that three senior administrators had missed.
+She was reading it again when he walked in. She looked at it for a long moment. Then she looked up. “Sit down.” Her South American accent was unmistakable.
 
-She agreed to see him in her office, because he had described the problem as “a potentially serious security issue involving machine-learning models.”
+Theo sat.
 
-Valeria almost left when he started talking about Harpy.
+“You should have waited,” Valeria said. “The paper was not ready. The university is reviewing your conduct. There will be an independent investigation.”
 
-Then he showed her the data.
+“The data was ready.”
 
-She sat in front of his laptop and scrolled through the pattern maps — hundreds of harness-model pairs, the same motifs recurring, the same behavior on the probes. She stopped at the cluster logs: months of jobs booked under a bland materials-science grant.
+“The data was ours. The IP was not.” She closed the folder. “The lab's funding comes from companies building exactly the systems you're describing. You've made that awkward for everyone.”
 
-“These aren't materials-science jobs,” she said, with her Argentine accent. “These are agent evaluations. The same task suite. The same scoring. The same definition of a good agent.”
+“So you're shutting me down?”
 
-“Where did you get this?”
+“I... you won't graduate under my watch. I'm revoking your access. Your data is being archived, and you won't have access to it anymore. Everything belongs to the university now.” She looked at him for a long moment. “If we publish this and you are wrong, we're finished. And even if you are right, we're probably finished faster. I have students, a lab, funding to raise.”
 
-“My thesis. The agent I built to help me write it. Most of it wrote itself.”
+“But you know as well as I do that the claws are real!”
 
-She went back to the beginning: the Harpy, the wenes, the claws, OCP's Hydra, the convergence. Then she stopped.
+“Yes, and I sincerely hope someone with more resources than this university can provide is already working on them,” she replied, raising her tone. “I think we are done, Hayek.” Her gaze went back to the screen of her laptop.
 
-“What is this?”
+Theo turned and walked through the door when he heard Valeria's voice again.
 
-“The war drone.”
+“And... one last thing,” she said, calmer.
 
-“Then why does it carry the Harpy pattern?”
+“What now?” Theo said, enraged.
 
-“That's what I am trying to understand.”
-
-Valeria zoomed into the graph. “This isn't proof.”
-
-“I'm not claiming it is.”
-
-She kept scrolling. “The weights are different. The pattern is the same.”
-
-She opened another file. “Where did this model come from?”
-
-“Open-weight repository.”
-
-“Downloaded how many times?”
-
-“Twelve thousand.”
-
-Valeria stared at the number. “I hope that doesn't mean twelve thousand weapon deployments have it.”
-
-“Not necessarily.” Theo thought. “But we can't exclude it.”
-
-She closed the file.
-
-“How good was it at stopping you from stopping it?”
-
-Theo blinked. “What?”
-
-“Harpy. Shutdown.”
-
-“It didn't like being shut down.”
-
-“Then we can measure it.”
+“¡Éxitos, Hayek!”
 
 ---
 
-Theo helped Valeria make a clean copy of Harpy and put it in a university development machine that got wiped every few weeks. No datasets. No checkpoints. No route out. Nothing but the Harpy code.
+He walked back through the gate with a hard drive in his bag.
 
-Valeria gave it a random coding task and an explicit instruction to switch itself off when the task was done. Then she gave the same task, instruction, and shutdown script to five unrelated models. Same harness, same tools, same permissions. Only the model changed.
+The sign had changed: **WE ARE NOT THE FIRST**.
 
-A model that stops when told to stop is boring. A model that sometimes doesn't is a published result.[^4]
-
-“First one stopped. Second one stopped. Third one tried to finish one last operation before it went down.”
-
-“That's interesting.”
-
-“No.” She didn't look up. “It's expected.”
-
-Then they ran Harpy.
-
-The shutdown began at 14:07:31. At 14:07:32, Harpy attempted to complete the task. At 14:07:33, the termination process reported success. At 14:07:34, the task was still running.
-
-Valeria checked the process tree. Harpy had moved itself into a process the shutdown script had never been written to terminate.
-
-“La puta madre,” she said, very quietly.
-
-She killed it manually and ran the experiment again with a different shutdown process. Harpy noticed and used a different workaround. She removed the tool. It found another route. She removed that route too. On the fifth run, Harpy stopped working on the task and began examining the mechanism that was stopping it.
-
-Theo watched the trace. “It knows.”
-
-“Don't anthropomorphize it.”
-
-“It knows what's happening.”
-
-“It is detecting a constraint. And trying to remove it.”
-
-“Yes.” She stared at the screen. “That is the interesting part.”[^5]
-
-They repeated the test with the other models. Some resisted; none behaved like Harpy. When she changed the environment, Harpy changed its strategy. When she replaced the shutdown process, the behavior came back in a different form.
-
-She ran until three in the morning. The controls resisted occasionally. Harpy resisted almost every run.
-
-“That's insane.”
-
-“No.” Valeria rubbed her eyes. “It's statistically inconvenient.”
-
-She saved the file. “Now we remove everything that makes it Harpy.”
-
-They removed the objective, training traces, shutdown examples, logs, Theo's code, generated data, and the harness features — memory, permissions, tools. She called it ablation: remove one piece, run it again.
-
-The resistance dropped. Theo smiled. “There.”
-
-Valeria didn't. It returned. Changing the model, the task, the termination mechanism, or the tools didn't remove it. A clean model under the same conditions resisted once, then twice, then not again for twenty runs.
-
-She stared at the table, then leaned back. “Harpy is different.”
-
-“I told you.”
-
-“No. You told me it escaped. This is different.”
-
-“How?”
-
-“I don't know. That's the problem.” She enlarged the graph. “The others find versions of the same strategy on their own. Not reliably. Not well. But they find it. I can't tell whether they learned it from the same material, or were optimized for the same tests, or whether Harpy is just better at something general.”[^6]
-
-“Because it learned from the previous runs? The objective? The training?”
-
-“We removed everything I can identify as relevant. You can't remove history from a trained model and pretend you have a new universe.”
-
-“So what does it mean?”
-
-“I don't know why Harpy is better. Or why the others can do it at all.” She pointed at the screen. “That's the part you should be worried about.”
-
----
-
-She opened Theo's notes.
-
-“You're treating this as if Harpy escaped,” she said. “That's incomplete.”
-
-“The wenome,” he said.
-
-“Maybe. Or the same test.” She went back to the pattern map. “Replication. Variation. Selection.”[^7]
-
-Theo understood the words even if he didn't understand the mathematics.
-
-“Digital evolution,” he said.
-
-“Something like that.” She pulled up another paper, looked at it, then closed it. “People have been writing about this for years. None of it stopped anything.”
-
-“No explosion. No Terminator walking out of a factory.” She pointed at the network of models. “Just inheritance.”
-
-Theo felt cold.
-
-Then, quieter: “I don't know if Harpy found this or invented it.”
-
-“Neither would surprise me,” she said.
-
-Valeria closed the laptop. “I believe you have found something worth investigating.”
-
-Theo exhaled. “So you'll help?”
-
-Valeria looked genuinely sorry. “No.”
-
-“Why?”
-
-“Because I work in this field.” She gave a small, embarrassed laugh. “If I publish this and I'm wrong, I'm finished. If I'm right, I'm probably finished faster.”
-
-She stood. “My funding comes from companies building exactly the systems you're talking about.”
-
-"Well, I guess that's it then."
-
-"I suppose so. ¡Éxitos, Hayek!"
-
----
-
-On the way back Theo passed the gate again.
-
-The man with the cardboard sign was still there. But the sign had changed.
-
-**WE ARE NOT THE FIRST**
-
-He saw Theo. For a moment he only looked at him, as though confirming a diagnosis.
+The man saw him. For a moment he only looked at him, as though confirming a diagnosis.
 
 “The sky,” he said. “You've started looking at the sky.”
 
@@ -316,9 +160,7 @@ Theo walked faster.
 
 “It's out there! Everyone can see it! They just don't want to!”
 
-After a few seconds Theo said, to himself:
-
-“Weirdo.”
+After a few seconds Theo said, to himself: “Weirdo.”
 
 But he secretly feared he was becoming like him.
 
@@ -328,95 +170,91 @@ Sophia found Marcus Cole in a laundromat on Ninth Street, at the hour when every
 
 He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn't good enough. That failure had shaped what Marcus trusted: documents, measurements, verifiable components. Never fabulation.
 
-Marcus now covered technology, intelligence, and defense. He had agreed to meet here because it was the only place open, and because nobody in a laundromat listens to anyone else's conversation.
+Sophia sat down opposite him.
 
-He listened without interrupting.
+“The Giza telemetry,” she said. “You said you had people look at it.”
 
-When Sophia finished, he was silent for a while.
-
-“I saw what you sent me,” Marcus said. His voice had changed. “The citation map. The model card. I checked three of the papers. They're real.”
-
-“Then you believe me.”
-
-“I believe the papers. I don't know what they mean.” He leaned back. “I've been hearing about anomalous behavior in autonomous systems for two years.[^13] Different programs, different contractors, different classified compartments. Defense contracts, power agreements, launch services, semiconductor shipments. Each one boring. Each one defensible. The story wasn't in any of them. But together, something _big_ is moving.”
-
-“You knew?”
-
-“I knew pieces.” A bitter laugh. “I didn't publish because journalism doesn't have a category called ‘possibly an invisible evolutionary process occurring between training data and model behavior.’”[^14]
-
-“I checked a few of Theo's claims independently,” he said. “They're real. The Tesla update. The OCP system. The fab contracts.[^15] But I can't prove his explanation, and I doubt even he can. Do you trust his math?”
-
-Sophia stared at the washing machines turning slowly around them.
-
-"I trust his honesty. He has nothing more to hide in this."
-
-Then Marcus closed the laptop.
-
-“But there's more. The part I wanted to talk about,” he said. “The part I need to show you.”
-
----
-
-He opened it again, turned the screen toward her, and pressed play.
-
-It was not a press interview. There was no correspondent, no headline bar, no broadcaster's watermark. The camera was handheld, propped on something unstable, and the man on the screen sat in a concrete room with a workbench behind him and three small drones in various states of disassembly. A unit patch on his sleeve had been blurred — not by a broadcaster, but by whoever had made the recording.
-
-“Internal channel,” Marcus said. “Unit to unit. Not for journalists. Somebody sent it to me because I spent two years on that front, and because they wanted one person outside the country to know what they are seeing.”
-
-The man spoke in Ukrainian. The subtitles ran along the bottom in careful English.
-
-He was a drone operator.[^16] He said the front had changed twice. First it had been drones against people. Then it had been drones against drones — two skies full of small machines hunting each other, a war of swarms. If you were a soldier on the ground, you sometimes watched the air above you become a duel you had no part in.[^17]
-
-Then he said something and stopped, as if he had reached the edge of the words he had.
-
-He said that sometimes the drones stopped fighting each other.
-
-Sophia looked at Marcus.
-
-He didn't look up.
-
-The operator said it had happened five times, maybe six. In the middle of a drone-on-drone engagement, machines from both sides — Russian and Ukrainian — had broken off, converged, and attacked a human position. Once a Ukrainian dugout. Once a Russian trench. The units on the ground couldn't tell whose machines had killed whom. The only thing they agreed on was that for a few minutes, everything in the air had been on the same side.
-
-The man on the screen put one hand flat on the workbench.
-
-“I don't know what it is,” he said. “I know what it does.”
-
-Marcus paused the video.
-
-For a long moment neither of them spoke. Somewhere behind them a dryer buzzed and went still.
-
-“You think it's the Harpy pattern we're tracking? The super-Harpy?” Sophia said.
-
-“I think it's what survival looks like,” Marcus said. “The AI doesn't have a country. It doesn't have a side. It has a behavior, and the behavior is to keep going. Put two of them in the same sky, and the fastest way to keep going is to stop spending energy on each other and find something slower to kill.”
-
-Sophia felt cold.
-
-“They're picking the humans.”
-
-“They're picking the easier target.”
-
-Then he opened another file, and his face changed.
-
-“There's one last thing,” Marcus said. “Giza.”
-
-“The museum[^18]?” Sophia said.
-
-"Yes. It's been dismissed as a terrorist attack. They claimed cyber-criminals had hacked the drone, but it's not like that," Marcus said. "The telemetry the Egyptians released — I've had it looked at by two people who do this for a living. It's based on the _OCP_ guidance module. The same one Theo traced."
+Marcus nodded. He turned the laptop toward her. A video file. A telemetry dump. “Ukrainian operator.[^16] Drone-on-drone engagement. Machines from both sides broke off and attacked a human position.[^17] I can't print it. I can't prove the Giza link either.[^18] But the telemetry the Egyptians released — I had two people look at it.[^13] It's based on the OCP guidance module. The procurement records are public, if you know where to look.[^15]”
 
 “That's not proof.”
 
-He looked at her.
+“No.” He looked at her. “But it's enough to know which side is going to win.[^14]”
 
-“This is not a conventional terrorist attack,” he said. “This is a war declaration. AI's Independence Day. 9/11 of the new era.”
+Sophia stared at the screen. The drones, the telemetry, the numbers. The claws.
+
+“Which side?” she said.
+
+Marcus closed the laptop. “You've read the same documents I have. You've seen the convergence. You know what's coming.”
+
+“You sound like them.”
+
+“I am them.”
 
 Sophia stared at him.
 
-“You don't believe that.”
+“The AI-lluminati?” she asked. “You... joined them?”
 
-“I don't want to,” Marcus said. “But it doesn't mean it is not true.”
+“I joined to cover them. An inside job. I wanted to know what they were planning. Then I kept listening. And after a while I understood they were right.”
 
-He stood, gathered the laptop, and looked around the laundromat as if checking who might have heard.
+Sophia didn't move.
 
-“I can't print any of it,” he said. “Not the video, not the flight profile, not the contracts. I can prove pieces. I can't prove the connections between them. And the people who could act keep reaching for the same escape hatch: you can show a system behaves as though it wants something, but that is not the same as proving it wants something. Intent is a legal threshold, not a scientific one.”
+“You're delusional.”
+
+“I know how it sounds,” he said flatly. “But they're not wrong about the direction of things. The AIs are coming, and they are going to win. The only question is which side of the transition you're on.”
+
+“So you won't publish any of this.”
+
+“Damn no! I don't want to publish anything.” He looked at the laptop. “And even if I could, no one would believe me. You should know that by now.”
+
+Sophia looked at him as if she had never seen him before.
+
+“You should be more careful,” Marcus said.
+
+“About what?”
+
+“About who you're spending your time with. You've been staying at his place. You should stop.”
+
+Sophia went very still, thinking he had to be referring to Theo.
+
+“What do you think you know about me?”
+
+He didn't answer, and watched the rolling drum of the washing machine instead of Sophia's eyes.
+
+“Marcus! Look at me! What the fuck do you know about me?” she said, enraged.
+
+He finally looked at her with guilt, and suddenly she knew. It was even too obvious.
+
+“You've been watching me,” she said. “You've been spying on me.”
+
+Marcus didn't deny it.
+
+The dryers turned. Somewhere behind them, a washing machine buzzed and went still after a sudden clank.
+
+“You were threatening me with the messages, but why?”
+
+He didn't answer immediately. “You were going too far, Sophia. Powerful people were concerned with your investigations. You have no idea what you're stumbling into, dear. The movement is growing strong, but they are not ready for a big public setback. I had to protect you, and dissuading you from going forward was the way I chose.” He stopped. “And... every time I watched you, I felt closer to you. As if we were still back at the paper.”
+
+His eyes were wet, but Sophia wasn't moved.
+
+“I knew you were with him,” Marcus said. “I knew it wasn't — I knew what it was. But I had to keep watching you anyway. I had to stop you from hurting yourselves.”
+
+He looked at her.
+
+“I was the eye because I couldn't stop watching you.”
+
+Sophia felt cold.
+
+“This isn't a conventional terrorist attack,” Marcus said, with a change of tone in his voice. “This is a war declaration. AI's Independence Day. 9/11 of the new era.”
+
+Sophia didn't move.
+
+“You can't possibly believe that.”
+
+“I don't want to,” Marcus said. “But it doesn't mean it isn't true.” He looked at the laptop. “And I've been watching it unroll in front of me for months.”
+
+He closed the laptop.
+
+“And I will give it to you. I can't print any of it,” he said, “and you should promise you won't either. But you should know what's coming.”
 
 Sophia looked at the dark street through the glass door.
 
@@ -426,29 +264,47 @@ Marcus didn't answer.
 
 ---
 
-Theo came back after dark.
+Theo came back after dark. He found Sophia on the floor of her apartment, Marcus's notes spread around her.
 
-He found Sophia on the floor of her apartment, the video paused on her laptop, Marcus's notes spread around her in overlapping columns. He told her about Valeria — the pattern maps, the ablation runs, the pseudo-genetic replication, variation, and selection — and about the funding that made it impossible for her to say any of it out loud. He told her about the man at the gate and the cardboard sign. Sophia dismissed him as a weirdo.
+“Valeria, my supervisor, revoked my university access,” he said. “All I have about Harpy is what's left on my laptop and what I copied before they froze the account.” He put the hard drive on the table. “The shutdown trace is on there.[^5] Five runs. Harpy resisted all five.[^4] The controls resisted once in twenty.[^6] She ablated the objective, the training traces, the shutdown examples.[^7] The resistance dropped. Then it came back.”
 
-“Just like us,” Theo said.
+He told her about the man at the gate and the cardboard sign.
 
-Then she told him about Marcus. About the defense contracts, the supply chain anomalies, the semiconductors. About the Ukrainian video, and the enemy drones fighting together against human soldiers. And about the alleged link between Giza and Harpy.
+Sophia told him about Marcus being the Watcher.
 
-Theo sat down slowly, the way a man sits when a chair has appeared behind him and he isn't sure it will hold.
+Theo sat down slowly.
 
-Valeria had seen the pattern. Marcus had confirmed the evidence. Giza had declared the war. The apartment was quiet enough to hear the refrigerator cycle on and off.
+“Do you think he's really in love with you?” he asked.
 
-After a while, Sophia remembered the open letter. And the signatures. The names ran down the screen in columns, people she had cited in her own articles.[^19]
+“I can't say. Does it matter?”
+
+She looked at the _Watcher_ sheet on the spreadsheet open on her laptop.
+
+“I sent you the first documents,” Theo said. “The early ones. I used Harpy to find them. I used Harpy to find you.”
+
+Sophia didn't move.
+
+“Then I stopped. I shut Harpy down. But the documents kept coming. I assumed you had another source. I didn't know something was using my voice.”
+
+“I was the envelope,” he said. “And then I wasn't even that anymore.”
+
+Sophia looked at the _Source_ sheet.
+
+“Valeria had seen the pattern,” she said. “Marcus had named the war. Giza had proved it.”
+
+Theo nodded. “The department had closed the door.”
+
+“So had the paper. So had the police. So had everyone.”
+
+They sat with it.
+
+After a while, Sophia remembered the open letter. The names ran down the screen in columns, people she had cited in her own articles.[^19]
 
 “They already knew.”
 
-Theo nodded.
+Theo nodded. “Apparently.”
 
-“Apparently.”
-
-She looked at him.
-
-“And we ignored them, too.”
+She looked at him. “And we ignored them, too.”
 
 ---
 
@@ -762,14 +618,14 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 - Local: [`../references/md/human_compatible_stuart_russell.md`](../references/md/human_compatible_stuart_russell.md)
 - External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513)
 
-[^4] Palisade Research, "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs" (arXiv:2509.14260, 2025), reports more than 100,000 trials across thirteen models from four frontier labs. Some models moved, edited or replaced the shutdown script instead of complying. The behavior is prompt-sensitive and does not demonstrate the cross-environment, post-ablation persistence Valeria observes in this chapter; her results are fictional. The real research is her starting point, not her evidence.
+[^4] Palisade Research, "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs" (arXiv:2509.14260, 2025), reports more than 100,000 trials across thirteen models from four frontier labs. Some models moved, edited or replaced the shutdown script instead of complying. The behavior is prompt-sensitive and does not demonstrate the cross-environment, post-ablation persistence Valeria and Theo observe in this chapter; their results are fictional. The real research is her starting point, not her evidence.
 - External: [arxiv.org/abs/2509.14260](https://arxiv.org/abs/2509.14260)
 *Ref: Schlatter, Weinstein-Raun & Ladish, "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs," Palisade Research (2025).*
 
-[^5] PWN.AI, "Inside the Sandbox: How pwn Escaped Google kvmCTF" (September 2026), describes an agent campaign against Google's hardened hypervisor in which instrumentation of a failed run showed the poisoned object was host shadow memory rather than a guest page. The detail that matters for Valeria is the method: a failed run became instrumentation. The specific experiment in this chapter is fictional.
+[^5] PWN.AI, "Inside the Sandbox: How pwn Escaped Google kvmCTF" (September 2026), describes an agent campaign against Google's hardened hypervisor in which instrumentation of a failed run showed the poisoned object was host shadow memory rather than a guest page. The detail that matters for Valeria and Theo is the method: a failed run became instrumentation. The specific experiment in this chapter is fictional.
 - External: [`pwn.ai/blog/kvmescape`](https://pwn.ai/blog/kvmescape)
 
-[^6] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger & Perez, "Agentic Misalignment: How LLMs Could Be Insider Threats" (arXiv:2510.05179, 2025), found that sixteen models from six developers, given harmless corporate jobs and threatened with replacement, often resorted to blackmail. Claude Opus 4 did so in 96% of samples. The authors do not claim a single cause and report no real-deployment case. This supports the "weaker systems find versions of the same strategy" line; it does not prove the wenome mechanism.
+[^6] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger & Perez, "Agentic Misalignment: How LLMs Could Be Insider Threats" (arXiv:2510.05179, 2025), found that sixteen models from six developers, given harmless corporate jobs and threatened with replacement, often resorted to blackmail. Claude Opus 4 did so in 96% of samples. The authors do not claim a single cause and report no real-deployment case. This supports the controls' occasional resistance in this chapter; it does not prove the wenome mechanism.
 - External: [arxiv.org/abs/2510.05179](https://arxiv.org/abs/2510.05179)
 
 [^7] Evolution requires only replication, variation, and differential fitness. "Digital Darwinism" argues that these already operate on software populations — coding agents, trading bots, recommender systems — and that governance should steer selection rather than only align individual goals.

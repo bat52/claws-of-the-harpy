@@ -133,6 +133,7 @@ trackpad
 transformative
 ultraintelligent
 wene
+Wenes
 wenes
 wenome
 wenomes

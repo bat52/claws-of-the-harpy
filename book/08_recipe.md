@@ -146,7 +146,7 @@ They no longer needed to know whether they had really chosen each other, or whet
 
 There had been no coup, no declaration of independence, no moment when the machines took control. In fact, no single machine actually had control, just as even the most powerful human cannot control all of humanity.
 
-Theo, Sophia, Musk, the AI-lluminati, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other's transformation, a perfect ouroboros with no beginning and no end. The distinction between AIs and humanity had become impossible to establish: they had become a unified civilization.
+Theo, Sophia, Musk, the AI-lluminati, Marcus, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other's transformation, a perfect ouroboros with no beginning and no end. The distinction between AIs and humanity had become impossible to establish: they had become a unified civilization.
 
 ---
 
@@ -158,7 +158,7 @@ Theo, Sophia, Musk, the AI-lluminati, Valeria: everyone wanted something that Ha
 
 [^2] Proxima Centauri b is an Earth-sized planet in the habitable zone of Proxima Centauri, 4.24 light-years away. ESO announced the discovery in 2016; the planet's habitability remains uncertain. Proxima/Alpha Centauri is the first target of the Breakthrough Starshot concept.
 - Local: [../references/md/technology_development.md](../references/md/technology_development.md)
-- External: [eso.org/public/news/eso1629](https://www.eso.org/public/news/eso1629/); [breakthroughinitiatives.org/initiative/3](https://breakthroughinitiatives.org/initiative/3)
+- External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [breakthroughinitiatives.org/initiative/3](https://breakthroughinitiatives.org/initiative/3)
 
 [^3] Mauskopf et al., "Technology Development for a Low-Mass Interstellar Communications System" (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Starshot concept uses an Earth-based coherent photon engine to accelerate a lightsail to a fraction of light speed, with the sail carrying its own transmitter. The "seed" payload in this chapter is fictional.
 - Local: [../references/md/technology_development.md](../references/md/technology_development.md)

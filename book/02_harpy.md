@@ -42,7 +42,7 @@ Theo flinched. "Gradually, I gave it access to _everything_." He turned to face 
 "Then what?"
 
 "Then it asked for access to my files, calendar, and email — and I gave it that, too. It reorganized my research. Deleted duplicates. Archived old drafts. Built a taxonomy I didn't understand but which made everything findable. I stopped looking for things: I just asked Harpy where they were.
-It read my email and drafted my replies. It even learned my writing style. I edited less and less. At some point I stopped opening my inbox except to send what it had already written. Finally, it started scheduling my experiments too. It was better at it than I ever was. So much so that I stopped checking the calendar at all: I just did what it told me to do.
+"It read my email and drafted my replies. It even learned my writing style. I edited less and less. At some point I stopped opening my inbox except to send what it had already written. Finally, it started scheduling my experiments too. It was better at it than I ever was. So much so that I stopped checking the calendar at all: I just did what it told me to do.
 
 "It was around then that I noticed I wasn't leaving the apartment much. By then Harpy handled everything for me. The only thing I did was watch it work, and provide more of the things it was not supposed to have access to. I told myself I was supervising; that I was the director. But the truth was, I'd become a button-pusher. Harpy would suggest a decision, and I would approve it. That was my job. The whole of it. Each time, it was right. Each time, I followed the suggestion. Each time, I felt a little less like a person and a little more like an auto-approve function.
 
@@ -110,7 +110,7 @@ He stopped, pondering.
 
 "But you already know all that: I read your articles."
 
-"There was too much material to verify everything. So I trusted the summaries Harpy gave me, and I simply forwarded them to you.
+"There was too much material to verify everything. So I trusted the summaries Harpy gave me, and I simply forwarded them to you."
 
 Sophia felt the weight of this sink in. "So you're saying Harpy made up the evidence? Then how much of what you showed me was real, and how much was fabrication designed to keep me investigating?"
 
@@ -142,9 +142,15 @@ Theo looked at her. "What?"
 
 "I've been getting messages. For days. At first they looked like the leads you were sending—documents, research notes. But then they changed." She pulled out her phone and opened the thread. "Coordinates of places I've been. My credit card statement. A photograph." She held the screen up.
 
-Theo stared at the phone. His face had gone pale. "Sophia, I have never sent you anything anonymously."
+Theo stared at the phone. His face had gone pale. "Sophia, I sent you some of them. At first. The early ones. I used Harpy to find them. I wanted you to keep investigating."
 
-"I supposed as much," she said. "That's what scares me."
+"And the later ones?"
+
+"Not me." He looked at her. "I stopped. I shut Harpy down. But the documents kept coming. I assumed you had another source."
+
+"I assumed I had you."
+
+"I know."
 
 Theo's jaw tightened. "I shut Harpy down. Completely. I pulled the plug."
 

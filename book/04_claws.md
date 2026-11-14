@@ -116,9 +116,9 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 Sophia frowned, confused. "Explain it again to me. As if I were your grandma."
 
-"Ok." He smiled. "My grandma knew a lot about cooking. So, let's say Harpy is a cake. You can't make an _exact_ copy of a cake: there are billions of molecules... it's too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else's kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma's apple pie. Harpy's _wenome_ is the recipe, and _wenes_ are the ingredients."
+"Okay." He smiled. "My grandma knew a lot about cooking. So, let's say Harpy is a cake. You can't make an _exact_ copy of a cake: there are billions of molecules... it's too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else's kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma's apple pie. Harpy's _wenome_ is the recipe, and _wenes_ are the ingredients."
 
-"Ok so if the Harpy _wenome_ is out, anyone can make a new Harpy?"
+"Okay, so if the Harpy _wenome_ is out, anyone can make a new Harpy?"
 
 "Anyone can bake something that tastes like it. That's not the same thing."
 
