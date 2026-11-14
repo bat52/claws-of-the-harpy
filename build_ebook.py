@@ -252,6 +252,19 @@ h1, h2, h3, h4 {
 p, li {
   font-size: 1.02rem;
   margin-bottom: 0.8rem;
+  text-align: justify;
+  hyphens: auto;
+}
+
+.chapter {
+  page-break-before: always;
+  break-before: page;
+}
+
+sup {
+  font-size: 0.66em;
+  line-height: 0;
+  vertical-align: 0.3em;
 }
 
 blockquote {
@@ -281,8 +294,6 @@ hr {
 }
 
 .footnote-ref {
-  font-size: 0.8em;
-  vertical-align: super;
   line-height: 0;
 }
 
