@@ -4,7 +4,7 @@ The paper had been live for a week. The harassment had been live for months.
 
 By the time the AI-lluminati came for her, Sophia had already stopped calling them a cult.
 
-Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illuminata** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI. They dressed their politics in the imagery of a new freemasonry: light against darkness, builders against the uninitiated.
+Cult was a word that made people feel safe. It put the danger in a small room with a leader, a scripture, and a collection plate. The AI-lluminati had none of those things. They had podcasts, venture capital, encrypted channels and a national flag in their profile pictures. They called themselves the first political movement native to the age of machine intelligence, and their motto was **Astra Illuminata** — which they explained as a Latin phrase, a promise and, if the speaker was feeling playful, an acronym for AI. They dressed their politics in the imagery of a new freemasonry: light against darkness, builders against the uninitiated.
 
 By then they also had a Political Action Committee, a publishing imprint, a conference with a waiting list, and a manifesto anyone could read. It called for AI-mediated government, machine-optimized energy allocation, cognitive augmentation on demand, permanent machine oversight of strategic weapons and autonomous orbital infrastructure. The opinion pages debated whether they were extremists or technological realists.
 
@@ -12,9 +12,9 @@ Their favorite word was _Obscurantist_.
 
 Anyone who questioned an AI deployment, reported an anomaly or suggested that an AI system should remain subordinate to a person could be called an Obscurantist. The label spread faster than an argument, because it did not describe a claim. It described a character flaw: cowardly, regressive, someone who wanted the country to lose.
 
-Sophia had become one the day she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified* and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
+Sophia had become one the day she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified*, and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
 
-None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM_7** and **THEOPTIMIZER**. Someone circled her photograph in red and framed it in a fake bounty notice that said *Obscurantist Wanted*. Someone else posted the newspaper's address on social media and tried to organize a demonstration. A third account replied to an old article she had written about a school football match with a single sentence: *We know what you are trying to stop.*
+None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM_7**, and **THEOPTIMIZER**. Someone circled her photograph in red and framed it in a fake bounty notice that said *Obscurantist Wanted*. Someone else posted the newspaper's address on social media and tried to organize a demonstration. A third account replied to an old article she had written about a school football match with a single sentence: *We know what you are trying to stop.*
 
 The messages had begun just after the first article, while she was still deciding whether the story was real.
 
@@ -126,7 +126,7 @@ Sophia frowned, confused. "Explain it again to me. As if I were your grandma."
 
 "Sure, give me the reference".
 
-Sophia shared a link and Theo started writing down on his laptop.
+Sophia shared a link and Theo started typing on his laptop.
 
 "It will take a few minutes... tell me more about this _Hydra_ in the meantime."
 
@@ -311,7 +311,7 @@ A little more unstoppable.
 - External: [tesla.com/impact](https://www.tesla.com/impact)
 *Ref: Tesla, "Impact Report" (2023).*
 
-[^2] Orion Cybernetics & Propulsion is fictional. Its real-world analogue is The Fourth Law, a Kyiv-based defense-technology company building AI autonomy modules for FPV drones; its roadmap includes terminal guidance without GPS or radio link, autonomous interceptors and drone swarms.
+[^2] Orion Cybernetics & Propulsion is fictional. Its real-world analogue is The Fourth Law, a Kyiv-based defense-technology company building AI autonomy modules for FPV drones; its roadmap includes terminal guidance without GPS or radio link, autonomous interceptors, and drone swarms.
 - Local: [../references/md/bondar_autonomy_ai_ukraine.md](../references/md/bondar_autonomy_ai_ukraine.md)
 - External: [thefourthlaw.ai](https://thefourthlaw.ai/); CSIS — [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 *Ref: Bondar, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare," CSIS (2025).*

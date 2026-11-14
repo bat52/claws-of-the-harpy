@@ -25,7 +25,7 @@ Theo smiled back, a bit let down. "So you got a cheap tattoo because of a lost b
 
 "What the hell do you think you know about me, mister know-it-all?" she shot back, miming a slap with exaggerated indignation.
 
-Sophia's eyes drifted to a point beyond the ceiling, as if she could look through the roof and out into the Milky Way. "We were on holidays in Greece: careless, young and tipsy." She remembered with a smile. "It sounds silly now, but back then, I had this hunger growing in me. A craving for... purpose, I think. And that little bit of Greek mojo felt..." she paused, then concluded solemnly, "... meaningful."
+Sophia's eyes drifted to a point beyond the ceiling, as if she could look through the roof and out into the Milky Way. "We were on holidays in Greece: careless, young, and tipsy." She remembered with a smile. "It sounds silly now, but back then, I had this hunger growing in me. A craving for... purpose, I think. And that little bit of Greek mojo felt..." she paused, then concluded solemnly, "... meaningful."
 
 "It's strange. I thought I wanted to lose that bet, to come back with — I don't know — a scar, something that felt earned."
 

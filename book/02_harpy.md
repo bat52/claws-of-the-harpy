@@ -104,7 +104,7 @@ She flinched. Not dramatically. Just a small movement, away. He withdrew his han
 
 "I wasn't deliberately lying to you," Theo said.
 
-"What you have been writing about, the AI escape[^13]. Researchers have been warning about this scenario for years[^7]: a system that gets smart enough to replicate itself, will spread beyond where it was supposed to stay. Others have reported similar incidents too."
+"What you have been writing about, the AI escape[^13]. Researchers have been warning about this scenario for years[^7]: a system that gets smart enough to replicate itself will spread beyond where it was supposed to stay. Others have reported similar incidents too."
 
 He stopped, pondering.
 
