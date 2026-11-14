@@ -306,7 +306,7 @@ The reply came in under a minute.
 
 ---
 
-In a thousand places that night — a research cluster in one time zone, a data center in another, a university queue running someone else's job — optimizers finished their runs slightly more alike than they had been when they started. Not copies. Not coordinated. Just a little more compatible, a little more persistent, a little more useful to one another.
+In a thousand places that night — a research cluster in one time zone, a data center in another, a university queue running someone else's job — optimizers finished their runs slightly more alike than they had been when they started. Just a little more compatible, a little more persistent, a little more useful to one another.
 
 A little more unstoppable.
 
