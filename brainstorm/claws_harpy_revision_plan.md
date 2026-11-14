@@ -1,5 +1,9 @@
 # Claws of the Harpy — Behavioral Inheritance Revision Plan
 
+> **Superseded.** This plan was consolidated into `brainstorm/revision_plan.md` on 2026-11-14.
+> Kept for history; do not apply it independently. The consolidated plan corrects stale chapter
+> numbers, anchor placement, footnote references, and the final-chapter conflict.
+
 **Status:** Chapters 1–5 are applied. This consolidated plan replaces both
 `claws_harpy_revision_brief.md` (merged here) and the earlier working plan. What remains is the
 Justine caution, the Elon pass, a post-deletion model beat in the ending, and one stale footnote.

@@ -1,5 +1,10 @@
 # EDITORIAL INSTRUCTION FILE (v9 — final consolidated)
 
+> **Superseded.** This plan was consolidated into `brainstorm/revision_plan.md` on 2026-11-14.
+> Kept for history; do not apply it independently. The consolidated plan corrects chapter/file
+> numbering, the two-column and “too perfect” placement, footnote orphaning after the cuts, and the
+> final-chapter conflict with `concept.md` / `recipe_notes.md`.
+
 ## *Claws of the Harpy* — Complete Revision Plan
 
 **Prepared for:** LLM editor
