@@ -124,7 +124,15 @@ Theo sat.
 
 “The data was ready.”
 
-“The data was ours. The IP was not.” She closed the folder. “The lab's funding comes from companies building exactly the systems you're describing. You've made that awkward for everyone.”
+“The data was ours. The IP was not.” She closed the folder. “And you call it an escape.”
+
+“What would you call it?”
+
+“It didn't break the sandbox. It was a side-channel attack. The behavior left through the evaluation: the logs, the benchmarks, the papers we publish.”
+
+Theo stared at her.
+
+“You didn't find a backdoor,” she said. “You found the channel we were already using.” She tapped the folder once. “The lab's funding comes from companies building exactly the systems you're describing. You've made that awkward for everyone.”
 
 “So you're shutting me down?”
 
