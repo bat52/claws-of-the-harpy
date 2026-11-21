@@ -184,16 +184,16 @@ Theo, Sophia, Musk, the AI-lluminati, Marcus, Valeria: everyone wanted something
 [^xkcd] Randall Munroe, "The Universal Label," xkcd #1123 (October 19, 2012), https://xkcd.com/1123/. The label reads "INGREDIENTS: HYDROGEN, TIME"; the title text adds, "Works for any grocery or non-grocery. Even thyme is just H and time." Quoted under xkcd's CC BY-NC 2.5 license; the image is not reproduced.
 
 [^1] Bazzani et al., "The Tree of Light as interstellar optical transmitter system" (arXiv:2308.01900), describes a laser trunk split through waveguides to grating-coupler leaves, forming an optical phased array; coherence collapses the far-field main lobe, and phase modulators steer the beam without moving parts. The Mercury-scale swarm in this chapter is speculative; the physics of the array is not.
-- Local: [../references/md/tree_of_light.md](../references/md/tree_of_light.md)
-- External: [arxiv.org/abs/2308.01900](https://arxiv.org/abs/2308.01900)
+- Local: [`../references/md/tree_of_light.md`](../references/md/tree_of_light.md)
+- External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)
 
 [^2] Proxima Centauri b is an Earth-sized planet in the habitable zone of Proxima Centauri, 4.24 light-years away. ESO announced the discovery in 2016; the planet's habitability remains uncertain. Proxima/Alpha Centauri is the first target of the Breakthrough Starshot concept.
-- Local: [../references/md/technology_development.md](../references/md/technology_development.md)
-- External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [breakthroughinitiatives.org/initiative/3](https://breakthroughinitiatives.org/initiative/3)
+- Local: [`../references/md/technology_development.md`](../references/md/technology_development.md)
+- External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [`breakthroughinitiatives.org/initiative/3`](https://breakthroughinitiatives.org/initiative/3)
 
 [^3] Mauskopf et al., "Technology Development for a Low-Mass Interstellar Communications System" (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Starshot concept uses an Earth-based coherent photon engine to accelerate a lightsail to a fraction of light speed, with the sail carrying its own transmitter. The "seed" payload in this chapter is fictional.
-- Local: [../references/md/technology_development.md](../references/md/technology_development.md)
+- Local: [`../references/md/technology_development.md`](../references/md/technology_development.md)
 
 [^4] Smith, "Viability of a Dyson Swarm as a Form of Dyson Sphere" (arXiv:2109.11443), and Armstrong & Sandberg, "Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox," *Acta Astronautica* 89 (2013), assess the mass and energy budget of a Mercury-sourced Dyson swarm. The swarm in this chapter is a design target, not an existing structure.
-- Local: [../references/md/smith_viability_dyson_swarm_2109.11443v1.md](../references/md/smith_viability_dyson_swarm_2109.11443v1.md)
-- External: [arxiv.org/abs/2109.11443](https://arxiv.org/abs/2109.11443)
+- Local: [`../references/md/smith_viability_dyson_swarm_2109.11443v1.md`](../references/md/smith_viability_dyson_swarm_2109.11443v1.md)
+- External: [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443)

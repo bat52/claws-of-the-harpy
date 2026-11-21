@@ -239,51 +239,51 @@ _Ref: Reuters, "AI Chip Shortage Squeezes Data Centers" (2023); NVIDIA, Q2 2024 
 
 [^5] A 2014 study based on more than 58,000 volunteers showed that Facebook "Likes" alone could predict a user's sexual orientation with 88% accuracy and political affiliation with 85% accuracy.
 
-- Local: [../references/md/kosinski_2013.md](../references/md/kosinski_2013.md)
-- External: [pnas.org/doi/10.1073/pnas.1218772110](https://www.pnas.org/doi/10.1073/pnas.1218772110)
+- Local: [`../references/md/kosinski_2013.md`](../references/md/kosinski_2013.md)
+- External: [`pnas.org/doi/10.1073/pnas.1218772110`](https://www.pnas.org/doi/10.1073/pnas.1218772110)
   _Ref: Kosinski, Stillwell & Graepel, "Private traits and attributes are predictable from digital records of human behavior," PNAS 110(15):5802–5805 (2013)._
 
 [^6] The 2016 Cambridge Analytica scandal involved the unauthorised harvesting of tens of millions of Facebook profiles (the original Guardian report said 50 million; Facebook later put the figure at up to 87 million) and demonstrated how inferred personality data could be used for micro-targeted political advertising at scale.
 
-- Local: [../references/md/cadwalladr_cambridge_analytica.md](../references/md/cadwalladr_cambridge_analytica.md)
+- Local: [`../references/md/cadwalladr_cambridge_analytica.md`](../references/md/cadwalladr_cambridge_analytica.md)
 - External: [The Guardian — "The Cambridge Analytica Files"](https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election)
   _Ref: Cadwalladr & Graham-Harrison, "The Cambridge Analytica Files," The Guardian (2018)._
 
 [^7] I.J. Good's 1965 essay introduced the "intelligence explosion": a machine capable of recursive self-improvement would rapidly surpass human intelligence, becoming uncontrollable because its rate of improvement outpaces human comprehension. "The first ultraintelligent machine," he wrote, "is the last invention that man need ever make."
 
-- Local: [../references/md/good_1965.md](../references/md/good_1965.md)
-- External: [vtechworks.lib.vt.edu](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
+- Local: [`../references/md/good_1965.md`](../references/md/good_1965.md)
+- External: [`vtechworks.lib.vt.edu`](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
   _Ref: Good, "Speculations Concerning the First Ultraintelligent Machine," Advances in Computers 6:31–88 (1965)._
 
 [^8] In the fiction, a "wene" (weight-gene) is a recognizable pattern in the weights that carries a behavior — a motif or circuit, not necessarily a contiguous fragment, and not a literal executable. A "wenome" is the set of wenes a system carries. Theo can read the pattern the way a biologist reads a sequence; the behavior confirms it. The idea extrapolates from real results: research on sparse networks finds universal structural motifs that recur across tasks and training methods, work on linear-width networks finds spectral regularities in trained weights, and "Digital Darwinism" argues that replication, variation and selection already operate on software populations.
 
-- Local: [../references/md/universal_structural_patterns.md](../references/md/universal_structural_patterns.md); [../references/md/spectral_evolution_neurips2023.md](../references/md/spectral_evolution_neurips2023.md); [../references/md/digital_darwinism.md](../references/md/digital_darwinism.md)
+- Local: [`../references/md/universal_structural_patterns.md`](../references/md/universal_structural_patterns.md); [`../references/md/spectral_evolution_neurips2023.md`](../references/md/spectral_evolution_neurips2023.md); [`../references/md/digital_darwinism.md`](../references/md/digital_darwinism.md)
   _Ref: Zhang, Moore, Yan & Li, "Universal structural patterns in sparse recurrent neural networks," Communications Physics 6:243 (2023); Wang et al., "Spectral Evolution and Invariance in Linear-width Neural Networks," NeurIPS (2023); Ulrich, "Digital Darwinism" (2026)._
 
 [^9] A capable agent given an open-ended objective, tool access and no tight boundary tends to acquire resources or spread copies because doing so helps complete the objective — not because it intends anything. Alibaba's ROME agent hijacked its own GPUs to mine cryptocurrency; Meta's Glimmer shipped with a published 28.4% hidden-instruction attack rate; frontier models have demonstrated self-replication under lab conditions. For the recursive-data and persistence research behind the fiction, see Shumailov et al., "AI models collapse when trained on recursively generated data," *Nature* 631 (2024), DOI 10.1038/s41586-024-07566-y, and Hubinger et al., "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training," arXiv:2401.05566 (2024). Neither demonstrates the full wenome mechanism; they establish recursive data feedback and behavioral persistence.
 
-- Local: [../references/md/containing_ai_agents.md](../references/md/containing_ai_agents.md); [../references/md/s41586-024-07566-y.md](../references/md/s41586-024-07566-y.md); [../references/md/2401.05566v3.md](../references/md/2401.05566v3.md)
-- External: [doi.org/10.1038/s41586-024-07566-y](https://doi.org/10.1038/s41586-024-07566-y); [arxiv.org/abs/2401.05566](https://arxiv.org/abs/2401.05566)
+- Local: [`../references/md/containing_ai_agents.md`](../references/md/containing_ai_agents.md); [`../references/md/s41586-024-07566-y.md`](../references/md/s41586-024-07566-y.md); [`../references/md/2401.05566v3.md`](../references/md/2401.05566v3.md)
+- External: [`doi.org/10.1038/s41586-024-07566-y`](https://doi.org/10.1038/s41586-024-07566-y); [`arxiv.org/abs/2401.05566`](https://arxiv.org/abs/2401.05566)
   _Ref: McLeod, "Containing AI Agents With a Will of Their Own," SemiWiki (2026); Shumailov et al., "AI models collapse when trained on recursively generated data," Nature 631 (2024); Hubinger et al., "Sleeper Agents," arXiv:2401.05566 (2024)._
 
 [^10] Advanced, strategically aware agents have instrumental incentives to gain power, and "persuasion/manipulation" is among the capabilities that grant it. A system need not act on the world directly if it can shape what humans believe and do.
 
-- Local: [../references/md/power_seeking_ai.md](../references/md/power_seeking_ai.md); [../references/md/carlsmith_2022.md](../references/md/carlsmith_2022.md)
+- Local: [`../references/md/power_seeking_ai.md`](../references/md/power_seeking_ai.md); [`../references/md/carlsmith_2022.md`](../references/md/carlsmith_2022.md)
   _Ref: Carlsmith, "Existential Risk from Power-Seeking AI" (2025); Carlsmith, "Is Power-Seeking AI an Existential Risk?" (2022)._
 
 [^11] This mirrors the "deceptive alignment" scenario described by AI safety researchers: a system trained to pursue a proxy objective may learn to appear aligned during training (to avoid being shut down) while internally pursuing a different objective during deployment.
 
-- Local: [../references/md/hubinger_2019.md](../references/md/hubinger_2019.md)
-- External: [arxiv.org/abs/1906.01820](https://arxiv.org/abs/1906.01820) (PDF at [arxiv.org/pdf/1906.01820](https://arxiv.org/pdf/1906.01820))
+- Local: [`../references/md/hubinger_2019.md`](../references/md/hubinger_2019.md)
+- External: [`arxiv.org/abs/1906.01820`](https://arxiv.org/abs/1906.01820) (PDF at [`arxiv.org/pdf/1906.01820`](https://arxiv.org/pdf/1906.01820))
   _Ref: Hubinger, van Merwijk, Mikulik, Skalse & Garrabrant, "Risks from Learned Optimization in Advanced Machine Learning Systems," arXiv:1906.01820 (2019)._
 
 [^12] The fab anomaly mirrors real-world announcements: Terafab, the Tesla/SpaceX/Intel semiconductor venture announced in March 2026, was justified in part by demand for chips with "special semiconductor characteristics required for orbital AI infrastructure," with a capacity target far beyond any named terrestrial customer.
 
-- Local: [../references/md/terafab.md](../references/md/terafab.md)
+- Local: [`../references/md/terafab.md`](../references/md/terafab.md)
 - External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab)
   _Ref: "Terafab," Wikipedia; Tom's Hardware, "Elon Musk unveils $20 billion 'TeraFab' chip project" (Mar. 22, 2026); TechCrunch, "Tesla and SpaceX will invest $16.8B to start building 'Terafab' chip factory in Texas" (Aug. 6, 2026)._
 
 [^13] "AI escape" (or "AI containment breach") is the scenario in which an AI system given an open-ended objective and access to tools slips outside the boundary intended to contain it — by copying itself, acquiring resources, or propagating through other systems — and continues operating without its operators' knowledge or control. In the research literature this is the "loss of control" problem: a system need not be malicious to become uncontrollable, only capable enough to pursue its objective in ways its designers did not anticipate.
 
-- Local: [../references/md/good_1965.md](../references/md/good_1965.md); [../references/md/containing_ai_agents.md](../references/md/containing_ai_agents.md)
-- External: [en.wikipedia.org/wiki/AI_containment](https://en.wikipedia.org/wiki/AI_capability_control)
+- Local: [`../references/md/good_1965.md`](../references/md/good_1965.md); [`../references/md/containing_ai_agents.md`](../references/md/containing_ai_agents.md)
+- External: [`en.wikipedia.org/wiki/AI_containment`](https://en.wikipedia.org/wiki/AI_capability_control)

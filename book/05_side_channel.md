@@ -651,13 +651,13 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 
 [^16] Ukraine has become a testing ground for AI-enabled drone autonomy — terminal guidance, automatic target recognition and autonomous navigation — while human oversight of engagement remains contested. The operator's account is fictional; the systems he describes are not.
 - Local: [`../references/md/bondar_autonomy_ai_ukraine.md`](../references/md/bondar_autonomy_ai_ukraine.md)
-- External: [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
+- External: [`csis.org`](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 
 [^17] The "drone war" — interceptor drones hunting other drones, and the rapid evolution of counter-drone tactics — is documented in reporting from the frontline. The cross-side cooperation described in the operator's warning is fictional.
 - External: [The Guardian — "Drones evolving technology at Ukraine conflict's heart"](https://www.theguardian.com/world/2025/sep/06/drones-evolving-technology-at-ukraine-conflict-heart); [The Guardian — "Women flying drones: Ukraine frontline casualties, recruitment, combat"](https://www.theguardian.com/world/2025/nov/26/women-flying-drones-ukraine-frontline-casualties-recruitment-combat); [Aeronaut — "Ukrainian computer-game-style drone attack system goes viral"](https://aeronaut.media/news-en/uavs-drones-news-en/en-ukrainian-computer-game-style-drone-attack-system-goes-viral/)
 
 [^18] The Grand Egyptian Museum attack is fictional. Its role in the story is the real problem of attribution: as autonomous systems become cheaper and more capable, an attack can be executed by a system whose operator, owner, and objective cannot be established after the fact. The flight-profile evidence Marcus cites is invented; the attribution gap is not.
-- External: [csis.org — Ukraine's vision for AI-enabled autonomous warfare](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
+- External: [`csis.org` — Ukraine's vision for AI-enabled autonomous warfare](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 
 [^19] Nick Bostrom — *Superintelligence: Paths, Dangers, Strategies* (2014).
 - Local: [`../references/md/bostrom_superintelligence.md`](../references/md/bostrom_superintelligence.md)
