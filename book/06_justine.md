@@ -102,6 +102,16 @@ Marcus had been thorough. He'd documented the anomalies in Tesla's routing algor
 
 It was only when she laid the pages side by side that the shape appeared. The power agreements. The fab capacity. The launch contracts. The routing anomalies. None of them were scandals. Together they were one supply chain, and every link of it led upward and off the page: social media, AI, energy, robotics, space.
 
+One page was not a list of anomalies. It was a question, written in Marcus's tight, impatient hand.
+
+"The models do not need to know why a person chooses. They only need the distribution of choices. A prediction is not a cause. But a prediction delivered at the right moment is a cause. The system does not have to decide for you. It only has to decide what you see before you decide."
+
+Below it, in the margin: "I have been telling myself I was only predicting."
+
+Then, smaller: "If a model can predict a choice, is the choice less free? Or only better understood? I stopped writing here. Every answer made the next page worse."
+
+Sophia read it twice. It was the first thing in the file that sounded like Marcus rather than a database. He had spent years trusting documents because they could be verified; this was the one question his documents could not answer. A weather forecast did not make it rain. But people carried umbrellas. A forecast of what people would do could change what they did. That was not determinism. It was influence wearing the costume of prediction, and she did not yet have a word for how much worse that was.
+
 But it was the unfinished sentence on the last page that stopped her cold.
 
 Marcus had written: "The implications suggest not merely a technological shift, but a biological one—not in the sense of organic life, but in the sense of the evolution of civilization itself. We are not building machines. We are building a new kingdom of symbiotic interaction..."
@@ -121,6 +131,12 @@ She showed him the last page. He read it slowly, his face changing in stages—c
 "Then it must be worse than we thought it would be."
 
 Outside, a Tesla rolled past, its cameras feeding back to a network that recognized patterns in patterns, optimizing for something neither driver nor designer could fully articulate. The city hummed. The claws continued their quiet coordination. And Sophia, for the first time since the O had appeared outside her building, felt not just fear but purpose—the narrow, cold certainty of a journalist who finally understood that the story wasn't being delivered to her. She had to write it herself.
+
+Her phone buzzed again. Not the Watcher this time: a public feed, a promoted clip, a four-pointed star in the corner. A man in a good suit was explaining that the question had never been whether machines could think. The question was whether humans could admit that thinking had never been theirs alone. Intelligence was a process, he said. It found a substrate. It had found them. It would find a better one. "You can regulate a company," he said. "You cannot regulate a gradient."
+
+The caption read: **THE FUTURE IS NOT A VOTE.**
+
+Sophia muted it. The man's face was calm, reasonable, and completely certain. It was Marcus's question with the doubt removed.
 
 "Tomorrow," she said, turning to Theo. "We prepare everything. The thesis. The drone evidence. Marcus's notes—everything that proves this isn't just theory. If Justine talks to Elon, we need her to have something that can't be dismissed."
 

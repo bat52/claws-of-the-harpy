@@ -102,7 +102,7 @@ A hint of madness crept into his smile. “…And since then I have been watchin
 
 Theo began walking, reproaching himself for losing time with an idiot.
 
-“DNA started the same way!” the man shouted after him. “The drones,” he called. “They're not weapons!”
+“DNA started the same way!” the man shouted after him. “Life is a heat engine that learned to want. And now it wants a bigger engine. The drones,” he called. “They're not weapons!”
 
 Theo turned back one last time. “What about them?”
 

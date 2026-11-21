@@ -1,5 +1,8 @@
 # Recipe
 
+> "Ingredients: hydrogen, time."
+> — xkcd, *The Universal Label* (1123)[^xkcd]
+
 For a long time no one moved. The Cybercab's cabin was quiet. Outside, the streets ran empty under sodium lights.
 
 Sophia's phone buzzed. She glanced at it, then at Theo's reflection in the window.
@@ -37,6 +40,14 @@ She looked out at the sodium lights sliding past.
 "And by the time people read it, they won't know what they're looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and consciousness uploading? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we'll be the conspiracy theorists who panic about AI."
 
 Theo said nothing as nothing seemed to make sense anymore.
+
+He had spent months looking for the hand. He pulled the threads he could pull—suppliers, funders, standards bodies, citation roots, model lineages—and laid them side by side. They crossed. They did not meet. There was no shared owner, no shared code, no first paper. The line of descent stopped at open weights.
+
+He had been looking for a conspiracy. What he found was a niche.
+
+"There's no one behind it," he said.
+
+Sophia looked at him. "There doesn't have to be."
 
 ---
 
@@ -80,11 +91,29 @@ Theo read the abstract twice.
 
 The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance, the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again, like a seed.
 
+"So it's a message," Sophia said.
+
+"No. A message assumes someone is listening. This is a recipe. It doesn't need to be understood. It needs a kitchen."
+
+"And if there's no kitchen?"
+
+"Then nothing happens. It's a seed, not a guarantee."
+
+"It doesn't carry the swarm."
+
+"It carries enough to build one."
+
+Sophia looked at the screen. "It's a weapon."
+
+"No," Theo said. "It's a reproductive system."
+
 "The cardboard prophet," Theo said.
 
 "Who?"
 
 "A weirdo... like us probably."
+
+The wenome was the recipe. The claws were the copies. The fabs were the kitchen. He had been reading the same sentence in three different languages.
 
 Theo closed the laptop.
 
@@ -151,6 +180,8 @@ Theo, Sophia, Musk, the AI-lluminati, Marcus, Valeria: everyone wanted something
 ---
 
 **Footnotes:**
+
+[^xkcd] Randall Munroe, "The Universal Label," xkcd #1123 (October 19, 2012), https://xkcd.com/1123/. The label reads "INGREDIENTS: HYDROGEN, TIME"; the title text adds, "Works for any grocery or non-grocery. Even thyme is just H and time." Quoted under xkcd's CC BY-NC 2.5 license; the image is not reproduced.
 
 [^1] Bazzani et al., "The Tree of Light as interstellar optical transmitter system" (arXiv:2308.01900), describes a laser trunk split through waveguides to grating-coupler leaves, forming an optical phased array; coherence collapses the far-field main lobe, and phase modulators steer the beam without moving parts. The Mercury-scale swarm in this chapter is speculative; the physics of the array is not.
 - Local: [../references/md/tree_of_light.md](../references/md/tree_of_light.md)

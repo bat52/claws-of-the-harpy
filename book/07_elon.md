@@ -125,6 +125,12 @@ Theo thought he looked like a mash-up of Professor Xavier and Magneto, but said 
 
 "Aha! Right. Brilliant... so funny!" Elon laughed at no one, his eyes still flicking for what felt like a long minute but could not have been more than a few seconds. Then he lifted the helmet off, and a grin split his face.
 
+"You know what your thesis is missing?" Elon said. "A sense of scale. AI makes everyone feel like a psychohistorian. Give a man a model that predicts a few million decisions and suddenly he thinks he's discovered the mathematics of history.[^18]"
+
+Theo did not laugh. Sophia did, once, and then stopped.
+
+"It's a joke," Elon said. "Mostly."
+
 "So you're afraid of self-replicating little weenies spreading around. Sounds like your parents forgot to tell you how we make babies."
 
 "I called them wenes," Theo protested. "Weight-genes. It's from Dawkins—*The Selfish Gene*."
@@ -196,6 +202,8 @@ Elon smiled. "Ask the patents."
 Elon held his gaze for a beat, without really answering. The beat was the answer. Then he moved on.
 
 He paused, then added with something like wonder: "Deep Thought, my AI, figured that out before I did. In 2023, right after xAI went live, it started running trajectory optimizations. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself. And I realized... Mars is a romantic myth. Mercury is an engineering solution."
+
+"Life might be a thermodynamic accident," Elon said. "A way for a warm, noisy universe to dump heat faster.[^19] The universe has been building the swarm since the first stars. We're just the part that learned to assemble it."
 
 Justine's voice cut through from California: "Don't you see you lost control, E?"
 
@@ -597,3 +605,9 @@ A complementary treatment of the physics of megastructure construction around st
 - Local: [../references/md/semiconductor_manufacturing_space.md](../references/md/semiconductor_manufacturing_space.md)
 - External: [NASA — The Benefits of Semiconductor Manufacturing in LEO for Terrestrial Use](https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/); [Space Forge — In-Space Growth](https://www.spaceforge.com/in-space-growth); [SpaceNews — Space Forge and United Semiconductors](https://spacenews.com/space-forge-and-united-semiconductors-to-collaborate-on-space-based-semiconductor-manufacturing/)
 *Ref: NASA, "Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use" (Nov. 2023); SpaceNews, Debra Werner (Sept. 24, 2025); Scientific American, "The Push to Make Semiconductors in Space Just Took a Serious Leap Forward" (Dec. 31, 2025).*
+
+[^18] Isaac Asimov's *Foundation* cycle — stories published in *Astounding Science Fiction*, 1942–1944, collected as *Foundation* (Gnome Press, 1951) — imagines "psychohistory," a fictional statistical science that predicts the behavior of large populations but not individuals. Elon's comparison is an analogy, not a claim that history is mathematically predictable or that prediction equals control.
+
+[^19] Jeremy L. England's "dissipative adaptation" hypothesis; see "Dissipative adaptation in driven self-assembly," *Nature Nanotechnology* 10, 919–923 (2015), DOI 10.1038/nnano.2015.250, and "Statistical physics of self-replication," *Journal of Chemical Physics* 139, 121923 (2013), DOI 10.1063/1.4818538. England presents dissipative adaptation as a speculative mechanism for driven many-body systems; it does not establish that life, intelligence, or technological expansion is inevitable.
+- Local: [../references/md/nnano.2015.250.md](../references/md/nnano.2015.250.md); [../references/md/1209.1179v1.md](../references/md/1209.1179v1.md)
+- External: [doi.org/10.1038/nnano.2015.250](https://doi.org/10.1038/nnano.2015.250); [doi.org/10.1063/1.4818538](https://doi.org/10.1063/1.4818538)
