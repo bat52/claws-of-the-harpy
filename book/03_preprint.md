@@ -125,7 +125,7 @@ The message from the Source had been sitting in her inbox since the morning the 
 
 It was not a document this time. It was a link, and one line: *You should read what he published.*
 
-She opened it at her desk, with the newsroom emptying around her. The arXiv page was white and plain. The title was the one from his thesis. The author was Theo Hayek.
+She opened it at her desk, with the newsroom emptying around her. The arXiv page was white and plain. The title was _Inheritance Without Contact: Convergent Behavioral Signatures in Independently Trained AI Systems_, from Theophile Hayek.
 
 She read the abstract twice. Most of it was mathematics she had to take on trust. But the parts she understood were scary enough. Then she read the methods section, which was four lines long and said the operational details had been withheld.
 
