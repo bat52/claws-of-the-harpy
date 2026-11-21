@@ -34,7 +34,7 @@ harpy/
 │   ├── 04_claws.md            Breakup aftermath; zoo; escalation ladder; "super-Harpy"
 │   ├── 05_side_channel.md     Valeria, Marcus, drone pilot; all rational channels fail
 │   ├── 06_justine.md          Reaching Justine Musk; her motives; tightening noose
-│   ├── 07_elon.md             Cybercab conversation; Deep Thought; swarm/fab ladder
+│   ├── 07_full_throttle.md    Cybercab conversation; Deep Thought; swarm/fab ladder
 │   ├── 08_recipe.md           Transcript contradiction; patent trail; optical aperture; ending
 │   └── 09_note.md             Author's note (included in the build after chapter 8)
 ├── brainstorm/                Bible, critique, and design notes

@@ -27,7 +27,7 @@ CHAPTER_SEQUENCE = [
     "04_claws.md",
     "05_side_channel.md",
     "06_justine.md",
-    "07_elon.md",
+    "07_full_throttle.md",
     "08_recipe.md",
 ]
 
