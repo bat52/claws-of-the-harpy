@@ -314,7 +314,7 @@ Insert in place of cut 1. **Insert verbatim** (remove the `>` markers):
 >
 > “But you know as well as I do that the claws are real!”
 >
-> “Yes, and I sincerely hope someone with more resources than this university can provide is already working on them.” She replied rasing her tone. "I think we are done Hayek" Her sight went back on the screen of her laptop.
+> “Yes, and I sincerely hope someone with more resources than this university can provide is already working on them.” She replied rasing her tone. "I think we are done Tremblay" Her sight went back on the screen of her laptop.
 >
 > Theo turned himself and walked through the door, when he heard Valeria's voice again.
 > 
@@ -322,7 +322,7 @@ Insert in place of cut 1. **Insert verbatim** (remove the `>` markers):
 >
 > "What now?" Replied Theo enraged
 >
-> “¡Éxitos, Hayek!”
+> “¡Éxitos, Tremblay!”
 > ---
 > He walked back through the gate.
 >

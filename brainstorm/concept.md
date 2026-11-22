@@ -149,7 +149,7 @@ However Elon is inaccessible. Sophia thinks of contacting his daughter Vivian Je
 
 | Character           | Function                                                              |
 | ----------------    | --------------------------------------------------------------------- |
-| **Theo Hayek**      | PhD Student; technical skepticism; follows evidence                   |
+| **Theo Tremblay**   | PhD Student; technical skepticism; follows evidence                   |
 | **Sophia Bennet**   | Intellectual counterpart; recognizes systemic implications            |
 | **Valeria Fortuna** | University professor; computing security; confirms technical claim    |
 | **Marcus Cole**     | Journalist; former colleague of Sophia                                |
@@ -231,9 +231,9 @@ This creates deliberate ambiguity:
 - Is Elon independently pursuing the same conclusion?
 - Or has the distinction ceased to matter?
 
-### Theo Hayek
+### Theo Tremblay
 
-Theo is a PhD student in economics. He is investigating whether it is possible to predict market using AI.
+Théophile Tremblay — Theo in ordinary use — is a PhD student in economics. He is investigating whether it is possible to predict market using AI. The surname gives him a French-Canadian/Québécois family background; treat it as quiet biography, not a subplot. The manuscript does not establish his birthplace, upbringing, citizenship, or French fluency.
 
 His investigation gradually reveals that several apparently unrelated systems form a coherent strategic pattern.
 
@@ -347,6 +347,15 @@ But he will not publish it. He joined the AI-lluminati as an insider for researc
 His years covering the war leave him with one remaining contact: a Ukrainian drone operator who has encountered the phenomenon directly. Marcus is the bridge from the evidence nobody can publish to the experience nobody can ignore.
 
 His notes are the first substantial entry point for the free-will/determinism theme. The fragment is empirical and personal, not a metaphysical treatise. It ties to his surveillance of Sophia and his guilt: "I have been telling myself I was only predicting." Do not retrofit him into a mouthpiece for claims his work does not support.
+
+## Names and geography
+
+- **Preprint byline:** The English-language arXiv paper carries the unaccented academic spelling **Theophile Tremblay**. Sophia's discovery of it in *Preprint* is the planned reveal: she knows him as Theo and recognizes the contraction. Keep the moment understated.
+- **Shared home region:** Deliberately unidentified. The only current hint is Sophia's employer, the *Piedmont Post*. The US–Canada border region, particularly Lake Champlain / northern New York with **Plattsburgh** as one candidate, is a possible direction, not canon. Do not insert a town or rewrite established logistics without an explicit decision.
+- **Sophia's semester:** **Queen's University, Kingston, Ontario** is established. Kingston is a multi-hour road journey involving a border crossing from the Plattsburgh area; do not describe it as a local or commutable campus. Keep the reason for the semester plausible and already supported.
+- **Newspaper:** Keep ***The Piedmont Post***. ***The North Country Post*** is recorded only as a fallback name if a northern New York setting is eventually chosen. Do not force the setting to fit the current name or invent a justification for it.
+
+Before changing any location, map established universities, travel times, jobs, and family locations so the chronology and border crossings remain consistent.
 
 ## The happy ending problem
 

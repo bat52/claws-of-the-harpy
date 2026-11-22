@@ -148,7 +148,7 @@ Theo turned and walked through the door when he heard Valeria's voice again.
 
 “What now?” Theo said, enraged.
 
-“¡Éxitos, Hayek!”
+“¡Éxitos, Tremblay!”
 
 ---
 

@@ -4,7 +4,7 @@ She called the number. The first ring made her stomach tighten. The second made 
 
 Then a voice said, "Yes?" Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
-Sophia exchanged a glance with Theo. "Ms. Musk? This is Sophia Bennet and Theo Hayek. I'm a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband's activities that may pose an existential risk—not just to him, but to everyone."
+Sophia exchanged a glance with Theo. "Ms. Musk? This is Sophia Bennet and Theo Tremblay. I'm a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband's activities that may pose an existential risk—not just to him, but to everyone."
 
 There was a pause long enough to make Sophia wonder if Justine had hung up. Then: "You're not the first to say that. You won't be the last. What makes you think I'd believe you?"
 
