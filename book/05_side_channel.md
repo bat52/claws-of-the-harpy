@@ -1,5 +1,12 @@
 # Side-Channel
 
+> Mirrors on the ceiling, the pink champagne on ice
+> And she said, "We are all just prisoners here of our own device"
+> ...
+> "Relax," said the night man, "We are programmed to receive
+> You can check out any time you like, but you can never leave"
+> - The Eagles, "Hotel California"
+
 “Who can help us?”
 
 Theo had been staring at the screen for so long that Sophia thought he had fallen asleep.

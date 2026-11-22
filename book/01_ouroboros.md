@@ -1,5 +1,13 @@
 # Ouroboros
 
+> The word is about, there's something evolving
+> Whatever may come, the world keeps revolving
+> They say the next big thing is here
+> That the revolution's near
+> But to me it seems quite clear
+> That it's all just a little bit of history repeating
+> - Propellerheads feat. Shirley Bassey, "History Repeating"
+
 Theo lingered in a long‑sought complacency, marveling at the absurd, unlikely sequence of events that had brought him there. How was that even possible? He couldn't say.
 
 Sophia slept, squeezing him against the backrest of the couch. Her breathing was even and punctuated by a soft snore. A strand of her hair slipped aside, revealing an intricate tattoo on the back of her left shoulder: two intertwined snakes devouring each other's tails and forming an infinite sign. Without thinking, he followed the pattern of the snakes with the tip of his index finger. The contact with her skin gave him a small, guilty thrill.
