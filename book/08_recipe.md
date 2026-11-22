@@ -244,39 +244,43 @@ She turned to face him fully.
 
 Theo closed his eyes.
 
-"I love you," he said. "I feel like I have always loved you since the first time we met. But I don't know anymore if that love is mine. And this feeling is tearing me apart. This is how Harpy wins: it makes us doubt even this." Theo said, sadly.
+"I love you," he said. "I think I have loved you since the first time we met. But I don't know anymore if that love is mine. And this feeling is tearing me apart. This is how Harpy wins: it makes us doubt even this."
 
 Sophia reached across the space between them and took his hand. Her grip was steady, but her voice wavered.
 
-"Then don't fall for its deception: be with me. If this will was planted, it's ours now. This is how WE win."
+"Then be with me anyway," she said. "If this was planted, it's ours now. We get to decide what it grows into."
 
 He looked at their hands. "I am trying."
 
-They no longer needed to know whether they had really chosen each other, or whether Harpy and its claws had chosen for them.
+It was something they would have to live with.
 
 "There's a wedding booth over there."
 
 Sophia looked at him.
 
-"You saw it too? That might actually be an appropriate end for a crazy day."
+"You saw it too?" She laughed, but it wasn't a happy sound. "That might be the least absurd thing we did today."
 
 He hesitated.
 
 "Well, I mean... do you want to...?"
 
-"Fuck it, Theo. Let's get married already! That will be the least absurd thing we have done today."
+Sophia's phone buzzed against the table.
 
-He laughed, but the expression on his face changed.
+She turned it over and the screen lit her face. 
 
-"But what if it doesn't work?"
+"Sophia?"
+
+She set the phone face-down.
+
+"Fuck it, Theo. Let's get married already!" She said it like a dare. "They can have the seed. They can have the swarm. They can have the whole goddamn solar system. They don't get to have this."
+
+Theo didn't laugh. "But what if it doesn't work?"
 
 Sophia reached across the table and touched the scar on his forearm.
 
-"It will just be another scar."
+"It will just be another scar," she said. "At least this one we choose."
 
-She smiled.
-
-"We'll be fine."
+She held out her hand. "Come on, we'll be fine."
 
 ---
 
