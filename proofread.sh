@@ -196,8 +196,11 @@ else
 fi
 
 # Harper's CLI command is `harper-cli lint <file>`.
+# The manuscript uses three ASCII dots "..." for ellipses, so allow both
+# EllipsisLength and UseEllipsisCharacter to stay quiet.
 if HARPER_RESOLVED="$(resolve_bin "$HARPER_BIN")"; then
   HARPER_ARGS=(lint --format compact --no-color --quiet)
+  HARPER_ARGS+=(--ignore EllipsisLength,UseEllipsisCharacter)
   if [[ -f "$HARPER_DICT" ]]; then
     HARPER_ARGS+=(--user-dict-path "$HARPER_DICT")
   fi

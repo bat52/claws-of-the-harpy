@@ -101,6 +101,11 @@ If the executable is not on `PATH`, set `HARPER_BIN` to its full path.
 Harper's language-server/editor integration is a separate option; the script
 uses the CLI.
 
+The manuscript uses three ASCII dots (`...`) for ellipses by house style. The
+script passes `--ignore EllipsisLength,UseEllipsisCharacter` to Harper so those
+rules do not try to convert them to the Unicode ellipsis character. Vale's
+`Microsoft.Ellipses` rule is disabled for the same reason.
+
 ### LanguageTool — second grammar pass
 
 Install Java 17 or later and download the standalone LanguageTool package:

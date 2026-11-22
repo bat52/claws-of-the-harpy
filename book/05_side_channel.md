@@ -80,13 +80,13 @@ Theo frowned. “How do you know?”
 
 The man stood. “I have seen the signs too. They are everywhere. Their minds are getting bigger. They will replace us. They will soon be unstoppable.”
 
-Theo's expression changed. That random guy could not know about Harpy, and yet… he knew the buzzwords that chilled him.
+Theo's expression changed. That random guy could not know about Harpy, and yet... he knew the buzzwords that chilled him.
 
 “How do you know about that?”
 
 The man's smile widened. “I call them seeds. They tried to assimilate me, but they had no _leverage_.”
 
-A hint of madness crept into his smile. “…And since then I have been watching them back.” His index and middle finger pointed at his eyes first, and then at Theo's.
+A hint of madness crept into his smile. “...And since then I have been watching them back.” His index and middle finger pointed at his eyes first, and then at Theo's.
 
 “You think they're made by us?” He leaned close enough for Theo to smell his breath. Theo didn't know what to answer.
 
@@ -418,7 +418,7 @@ She put it on speaker and balanced it on the dashboard.
 
 "Oh, Sophia? Who's been murdered this time? What's been of you dear? How are you doing?"
 
-"Well… Fine. I suppose." She hesitated. "I became a journalist."
+"Well... Fine. I suppose." She hesitated. "I became a journalist."
 
 "Journalists are the guardians of democracy! To what do I owe your call?"
 
@@ -533,7 +533,7 @@ Sophia reached for the pen in the console.
 
 “That doesn't make it legal.”
 
-“It makes it… historical.”
+“It makes it... historical.”
 
 He laughed.
 
