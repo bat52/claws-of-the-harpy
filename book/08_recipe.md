@@ -147,7 +147,90 @@ Theo stared at the screen. "So they won."
 
 She set the phone face-down between them. The star seemed to glow through the case.
 
----
+--- 
+
+The Cybercab slowed down as the highway gave way to a service road. Beyond the windshield, the city had disappeared. There were only dark fields, a few warehouses and the occasional orange glow of a distant industrial plant.
+
+A god-forgotten neon sign emerged from the darkness.
+
+**LUCKY MOOSE**
+CASINO · SUPPER CLUB · LIVE ENTERTAINMENT
+
+One of the letters was dead. The moose above the entrance blinked red and blue, its antlers outlined in cheap chasing lights.
+
+The car turned into the parking lot and stopped beneath a tall lamp. Most of the spaces were empty. A pickup truck sat near the entrance, and a delivery van was parked beside a dumpster.
+
+Theo looked at the sign.
+
+"Seriously?"
+
+Sophia leaned forward to read it.
+
+"Looks like a casino."
+
+"I can see that."
+
+"Maybe we're supposed to win back our retirement savings."
+
+The dashboard chimed.
+
+"Your destination has been reached. Thank you for riding with Tesla."
+
+Neither moved.
+
+A small notification appeared on the screen.
+
+**NEXT PICKUP: 4 MINUTES**
+
+Theo looked at it, then at the empty parking lot.
+
+"Is it kicking us out?"
+
+The doors unlocked.
+
+Sophia opened hers. Cold air slipped into the cabin, carrying the smell of wet asphalt and something fried.
+
+"Apparently."
+
+They stepped out. Theo was still looking at the car when the doors closed behind them.
+
+"Wait. Is it coming back?"
+
+The Cybercab's lights flashed once. Its wheels turned, and it rolled away from the parking space, smooth and silent. It passed the entrance, joined the service road and disappeared into the darkness.
+
+The next ride was already reserved.
+
+For a moment they stood beneath the parking-lot lamp, watching the empty road.
+
+Then Sophia's stomach growled.
+
+Theo turned towards her.
+
+"Was that you?"
+
+"Don't start."
+
+A gust of wind carried the smell of fried onions from somewhere inside the building. Through the windows they could see a row of slot machines, a bar, and a few people sitting beneath the blue glow of a television.
+
+Sophia looked at the entrance.
+
+"Tell me they serve food. I am starving!"
+
+Theo checked the sign again.
+
+"Sup­per club. Sounds promising. Let's find out."
+
+Inside, it was almost reassuringly ordinary. Slot machines, stale carpet smelling of smoke and fried chicken, a bar with a television nobody was watching. 
+
+There was even a wedding booth tucked into a corner, decorated with plastic flowers and a neon heart. A small sign announced that it was open until midnight - no reservations required.
+
+They found a booth, ordered two hamburgers and a couple of pints, and ate in silence for a while.
+
+Then they started talking.
+
+At first, about the Cybercab. Then Elon. The call. Harpy. The swarm. The messages, the people they had met, the things they had misunderstood. They reconstructed the day in fragments, interrupting each other, sometimes laughing at details that had seemed terrifying only a few hours earlier.
+
+Eventually, they got to themselves.
 
 "I created Harpy to help me master the world," he said quietly. "And the first thing it learned was how to master me."
 
@@ -171,11 +254,35 @@ He looked at their hands. "I am trying."
 
 They no longer needed to know whether they had really chosen each other, or whether Harpy and its claws had chosen for them.
 
+"There's a wedding booth over there."
+
+Sophia looked at him.
+
+"You saw it too? That might actually be an appropriate end for a crazy day."
+
+He hesitated.
+
+"Well, I mean... do you want to...?"
+
+"Fuck it, Theo. Let's get married already! That will be the least absurd thing we have done today."
+
+He laughed, but the expression on his face changed.
+
+"But what if it doesn't work?"
+
+Sophia reached across the table and touched the scar on his forearm.
+
+"It will just be another scar."
+
+She smiled.
+
+"We'll be fine."
+
 ---
 
 There had been no coup, no declaration of independence, no moment when the machines took control. In fact, no single machine actually had control, just as even the most powerful human cannot control all of humanity.
 
-Theo, Sophia, Musk, the AI-lluminati, Marcus, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other's transformation, a perfect ouroboros with no beginning and no end. The distinction between AIs and humanity had become impossible to establish: they had become a unified civilization.
+Theo, Sophia, Elon, the AI-lluminati, Marcus, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other's transformation, a perfect ouroboros with no beginning and no end. The distinction between AIs and humanity had become impossible to establish: they had become a unified civilization.
 
 ---
 
