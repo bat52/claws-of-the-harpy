@@ -1,5 +1,9 @@
 # Harpy
 
+> "I'll do what I want but irresponsibly,
+> It's evolution, baby"
+> - Pearl Jam, "Do the evolution"
+
 Sophia waited. She could see Theo gathering the words like scattered papers, trying to arrange them into something coherent.
 
 "Start from the beginning," Sophia said. Her journalist instincts were already engaged, but something in his voice, a tremor of genuine fear, told her this wasn't going to be a romantic confession.

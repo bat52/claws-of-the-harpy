@@ -1,5 +1,13 @@
 # Claws
 
+> "Come senators, congressmen, please heed the call
+> Don't stand in the doorway, don't block up the hall
+> For he that gets hurt will be he who has stalled
+> 'Cause the battle outside ragin'
+> Will soon shake your windows and rattle your walls
+> For the times, they are a-changin'"
+> - Bob Dylan, "The Times They Are A-Changin'"
+
 The paper had been live for a week. The harassment had been live for months.
 
 By the time the AI-lluminati came for her, Sophia had already stopped calling them a cult.
