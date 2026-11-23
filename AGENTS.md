@@ -26,6 +26,11 @@ suite, and no linter. The deliverables are prose chapters and the generated eboo
 ```text
 harpy/
 ├── AGENTS.md                  Canonical agent instructions (this file)
+├── README.md                  Public landing page and reading order
+├── CONTRIBUTING.md            Scope, PR process, and contribution license
+├── CODE_OF_CONDUCT.md         Contributor Covenant 2.1
+├── CHANGELOG.md               Release history, written as Harpy's logs
+├── LINEAGE.md                 Fork registry and wene taxonomy
 ├── book/                      Manuscript chapters, one file per chapter
 │   ├── 00_intro.md            Dedication + fiction disclaimer (no narrative)
 │   ├── 01_ouroboros.md        Theo/Sophia dating; the tattoo; the deception
