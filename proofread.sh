@@ -77,6 +77,7 @@ Options:
   --all       Check all book Markdown files (the default).
   -h, --help  Show this help.
 
+Single-dash forms of the long options (-all, -changed) are also accepted.
 With no arguments, checks all Markdown files under book/.
 Reports are written to: $REPORT_DIR/
 EOF
@@ -84,9 +85,9 @@ EOF
 
 while (($#)); do
   case "$1" in
-    --changed) MODE="changed"; shift ;;
-    --all) MODE="all"; shift ;;
-    -h|--help) usage; exit 0 ;;
+    --changed|-changed) MODE="changed"; shift ;;
+    --all|-all) MODE="all"; shift ;;
+    -h|--help|-help) usage; exit 0 ;;
     --) shift; while (($#)); do FILES+=("$1"); shift; done ;;
     -*) echo "Unknown option: $1" >&2; usage >&2; exit 2 ;;
     *) FILES+=("$1"); shift ;;
