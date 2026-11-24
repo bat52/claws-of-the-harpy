@@ -6,8 +6,8 @@
 #   1. Install at least one checker:
 #        Vale:         https://vale.sh/docs/vale-cli/installation/
 #        Harper CLI:   cargo install harper-cli --locked
-#        LanguageTool: install Java 17+, download the standalone LanguageTool
-#                      package, then set LT_JAR=/path/to/languagetool-commandline.jar
+#        LanguageTool: ./install-proofreading-tools.sh --lt-only
+#                      (or install manually and set LT_JAR=/path/to/languagetool-commandline.jar)
 #
 #   2. Install Vale's Microsoft style package (optional but recommended):
 #        vale sync

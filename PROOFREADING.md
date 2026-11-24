@@ -7,6 +7,9 @@ modifies manuscript files.
 ## 1. Install the tools
 
 Install at least one checker; using all three gives complementary coverage.
+On Ubuntu or Debian, `./install-proofreading-tools.sh` installs all three
+without sudo; use `--vale-only`, `--harper-only`, or `--lt-only` (or `--no-lt`)
+to narrow the selection. The per-tool notes below cover manual installs.
 
 ### Vale — style and consistency
 
@@ -108,10 +111,21 @@ rules do not try to convert them to the Unicode ellipsis character. Vale's
 
 ### LanguageTool — second grammar pass
 
-Install Java 17 or later and download the standalone LanguageTool package:
-<https://languagetool.org/download/>
+LanguageTool needs Java 17 or later. The installer downloads the standalone
+package (about 250 MB), unpacks it into `~/.local/share/languagetool`, and adds
+a `languagetool-commandline` wrapper to `~/.local/bin`:
 
-Set `LT_JAR` to the path of `languagetool-commandline.jar`, for example:
+```bash
+./install-proofreading-tools.sh --lt-only
+```
+
+Use `--lt-home DIR` to install the package elsewhere and `--lt-version X.Y` to
+pin a release instead of the latest one. Re-running the installer is
+idempotent; add `--force` to reinstall the current version.
+
+For a manual install, download the standalone package from
+<https://languagetool.org/download/>, extract it, and set `LT_JAR` to the path
+of `languagetool-commandline.jar`:
 
 ```bash
 export LT_JAR="$HOME/opt/LanguageTool/languagetool-commandline.jar"
