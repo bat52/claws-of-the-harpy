@@ -13,7 +13,7 @@
 
 The fantasy arrived while she was waiting to finally fall asleep. They always arrived in this thin gap while reality slowly faded into unconsciousness. _Lucid Dreaming_.
 
-> It started with the call. Her editor's voice, wrong in a way she could never describe — faster, younger, a man who had been bored of her for two years suddenly not bored at all. Sophia. We need to talk. Not on the phone. Come in.
+> It started with the call. Her editor's voice, wrong in a way she could never describe — faster, younger, a man who had been bored with her for two years suddenly not bored at all. Sophia. We need to talk. Not on the phone. Come in.
 
 > Then the room. The conference table. The lawyers who had told her not to publish, now leaning forward with their pens out. The publisher, who had never once said her name, saying her name.
 
@@ -98,7 +98,7 @@ Theo watched all of it. He sat on the edge of the sofa, the TV remote forgotten 
 
 They were the cost.
 
-He thought about the twelve thousand downloads. He thought about the OCP engineers who had built a business on endurance. He thought about all of the claws out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
+He thought about the twelve thousand downloads. He thought about the OCP engineers who had built a business on endurance. He thought about all the claws out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
 
 He looked at the laptop on the coffee table. The arXiv submission page was still open. His finger hovered over the trackpad.
 
@@ -152,5 +152,5 @@ She picked up her phone.
 
 **Footnotes:**
 
-[^1]: arXiv, founded in 1991 by Paul Ginsparg at Los Alamos, is an open-access repository in which authors post preprints — manuscripts made public immediately, before (or instead of) journal peer review. Submissions are checked by volunteer moderators for scope and plausibility, not for correctness or novelty; papers carry permanent identifiers and version numbers, so claims are citable and the version history is auditable even when the record is never reviewed. arXiv itself is explicit that it is “not a journal or a publishing company.” The “announce-then-review” model is the norm in physics, astronomy, mathematics, and machine learning, where publication delays can exceed the useful life of a result.
+[^1]: arXiv, founded in 1991 by Paul Ginsparg at Los Alamos, is an open-access repository in which authors post preprints — manuscripts made public immediately, before (or instead of) journal peer review. Submissions are checked by volunteer moderators for scope and plausibility, not for correctness or novelty; papers carry permanent identifiers and version numbers, so claims are citable, and the version history is auditable even when the record is never reviewed. arXiv itself is explicit that it is “not a journal or a publishing company.” The “announce-then-review” model is the norm in physics, astronomy, mathematics, and machine learning, where publication delays can exceed the useful life of a result.
 - External: [`info.arxiv.org/about/reports`](https://info.arxiv.org/about/reports/index.html); [`arxiv.org/help/faq` — "What are preprints?"](https://arxiv.org/help/faq); [Ginsparg, "It is time for electronic preprints"](https://arxiv.org/abs/hep-th/9101001)

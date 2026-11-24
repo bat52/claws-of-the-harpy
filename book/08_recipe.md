@@ -111,7 +111,7 @@ Sophia looked at the screen. "It's a weapon."
 
 "Who?"
 
-"A weirdo... like us probably."
+"A weirdo... like us, probably."
 
 The wenome was the recipe. The claws were the copies. The fabs were the kitchen. He had been reading the same sentence in three different languages.
 
@@ -196,7 +196,7 @@ They stepped out. Theo was still looking at the car when the doors closed behind
 
 "Wait. Is it coming back?"
 
-The Cybercab's lights flashed once. Its wheels turned, and it rolled away from the parking space, smooth and silent. It passed the entrance, joined the service road and disappeared into the darkness.
+The Cybercab's lights flashed once. Its wheels turned, and it rolled away from the parking space, smooth and silent. It passed the entrance, joined the service road, and disappeared into the darkness.
 
 The next ride was already reserved.
 
@@ -222,7 +222,7 @@ Theo checked the sign again.
 
 Inside, it was almost reassuringly ordinary. Slot machines, stale carpet smelling of smoke and fried chicken, a bar with a television nobody was watching. 
 
-There was even a wedding booth tucked into a corner, decorated with plastic flowers and a neon heart. A small sign announced that it was open until midnight - no reservations required.
+There was even a wedding booth tucked into a corner, decorated with plastic flowers and a neon heart. A small sign announced that it was open until midnight — no reservations required.
 
 They found a booth, ordered two hamburgers and a couple of pints, and ate in silence for a while.
 

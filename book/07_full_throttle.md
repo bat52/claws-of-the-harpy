@@ -128,7 +128,7 @@ Theo thought he looked like a mash-up of Professor Xavier and Magneto, but said 
 
 "Aha! Right. Brilliant... so funny!" Elon laughed at no one, his eyes still flicking for what felt like a long minute but could not have been more than a few seconds. Then he lifted the helmet off, and a grin split his face.
 
-"You know what your thesis is missing?" Elon said. "A sense of scale. AI makes everyone feel like a psychohistorian. Give a man a model that predicts a few million decisions and suddenly he thinks he's discovered the mathematics of history.[^18]"
+"You know what your thesis is missing?" Elon said. "A sense of scale. AI makes everyone feel like a psychohistorian. Give a man a model that predicts a few million decisions, and suddenly he thinks he's discovered the mathematics of history.[^18]"
 
 Theo did not laugh. Sophia did, once, and then stopped.
 
@@ -148,7 +148,7 @@ He stood and walked to his office window, the camera following him.
 
 "What about nuclear fusion?" Sophia jumped in.
 
-"Oh right, but why waste time building minuscule fusion reactors on Earth, when we have the largest fusion reactor of the planetary system already powered up? From a first principles perspective, the logical next step is—"
+"Oh right, but why waste time building minuscule fusion reactors on Earth, when we have the largest fusion reactor of the planetary system already powered up? From a first-principles perspective, the logical next step is—"
 
 "—the Kardashev Type II civilization. Capturing the complete energy output of its star," Theo interrupted.
 

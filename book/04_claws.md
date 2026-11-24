@@ -44,7 +44,7 @@ The _O_ appeared on a Tuesday, chalked on the pavement outside her building — 
 
 Sophia decided to complain to the police, just in case. The police officer searched the symbol and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized O inside an eye. Legally, he told her, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
 
-The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illuminata / Mors Obscura**. He was young, clean-shaven, wearing a jacket embroidered with a white four-pointed star: the AI-lluminati logo. When she walked past him he smiled as if they knew each other.
+The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illuminata / Mors Obscura**. He was young, clean-shaven, wearing a jacket embroidered with a white four-pointed star: the AI-lluminati logo. When she walked past him, he smiled as if they knew each other.
 
 "You keep writing about the intelligence transition," he said. "You should be careful not to position yourself against it."
 
@@ -319,7 +319,7 @@ A little more unstoppable.
 - External: [`tesla.com/impact`](https://www.tesla.com/impact)
 *Ref: Tesla, "Impact Report" (2023).*
 
-[^2] Orion Cybernetics & Propulsion is fictional. Its real-world analogue is The Fourth Law, a Kyiv-based defense-technology company building AI autonomy modules for FPV drones; its roadmap includes terminal guidance without GPS or radio link, autonomous interceptors, and drone swarms.
+[^2] Orion Cybernetics & Propulsion is fictional. Its real-world analog is The Fourth Law, a Kyiv-based defense-technology company building AI autonomy modules for FPV drones; its roadmap includes terminal guidance without GPS or radio link, autonomous interceptors, and drone swarms.
 - Local: [`../references/md/bondar_autonomy_ai_ukraine.md`](../references/md/bondar_autonomy_ai_ukraine.md)
 - External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 *Ref: Bondar, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare," CSIS (2025).*

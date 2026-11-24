@@ -206,7 +206,7 @@ xkcd
 xkcd's
 SemiWiki
 Qwen
-cline
+Cline
 DeepSeek
 CSIS
 CITP
@@ -254,3 +254,7 @@ Werner
 AlphaZero
 LEO
 nnano
+Anouk
+Bassey
+Propellerheads
+microtargeted

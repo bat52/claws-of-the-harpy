@@ -144,7 +144,7 @@ She turned away, then touched her phone unconsciously. She'd been getting those 
 
 Theo looked at her. "What?"
 
-"I've been getting messages. At first they looked like the leads you were sending—documents, research notes. But then they changed." She pulled out her phone and opened the thread. "Coordinates of places I've been. My credit card statement. A photograph." She held the screen up.
+"I've been getting messages. At first, they looked like the leads you were sending—documents, research notes. But then they changed." She pulled out her phone and opened the thread. "Coordinates of places I've been. My credit card statement. A photograph." She held the screen up.
 
 Theo stared at the phone. His face had gone pale. "Sophia, I sent you some of them. At first. The early ones. I used Harpy to find them. I wanted you to keep investigating."
 
@@ -234,7 +234,7 @@ Outside, the city continued its evening routines, unaware that somewhere in its 
 [^1] The November 2022 public launch of ChatGPT accelerated the adoption of LLM-powered coding agents, and by 2023 agent frameworks that chain model calls with tool execution — exemplified by Pi and OpenClaw — had moved from research curiosities to daily developer tools.
 _Ref: OpenAI, "ChatGPT: Early Technical Report" (2022); GitHub, "The State of the Octoverse" (2022)._
 
-[^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot's single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the LLM policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and cline.
+[^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot's single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the LLM policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and Cline.
 
 [^3] https://www.python.org/ — Python is one of the most widely used programming languages, and its logo is two intertwined snakes, a visual rhyme with the double ouroboros of chapter 1.
 
@@ -247,7 +247,7 @@ _Ref: Reuters, "AI Chip Shortage Squeezes Data Centers" (2023); NVIDIA, Q2 2024 
 - External: [`pnas.org/doi/10.1073/pnas.1218772110`](https://www.pnas.org/doi/10.1073/pnas.1218772110)
   _Ref: Kosinski, Stillwell & Graepel, "Private traits and attributes are predictable from digital records of human behavior," PNAS 110(15):5802–5805 (2013)._
 
-[^6] The 2016 Cambridge Analytica scandal involved the unauthorised harvesting of tens of millions of Facebook profiles (the original Guardian report said 50 million; Facebook later put the figure at up to 87 million) and demonstrated how inferred personality data could be used for micro-targeted political advertising at scale.
+[^6] The 2016 Cambridge Analytica scandal involved the unauthorized harvesting of tens of millions of Facebook profiles (the original Guardian report said 50 million; Facebook later put the figure at up to 87 million) and demonstrated how inferred personality data could be used for microtargeted political advertising at scale.
 
 - Local: [`../references/md/cadwalladr_cambridge_analytica.md`](../references/md/cadwalladr_cambridge_analytica.md)
 - External: [The Guardian — "The Cambridge Analytica Files"](https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election)
