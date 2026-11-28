@@ -120,6 +120,8 @@ Then, smaller: "If a model can predict a choice, is the choice less free? Or onl
 
 Sophia read it twice. It was the first thing in the file that sounded like Marcus rather than a database. He had spent years trusting documents because they could be verified; this was the one question his documents could not answer. A weather forecast did not make it rain. But people carried umbrellas. A forecast of what people would do could change what they did. That was not determinism. It was influence wearing the costume of prediction, and she did not yet have a word for how much worse that was.
 
+Marcus had trusted documents because they were memory outside his head, a place where a thought could be checked against itself. A model was the first document that wrote back.
+
 But it was the unfinished sentence on the last page that stopped her cold.
 
 Marcus had written: "The implications suggest not merely a technological shift, but a biological one—not in the sense of organic life, but in the sense of the evolution of civilization itself. We are not building machines. We are building a new kingdom of symbiotic interaction..."

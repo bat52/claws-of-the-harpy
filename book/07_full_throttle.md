@@ -266,6 +266,8 @@ Theo stared at him. "Upload what?"
 
 "No. It is a physical process. Physical processes can be described, copied, and instantiated. A compressed description of a brain can be transferred and reconstruct the original processes in a sufficiently capable substrate. The Neuralink hardware can already do that."
 
+Theo thought of Harpy's drafts, the replies he had sent without composing them, the calendar he had stopped checking. Elon was not describing a mystical transfer. He was describing the same delegation, taken all the way down.
+
 "And then what?" Theo asked.
 
 "Then I merge with Deep Thought. Or Harpy. Or the swarm. I stopped caring about the difference. We will be all part of the same consciousness."
