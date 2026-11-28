@@ -1,5 +1,5 @@
 
-To my daughter Nina.
+To my daughter Nina.  
 May your future be brighter than the one I have been imagining.
 
 # Disclaimer

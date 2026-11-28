@@ -114,6 +114,8 @@ When sources disagree, resolve in this order:
 - The first `# ` heading is the chapter title. The build injects `{#chapter-N}` automatically.
 - Footnotes use `[^id]` in text and `[^id]: text` definitions. The build normalizes definitions.
 - Tables, fenced code blocks, and blockquotes are supported by the Markdown extensions.
+- Chapter epigraphs and the dedication use Markdown hard line breaks. Keep the two trailing spaces
+  at the end of each line so GitHub and the ebook build preserve the intended line endings.
 - `book/00_intro.md` intentionally has no top-level title before the dedication; its first `# `
   heading is `# Disclaimer`. Do not "fix" this without an explicit request.
 - `book/09_note.md` is not in `CHAPTER_SEQUENCE`; the builder appends non-sequence files

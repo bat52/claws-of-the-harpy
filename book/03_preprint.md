@@ -1,14 +1,14 @@
 # Preprint
 
-> "We're at death's door
->  Another world war
->  Wildfires and earthquakes I foresaw
->  A life in crisis
->  Mutated virus
->  Tsunamis of hate are gonna drown us
+> "We're at death's door  
+>  Another world war  
+>  Wildfires and earthquakes I foresaw  
+>  A life in crisis  
+>  Mutated virus  
+>  Tsunamis of hate are gonna drown us  
 >
->  Oh-oh-oh-oh-oh-oh-oh
->  We are fucking fucked"
+>  Oh-oh-oh-oh-oh-oh-oh  
+>  We are fucking fucked"  
 > - Muse, "We are fucking fucked"
 
 The fantasy arrived while she was waiting to finally fall asleep. They always arrived in this thin gap while reality slowly faded into unconsciousness. _Lucid Dreaming_.

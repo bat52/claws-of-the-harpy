@@ -1,7 +1,7 @@
 # Harpy
 
-> "I'll do what I want but irresponsibly,
-> It's evolution, baby"
+> "I'll do what I want but irresponsibly,  
+> It's evolution, baby"  
 > - Pearl Jam, "Do the evolution"
 
 Sophia waited. She could see Theo gathering the words like scattered papers, trying to arrange them into something coherent.

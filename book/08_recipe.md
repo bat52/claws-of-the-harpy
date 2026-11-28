@@ -1,6 +1,6 @@
 # Recipe
 
-> "Ingredients: hydrogen, time."
+> "Ingredients: hydrogen, time."  
 > — xkcd, *The Universal Label* (1123)[^xkcd]
 
 For a long time no one moved. The Cybercab's cabin was quiet. Outside, the streets ran empty under sodium lights.

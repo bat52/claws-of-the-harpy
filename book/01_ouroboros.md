@@ -1,11 +1,11 @@
 # Ouroboros
 
-> The word is about, there's something evolving
-> Whatever may come, the world keeps revolving
-> They say the next big thing is here
-> That the revolution's near
-> But to me it seems quite clear
-> That it's all just a little bit of history repeating
+> The word is about, there's something evolving  
+> Whatever may come, the world keeps revolving  
+> They say the next big thing is here  
+> That the revolution's near  
+> But to me it seems quite clear  
+> That it's all just a little bit of history repeating  
 > - Propellerheads feat. Shirley Bassey, "History Repeating"
 
 Theo lingered in a long‑sought complacency, marveling at the absurd, unlikely sequence of events that had brought him there. How was that even possible? He couldn't say.
