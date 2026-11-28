@@ -53,7 +53,7 @@ Theo stared at her.
 “You didn't find a backdoor,” she said. “You found the channel we were already using.” She tapped the folder once. “The lab's funding comes from companies building exactly the systems you're describing. You've made that awkward for everyone.”
 ```
 
-Keep the surrounding beats — “So you're shutting me down?”, the revocation speech, “¡Éxitos, Hayek!” — unchanged.
+Keep the surrounding beats — “So you're shutting me down?”, the revocation speech, “¡Éxitos, Tremblay!” — unchanged.
 
 ## Why this works
 
