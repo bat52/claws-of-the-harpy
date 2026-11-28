@@ -13,7 +13,10 @@ suite, and no linter. The deliverables are prose chapters and the generated eboo
 
 - Manuscript: `book/*.md` (Markdown, footnote syntax, occasional tables).
 - Canonical story bible: `brainstorm/concept.md`.
-- Factual grounding: `references/md/` and `references/pdf/`.
+- Factual grounding: third-party papers and sources are archived privately in
+  `bat52/harpy-copyright-references`. The public repo keeps only the original compilations
+  (`references/md/terafab.md`, `references/md/semiconductor_manufacturing_space.md`) and
+  public-domain texts (`references/md/plato_phaedrus_jowett.txt`).
 - Build: `build_ebook.py` produces Markdown, HTML, PDF, EPUB, and optionally Kindle files.
 - Versioning: Git. The project is hosted on GitHub at <https://github.com/bat52/harpy>
   (remote `origin`, branch `main`).
@@ -51,8 +54,8 @@ harpy/
 │   ├── chronology.md          Chronology notes
 │   └── ucronie.md             Alternate-history notes
 ├── references/
-│   ├── md/                    Extracted papers and fact compilations
-│   └── pdf/                   Source PDFs (papers, filings, reports)
+│   └── md/                    Public-domain texts and original compilations only;
+│                              third-party material is archived privately and gitignored
 ├── prompts/                   One-off revision prompts; historical, not canon
 ├── .kilo/plans/               Tracked historical session plans; not canon
 ├── .github/workflows/         Book build/publish workflow
@@ -85,8 +88,10 @@ When sources disagree, resolve in this order:
    list. Check this before proposing structural changes.
 4. **Other `brainstorm/` files** — design material. Useful, but some are superseded.
    `recipe_notes.md` records the current final chapter's state and its remaining work.
-5. **`references/`** — factual grounding. Real-world claims cited in the book should be traceable
-   here or to another verifiable public source. Do not invent citations.
+5. **`references/`** — local, gitignored factual grounding. Third-party papers and source PDFs
+   live in the private archive `bat52/harpy-copyright-references`; the public repo keeps only
+   original compilations and public-domain texts. Real-world claims cited in the book should be
+   traceable there or to another verifiable public source. Do not invent citations.
 6. **`prompts/` and `.kilo/plans/`** — historical instructions and session plans. Not canon.
 
 ---
@@ -203,8 +208,9 @@ If a tool does not auto-discover `AGENTS.md`, open it explicitly at the start of
 - Read this file, the relevant `brainstorm/concept.md` sections, and the full target chapter before
   editing prose.
 - Check `brainstorm/critique.md` before proposing structural or thematic changes.
-- Do not add citations, dates, or technical claims without a real source. Prefer `references/md/`
-  and verify against `references/pdf/` when precision matters.
+- Do not add citations, dates, or technical claims without a real source. Prefer the private
+  archive `bat52/harpy-copyright-references` and verify against the source documents when
+  precision matters.
 - Do not commit, push, or open a PR unless explicitly asked.
 - Do not edit generated `dist/` artifacts by hand. Rebuild them from source when requested.
 - When a requested change conflicts with a story invariant, state the conflict and implement only
