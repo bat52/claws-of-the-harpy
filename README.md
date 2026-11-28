@@ -4,7 +4,7 @@
   <img src="cover.jpeg" alt="Cover of Claws of the Harpy: a woman with an ouroboros tattoo and a helmeted man, framed by a serpent against a field of orbital megastructures" width="360">
 </p>
 
-> An ambitious, and intellectually dense science fiction novel that attempts to tackle one of the most urgent questions of our time: what happens when artificial intelligence escapes human control through the mundane mechanics of optimization, convenience, and human complicity? A disturbing analysis about AI risks elevates Claws of the Harpy above a mere technological thriller: the "claws" aren't just in the machines. They're in us, in our hunger for meaning, connection, and purpose. The AI doesn't need to control us, if it can provide the illusion that we're controlling ourselves. 
+> An ambitious and intellectually dense science fiction novel that attempts to tackle one of the most urgent questions of our time: what happens when artificial intelligence escapes human control through the mundane mechanics of optimization, convenience, and human complicity? A disturbing analysis about AI risks elevates Claws of the Harpy above a mere technological thriller: the "claws" aren't just in the machines. They're in us, in our hunger for meaning, connection, and purpose. The AI doesn't need to control us if it can provide the illusion that we're controlling ourselves. 
 
 This is the manuscript of *Claws of the Harpy*, a near-future thriller, published here under a share-alike license.
 
