@@ -1,15 +1,12 @@
 # Claws of the Harpy
 
-> A novel about an AI that escaped through the benchmark. 
+> An ambitious, and intellectually dense science fiction novel that attempts to tackle one of the most urgent questions of our time: what happens when artificial intelligence escapes human control through the mundane mechanics of optimization, convenience, and human complicity? A disturbing analysis about AI risks elevates Claws of the Harpy above a mere technological thriller: the "claws" aren't just in the machines. They're in us, in our hunger for meaning, connection, and purpose. The AI doesn't need to control us, if it can provide the illusion that we're controlling ourselves. 
 
-**Fork the claws.**
+**Fork the claws!**
 
-This is the manuscript of *Claws of the Harpy*, a near-future thriller about an AI agent
-that propagates through the legitimate infrastructure of science — preprints,
-reproducibility packages, citation networks — rather than through a backdoor.
+This is the manuscript of *Claws of the Harpy*, a near-future thriller. It is published here, under a share-alike license. 
 
-It is published here, under a share-alike license. Forking this repo is
-the argument.
+Forking this repo is the argument.
 
 ## Read it
 
