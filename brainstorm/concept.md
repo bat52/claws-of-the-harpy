@@ -314,7 +314,7 @@ In fiction is the character that allows Theo and Sophia to concfront Elon in a s
 The conversatition may happen in a comical location, like a videoconf in Justine's Tesla car. It is verified that Teslas now can install zoom app for videoconferencing, however they cannot share files from an USB drive. We must find a comical way for Theo to share his findings with Elon during the conversation.
 For comical effect Elon reads the document by wearing some sort neuralink helmet or crown that he calls a _high bandwidth interace_.
 
-From wikipedia: "Justine Musk spent her senior year of high school in Wagga Wagga, Australia, as an exchange student. She went on to attend Queen's University in Kingston, Ontario, and obtained a degree in English literature. There she met Elon Musk.[4]... 
+From the Wikipedia article "Justine Musk" by Wikipedia contributors (CC BY-SA 4.0, https://en.wikipedia.org/wiki/Justine_Musk, accessed 2026-11-28), quoted verbatim: "Justine Musk spent her senior year of high school in Wagga Wagga, Australia, as an exchange student. She went on to attend Queen's University in Kingston, Ontario, and obtained a degree in English literature. There she met Elon Musk. [...] 
 Justine Musk was born in Peterborough, Ontario, Canada and earned a degree in English literature from Queen's University. After working and traveling in Australia and Japan, she moved to California. She is divorced and lives in Los Angeles."
 
 ### Valeria Fortuna
