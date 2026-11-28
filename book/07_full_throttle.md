@@ -1,7 +1,7 @@
 # Full Throttle
 
 > "It's the end of the world as we know it (and I feel fine)."  
-> — R.E.M.
+> — R.E.M., "It's the End of the World as We Know It (And I Feel Fine)"
 
 The Cybercab arrived without a driver. Justine's voice crackled through the speaker of the phone as Theo and Sophia slid into the only two seats facing the curved monitor below the windshield. No steering wheel. No pedals. Just glass and the hum of electric motors.
 

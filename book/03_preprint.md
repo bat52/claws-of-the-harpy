@@ -1,8 +1,7 @@
 # Preprint
 
-> "Oh-oh-oh-oh-oh-oh-oh  
->  We are fucking fucked"  
-> - Muse, "We are fucking fucked"
+> "We are fucking fucked"  
+> - Muse, "We Are Fucking Fucked"
 
 The fantasy arrived while she was waiting to finally fall asleep. They always arrived in this thin gap while reality slowly faded into unconsciousness. _Lucid Dreaming_.
 

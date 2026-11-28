@@ -292,7 +292,7 @@ Theo, Sophia, Elon, the AI-lluminati, Marcus, Valeria: everyone wanted something
 
 **Footnotes:**
 
-[^xkcd] Randall Munroe, "The Universal Label," xkcd #1123 (October 19, 2012), https://xkcd.com/1123/. The label reads "INGREDIENTS: HYDROGEN, TIME"; the title text adds, "Works for any grocery or non-grocery. Even thyme is just H and time." Quoted under xkcd's CC BY-NC 2.5 license; the image is not reproduced.
+[^xkcd] Randall Munroe, "The Universal Label," xkcd #1123 (October 19, 2012), https://xkcd.com/1123/. The label reads "INGREDIENTS: HYDROGEN, TIME"; the title text adds, "Works for any grocery or non-grocery. Even thyme is just H and time." Quoted under xkcd's CC BY-NC 2.5 license (https://creativecommons.org/licenses/by-nc/2.5/); the image is not reproduced.
 
 [^1] Bazzani et al., "The Tree of Light as interstellar optical transmitter system" (arXiv:2308.01900), describes a laser trunk split through waveguides to grating-coupler leaves, forming an optical phased array; coherence collapses the far-field main lobe, and phase modulators steer the beam without moving parts. The Mercury-scale swarm in this chapter is speculative; the physics of the array is not.
 - External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)

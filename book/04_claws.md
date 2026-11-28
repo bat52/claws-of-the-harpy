@@ -1,8 +1,6 @@
 # Claws
 
-> "Will soon shake your windows and rattle your walls  
-> For the times, they are a-changin'"  
-> - Bob Dylan, "The Times They Are A-Changin'"
+> Bob Dylan, "The Times They Are A-Changin'"
 
 The paper had been live for a week. The harassment had been live for months.
 

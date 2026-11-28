@@ -1,7 +1,6 @@
 # Ouroboros
 
-> But to me it seems quite clear  
-> That it's all just a little bit of history repeating  
+> It's all just a little bit of history repeating  
 > - Propellerheads feat. Shirley Bassey, "History Repeating"
 
 Theo lingered in a long‑sought complacency, marveling at the absurd, unlikely sequence of events that had brought him there. How was that even possible? He couldn't say.

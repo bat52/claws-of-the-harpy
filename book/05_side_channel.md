@@ -1,7 +1,6 @@
 # Side-Channel
 
-> Mirrors on the ceiling, the pink champagne on ice  
-> And she said, "We are all just prisoners here of our own device"  
+> "We are all just prisoners here of our own device"  
 > - The Eagles, "Hotel California"
 
 “Who can help us?”

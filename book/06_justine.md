@@ -1,8 +1,6 @@
 # Justine
 
-> "And when I spread my wings to embrace him for life  
-> Suckin' out his love, I, I'll never be nobody's wife"  
-> - Anouk, "Nobody's wife"
+> Anouk, "Nobody's Wife"
 
 She called the number. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
 
