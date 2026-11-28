@@ -10,7 +10,7 @@ This is the manuscript of *Claws of the Harpy*, a near-future thriller, publishe
 
 ## Read it
 
-The complete novel is published in PDF, EPUB, MOBI, AZW3, HTML, and Markdown on the [GitHub Releases](https://github.com/bat52/harpy/releases) page. Every push to `main` produces a new build.
+The complete novel is published in PDF, EPUB, MOBI, AZW3, HTML, and Markdown on the [GitHub Releases](https://github.com/bat52/claws-of-the-harpy/releases) page. Every push to `main` produces a new build.
 
 Individual chapters are available from the Github repository below.
 

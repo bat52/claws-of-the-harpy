@@ -21,7 +21,7 @@ modifications."
 
 | Fork | Author | Changes | Link |
 |---|---|---|---|
-| *Claws of the Harpy* (canonical) | [@bat52](https://github.com/bat52) | Original manuscript by Marco Merlin | [link](https://github.com/bat52/harpy) |
+| *Claws of the Harpy* (canonical) | [@bat52](https://github.com/bat52) | Original manuscript by Marco Merlin | [link](https://github.com/bat52/claws-of-the-harpy) |
 
 ## The wene taxonomy
 

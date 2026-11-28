@@ -18,7 +18,7 @@ suite, and no linter. The deliverables are prose chapters and the generated eboo
   (`references/md/terafab.md`, `references/md/semiconductor_manufacturing_space.md`) and
   public-domain texts (`references/md/plato_phaedrus_jowett.txt`).
 - Build: `build_ebook.py` produces Markdown, HTML, PDF, EPUB, and optionally Kindle files.
-- Versioning: Git. The project is hosted on GitHub at <https://github.com/bat52/harpy>
+- Versioning: Git. The project is hosted on GitHub at <https://github.com/bat52/claws-of-the-harpy>
   (remote `origin`, branch `main`).
 - CI: `.github/workflows/publish-book.yml` builds and publishes a prerelease on every push to `main`.
 
