@@ -7,6 +7,7 @@ proofread.log
 .lsp_logs.txt
 Pipfile
 # copyrighted materials
+prompts/remove_copyrighted_material.md
 references/md/hutchins_cognition_in_the_wild_1995.md
 references/md/kurzweil_singularity_is_near.md
 references/md/ong_orality_and_literacy_1982.md
