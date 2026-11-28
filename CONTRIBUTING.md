@@ -35,10 +35,6 @@ permission to fork; you only need to attribute.
 
 ## What's not welcome
 
-- AI-generated rewrites of the prose.
-- "Improvements" to the argument or thesis.
-- Changes to the core structural decisions (e.g., the ending, the Elon
-  chapter's role, the Mercury material).
 - Commercial use of any kind.
 - Any use that violates the [Code of Conduct](CODE_OF_CONDUCT.md).
 
