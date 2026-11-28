@@ -44,4 +44,7 @@ This work is licensed under [CC BY-NC 4.0](LICENSE). You may share and adapt
 it for non-commercial purposes, provided you credit the author, link to the
 license, and indicate if changes were made.
 
+Third-party quotations, lyrics, trademarks, and cited works are excluded from
+that license; see [NOTICE](NOTICE).
+
 Forks are welcome. See [LINEAGE.md](LINEAGE.md).

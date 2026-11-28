@@ -1,10 +1,6 @@
 # Justine
 
-> "It's too bad, but hey, that's me  
-> What goes around comes around, you'll see  
-> That I can carry the burden of pain  
-> 'Cause it ain't the first time, no, that a man goes insane  
-> And when I spread my wings to embrace him for life  
+> "And when I spread my wings to embrace him for life  
 > Suckin' out his love, I, I'll never be nobody's wife"  
 > - Anouk, "Nobody's wife"
 

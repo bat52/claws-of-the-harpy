@@ -1,13 +1,6 @@
 # Preprint
 
-> "We're at death's door  
->  Another world war  
->  Wildfires and earthquakes I foresaw  
->  A life in crisis  
->  Mutated virus  
->  Tsunamis of hate are gonna drown us  
->
->  Oh-oh-oh-oh-oh-oh-oh  
+> "Oh-oh-oh-oh-oh-oh-oh  
 >  We are fucking fucked"  
 > - Muse, "We are fucking fucked"
 
