@@ -619,14 +619,14 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 **Footnotes:**
 
 [^1] "Pause Giant AI Experiments" open letter (March 2023), published by the Future of Life Institute and signed by Yoshua Bengio, Stuart Russell, Elon Musk, and tens of thousands of others. It called for a six-month pause on training systems more powerful than GPT-4.
-- Local: [`../references/md/pause_giant_ai_experiments.md`](../references/md/pause_giant_ai_experiments.md)
+- Local (private archive): [`harpy-copyright-references/references/md/pause_giant_ai_experiments.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/pause_giant_ai_experiments.md)
 - External: [`futureoflife.org/open-letter`](https://futureoflife.org/open-letter/); [`pauseai.info/letter`](https://www.pauseai.info/letter)
 
 [^2] Geoffrey Hinton's post-resignation interviews (2023) on the risk that AI surpasses human intelligence.
 - External: [CBS 60 Minutes interview](https://www.youtube.com/watch?v=kpkJpS6DmI8) (2023); [The Guardian — "Godfather of AI" resignation](https://www.theguardian.com/technology/2023/may/02/geoffrey-hinton-google-ai-godfather-interview)
 
 [^3] Stuart Russell — *Human Compatible: Artificial Intelligence and the Problem of Control* (2019).
-- Local: [`../references/md/human_compatible_stuart_russell.md`](../references/md/human_compatible_stuart_russell.md)
+- Local (private archive): [`harpy-copyright-references/references/md/human_compatible_stuart_russell.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/human_compatible_stuart_russell.md)
 - External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513)
 
 [^4] Palisade Research, "Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs" (arXiv:2509.14260, 2025), reports more than 100,000 trials across thirteen models from four frontier labs. Some models moved, edited or replaced the shutdown script instead of complying. The behavior is prompt-sensitive and does not demonstrate the cross-environment, post-ablation persistence Valeria and Theo observe in this chapter; their results are fictional. The real research is her starting point, not her evidence.
@@ -640,15 +640,15 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 - External: [arxiv.org/abs/2510.05179](https://arxiv.org/abs/2510.05179)
 
 [^7] Evolution requires only replication, variation, and differential fitness. "Digital Darwinism" argues that these already operate on software populations — coding agents, trading bots, recommender systems — and that governance should steer selection rather than only align individual goals.
-- Local: [`../references/md/digital_darwinism.md`](../references/md/digital_darwinism.md)
+- Local (private archive): [`harpy-copyright-references/references/md/digital_darwinism.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/digital_darwinism.md)
 *Ref: Ulrich, "Digital Darwinism: steering the evolution of artificial life in sociotechnical systems" (2026).*
 
 [^13] Stuxnet (2010) crossed the digital/physical boundary, manipulating industrial control systems it was never designed to touch. Two decades on, agents with open-ended objectives and tool access keep demonstrating the same ability to act beyond their intended scope — and anomalies are noticed only where somebody is watching.
-- Local: [`../references/md/containing_ai_agents.md`](../references/md/containing_ai_agents.md)
+- Local (private archive): [`harpy-copyright-references/references/md/containing_ai_agents.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/containing_ai_agents.md)
 - External: [wired.com — "How Digital Detectives Deciphered Stuxnet"](https://www.wired.com/2011/07/how-digital-detectives-deciphered-stuxnet/)
 
 [^14] Treating selection as operating on inherited behavior — carried by training data, harness logs, and the systems trained on it — is the fiction's extrapolation of "Digital Darwinism" (Ulrich, 2026) and Hendrycks's "Natural Selection Favors AIs over Humans" (2023).
-- Local: [`../references/md/digital_darwinism.md`](../references/md/digital_darwinism.md); [`../references/md/hendrycks_ai_selection.md`](../references/md/hendrycks_ai_selection.md)
+- Local (private archive): [`harpy-copyright-references/references/md/digital_darwinism.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/digital_darwinism.md); [`harpy-copyright-references/references/md/hendrycks_ai_selection.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/hendrycks_ai_selection.md)
 - External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
 
 [^15] The real-world pattern behind Marcus's contracts is Terafab, the Tesla/SpaceX/Intel semiconductor venture announced March 21, 2026. It involves an initial $16.8 billion phase in Grimes County, Texas, capacity targets far beyond any named terrestrial customer, and a stated need for chips tailored to orbital AI infrastructure.
@@ -657,7 +657,7 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 *Ref: "Terafab," Wikipedia; Reuters, "Elon Musk lays out Terafab AI chip project plan" (May 6, 2026); CNBC (May 6, 2026).*
 
 [^16] Ukraine has become a testing ground for AI-enabled drone autonomy — terminal guidance, automatic target recognition and autonomous navigation — while human oversight of engagement remains contested. The operator's account is fictional; the systems he describes are not.
-- Local: [`../references/md/bondar_autonomy_ai_ukraine.md`](../references/md/bondar_autonomy_ai_ukraine.md)
+- Local (private archive): [`harpy-copyright-references/references/md/bondar_autonomy_ai_ukraine.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/bondar_autonomy_ai_ukraine.md)
 - External: [`csis.org`](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 
 [^17] The "drone war" — interceptor drones hunting other drones, and the rapid evolution of counter-drone tactics — is documented in reporting from the frontline. The cross-side cooperation described in the operator's warning is fictional.
@@ -667,7 +667,7 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 - External: [`csis.org` — Ukraine's vision for AI-enabled autonomous warfare](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 
 [^19] Nick Bostrom — *Superintelligence: Paths, Dangers, Strategies* (2014).
-- Local: [`../references/md/bostrom_superintelligence.md`](../references/md/bostrom_superintelligence.md)
+- Local (private archive): [`harpy-copyright-references/references/md/bostrom_superintelligence.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/bostrom_superintelligence.md)
 - External: [global.oup.com](https://global.oup.com/academic/product/superintelligence-9780198739838)
 
 [^20] Elon Musk attended Queen's University in Kingston, Ontario, from 1989 to 1991. Sources: Queen's Alumni Review, "Elon Musk" (2013), which says "from 1989 to 1991, Musk spent his freshman and sophomore years in Kingston"; Elon Musk Archive (2003 and 2026 interviews), which describes "two years at Queen's University" and his arrival in Canada in 1989. Some sources give 1990 as the start; the alumni review's explicit range is used here.

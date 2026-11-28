@@ -7,12 +7,12 @@ proofread.log
 .lsp_logs.txt
 Pipfile
 # copyrighted materials
+# Archived privately in https://github.com/bat52/harpy-copyright-references.
+# Local copies are kept on disk for reference but never committed.
 prompts/remove_copyrighted_material.md
-references/md/hutchins_cognition_in_the_wild_1995.md
-references/md/kurzweil_singularity_is_near.md
-references/md/ong_orality_and_literacy_1982.md
-references/pdf/hutchins_cognition_in_the_wild_1995.pdf
-references/pdf/ong_orality_and_literacy_1982.pdf
-references/pdf/Kurzweil, Ray - Singularity Is Near, The (hardback ed) \[v1.3].pdf
-references/md/bostrom_superintelligence.md
-references/md/elon_musk.md
+references/md/*
+references/pdf/*
+# Original compilations and public-domain texts that stay in the public repo.
+!references/md/semiconductor_manufacturing_space.md
+!references/md/terafab.md
+!references/md/plato_phaedrus_jowett.txt

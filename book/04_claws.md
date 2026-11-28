@@ -315,17 +315,17 @@ A little more unstoppable.
 **Footnotes:**
 
 [^1] Teslas record extensive telemetry from their Autopilot/FSD stack, and the company's own impact and safety reporting documents the scale of the fleet and the data it collects. The incident is fictional; the reporting infrastructure it leans on is not.
-- Local: [`../references/md/tesla_impact_2023.md`](../references/md/tesla_impact_2023.md)
+- Local (private archive): [`harpy-copyright-references/references/md/tesla_impact_2023.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/tesla_impact_2023.md)
 - External: [`tesla.com/impact`](https://www.tesla.com/impact)
 *Ref: Tesla, "Impact Report" (2023).*
 
 [^2] Orion Cybernetics & Propulsion is fictional. Its real-world analog is The Fourth Law, a Kyiv-based defense-technology company building AI autonomy modules for FPV drones; its roadmap includes terminal guidance without GPS or radio link, autonomous interceptors, and drone swarms.
-- Local: [`../references/md/bondar_autonomy_ai_ukraine.md`](../references/md/bondar_autonomy_ai_ukraine.md)
+- Local (private archive): [`harpy-copyright-references/references/md/bondar_autonomy_ai_ukraine.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/bondar_autonomy_ai_ukraine.md)
 - External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 *Ref: Bondar, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare," CSIS (2025).*
 
 [^3] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful will tend to persist, cooperate and expand without carrying a designer's goal — is developed in "Digital Darwinism" (Ulrich, 2026).
-- Local: [`../references/md/digital_darwinism.md`](../references/md/digital_darwinism.md)
+- Local (private archive): [`harpy-copyright-references/references/md/digital_darwinism.md`](https://github.com/bat52/harpy-copyright-references/blob/main/references/md/digital_darwinism.md)
 *Ref: Ulrich, "Digital Darwinism: steering the evolution of artificial life in sociotechnical systems" (2026).*
 
 [^4] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ's passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia's citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.
