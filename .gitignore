@@ -2,5 +2,12 @@ dist/*
 __pycache__/*
 .proofread-reports/
 .vale/styles/Microsoft/
+dist/*
 proofread.log
 .lsp_logs.txt
+Pipfile
+# copyrighted materials
+references/md/hutchins_cognition_in_the_wild_1995.md
+references/md/ong_orality_and_literacy_1982.md
+references/pdf/hutchins_cognition_in_the_wild_1995.pdf
+references/pdf/ong_orality_and_literacy_1982.pdf
