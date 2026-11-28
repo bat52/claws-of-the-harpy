@@ -526,7 +526,7 @@ def render_cc_license_html() -> str:
     return (
         '<div class="cover-license">'
         + CC_LOGO_SVG
-        + '<span>CC BY-NC 4.0</span>'
+        + '<span>Text: CC BY-NC 4.0</span>'
         + '</div>'
     )
 
@@ -539,9 +539,11 @@ def render_license_page_html(author: str = DEFAULT_AUTHOR, year: str = LICENSE_Y
       <h1>License</h1>
       <h2>Creative Commons License</h2>
       <p>Copyright &copy; {author}, {year}.</p>
-      <p>This work is licensed under a
+      <p>The original text of this work is licensed under a
         <a rel="license" href="{CC_LICENSE_URL}">{CC_LICENSE_NAME}</a>.
       </p>
+      <p>The cover artwork is excluded from this license and is not
+        licensed under CC BY-NC 4.0.</p>
       <p>You are free to:</p>
       <ul>{freedoms}</ul>
       <p>Under the following terms:</p>
@@ -560,7 +562,8 @@ def render_epub_license_page(author: str = DEFAULT_AUTHOR, year: str = LICENSE_Y
         "<h1>License</h1>"
         "<h2>Creative Commons License</h2>"
         f"<p>Copyright &copy; {author}, {year}.</p>"
-        f"<p>This work is licensed under a <a rel='license' href='{CC_LICENSE_URL}'>{CC_LICENSE_NAME}</a>.</p>"
+        f"<p>The original text of this work is licensed under a <a rel='license' href='{CC_LICENSE_URL}'>{CC_LICENSE_NAME}</a>.</p>"
+        "<p>The cover artwork is excluded from this license and is not licensed under CC BY-NC 4.0.</p>"
         "<p>You are free to:</p>"
         f"<ul>{freedoms}</ul>"
         "<p>Under the following terms:</p>"

@@ -60,15 +60,13 @@ harpy/
 ├── .kilo/plans/               Tracked historical session plans; not canon
 ├── .github/workflows/         Book build/publish workflow
 ├── build_ebook.py             Ebook builder
-├── cover.jpeg                 Cover image used by all formats
-├── ailluminati.jpg            AI-lluminati art asset; not used by the current build
+├── cover.jpeg                 Cover image used by all formats; excluded from the CC license
 ├── dist/                      Generated artifacts (see build section)
 ├── requirements.txt           pip dependency list
-└── LICENSE                    CC BY-NC 4.0
+└── LICENSE                    CC BY-NC 4.0 (text only; see NOTICE)
 ```
 
-`dist/` is generated, but **`dist/harpy.pdf` is tracked in git** despite `dist/*` being ignored.
-Treat it as a build artifact unless the task explicitly asks to refresh it.
+`dist/` is generated and ignored; no build artifacts are tracked in git.
 
 ---
 
@@ -164,7 +162,7 @@ Validation for this repo:
 - Build-script changes: `python -m py_compile build_ebook.py`, then run the build.
 - `build_ebook.py` auto-installs missing packages with `pip install --break-system-packages` on
   import. Prefer installing requirements first to avoid that side effect.
-- The build mutates tracked `dist/harpy.pdf`. Stage only the files the task actually changed.
+- The build writes generated files under `dist/` (ignored); stage only source files.
 - CI rebuilds on push to `main` and publishes a prerelease. Do not trigger or imitate the release
   workflow unless explicitly asked.
 
