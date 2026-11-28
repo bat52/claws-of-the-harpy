@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Copyright (C) 2026 Marco Merlin
+# Part of the Claws of the Harpy tooling; see LICENSE-CODE.
 #
 # proofread.sh — non-destructive Markdown proofreading pipeline
 #

@@ -5,11 +5,17 @@ what isn't, and how the process works.
 
 ## The contribution license
 
-By submitting a pull request, you agree to license your contribution under
-[CC BY-NC 4.0](LICENSE), the same license as the rest of the work. This is
-required by Section 3(a)(4) of the license, which states that the Adapter's
-License you apply "must not prevent recipients of the Adapted Material from
-complying with this Public License."
+By submitting a pull request, you agree to license your contribution under the
+license that covers the files you change:
+
+- **Manuscript text, documentation, and other non-code material** are licensed
+  under [CC BY-NC 4.0](LICENSE), the same license as the rest of the text. This
+  is required by Section 3(a)(4) of that license, which states that the
+  Adapter's License you apply "must not prevent recipients of the Adapted
+  Material from complying with this Public License."
+- **The build and proofreading tools** (`build_ebook.py`, `proofread.sh`,
+  `install-proofreading-tools.sh`) are licensed under
+  [AGPL-3.0-or-later](LICENSE-CODE).
 
 ## What's welcome
 

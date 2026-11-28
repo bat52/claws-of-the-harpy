@@ -63,7 +63,8 @@ harpy/
 ├── cover.jpeg                 Cover image used by all formats; excluded from the CC license
 ├── dist/                      Generated artifacts (see build section)
 ├── requirements.txt           pip dependency list
-└── LICENSE                    CC BY-NC 4.0 (text only; see NOTICE)
+├── LICENSE                    CC BY-NC 4.0 (text only; see NOTICE)
+└── LICENSE-CODE               AGPL-3.0-or-later for build/proofreading tools
 ```
 
 `dist/` is generated and ignored; no build artifacts are tracked in git.

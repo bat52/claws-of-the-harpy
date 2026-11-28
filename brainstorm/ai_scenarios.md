@@ -4,7 +4,7 @@ This file contains AI brainstorm material that has been removed from  the storyl
 
 ## The four AI systems
 
-We have initially explored a possible mapping of Bostrom's AI types to the biggest real corporation to root the fictional story into reality. However Elon Musk and its tech ecosystem (Spacex, starlink, Tesla, xAi, x former twitter, Neuralink) has been chosen because far tastier as character and implications: without even recurring to fiction an evil version of Elon is the perfect supervillain.
+We have initially explored a possible mapping of Bostrom's AI types to the biggest real corporation to root the fictional story into reality. However, Elon Musk and his tech ecosystem (SpaceX, Starlink, Tesla, xAI, X, Neuralink) were chosen because they are richer as character and implications: even without inventing anything, his public persona already supplies the scale and contradictions the story needs.
 
 | AI                          | Real-world analogue                                       | Core function                                         |
 | --------------------------- | --------------------------------------------------------- | ----------------------------------------------------- |

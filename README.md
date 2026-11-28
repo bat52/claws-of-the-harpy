@@ -40,11 +40,16 @@ Forking this repo is the argument. A fork can explore alternate storylines, add 
 
 ## License
 
-This work is licensed under [CC BY-NC 4.0](LICENSE). You may share and adapt
-it for non-commercial purposes, provided you credit the author, link to the
-license, and indicate if changes were made.
+The manuscript text is licensed under [CC BY-NC 4.0](LICENSE). You may share
+and adapt it for non-commercial purposes, provided you credit the author, link
+to the license, and indicate if changes were made.
 
 Third-party quotations, lyrics, trademarks, and cited works are excluded from
 that license; see [NOTICE](NOTICE).
+
+The build and proofreading tools (`build_ebook.py`, `proofread.sh`,
+`install-proofreading-tools.sh`) are separate works licensed under
+[AGPL-3.0-or-later](LICENSE-CODE). The build script depends on EbookLib, which
+is AGPL-3.0.
 
 Forks are welcome. See [LINEAGE.md](LINEAGE.md).

@@ -13,9 +13,9 @@ excluded from the Licensed Material:
   It is excluded from the CC BY-NC 4.0 license, and no license or permission
   is granted to copy, redistribute, or adapt it. It depicts a fictional
   portrayal; no endorsement by any real person is implied.
-- **Song lyrics** quoted in the chapter epigraphs. These are short quotations
-  used for commentary and are attributed to their authors and performers.
-  Copyright remains with the respective rights holders.
+- **Song lyrics** quoted in the chapter epigraphs. These are short epigraph
+  quotations attributed to their authors and performers. Copyright remains
+  with the respective rights holders.
 - **The xkcd line** in the Chapter 8 epigraph, by Randall Munroe, used under
   its own CC BY-NC 2.5 license with attribution.
 - **Company names, product names, and trademarks** (Tesla, SpaceX, xAI,
@@ -29,6 +29,13 @@ excluded from the Licensed Material:
 Third-party reference documents used during drafting are not part of this
 repository and are not licensed here. They are archived privately in
 `bat52/harpy-copyright-references`.
+
+## Code
+
+The build and proofreading tools (`build_ebook.py`, `proofread.sh`,
+`install-proofreading-tools.sh`) are not covered by CC BY-NC 4.0. They are
+licensed under the GNU Affero General Public License v3.0 or later; see
+`LICENSE-CODE`. The build script depends on EbookLib, which is AGPL-3.0.
 
 ## Fictional disclaimer
 
