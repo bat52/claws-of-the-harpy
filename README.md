@@ -20,6 +20,8 @@ The goal is to use the collective intelligence of readers, writers, engineers, a
 
 ## Read it
 
+Prefer a single file? The complete novel is published in PDF, EPUB, MOBI, AZW3, HTML, and Markdown on the [GitHub Releases](https://github.com/bat52/harpy/releases) page. Every push to `main` produces a new build.
+
 - [Chapter 1: Ouroboros](book/01_ouroboros.md)
 - [Chapter 2: Harpy](book/02_harpy.md)
 - [Chapter 3: Preprint](book/03_preprint.md)
