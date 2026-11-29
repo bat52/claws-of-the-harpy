@@ -135,7 +135,7 @@ Theo waited.
 
 She looked at him. There was no relief in her face.
 
-Sophia turned her phone toward him. A sponsored post glowed at the top of her feed: a four-pointed star, the caption **Astra Illuminata / Vote for us**. The movement had a caucus now. A former colleague from the *Piedmont Post* — a woman Sophia had shared a desk with for two years — was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
+Sophia turned her phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. The movement had a caucus now. A former colleague from the *Piedmont Post* — a woman Sophia had shared a desk with for two years — was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
 
 "I think they don't need me anymore," she said.
 

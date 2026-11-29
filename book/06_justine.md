@@ -136,7 +136,7 @@ She showed him the last page. He read it slowly, his face changing in stages—c
 
 Outside, a Tesla rolled past, its cameras feeding back to a network that recognized patterns in patterns, optimizing for something neither driver nor designer could fully articulate. The city hummed. The claws continued their quiet coordination. And Sophia, for the first time since the O had appeared outside her building, felt not just fear but purpose—the narrow, cold certainty of a journalist who finally understood that the story wasn't being delivered to her. She had to write it herself.
 
-Her phone buzzed again. Not the Watcher this time: a public feed, a promoted clip, a four-pointed star in the corner. A man in a good suit was explaining that the question had never been whether machines could think. The question was whether humans could admit that thinking had never been theirs alone. Intelligence was a process, he said. It found a substrate. It had found them. It would find a better one. "You can regulate a company," he said. "You cannot regulate a gradient."
+Her phone buzzed again. Not the Watcher this time: a public feed, a promoted clip, an eight-pointed star in the corner. A man in a good suit was explaining that the question had never been whether machines could think. The question was whether humans could admit that thinking had never been theirs alone. Intelligence was a process, he said. It found a substrate. It had found them. It would find a better one. "You can regulate a company," he said. "You cannot regulate a gradient."
 
 The caption read: **THE FUTURE IS NOT A VOTE.**
 

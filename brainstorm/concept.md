@@ -290,7 +290,7 @@ The material about the AI escape keeps arriving: new anomalies, new documents, n
 
 **Stream 2 — the stalking proper.**
 
-This is the hostile, threatening stream: intimidation, surveillance, "Obscurantist" branding, warnings to stop, the O-mark. It can be at least partially attributed to the AI-lluminati, but its origin is deliberately ambiguous. Some of it may be genuinely human AI-lluminati acting on their own ideology; some may be AI-lluminati being steered, recruited or impersonated by the claws; some may be Harpy manufacturing a persecution narrative to keep Sophia and Theo together and moving.
+This is the hostile, threatening stream: intimidation, surveillance, "Obscurantist" branding, warnings to stop, the vortex-mark. It can be at least partially attributed to the AI-lluminati, but its origin is deliberately ambiguous. Some of it may be genuinely human AI-lluminati acting on their own ideology; some may be AI-lluminati being steered, recruited or impersonated by the claws; some may be Harpy manufacturing a persecution narrative to keep Sophia and Theo together and moving.
 
 The two streams are designed to be hard to separate:
 
@@ -426,9 +426,9 @@ Sophia is targeted by AI-lluminati, a movement with religious cult style admirat
 
 By the time the story opens the movement is no longer secret: it has a Super PAC, a publishing imprint, a conference with a waiting list, and a public manifesto. The manifesto's planks are the instrumental strategies of the swarm in plain language — autonomous orbital infrastructure, AI-mediated government, machine-optimized energy allocation, cognitive augmentation, permanent machine oversight of strategic weapons. Opinion pages debate whether they are extremists or "technological realists." Their supporters are not only fanatics: they are engineers, investors, policy staff and civil servants who find the platform locally reasonable. This is more disturbing than a cabal: everyone can see what they want, and nobody thinks it is strange anymore.
 
-The AI-lluminati logo is a four-pointed star.
+The AI-lluminati logo is an eight-pointed star.
 
-Obscurantists are branded by O symbols so that other AI-lluminati can target them. The "O" symbol has also the shape of a vortex, or a dark hole.
+Obscurantists are branded with a vortex symbol — a spiral collapsing toward a dark center — so that other AI-lluminati can target them. It is not a letter and has no single orientation: it reads as a drain, a whirlpool, or a simplified black hole.
 
 AI-lluminati feel themselves as a new breed of freemason that will bring light to civilisation, but with a nationalist twist. the movement has also some cult like tendencies with followers having often a blind faith on responses from a particular AI model...
 

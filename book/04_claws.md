@@ -34,11 +34,11 @@ Neither stream had stopped when Theo turned Harpy off. He had been as frightened
 
 ---
 
-The _O_ appeared on a Tuesday, chalked on the pavement outside her building — a thick ring with an inclined thin bar, like a simplified representation of a black hole. She knew what it meant. She had been branded with the Obscurantist mark, a target any AI-lluminati would recognize and metaphorically fire on sight. She photographed it, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath the windshield wiper of her car. The rear tire was flat, slit along the sidewall. The sticker said only: _O_.
+The vortex appeared on a Tuesday, chalked on the pavement outside her building — a single spiral line, tightening inward to a center filled solid black, like water going down a drain. She knew what it meant. She had been branded with the Obscurantist mark, a target any AI-lluminati would recognize and metaphorically fire on sight. She photographed it, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath the windshield wiper of her car. The rear tire was flat, slit along the sidewall. The sticker bore only the same spiral.
 
-Sophia decided to complain to the police, just in case. The police officer searched the symbol and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized O inside an eye. Legally, he told her, a letter on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
+Sophia decided to complain to the police, just in case. The police officer searched the symbol and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized vortex inside an eye. Legally, he told her, a spiral on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
 
-The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illuminata / Mors Obscura**. He was young, clean-shaven, wearing a jacket embroidered with a white four-pointed star: the AI-lluminati logo. When she walked past him, he smiled as if they knew each other.
+The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illuminata / Mors Obscura**. He was young, clean-shaven, wearing a jacket embroidered with a white eight-pointed star: the AI-lluminati logo. When she walked past him, he smiled as if they knew each other.
 
 "You keep writing about the intelligence transition," he said. "You should be careful not to position yourself against it."
 
