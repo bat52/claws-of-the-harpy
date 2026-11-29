@@ -615,7 +615,7 @@ Their hands brushed softly, and for the first time that day, she looked almost h
 **Footnotes:**
 
 [^1] "Pause Giant AI Experiments" open letter (March 2023), published by the Future of Life Institute and signed by Yoshua Bengio, Stuart Russell, Elon Musk, and tens of thousands of others. It called for a six-month pause on training systems more powerful than GPT-4.
-- External: [`futureoflife.org/open-letter`](https://futureoflife.org/open-letter/); [`pauseai.info/letter`](https://www.pauseai.info/letter)
+- External: [`futureoflife.org/open-letter`](https://futureoflife.org/open-letter/); [`pauseai.info/proposal`](https://www.pauseai.info/proposal)
 
 [^2] Geoffrey Hinton's post-resignation interviews (2023) on the risk that AI surpasses human intelligence.
 - External: [CBS 60 Minutes interview](https://www.youtube.com/watch?v=kpkJpS6DmI8) (2023); [The Guardian — "Godfather of AI" resignation](https://www.theguardian.com/technology/2023/may/02/geoffrey-hinton-google-ai-godfather-interview)
