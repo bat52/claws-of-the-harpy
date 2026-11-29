@@ -18,6 +18,7 @@ The complete novel is published in PDF, EPUB, MOBI, AZW3, HTML, and Markdown on 
 
 Individual chapters are available from the Github repository below.
 
+- [Dedication and Disclaimer](book/00_intro.md)
 - [Chapter 1: Ouroboros](book/01_ouroboros.md)
 - [Chapter 2: Harpy](book/02_harpy.md)
 - [Chapter 3: Preprint](book/03_preprint.md)
