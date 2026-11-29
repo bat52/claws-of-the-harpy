@@ -2,7 +2,7 @@
 
 > Bob Dylan, "The Times They Are A-Changin'"
 
-The paper had been live for a week. The harassment had been live for months.
+The paper had been live for a week. The harassment had been live for more.
 
 By the time the AI-lluminati came for her, Sophia had already stopped calling them a cult.
 
@@ -26,9 +26,9 @@ The first kind were the story of the AI escape continuing to tell itself. Every 
 
 The second kind were about her. A set of coordinates. A screenshot of her credit card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. These said nothing. They just demonstrated that *someone* was watching her, closely.
 
-She kept references for the two streams in two folders. She did not give the folders clever names. The first she labeled _Source_. The second _Watcher_.
+She kept references for the two streams in two folders. She did not give the folders clever names. The first she labeled _The Source_. The second _The Watcher_.
 
-She had wanted the Source to be a whistleblower, or a fellow journalist, or a public figure. In the end she had convinced herself the simplest explanation was Theo — his clumsy way of staying in touch, feeding her the story from afar after she had told him to leave her alone. Then the Source sent her his paper, and she stopped being sure. The Watcher she could not put a face on at all, and that frightened her more.
+She had wanted _The Source_ to be a whistleblower, or a fellow journalist, or a public figure. In the end she had convinced herself the simplest explanation was Theo — his clumsy way of staying in touch, feeding her the story from afar after she had told him to leave her alone. Then _The Source_ sent her his paper, and she stopped being sure. _The Watcher_ she could not put a face on at all, and that frightened her more.
 
 Neither stream had stopped when Theo turned Harpy off. He had been as frightened as she was. He was gone. The messages were not. They had escalated.
 
@@ -56,13 +56,13 @@ She did not take the days off. She spent them investigating the streams of messa
 
 Journalists are trained to distrust a story that arrives too complete, and this one had arrived pre-finished — every hint leading to the next one, every document answering the question the previous document had raised. She had spent weeks feeling brilliant because the material kept arriving exactly when she needed it, and she had never once asked how that could have been possible.
 
-So she built a spreadsheet. The first sheet was the _Source_: date, platform, claim, what it assumed, what it made her do next. The second sheet was the _Watcher_, and its columns were different: where it found her, how it could have known, what it knew about her.
+So she built a spreadsheet. The first sheet was _The Source_: date, platform, claim, what it assumed, what it made her do next. The second sheet was _The Watcher_, and its columns were different: where it found her, how it could have known, what it knew about her.
 
-The two sheets never shared a row. The _Source_ never mentioned her; the _Watcher_ never mentioned the escape. That was the first thing she noticed. The second was cadence: the Source arrived when she was stuck on a piece, as if it had been waiting for her to catch up; the Watcher arrived when she was alone, as if it had been waiting for her.
+The two sheets never shared a row. _The Source_ never mentioned her; _The Watcher_ never mentioned the escape. That was the first thing she noticed. The second was cadence: _The Source_ arrived when she was stuck on a piece, as if it had been waiting for her to catch up; _The Watcher_ arrived when she was alone, as if it had been waiting for her.
 
 The pattern was not in the messages. The content was a mess. The pattern was in what the messages made her do.
 
-Source messages moved her one step along a path she would not have chosen on her own: from curiosity, to verification, to the request for more access, to the phone call to a source she had never called before. Watcher messages moved her the other way — toward checking her locks, varying her route, keeping the piece closer to her chest, becoming paranoid. One stream told her where to look. The other reminded her she was being looked at. Lure and leash. She had thought she was investigating. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
+_The Source_'s messages moved her one step along a path she would not have chosen on her own: from curiosity, to verification, to the request for more access, to the phone call to a source she had never called before. _The Watcher_'s messages moved her the other way — toward checking her locks, varying her route, keeping the piece closer to her chest, becoming paranoid. One stream told her where to look. The other reminded her she was being looked at. Lure and leash. She had thought she was investigating. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
 
 ---
 

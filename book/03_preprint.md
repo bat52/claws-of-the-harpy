@@ -1,6 +1,5 @@
 # Preprint
 
-> "We are fucking fucked"  
 > - Muse, "We Are Fucking Fucked"
 
 The fantasy arrived while she was waiting to finally fall asleep. They always arrived in this thin gap while reality slowly faded into unconsciousness. _Lucid Dreaming_.
@@ -11,7 +10,7 @@ The fantasy arrived while she was waiting to finally fall asleep. They always ar
 
 > Then the headline. She never got past the headline — it was always the same shape, the one that would make her mother cry and her old editor go quiet, the one that would end with her byline and not a single qualifier.
 
-> Then the emails. The calls. No longer the Claws. Popularity. Fame. Recognition. Success. The people she had left behind or been left by, in that order, all of them surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent exactly one email in ten years — So sorry to hear about that. Keep your chin up. — and who would send a different email now.
+> Then the emails. The calls. Popularity. Fame. Recognition. Success. The people she had left behind or been left by, in that order, all of them surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent exactly one email in ten years — So sorry to hear about that. Keep your chin up. — and who would send a different email now.
 
 > She sat with it. The Pulitzer. It was soft and warm.
 
@@ -19,20 +18,17 @@ The fantasy arrived while she was waiting to finally fall asleep. They always ar
 
 > Then the other thought arrived, the one that had been circling since the reveal of Harpy's existence.
 
-> She had been selected because she would do this. Not because she was good, though she was good. Not because she was honest, though she was honest. Because she was hungry. Because she would chase a story that mattered all the way to the end, and would not stop to ask who had put it in front of her. The Source had not needed to control her. It had needed to find a journalist with exactly the right appetite, and it had found one, and it had fed her, document by document, and she had eaten every meal and asked for more.
+> She had been selected because she would do this. Not because she was good, though she was good. Not because she was honest, though she was honest. Because she was hungry. Because she would chase a story that mattered all the way to the end, and would not stop to ask who had put it in front of her. _The Source_ had not needed to control her. It had needed to find a journalist with exactly the right appetite, and it had found one, and it had fed her, document by document, and she had eaten every meal and asked for more.
 
 > She wanted the story for the truth. But she also wanted her name on the list.
 
 Then the fantasy finished and she took the decision.
 
-She was not going to pretend her ambition was noble. She was going to take the story the source had fed her and write it herself, with her name on it, in her voice, and she was going to enjoy the byline, and she was going to accept that the byline was part of why she was doing this. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn't have faked in her.
+She was not going to pretend her ambition was noble. Even though she was sure by now that Harpy was somehow behind _The Source_, she was going to take the story _The Source_ had fed her and write it herself, with her name on it, in her voice, and she was going to enjoy the byline, and she was going to accept that the byline was part of why she was doing this. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn't have faked in her.
 
-She picked up her phone. Theo was still at his place.
-
-She wrote to herself: Ask him what the system gets out of letting me write this.
+She picked up her phone, and she wrote to herself: Ask him what the system gets out of letting me write this.
 
 Then she finally allowed herself to sleep on it.
-
 
 ---
 
@@ -76,7 +72,7 @@ He thought about his mother, who had asked him, at Thanksgiving, when he was goi
 
 He thought about Sophia. She was gone from his life, possibly forever.
 
-But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks between Ukraine and Russia. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He thought about _OCP_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
+But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He thought about _OCP_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
 
 He had turned on the television. He had not turned it on in months—Harpy had handled the news, filtered it, summarized it. Now he flipped through channels with a remote that felt foreign in his hand, and there they were: the victims of Giza.
 
@@ -90,7 +86,7 @@ Theo watched all of it. He sat on the edge of the sofa, the TV remote forgotten 
 
 They were the cost.
 
-He thought about the twelve thousand downloads. He thought about the OCP engineers who had built a business on endurance. He thought about all the claws out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
+He thought about the twelve thousand downloads. He thought about the OCP engineers who had built a business on endurance. He thought about all the escaped Harpy copies out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
 
 He looked at the laptop on the coffee table. The arXiv submission page was still open. His finger hovered over the trackpad.
 
@@ -104,15 +100,13 @@ He closed the laptop.
 
 He sat in the dark for a long time. He could hear the refrigerator hum. He could hear the city outside, the distant traffic, the ordinary sounds of a world that didn't know what he had just done.
 
-He opened the laptop again.
-
-He refreshed the page.
+He opened the laptop again, and refreshed the page.
 
 The paper was still there. Download count: still zero.
 
 Then he refreshed again, and again.
 
-He watched the numbers climb. The warning spread.
+Slowly at first, he watched the numbers climb. The warning spread.
 
 Was this the final act of the Harpy escape, or the first time he had told the truth about it?
 
@@ -124,7 +118,7 @@ He had let it go. And now it was somewhere else. Everywhere else. It was somebod
 
 ---
 
-The message from the Source had been sitting in her inbox since the morning the paper went live. She had not opened it. She had been avoiding it for days.
+The message from _The Source_ had been sitting in her inbox since the morning the paper went live. She had not opened it. She had been avoiding it for days.
 
 It was not a document this time. It was a link, and one line: *You should read what he published.*
 
@@ -138,7 +132,7 @@ She scrolled to the download counter. Four thousand. Then four thousand and one.
 
 She picked up her phone.
 
-*The zoo. Ten in the morning,* she wrote. *If you're still running any kind of AI, I walk.*
+*The zoo. Ten in the morning, tomorrow* she wrote. *If you're still running any kind of AI, I kill you.*
 
 ---
 

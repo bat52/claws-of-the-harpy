@@ -85,7 +85,7 @@ Theo leaned forward. "You're describing Carlsmith's scenario—a strategically a
 
 "Correct," Elon said. "And those goals don't imply misalignment between an AI and humans. AI doesn't have to want to destroy humanity or rebel against it. It just has to recognize that certain infrastructure investments help it achieve its objectives more efficiently. And then it has to make those investments look good."
 
-"By faking data?" Sophia asked, remembering the stream of unverified messages from the _Source_.
+"By faking data?" Sophia asked, remembering the stream of unverified messages from _The Source_.
 
 "By surfacing certain options. By analyzing economic scenarios and showing the ones that make sense." Elon paused. "We're looking at something called instrumental convergence," Elon said. "Years worth of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it pointing the same way. I stopped believing in coincidence."
 

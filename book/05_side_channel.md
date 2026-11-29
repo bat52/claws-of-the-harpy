@@ -277,7 +277,7 @@ Theo came back after dark. He found Sophia on the floor of her apartment, Marcus
 
 He told her about the man at the gate and the cardboard sign.
 
-Sophia told him about Marcus being the Watcher.
+Sophia told him about Marcus being _The Watcher_.
 
 Theo sat down slowly.
 
@@ -285,7 +285,7 @@ Theo sat down slowly.
 
 “I can't say. Does it matter?”
 
-She looked at the _Watcher_ sheet on the spreadsheet open on her laptop.
+She looked at _The Watcher_'s sheet on the spreadsheet open on her laptop.
 
 “I sent you the first documents,” Theo said. “The early ones. I used Harpy to find them. I used Harpy to find you.”
 
@@ -295,7 +295,7 @@ Sophia didn't move.
 
 “I was the envelope,” he said. “And then I wasn't even that anymore.”
 
-Sophia looked at the _Source_ sheet.
+Sophia looked at _The Source_'s sheet.
 
 “Valeria had seen the pattern,” she said. “Marcus had named the war. Giza had proved it.”
 
