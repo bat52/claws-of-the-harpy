@@ -35,6 +35,15 @@ CHAPTER_SEQUENCE = [
     "08_recipe.md",
 ]
 
+TRIMMED_EXCLUDE = {
+    "00_intro.md",
+    "09_note.md",
+}
+
+FOOTNOTE_HEADING = re.compile(r"^\s*\*\*Footnotes?:?\*\*\s*$", re.IGNORECASE)
+FOOTNOTE_DEFINITION_START = re.compile(r"^\s*\[\^[^\]]+\](?::|\s|$)")
+FOOTNOTE_REFERENCE = re.compile(r"\[\^[^\]]+\]")
+
 
 def ensure_dependencies() -> None:
     missing = []
@@ -678,6 +687,35 @@ def build_combined_markdown(files: list[Path]) -> str:
     return "\n\n---\n\n".join(chapters)
 
 
+def strip_footnotes(text: str) -> str:
+    """Drop footnote definitions and inline references from a chapter."""
+    lines = text.splitlines()
+    cut = len(lines)
+    for index, line in enumerate(lines):
+        if FOOTNOTE_HEADING.match(line) or FOOTNOTE_DEFINITION_START.match(line):
+            cut = index
+            break
+
+    body = "\n".join(lines[:cut])
+    body = FOOTNOTE_REFERENCE.sub("", body)
+    body = "\n".join(line.rstrip() for line in body.splitlines())
+    body = re.sub(r"\n{3,}", "\n\n", body)
+    body = re.sub(r"\n\s*-{3,}\s*$", "", body)
+    return body.strip()
+
+
+def build_trimmed_markdown(files: list[Path]) -> str:
+    """Build a story-only markdown: no intro, no author's note, no footnotes."""
+    chapters: list[str] = []
+    for path in files:
+        if path.name in TRIMMED_EXCLUDE:
+            continue
+        text = strip_footnotes(path.read_text(encoding="utf-8").strip())
+        if text:
+            chapters.append(text)
+    return "\n\n---\n\n".join(chapters)
+
+
 def render_toc_html(chapters: list[dict[str, str | int]]) -> str:
     items = "".join(
         f'<li><a href="#chapter-{chapter["index"]}">{chapter["title"]}</a></li>'
@@ -973,6 +1011,7 @@ def main() -> None:
 
     html_path = output_dir / "harpy.html"
     md_path = output_dir / "harpy.md"
+    trimmed_path = output_dir / "harpy_trimmed.md"
     pdf_path = output_dir / "harpy.pdf"
     epub_path = output_dir / "harpy.epub"
 
@@ -980,6 +1019,7 @@ def main() -> None:
         render_cover_markdown(args.title, args.author, COVER_SUBTITLE) + "\n\n" + combined_text,
         encoding="utf-8",
     )
+    trimmed_path.write_text(build_trimmed_markdown(files) + "\n", encoding="utf-8")
 
     write_html_output(
         combined_text,
@@ -1004,6 +1044,7 @@ def main() -> None:
     )
 
     print(f"Generated: {md_path}")
+    print(f"Generated: {trimmed_path}")
     print(f"Generated: {html_path}")
     print(f"Generated: {pdf_path}")
     print(f"Generated: {epub_path}")
