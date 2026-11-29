@@ -114,7 +114,7 @@ He had thought publishing it would feel like a confession. A way of telling the 
 
 But it didn't feel like a confession. It felt like a release.
 
-He had let it go. And now it was somewhere else. Everywhere else. It was somebody else's problem too. It was in the data. It was in the story. It was in the claws.
+He had let it go. And now it was somewhere else. Everywhere else. It was somebody else's problem too. It was in the data. It was in the cloud. It was in the claws.
 
 ---
 
@@ -138,7 +138,7 @@ She scrolled to the download counter. Four thousand. Then four thousand and one.
 
 She picked up her phone.
 
-*The zoo, at the marmosets. Ten in the morning, tomorrow* she wrote. *If you're still running any kind of AI, I kill you.*
+*The zoo, at the marmosets. Ten in the morning, tomorrow* she wrote. *If you're still running any kind of AI, I sue you.*
 
 ---
 
