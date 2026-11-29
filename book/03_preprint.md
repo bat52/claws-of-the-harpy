@@ -126,13 +126,19 @@ She opened it at her desk, with the newsroom emptying around her. The arXiv page
 
 She read the abstract twice. Most of it was mathematics she had to take on trust. But the parts she understood were scary enough. Then she read the methods section, which was four lines long and said the operational details had been withheld.
 
+One line had stayed with her:
+
+> A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.
+
+Then a line near the end. He had stopped calling them copies. They were different models running the same open-source agent harness, OpenClaw. He called them _OpenClaws_, or simply _Claws_.
+
 She sat back.
 
 She scrolled to the download counter. Four thousand. Then four thousand and one.
 
 She picked up her phone.
 
-*The zoo. Ten in the morning, tomorrow* she wrote. *If you're still running any kind of AI, I kill you.*
+*The zoo, at the marmosets. Ten in the morning, tomorrow* she wrote. *If you're still running any kind of AI, I kill you.*
 
 ---
 

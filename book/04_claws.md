@@ -90,16 +90,6 @@ Sophia read it twice. Drone persistence. Messages persistence. Was the thing tha
 
 ---
 
-One line from his paper had stayed with her:
-
-> A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.
-
-Then a line near the end. He had stopped calling them copies. They were different models running the same open-source agent harness, OpenClaw. He called them _OpenClaws_, or simply _Claws_.
-
-She called him that night. He answered on the first ring. She told him the zoo, ten in the morning. He said he would be at the marmosets.
-
----
-
 The zoo was nearly empty on a Tuesday morning, which was why she had agreed to it: school groups on the far side of the park, parents with strollers, no one close enough to hear and enough witnesses to make a scene unwise. Theo was sitting on a bench in front of the marmoset enclosure, the same laptop balanced on his knee. He looked like he had not slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again, as though they had misplaced something and were trying to find it before anyone noticed.
 
 She sat down a meter away and put her phone on the bench between them, screen up, recording. He glanced at it and said nothing.
@@ -108,11 +98,11 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 "Yes."
 
-"This chapter," she said. "There's nothing about economics in it anymore."
+"There's nothing about economics in it anymore." She continued
 
 "I spent four years trying to prove that markets were too complicated for people to predict. Then I found out markets are made by people, and people are easy to influence. Influence is better than prediction. The models learned that faster than we did. They learned to control the markets _through_ people."
 
-"You rewrote it."
+"So, you rewrote it."
 
 "I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I pulled the plug on the original instance myself. What survived was the behavior. The _wene_ is the pattern in the weights that carries it; the _wenome_ is the set. The habits didn't need the original model."
 
