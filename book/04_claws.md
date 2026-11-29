@@ -2,7 +2,7 @@
 
 > Bob Dylan, "The Times They Are A-Changin'"
 
-The paper had been live for a week. The harassment had been live for more.
+The paper had been live for less than a day. The harassment had lasted weeks.
 
 By the time the AI-lluminati came for her, Sophia had already stopped calling them a cult.
 
