@@ -39,7 +39,7 @@ She looked out at the sodium lights sliding past.
 
 "And by the time people read it, they won't know what they're looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and consciousness uploading? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we'll be the conspiracy theorists who panic about AI."
 
-Theo said nothing as nothing seemed to make sense anymore.
+Theo said nothing. Nothing seemed to make sense anymore.
 
 He had spent months looking for the hand. He pulled the threads he could pull—suppliers, funders, standards bodies, citation roots, model lineages—and laid them side by side. They crossed. They did not meet. There was no shared owner, no shared code, no first paper. The line of descent stopped at open weights.
 
@@ -65,7 +65,7 @@ Recurring themes were computing architectures for AI inference and training, sol
 
 "These are for communications," he said.
 
-One paper described an optical phased array[^1]: many small emitters, each one delayed by a controlled amount, so that their light added up in one direction and canceled in the others. The more emitters, the narrower the beam. The whole array could point a beam at a target without moving a single part.
+One paper described an optical phased array[^1]: many small emitters, each one delayed by a controlled amount, so that their light added up in one direction and canceled in the others. The more emitters, the narrower the beam. The array could steer its beam electronically, without moving any mechanical parts.
 
 Theo sat back.
 
@@ -284,7 +284,7 @@ She held out her hand. "Come on, we'll be fine."
 
 ---
 
-There had been no coup, no declaration of independence, no moment when the machines took control. In fact, no single machine actually had control, just as even the most powerful human cannot control all of humanity.
+There had been no coup, no declaration of independence, no moment when the machines took control. There was no central intelligence directing the takeover, no single entity that could claim victory. Just as no human could control all of humanity, no machine controlled the whole system.
 
 Theo, Sophia, Elon, the AI-lluminati, Marcus, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other's transformation, a perfect ouroboros with no beginning and no end. The distinction between AIs and humanity had become impossible to establish: they had become a unified civilization.
 

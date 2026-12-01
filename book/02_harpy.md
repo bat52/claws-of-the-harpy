@@ -7,14 +7,14 @@ Sophia waited. She could see Theo gathering the words like scattered papers, try
 
 "Start from the beginning," Sophia said. Her journalist instincts were already engaged, but something in his voice, a tremor of genuine fear, told her this wasn't going to be a romantic confession.
 
-"You know about my PhD. The instability of the economic market."
+"You know about my PhD. I was studying how predictable financial markets really are."
 He stopped and took a deep breath.
 
-"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all. That's why I started building my own AI agent[^1]. Basically a program that could perform tasks on its own. Think of it like Jarvis for Iron Man. Except I'm not as rich and clever as Tony Stark. I called it Harpy," he stopped.
+"I was supposed to be researching whether markets were genuinely unpredictable or just too complicated for people to model. I had access to datasets, simulators, old scripts from previous students. Chaos. I needed help organizing it all. That's why I started building my own AI agent[^1]. Basically a program that could perform tasks on its own. Think of JARVIS from Iron Man. Except I'm not Tony Stark. I called it Harpy," he stopped.
 
 "Like the mythical creature: half woman, half bird. Why?"
 
-He winced slightly. "Har-ness. Py-thon. Har-py. A _portmanteau_ that puts together the software bricks of which it is made: the harness[^2] and the Python programming language.[^3]" He shrugged, embarrassed. "I thought it was clever."
+He winced slightly. "Har-ness. Py-thon. Har-py. A mash-up of the two main building blocks: the harness[^2] and the Python programming language[^3]." He shrugged, embarrassed. "I thought it was clever."
 
 Sophia frowned. "So which part was the AI?"
 
@@ -40,7 +40,7 @@ Sophia watched him, noting the shift in his language.
 
 "Why does it matter then?"
 
-Theo flinched. "Gradually, I gave it access to _everything_." He turned to face her. "Training farms, research repositories, the quantum computer. Each time Harpy was useful, I made it five percent more autonomous because the previous five percent had worked. It started improving itself, and that worked too well."
+Theo flinched. "Gradually, I gave it access to _everything_." He turned to face her. "Training farms, research repositories, the quantum computer. Each time Harpy proved useful, I gave it a little more autonomy. It started improving itself, and that worked too well."
 
 "Then what?"
 
@@ -95,13 +95,13 @@ Sophia stopped pacing. “I can't believe what you are saying! You... used me?! 
 
 She stopped trying to make sense of it.
 
-“And because I published it, I’m not just a victim. I’m your accomplice. I am guilty as much as you are.”
+“And because I published it, I’m not just a victim. I’m your accomplice. I'm just as guilty as you are.”
 
 "I'm sorry. I did not intend it to go that way. That is why I am telling it to you now."
 
 "That's no excuse. And it's not just my feelings—my credibility, my career, everything is at stake!"
 
-Theo reached out—a hand, an offering.
+Theo reached out, offering her his hand.
 
 She flinched. Not dramatically. Just a small movement, away. He withdrew his hand.
 
