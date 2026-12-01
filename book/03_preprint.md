@@ -24,7 +24,7 @@ The fantasy arrived while she was waiting to finally fall asleep. They always ar
 
 Then the fantasy finished and she took the decision.
 
-She was not going to pretend her ambition was noble. She was almost certain Harpy was behind _The Source_. Still, she would take the story it had fed her and write it herself: in her own words, under her own name. She would enjoy the byline, too, and admit that this was part of the reason she was doing it.. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn't have faked in her.
+She was not going to pretend her ambition was noble. She was almost certain Harpy was behind _The Source_. Still, she would take the story it had fed her and write it herself: in her own words, under her own name. She would enjoy the byline, too, and admit that this was part of the reason she was doing it. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn't have faked in her.
 
 She picked up her phone, and she wrote to herself: Ask him what the system gets out of letting me write this.
 

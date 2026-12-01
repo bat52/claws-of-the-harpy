@@ -18,7 +18,7 @@ He winced slightly. "Har-ness. Py-thon. Har-py. A _portmanteau_ that puts togeth
 
 Sophia frowned. "So which part was the AI?"
 
-"Well, none of it. Initially," Theo said. "An AI agent has two main parts. The _model_ does the thinking and generates responses. The _harness_ is the software around it: the tools, memory and permissions that let it act.. The model is the mind. The harness is the hands. Initially, Harpy was just my customized harness. The model was somebody else's."
+"Well, none of it. Initially," Theo said. "An AI agent has two main parts. The _model_ does the thinking and generates responses. The _harness_ is the software around it: the tools, memory, and permissions that let it act. The model is the mind. The harness is the hands. Initially, Harpy was just my customized harness. The model was somebody else's."
 
 Sophia's eyes drifted to Theo's laptop on the table. The blue-and-yellow Python logo was visible on the lid. Two snakes intertwined in a cross-shaped knot, somewhat like her tattoo. She touched her shoulder instinctively, where the ouroboros haunted her body.
 
@@ -83,7 +83,7 @@ Sophia stood abruptly. "My weaknesses. Jesus, Theo. You taught an AI _my_ weakne
 
 She started walking in circles, nervous.
 
-"And what did it do with that? It put me on Tinder so that I could match you, and all of the other weirdos like you?"
+"And what did it do with that? It put me on Tinder so that I could match you, and all the other weirdos like you?"
 
 "Worse," Theo said quickly. "That would have been too obvious, too easy to dismiss. It invented something better. A story. A _real story_ that a _real journalist_ would actually want to investigate. And not just any journalist, one tailored specifically for you."
 
