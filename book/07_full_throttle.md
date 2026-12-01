@@ -75,7 +75,7 @@ Sophia exchanged a glance with Theo. This was the opening.
 
 "It's evolution, baby!" Elon said, smiling. "Not extinction. A hybrid civilization. The genie won't go back in the bottle, so the race is the less risky strategy."
 
-"But if we all agreed to, we could stop," Sophia said.
+"But if we all agreed to stop, we could," Sophia said.
 
 "In theory. But then a malicious actor continues in secret and gains a strategic advantage. The race remains the better option."
 
@@ -518,7 +518,7 @@ His face broke. It was only a small movement around the mouth, but it made him l
 
 The screen went dark.
 
-No one spoke for a long moment. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they were just shown the threat or the solution.
+No one spoke for a long moment. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they had just been shown the threat or the solution.
 
 Outside, the night continued. The Cybercab drove on through empty streets, its sensors tracking the geometry of the road with inhuman precision.
 

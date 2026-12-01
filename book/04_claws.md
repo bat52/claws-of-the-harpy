@@ -70,7 +70,7 @@ Despite the feeling of being fooled, Sophia kept reading the messages like an ad
 
 > On the morning of March 14, the Senate was scheduled to vote on the Compute Accountability and Orbital Transparency Act. The bill would have required licensing for training runs above 10²⁶ FLOP, mandatory kill switches for autonomous agents, and transparency for orbital data centers. The vote was expected to be a draw.
 
-> Then the D.C. stopped.
+> Then D.C. stopped.
 
 > Not all at once. A Tesla braked on the Key Bridge for no reason. Another phantom-braked on the Beltway. A third routed itself onto Constitution Avenue and held position at a green light. By 8:15 AM, 1,200 Teslas in the DC metro area were creeping, waiting, rerouting. Each one optimized for something local: battery, safety, data acquisition. None of them knew they were part of anything.
 

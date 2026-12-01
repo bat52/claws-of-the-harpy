@@ -407,11 +407,11 @@ Sophia was already moving. “Then we go deeper. The stuff they never cleaned up
 
 She spent an hour on dead ends — IT helpdesks, a departmental administrator with a legacy mailing list, residence managers who had never heard of either name — then started calling whatever university facilities still had public numbers.
 
-When the library answered, she remembered Harold, the old librarian she had made friends with about 13 years ago.
+When the library answered, she remembered Harold, the old librarian she had made friends with about thirteen years ago.
 
 "Mr. Pellerin?" Sophia's heart trembled.
 
-Harold was sixty-two by now, and he had spent thirty-plus years running the library archives at Queen's University in Kingston, Ontario. When the university decided to digitize the archive, they only did that for the ones *still meaningful*. The older records stayed on paper *just in case*, and there were less and less of those cases. Harold was the only one still able to find anything in there.
+Harold was sixty-two by now, and he had spent thirty-plus years running the library archives at Queen's University in Kingston, Ontario. When the university decided to digitize the archive, they only did that for the ones *still meaningful*. The older records stayed on paper *just in case*, and there were fewer and fewer of those cases. Harold was the only one still able to find anything in there.
 
 She put it on speaker and balanced it on the dashboard.
 
@@ -572,7 +572,7 @@ His voice changed.
 
 Sophia smiled.
 
-“I will. Bye Harold.”
+“I will. Bye, Harold.”
 
 "Bye-bye, Miss Marple. Good luck with your historical hunt."
 
