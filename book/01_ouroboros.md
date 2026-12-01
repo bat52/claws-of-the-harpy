@@ -5,7 +5,7 @@
 
 Theo couldn't remember the last time he had felt so at peace. The chain of events that had brought him there seemed almost too absurd to be true.
 
-Sophia slept, pressing him against the backrest of the couch. Her breathing was steady, with an occasional soft snore. A strand of hair slipped aside, revealing an intricate tattoo on the back of her left shoulder: two intertwined snakes, each devouring the other's tail, forming an infinite sign. Without thinking, he traced their winding bodies with his fingertip. Her warm skin sent a small, guilty thrill through him.
+Sophia slept beside him, her weight gently pressing him against the backrest of the couch. Her breathing was steady, with an occasional soft snore. A strand of hair fell away, revealing an intricate tattoo on her left shoulder blade: two intertwined snakes, each devouring the other's tail, forming an infinite sign. Without thinking, he traced their winding bodies with his fingertip. Her warm skin sent a small, guilty thrill through him.
 
 "What are you doing?" Sophia said, feigning annoyance before she opened her eyes.
 
@@ -13,14 +13,14 @@ Sophia slept, pressing him against the backrest of the couch. Her breathing was 
 
 "Oh — you mean the tattoo?" she said, turning just enough to meet his gaze.
 
-"It's called an... what was it? Ouroboros, I think. It's Greek."
+"It's called — what was it? — an Ouroboros, I think. It's Greek."
 
 "And what does it mean?"
 
 "I don't remember exactly. Some old magic shit about infinity and such."
 She paused, then smiled sheepishly.
 
-"Also — I lost a bet," she said, as if she'd answered a question he hadn't voiced.
+"Also, I lost a bet," she said, as if she'd answered a question he hadn't voiced.
 
 "The tattooist gave me a half‑price discount because he'd just made the same one."
 
