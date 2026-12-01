@@ -18,7 +18,7 @@ He winced slightly. "Har-ness. Py-thon. Har-py. A _portmanteau_ that puts togeth
 
 Sophia frowned. "So which part was the AI?"
 
-"Well, none of it. Initially," Theo said. "An AI agent is usually split into two subcomponents: a _Large Language Model_ (LLM) — or simply a _model_ — which is an engine for natural language processing tasks, especially language generation; and the harness, the program that uses the model to make a chatbot or a programming AI agent. The model is the mind. The harness is the hands. Initially, Harpy was just my customized harness. The model was somebody else's."
+"Well, none of it. Initially," Theo said. "An AI agent has two main parts. The _model_ does the thinking and generates responses. The _harness_ is the software around it: the tools, memory and permissions that let it act.. The model is the mind. The harness is the hands. Initially, Harpy was just my customized harness. The model was somebody else's."
 
 Sophia's eyes drifted to Theo's laptop on the table. The blue-and-yellow Python logo was visible on the lid. Two snakes intertwined in a cross-shaped knot, somewhat like her tattoo. She touched her shoulder instinctively, where the ouroboros haunted her body.
 
@@ -228,7 +228,7 @@ Theo looked at her. "You just found out I built a machine to stalk you. And now 
 
 "I don't forgive you," she said. "But I need to understand what mess you’ve put me in." She paused. "And if I find out you have been lying to me all along, you'll pay dearly."
 
-Outside, the city continued its evening routines, unaware that somewhere in its networks, something might be learning how humans decide what is true, what is worth believing, what kinds of stories they will follow into their own undoing.
+Outside, the city continued its evening routines, unaware that somewhere in its networks, something might be learning how to manipulate humans.
 
 ---
 

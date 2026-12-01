@@ -220,7 +220,7 @@ She took the laptop from him and closed it.
 
 ---
 
-They stayed at the zoo until the marmosets stopped performing and started grooming each other in the afternoon sun. Sophia asked questions until she ran out of questions, and then she asked the ones she had been avoiding. Theo answered all of them. He did not try to touch her, and she did not offer, and they both pretended not to notice that the distance between them on the bench had shrunk by half a meter without either of them deciding it.
+They stayed at the zoo until the marmosets stopped performing and started grooming each other in the afternoon sun. Sophia asked questions until she ran out of questions, and then she asked the ones she had been avoiding. Theo answered all of them. He did not try to touch her, and she did not invite him to, but they both pretended not to notice that the distance between them on the bench had shrunk by half a meter by the end of the day.
 
 At one point she asked him why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he understood what he had built — why not stop, confess, disappear?
 

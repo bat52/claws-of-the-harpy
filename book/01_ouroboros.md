@@ -3,9 +3,9 @@
 > It's all just a little bit of history repeating  
 > - Propellerheads feat. Shirley Bassey, "History Repeating"
 
-Theo lingered in a long‑sought complacency, marveling at the absurd, unlikely sequence of events that had brought him there. How was that even possible? He couldn't say.
+Theo couldn't remember the last time he had felt so at peace. The chain of events that had brought him there seemed almost too absurd to be true.
 
-Sophia slept, squeezing him against the backrest of the couch. Her breathing was even and punctuated by a soft snore. A strand of her hair slipped aside, revealing an intricate tattoo on the back of her left shoulder: two intertwined snakes devouring each other's tails and forming an infinite sign. Without thinking, he followed the pattern of the snakes with the tip of his index finger. The contact with her skin gave him a small, guilty thrill.
+Sophia slept, pressing him against the backrest of the couch. Her breathing was steady, with an occasional soft snore. A strand of hair slipped aside, revealing an intricate tattoo on the back of her left shoulder: two intertwined snakes, each devouring the other's tail, forming an infinite sign. Without thinking, he traced their winding bodies with his fingertip. Her warm skin sent a small, guilty thrill through him.
 
 "What are you doing?" Sophia said, feigning annoyance before she opened her eyes.
 
@@ -63,12 +63,12 @@ Sophia blinked. "I thought you didn't know what it meant."
 
 She laughed, soft and unguarded. "Indeed, it sounds like the kind of mojo I wanted. But I have outgrown that now, so stop looking at it!" she joked, pushing his hands away.
 
-And yet the ouroboros crawled through their thoughts: a symbol neither fully understood, but one they were both dangerously attracted to, like two people leaning over the edge of a cliff and forgetting not to fall.
+And yet the ouroboros lingered in their thoughts: a symbol neither fully understood, but one they were both strangely drawn to.
 
 "Maybe you didn't need a scar," he murmured. "Maybe you just needed to choose something permanent, and the choosing was the point."
 
 His thoughts circled back to the same turn: had he chosen Sophia, or had she been chosen for him? Guilt stained the peace of his heart.
-He tried to hang on to that moment, closing his eyes and pulling her closer to his chest, but the shame of his deception crept back stronger and stronger as if a small, dark blot had spread across his body and soul, blackening his once-bright future forever.
+He closed his eyes and pulled her closer, trying to hold on to the moment. But the shame of his deception returned, darkening the happiness he had found.
 
 Sophia's phone vibrated again, and he felt compelled to speak.
 
