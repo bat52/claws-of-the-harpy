@@ -152,6 +152,18 @@ Sophia looked at the photograph still glowing on her phone. _The Watcher_ who ne
 
 ---
 
+Sitting at her desk, Justine was preparing the dossier that might end the explosive career of the man she had once loved. Sophia's call came at the right time: she desperately needed something, anything, to stop Elon from destroying his own empire.
+
+Tesla's share price had been grinding lower for the last two years. Full self-driving had been perpetually "next year" for the last ten years or so, despite the Cybercab demoing here and there across the country. In the meantime the Cybertruck had been silently decommissioned following its flagrant failure; the new Roadster was just a stunt for a few billionaires, and the humanoid robot Optimus was an expensive home ornament, ridiculed by actual robotics companies. Competition from the Chinese electric car manufacturers was higher than ever, and there was no sign of a new car model that would sell at scale to replace the aging Model 3. Nevertheless, the board kept approving larger and larger compute and energy commitments that made no sense for a pure automotive business. The same capital that once bought factories was now buying power purchase agreements and chip capacity that only made sense if the real product was the continuous training run. Analysts called it "AI optionality", but she called it "folly".
+
+SpaceX, therefore, had become her saving grace.
+
+However, Elon being himself, had already started playing recklessly again with the most expensive of his adult toys. After the xAI acquisition, the language around SpaceX had shifted from "rockets" to "orbital compute and multiplanetary infrastructure." And now special committees were discussing an all-stock combination of SpaceX and Tesla. The public story was synergies and data-center scale, but the untold story was that SpaceX was about to pay for Tesla's decline. It had already happened when Tesla bought SolarCity and when SpaceX bought what remained of Twitter—just this time it was on a dramatically bigger scale. Classic Elon.
+
+But Justine was not ready to let him sink her lifeboat.
+
+---
+
 She called, and he answered on the second ring.
 
 "J."
@@ -188,7 +200,7 @@ There was a pause, as if he were smiling, slightly moved.
 
 She hesitated.
 
-"Whatever it is that you're planning," she said. "It stinks, so don't do it. I feel your hesitation."
+"Whatever it is that you're planning," she said. "It stinks, so don't do it. OK?"
 
 "It's too late."
 
@@ -200,7 +212,7 @@ She hesitated.
 
 He didn't answer.
 
-"I didn't help you then," she said. "But I will help you this time. For the boys. For the people."
+"I didn't help you then," she said. "But I will help you this time. For the boys. For us."
 
 "You can't help me. Nobody can. The time has come."
 
@@ -211,6 +223,8 @@ The line held in silence for a few seconds.
 "Goodbye, E."
 
 She hung up. Then she wrote to the journalist.
+
+Outside her office, the lights of the LA night continued shining indifferently, while thousands of financial models were already weighing the implications of a four-trillion-dollar merger.
 
 ---
 

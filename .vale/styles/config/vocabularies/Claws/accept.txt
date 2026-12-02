@@ -14,6 +14,7 @@ Carlsmith
 Centauri
 Cybercab
 Cybercab's
+Cybertruck
 Dafoe
 Dyson
 ESO
@@ -149,6 +150,7 @@ MATLAB
 MATLAB's
 OpenAI
 Palo
+SolarCity
 SpaceX
 SpaceX's
 flatmate
