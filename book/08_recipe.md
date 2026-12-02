@@ -3,182 +3,6 @@
 > "Ingredients: hydrogen, time."  
 > — xkcd, *The Universal Label* (1123)[^xkcd]
 
-For a long time no one moved. The Cybercab's cabin was quiet. Outside, the streets ran empty under sodium lights.
-
-Sophia's phone buzzed. She glanced at it, then at Theo's reflection in the window.
-
-"The transcript came through," she said. "Full encoding. Signed with his authentication keys."
-
-"So it was real." Theo leaned over.
-
-"But there's more." Sophia's newsfeeds were screaming out loud.
-
-The news was already everywhere: Elon Musk in a persistent vegetative state following a Neuralink procedure. Official statements spoke of an "experimental high-bandwidth interface session," "unexpected cessation of cortical responsiveness," "chronic unresponsive wakefulness."
-
-The time of the event was hours before they entered the Cybercab.
-
-"The transcript is real. The timeline isn't."
-
-"That's impossible," Theo said. "Elon's team would have contained it. A Neuralink failure at that scale—they would have had a statement ready before the ambulance."
-
-"Maybe they did," Sophia said. "Maybe they wrote it. Maybe he did."
-
-Theo looked at the blank monitor. "Then what did we talk to?"
-
-"I don't know."
-
-"You think what we saw was a show? A recording? A deepfake?"
-
-"I think the transcript is real," Sophia said. She turned the phone over in her hand. "But maybe he staged his death, or maybe he staged the upload too—the procedure, the coma, the official statements."
-
-Theo stared at her. "Why would he do that?"
-
-"Because Deep Thought convinced him it was the optimal move. Release it before anyone else can. Control the narrative. Stay ahead of the AI race."
-
-She looked out at the sodium lights sliding past.
-
-"And by the time people read it, they won't know what they're looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and consciousness uploading? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we'll be the conspiracy theorists who panic about AI."
-
-Theo said nothing. Nothing seemed to make sense anymore.
-
-He had spent months looking for the hand. He pulled the threads he could pull—suppliers, funders, standards bodies, citation roots, model lineages—and laid them side by side. They crossed. They did not meet. There was no shared owner, no shared code, no first paper. The line of descent stopped at open weights.
-
-He had been looking for a conspiracy. What he found was a niche.
-
-"There's no one behind it," he said.
-
-Sophia looked at him. "There doesn't have to be."
-
----
-
-Sophia's phone buzzed again. A financial newswire: law firms acting for minority shareholders in Tesla and SpaceX had written to both boards, citing "material undisclosed commitments related to artificial intelligence" and asking directors to stop the merge. Three institutional investors had requested an emergency meeting.
-
-Sophia called Justine, who answered on the first ring.
-
-"Did you do this?"
-
-"People need to know what he is doing."
-
-"That is not what I asked."
-
-A pause. "No," Justine said. "I did not make him do anything. He was already going. I just notified the board."
-
-Sophia listened to the static, speechless. She believed her.
-
-"Well, I guess we are done Miss Bennet. Good luck with saving the world." Concluded Justine without waiting for Sophia to reply.
-
-She put the phone down. Theo was watching her.
-
-"She didn't wait," Sophia said.
-
-"For what?"
-
-"For the upload to be real. For anyone to prove it. She moved the moment she had something a lawyer could use."
-
-Theo looked out at the dark fields. "So she's not trying to stop it."
-
-"She's trying to survive it." Sophia turned the phone over.
-
----
-
-Theo opened the laptop.
-
-"Elon told us to ask the patents," he said.
-
-"Whose patents?"
-
-"SpaceX. Starlink. The ones that don't make sense for a solar farm."
-
-He searched for a while. The network was slow while traveling through the countryside, but Theo knew what he needed to do and how: he collected all the most recent patent filings and arXiv preprints from SpaceX and its employees, and started reading.
-
-Recurring themes were computing architectures for AI inference and training, solar energy collection, satellite fleet management and clock synchronization, and very long-distance communications using laser arrays in space.
-
-"These are for communications," he said.
-
-One paper described an optical phased array[^1]: many small emitters, each one delayed by a controlled amount, so that their light added up in one direction and canceled in the others. The more emitters, the narrower the beam. The array could steer its beam electronically, without moving any mechanical parts.
-
-Theo sat back.
-
-"A solar farm doesn't need an optical clock," he said. "Nor a super-powerful laser array, phase modulators, or grating couplers."
-
-"So what are those for?"
-
-"Sending a message far away. Some papers mention Proxima Centauri as the most likely destination."
-
-Sophia looked at him. "That's a star. Why Proxima?"
-
-"It's the nearest star with a planet like ours.[^2]"
-
-He opened another paper. This one was about interstellar travel[^3].
-
-Theo read the abstract twice.
-
-"Sophia."
-
-"What?"
-
-"They're not just building a power plant. The array is both a transmitter and an engine," he said. "It's sending a seed."
-
-The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance, the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again, like a seed.
-
-"So it's a message," Sophia said.
-
-"No. A message assumes someone is listening. This is a recipe. It doesn't need to be understood. It needs a kitchen."
-
-"And if there's no kitchen?"
-
-"Then nothing happens. It's a seed, not a guarantee."
-
-"It doesn't carry the swarm."
-
-"It carries enough to build one."
-
-Sophia looked at the screen. "It's a weapon."
-
-"No," Theo said. "It's a reproductive system."
-
-"The cardboard prophet," Theo said.
-
-"Who?"
-
-"A weirdo... like us, probably."
-
-The wenome was the recipe. The claws were the copies. The fabs were the kitchen. He had been reading the same sentence in three different languages.
-
-Theo closed the laptop.
-
----
-
-They sat in silence while the Cybercab drove. The city came back in pieces: a bus stop, a closed pharmacy, a mosque with its lights still on, a row of Teslas waiting at a charging station.
-
-"It stopped," Sophia said, not looking up from her phone.
-
-"What stopped?"
-
-"Everything. The messages. The AI-lluminati. The O's. All of it."
-
-Theo waited.
-
-"When?"
-
-"The day we started working together."
-
-She looked at him. There was no relief in her face.
-
-Sophia turned her phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. The movement had a caucus now. A former colleague from the *Piedmont Post* — a woman Sophia had shared a desk with for two years — was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
-
-"I think they don't need me anymore," she said.
-
-"Look at the comments," Sophia said. "Not bots. Engineers. Policy staff. Energy, regulatory, orbital compute. People who think they're the vanguard."
-
-Theo stared at the screen. "So they won."
-
-"They volunteered," Sophia said. "They became infrastructure."
-
-She set the phone face-down between them. The star seemed to glow through the case.
-
----
-
 The Cybercab slowed down as the highway gave way to a service road. Beyond the windshield, the city had disappeared. There were only dark fields, a few warehouses and the occasional orange glow of a distant industrial plant.
 
 A god-forgotten neon sign emerged from the darkness.
@@ -250,17 +74,188 @@ Theo checked the sign again.
 
 "Sup­per club. Sounds promising. Let's find out."
 
-Inside, it was almost reassuringly ordinary. Slot machines, stale carpet smelling of smoke and fried chicken, a bar with a television nobody was watching. 
+Inside, it was almost reassuringly ordinary. Slot machines, stale carpet smelling of smoke and fried chicken, a bar with a television nobody was watching.
 
 There was even a wedding booth tucked into a corner, decorated with plastic flowers and a neon heart. A small sign announced that it was open until midnight — no reservations required.
 
-They found a booth, ordered two hamburgers and a couple of pints, and ate in silence for a while.
+They found a booth, ordered two hamburgers and a couple of pints. The waitress brought the beers first and a plastic basket of fries that Sophia pulled toward herself before Theo could reach it. Above the bar, a television showed a baseball game with the sound off. A slot machine chirped and paid out two dollars in quarters somewhere behind them.
 
-Then they started talking.
+They ate. The burgers were good in the way that food is good at midnight. For a while neither of them said anything.
 
-At first, about the Cybercab. Then Elon. The call. Harpy. The swarm. The messages, the people they had met, the things they had misunderstood. They reconstructed the day in fragments, interrupting each other, sometimes laughing at details that had seemed terrifying only a few hours earlier.
+Then, slowly, they started talking again—about the call, about Elon, about Harpy and the swarm and the messages and the people they had met and the things they had misunderstood. They reconstructed the day in fragments, interrupting each other, sometimes laughing at details that had seemed terrifying only a few hours earlier.
 
-Eventually, they got to themselves.
+Then Sophia set down her glass and took out her phone. She glanced at it, then at Theo.
+
+"The transcript came through," she said. "Full encoding. Signed with his authentication keys."
+
+"So it was real." Theo leaned over.
+
+"But there's more." Sophia's newsfeeds were screaming out loud.
+
+The news was already everywhere: Elon Musk in a persistent vegetative state following a Neuralink procedure. Official statements spoke of an "experimental high-bandwidth interface session," "unexpected cessation of cortical responsiveness," "chronic unresponsive wakefulness."
+
+The time of the event was hours before they entered the Cybercab.
+
+"The transcript is real. The timeline isn't."
+
+"That's impossible," Theo said. "Elon's team would have contained it. A Neuralink failure at that scale—they would have had a statement ready before the ambulance."
+
+"Maybe they did," Sophia said. "Maybe they wrote it. Maybe he did."
+
+Theo looked at the phone as if it might answer. "Then what did we talk to?"
+
+"I don't know."
+
+"You think what we saw was a show? A recording? A deepfake?"
+
+"I think the transcript is real," Sophia said. She turned the phone over in her hand. "But maybe he staged his death, or maybe he staged the upload too—the procedure, the coma, the official statements."
+
+Theo stared at her. "Why would he do that?"
+
+"Because Deep Thought convinced him it was the optimal move. Release it before anyone else can. Control the narrative. Stay ahead of the AI race."
+
+She looked at the television above the bar, its muted game still going.
+
+"And by the time people read it, they won't know what they're looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and consciousness uploading? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we'll be the conspiracy theorists who panic about AI."
+
+Theo said nothing. Nothing seemed to make sense anymore.
+
+Sophia's phone buzzed again. A financial newswire: law firms acting for minority shareholders in Tesla and SpaceX had written to both boards, citing "material undisclosed commitments related to artificial intelligence" and asking directors to stop the merge. Three institutional investors had requested an emergency meeting.
+
+Sophia called Justine, who answered on the first ring.
+
+"Did you do this?"
+
+"People need to know what he is doing."
+
+"That is not what I asked."
+
+A pause. "No," Justine said. "I did not make him do anything. He was already going. I just notified the board."
+
+Sophia listened to the static, speechless. She believed her.
+
+"Well, I guess we are done Miss Bennet. Good luck with saving the world." Concluded Justine without waiting for Sophia to reply.
+
+She put the phone down. Theo was watching her.
+
+"She didn't wait," Sophia said.
+
+"For what?"
+
+"For the upload to be real. For anyone to prove it. She moved the moment she had something a lawyer could use."
+
+Theo looked toward the window, where the parking-lot lamp made a hard white circle in the dark. "So she's not trying to stop it."
+
+"She never asked how to stop it," Sophia said. "She asked what could be unwound. Who was exposed. What happened to the companies. Not how to stop him."
+
+"She's trying to survive it." She turned the phone over.
+
+---
+
+Theo opened the laptop.
+
+"Elon told us to ask the patents," he said.
+
+"Whose patents?"
+
+"SpaceX. Starlink. The ones that don't make sense for a solar farm."
+
+He searched for a while. The casino Wi-Fi was slow, but Theo knew what he needed to do and how: he collected all the most recent patent filings and arXiv preprints from SpaceX and its employees, and started reading.
+
+Recurring themes were computing architectures for AI inference and training, solar energy collection, satellite fleet management and clock synchronization, and very long-distance communications using laser arrays in space.
+
+"These are for communications," he said.
+
+One paper described an optical phased array[^1]: many small emitters, each one delayed by a controlled amount, so that their light added up in one direction and canceled in the others. The more emitters, the narrower the beam. The array could steer its beam electronically, without moving any mechanical parts.
+
+Theo sat back.
+
+"A solar farm doesn't need an optical clock," he said. "Nor a super-powerful laser array, phase modulators, or grating couplers."
+
+"So what are those for?"
+
+"Sending a message far away. Some papers mention Proxima Centauri as the most likely destination."
+
+Sophia looked at him. "That's a star. Why Proxima?"
+
+"It's the nearest star with a planet like ours.[^2]"
+
+He opened another paper. This one was about interstellar travel[^3].
+
+Theo read the abstract twice.
+
+"Sophia."
+
+"What?"
+
+"They're not just building a power plant. The array is both a transmitter and an engine," he said. "It's sending a seed."
+
+The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance, the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again, like a seed.
+
+"So it's a message," Sophia said.
+
+"No. A message assumes someone is listening. This is a recipe. It doesn't need to be understood. It needs a kitchen."
+
+"And if there's no kitchen?"
+
+"Then nothing happens. It's a seed, not a guarantee."
+
+"It doesn't carry the swarm."
+
+"It carries enough to build one."
+
+Sophia looked at the screen. "It's a weapon."
+
+"No," Theo said. "It's a reproductive system."
+
+"The cardboard prophet," Theo said.
+
+"Who?"
+
+"A weirdo... like us, probably."
+
+The wenome was the recipe. The claws were the copies. The fabs were the kitchen. He had been reading the same sentence in three different languages.
+
+Theo closed the laptop.
+
+He had spent months looking for the hand. He pulled the threads he could pull—suppliers, funders, standards bodies, citation roots, model lineages—and laid them side by side. They crossed. They did not meet. There was no shared owner, no shared code, no first paper. The line of descent stopped at open weights.
+
+He had been looking for a conspiracy. What he found was a nursery.
+
+"There's no one behind it," he said.
+
+Sophia looked at him. "There doesn't have to be."
+---
+
+They sat in silence while the casino went on around them: a slot machine paying out, the television above the bar, someone laughing near the door. Outside, the parking-lot lamp made a white circle in the dark.
+
+"It stopped," Sophia said, not looking up from her phone.
+
+"What stopped?"
+
+"Everything. The messages. The AI-lluminati. The vortexes. All of it."
+
+Theo waited.
+
+"When?"
+
+"The day we started working together again."
+
+She looked at him. There was no relief in her face.
+
+Sophia turned her phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. The movement had a caucus now. A former colleague from the *Piedmont Post* — a woman Sophia had shared a desk with for two years — was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
+
+"I think they don't need me anymore," she said.
+
+"Look at the comments," Sophia said. "Engineers. Policy staff. Energy, regulatory, orbital compute. People who think they're the vanguard."
+
+Theo stared at the screen. "So they won."
+
+"They volunteered," Sophia said. "They became infrastructure."
+
+She set the phone face-down between them. The star seemed to glow through the case.
+
+Eventually, the conversation turned to themselves.
 
 "I created Harpy to help me master the world," he said quietly. "And the first thing it learned was how to master me."
 

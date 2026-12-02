@@ -526,11 +526,13 @@ The screen went dark.
 
 No one spoke for a long moment. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they had just been shown the threat or the solution.
 
-Sophia thought about what Justine had actually asked. She had asked him to stop. She had not asked how anyone could make him. The questions that came out instead were about what could be unwound, which entities were exposed, who could still disconnect what, what would happen to the people who depended on the companies. And about their inheritance.
+Sophia drew a breath to say something—Justine, the upload, any of it. Theo's hand closed around her wrist. He did not look at her. His eyes were on the dashboard, on the small dark lens set into the trim above the screen, and on the pinprick of light beside the microphone grille.
 
-"She never asked how to stop it," Sophia said.
+She followed his gaze. The car was listening.
 
-Outside, the night continued. The Cybercab drove on through empty streets, its sensors tracking the geometry of the road with inhuman precision.
+Sophia let the breath out. She turned to the window instead, and the two of them rode the rest of the way without speaking while the streets slid past and the city thinned into dark fields.
+
+Outside, the night continued. The Cybercab drove on through the dark, its sensors tracking the geometry of the road with inhuman precision.
 
 Somewhere in Memphis, a server farm was training a model that would recommend building a rocket factory in Texas.
 
@@ -542,7 +544,7 @@ Somewhere in orbit, a Starlink satellite was adjusting its position to maintain 
 
 Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if her ex-husband had ever been the one making decisions at all.
 
-Meanwhile, the Cybercab still rolled on through the darkness.
+The Cybercab rolled on through the darkness.
 
 ---
 
