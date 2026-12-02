@@ -51,6 +51,36 @@ Sophia looked at him. "There doesn't have to be."
 
 ---
 
+Sophia's phone buzzed again. A financial newswire: law firms acting for minority shareholders in Tesla and SpaceX had written to both boards, citing "material undisclosed commitments related to artificial intelligence" and asking directors to stop the merge. Three institutional investors had requested an emergency meeting.
+
+Sophia called Justine, who answered on the first ring.
+
+"Did you do this?"
+
+"People need to know what he is doing."
+
+"That is not what I asked."
+
+A pause. "No," Justine said. "I did not make him do anything. He was already going. I just notified the board."
+
+Sophia listened to the static, speechless. She believed her.
+
+"Well, I guess we are done Miss Bennet. Good luck with saving the world." Concluded Justine without wating for Sophia to reply.
+
+She put the phone down. Theo was watching her.
+
+"She didn't wait," Sophia said.
+
+"For what?"
+
+"For the upload to be real. For anyone to prove it. She moved the moment she had something a lawyer could use."
+
+Theo looked out at the dark fields. "So she's not trying to stop it."
+
+"She's trying to survive it." Sophia turned the phone over.
+
+---
+
 Theo opened the laptop.
 
 "Elon told us to ask the patents," he said.
@@ -146,7 +176,6 @@ Theo stared at the screen. "So they won."
 "They volunteered," Sophia said. "They became infrastructure."
 
 She set the phone face-down between them. The star seemed to glow through the case.
-
 --- 
 
 The Cybercab slowed down as the highway gave way to a service road. Beyond the windshield, the city had disappeared. There were only dark fields, a few warehouses and the occasional orange glow of a distant industrial plant.

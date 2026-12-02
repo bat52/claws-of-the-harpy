@@ -238,6 +238,12 @@ Justine's voice from California was very quiet. "So robots are not going to kill
 
 "Precisely. There will never be an army of Terminators storming your gates. Just humans, willingly building the infrastructure that makes themselves obsolete. One Optimus contract at a time."
 
+Justine's voice came again, flatter now. "If this is wrong—if it turns out to be one more thing you were right about too early—how much of it can still be unwound? The contracts, the power agreements, the launch commitments. And can SpaceX be kept out of it?"
+
+"SpaceX is the launch provider," Elon said. "There is no version of this that leaves SpaceX out."
+
+Justine said nothing. On the monitor, her face had gone very still.
+
 "How dare you?" Sophia's voice was sharp now. "You're talking as if the whole planet and the life it contains were expendable."
 
 "You all sound like Greta," Elon replied. "I'm describing humanity as the chrysalis. The butterfly doesn't mourn the caterpillar."
@@ -519,6 +525,10 @@ His face broke. It was only a small movement around the mouth, but it made him l
 The screen went dark.
 
 No one spoke for a long moment. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they had just been shown the threat or the solution.
+
+Sophia thought about what Justine had actually asked. She had asked him to stop. She had not asked how anyone could make him. The questions that came out instead were about what could be unwound, which entities were exposed, who could still disconnect what, what would happen to the people who depended on the companies. And about their inheritance.
+
+"She never asked how to stop it," Sophia said.
 
 Outside, the night continued. The Cybercab drove on through empty streets, its sensors tracking the geometry of the road with inhuman precision.
 

@@ -48,7 +48,7 @@ Sophia waited.
 
 A long silence.
 
-"Send whatever you have," Justine said. "If it makes sense, I'll consider speaking to him. If it doesn't, I won't call you back."
+"Send whatever you have," Justine said. "And write it the way you would write it for a lawyer. I want to know whether the machine is deciding, or only being advised. If it makes sense, I'll consider speaking to him. If it doesn't, I won't call you back."
 
 "Thank you," Sophia said.
 
@@ -154,9 +154,11 @@ Sophia looked at the photograph still glowing on her phone. _The Watcher_ who ne
 
 Sitting at her desk, Justine was preparing the dossier that might end the explosive career of the man she had once loved. Sophia's call came at the right time: she desperately needed something, anything, to stop Elon from destroying his own empire.
 
-Tesla's share price had been grinding lower for the last two years. Full self-driving had been perpetually "next year" for the last ten years or so, despite the Cybercab demoing here and there across the country. In the meantime the Cybertruck had been silently decommissioned following its flagrant failure; the new Roadster was just a stunt for a few billionaires, and the humanoid robot Optimus was an expensive home ornament, ridiculed by actual robotics companies. Competition from the Chinese electric car manufacturers was higher than ever, and there was no sign of a new car model that would sell at scale to replace the aging Model 3. Nevertheless, the board kept approving larger and larger compute and energy commitments that made no sense for a pure automotive business. The same capital that once bought factories was now buying power purchase agreements and chip capacity that only made sense if the real product was the continuous training run. Analysts called it "AI optionality", but she called it "folly".
+Tesla's share price had been grinding lower for the last two years. Full self-driving had been perpetually "next year" for the last ten years or so, despite the Cybercab demoing here and there across the country. In the meantime the Cybertruck—his stainless-steel manifesto—was being wound down, production ending in Austin in mid-2027 after sales that never came close to the quarter-million a year he had promised. The new Roadster was just a stunt for a few billionaires, and the humanoid robot Optimus was an expensive home ornament, ridiculed by actual robotics companies. Competition from the Chinese electric car manufacturers was higher than ever, and there was no sign of a new car model that would sell at scale to replace the aging Model 3. Nevertheless, the board kept approving larger and larger compute and energy commitments that made no sense for a pure automotive business. The same capital that once bought factories was now buying power purchase agreements and chip capacity that only made sense if the real product was the continuous training run. Analysts called it "AI optionality", but she called it "folly".
 
-SpaceX, therefore, had become her saving grace.
+Tesla was not bankrupt. That was the problem. It still had enough money to keep making mistakes—only now the mistakes were larger, more expensive, and increasingly difficult to explain to shareholders.
+
+SpaceX, therefore, had become her saving grace. It was the one asset she could not afford to see become collateral for the next grand experiment.
 
 However, Elon being himself, had already started playing recklessly again with the most expensive of his adult toys. After the xAI acquisition, the language around SpaceX had shifted from "rockets" to "orbital compute and multiplanetary infrastructure." And now special committees were discussing an all-stock combination of SpaceX and Tesla. The public story was synergies and data-center scale, but the untold story was that SpaceX was about to pay for Tesla's decline. It had already happened when Tesla bought SolarCity and when SpaceX bought what remained of Twitter—just this time it was on a dramatically bigger scale. Classic Elon.
 
@@ -224,7 +226,7 @@ The line held in silence for a few seconds.
 
 She hung up. Then she wrote to the journalist.
 
-Outside her office, the lights of the LA night continued shining indifferently, while thousands of financial models were already weighing the implications of a four-trillion-dollar merger.
+Outside her office, the lights of the LA night continued shining indifferently, while thousands of financial models were already weighing the implications of a three-and-a-half-trillion-dollar merger.
 
 ---
 
@@ -235,6 +237,8 @@ It was Justine.
 "Tomorrow. 8 PM. I'll send a car. Be ready."
 
 Sophia looked at Theo. His expression had shifted from exhaustion to something that almost looked like hope—fragile, unearned, but real.
+
+She had expected to spend days persuading Justine. Instead Justine had agreed after one call. It was the fastest anyone had moved since Giza.
 
 "We're going to see Elon Musk," she said.
 

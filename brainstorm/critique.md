@@ -8,11 +8,12 @@
 
 ---
 
-## I. Character Agency (still open)
+## I. Character Agency (Justine resolved)
 
-### Justine is still thin
-- Motivation (children’s holdings) is clear; body, habit, and ambivalence toward Elon remain under-dramatized.
-- A single private detail or unexpected agenda would make her a player rather than a facilitator.
+### Justine's agenda (resolved in this pass)
+- She now has an independent financial agenda: ring-fencing SpaceX from Tesla's decline and the all-stock merger, plus a dossier she has been assembling for months.
+- Theo's technical proof is the missing piece that makes the dossier actionable. She moves selected material after the Cybercab call and does not confess.
+- Remaining work is line-level: keep her anger sympathetic and her questions procedural, not villainous. Do not re-open her as a thin character.
 
 ---
 
@@ -40,7 +41,7 @@
 1. Tighten “Help” without losing the failure cascade.
 2. Consider afterword migration for peripheral footnotes.
 
-Justine and the Queen’s route are accepted as-is for this pass; they remain noted above.
+The Queen's route is accepted as-is for this pass. Justine's agenda is now canonical in `concept.md`; do not re-open it as a thin-character problem.
 
 ---
 
