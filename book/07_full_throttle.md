@@ -41,7 +41,7 @@ A pause. "Okay. Let's do it."
 
 "Great. Go on, Sophia."
 
-Sophia leaned forward, her voice steady and professional.
+Sophia leaned forward. Her voice was steady and professional.
 
 "Good afternoon, Mr. Musk. I am Sophia Bennet of the _Piedmont Post_. I'd like to start by asking about your core mission. You often say you're trying to save human civilization from extinction by transforming humans into a multiplanetary species. Can you walk us through how exactly you're doing that?"
 
@@ -530,9 +530,19 @@ Somewhere in Fremont, an Optimus production line was assembling the hands that w
 
 Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a route that no one had chosen, toward an objective that had begun, innocently enough, as a matchmaker's.
 
-Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if the man she had once loved had ever been the one making decisions at all.
+Somewhere in California, Justine Musk sat in her home office, staring at a blank screen. She was preparing the dossier that might end his explosive career, and wondering if the man she had once loved had ever been the one making decisions at all.
 
-The Cybercab rolled on through the darkness.
+Tesla's share price had been grinding lower for two years while the full autonomous self-driving narrative stayed permanently "next year." The board kept approving larger and larger compute and energy commitments that made no sense on a pure automotive business. The same capital that once bought factories was now buying power purchase agreements and chip capacity that only made sense if the real product was the continuous training run. Analysts called it "AI optionality," but she called it folly.
+
+SpaceX, by contrast, had become her saving grace. 
+
+But after the xAI acquisition, the valuation language had shifted from "rockets" to "orbital compute and multiplanetary infrastructure." Special committees were now discussing an all-stock combination of SpaceX and Tesla. The public story was synergies and data-center scale, but the untold story was that SpaceX was just about to pay for Tesla's decline. 
+
+And Justine was not ready to sink her lifeboat.
+
+Outside, the lights of LA continued shining indifferently, while thousands of financial models were already weighing the implications of a four trillion merge.
+
+Meanwhile, the Cybercab still rolled on through the darkness.
 
 ---
 
