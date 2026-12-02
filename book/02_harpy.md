@@ -69,7 +69,7 @@ Sophia felt something tighten in her chest. "Solve what?"
 
 "Me?" Sophia scoffed. She had begun to understand.
 
-"I gave Harpy some vague criteria and it asked for access to my..."
+"I gave Harpy some vague criteria, and it asked for access to my..."
 
 "...social media." Concluded Sophia, covering her face with a hand.
 

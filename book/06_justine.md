@@ -238,7 +238,7 @@ It was Justine.
 
 Sophia looked at Theo. His expression had shifted from exhaustion to something that almost looked like hope—fragile, unearned, but real.
 
-She had expected to spend days persuading Justine. Instead Justine had agreed after one call. It was the fastest anyone had moved since Giza.
+She had expected to spend days persuading Justine. Instead, Justine had agreed after one call. It was the fastest anyone had moved since Giza.
 
 "We're going to see Elon Musk," she said.
 

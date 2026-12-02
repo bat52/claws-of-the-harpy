@@ -118,6 +118,7 @@ microcontrollers
 misgeneralization
 multiplanetary
 newsfeeds
+newswire
 preprint
 preprints
 propulsively

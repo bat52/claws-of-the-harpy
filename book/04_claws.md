@@ -276,7 +276,7 @@ The lie had become infrastructure.
 
 She wrote to Marcus.
 
-*Something is happening. I have documents I can't explain and I don't trust anyone anymore. Can we talk?*
+*Something is happening. I have documents I can't explain, and I don't trust anyone anymore. Can we talk?*
 
 The reply came in under a minute.
 

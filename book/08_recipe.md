@@ -65,7 +65,7 @@ A pause. "No," Justine said. "I did not make him do anything. He was already goi
 
 Sophia listened to the static, speechless. She believed her.
 
-"Well, I guess we are done Miss Bennet. Good luck with saving the world." Concluded Justine without wating for Sophia to reply.
+"Well, I guess we are done Miss Bennet. Good luck with saving the world." Concluded Justine without waiting for Sophia to reply.
 
 She put the phone down. Theo was watching her.
 
@@ -176,7 +176,8 @@ Theo stared at the screen. "So they won."
 "They volunteered," Sophia said. "They became infrastructure."
 
 She set the phone face-down between them. The star seemed to glow through the case.
---- 
+
+---
 
 The Cybercab slowed down as the highway gave way to a service road. Beyond the windshield, the city had disappeared. There were only dark fields, a few warehouses and the occasional orange glow of a distant industrial plant.
 
