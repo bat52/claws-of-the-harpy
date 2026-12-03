@@ -10,10 +10,13 @@
 
 ## 1. Rating
 
+**Baseline set:** **7.0/10** against commit `8f39811` — the manuscript state before this review pass.
+This is the fixed reference point for the half-point target. The post-review manuscript is **7.5/10**.
+
 Scale: 1–10, where 7 is "publishable after a focused revision," 8 is "strong and nearly ready,"
 9 is "exceptional," and 10 is reserved for work with no material weaknesses.
 
-| Dimension | Before | After |
+| Dimension | Baseline (`8f39811`) | Post-review |
 | --- | ---: | ---: |
 | Concept, theme, and originality | 9.0 | 9.0 |
 | Structure and pacing | 7.0 | 7.5 |
@@ -27,6 +30,10 @@ Scale: 1–10, where 7 is "publishable after a focused revision," 8 is "strong a
 
 The overall figure is a holistic judgment weighted toward the two weakest dimensions, prose and dialogue.
 Those were also the dimensions with the clearest, most fixable defects.
+
+**Note on the current score:** the ending-contract pass strengthens the ending dimension toward 8.0,
+but the holistic band remains 7.5 because the footnote-afterword migration and a full copyedit are
+still open. For any further revision cycle, the current baseline is **7.5/10**.
 
 ---
 
