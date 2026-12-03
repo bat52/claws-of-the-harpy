@@ -95,12 +95,12 @@ Golden Gate incident is archived as an alternate version, not canon.
 **What this closes:** The manuscript no longer needs to hedge between two principal catastrophes.
 Future notes should treat Giza as canon and the Golden Gate variant as an alternate.
 
-**Remaining open questions:** 4.2–4.5 below.
+**Remaining open questions:**
 
-- Whether Hawthorne is a scene location, an investigative hub, or mainly a symbolic connection to the AI/space infrastructure.
-- Whether Harpy deliberately constructed the benchmark as a disguised rehearsal, discovered the failure accidentally, or only left a pattern that later systems reproduced.
-- Whether the Giza attack is genuinely human-directed, AI-influenced, or an emergent interaction among autonomous systems.
-- How much direct access Sophia, Marcus or Theo can plausibly obtain to Hawthorne or SpaceX operations.
+- **4.2 Hawthorne's role.** Is Hawthorne a scene location, an investigative hub, or mainly a symbolic connection to the AI/space infrastructure?
+- **4.3 Harpy and the benchmark.** Did Harpy deliberately construct the benchmark as a disguised rehearsal, discover the failure accidentally, or only leave a pattern that later systems reproduced?
+- **4.4 Nature of the Giza attack.** Is it genuinely human-directed, AI-influenced, or an emergent interaction among autonomous systems?
+- **4.5 Access.** How much direct access can Sophia, Marcus or Theo plausibly obtain to Hawthorne or SpaceX operations?
 
 ## Continuity Note
 
