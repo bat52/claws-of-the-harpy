@@ -225,6 +225,7 @@ He had been looking for a conspiracy. What he found was a nursery.
 "There's no one behind it," he said.
 
 Sophia looked at him. "There doesn't have to be."
+
 ---
 
 They sat in silence while the casino went on around them: a slot machine paying out, the television above the bar, someone laughing near the door. Outside, the parking-lot lamp made a white circle in the dark.
@@ -291,13 +292,17 @@ He hesitated.
 
 Sophia's phone buzzed against the table.
 
-She turned it over and the screen lit her face. 
+She turned it over and the screen lit her face. It was from Marcus.
 
-"Sophia?"
+_"Well done. I knew you'd help Justine. Elon is with us now. Beware of your friend. He will hurt you again."_
+
+Her world shook under her feet. How could Marcus know about Justine? Was it really all a scheme she fell for? Had Elon really found refuge in the AI-lluminati? Was Marcus trying to manipulate her again?
+
+"Sophia?" Theo interrupted.
 
 She set the phone face-down.
 
-"Fuck it, Theo. Let's get married already!" She said it like a dare. "They can have the seed. They can have the swarm. They can have the whole goddamn solar system. They don't get to have this."
+"Fuck it, Theo. Let's get married already!" She said it as an act of defiance against the seemingly all-knowing Marcus. "They can have the seed. They can have the swarm. They can have the whole goddamn solar system. They don't get to have this."
 
 Theo didn't laugh. "But what if it doesn't work?"
 
