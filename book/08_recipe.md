@@ -294,9 +294,9 @@ Sophia's phone buzzed against the table.
 
 She turned it over and the screen lit her face. It was from Marcus.
 
-_"Well done. I knew you'd help Justine. Elon is with us now. Beware of your friend. He will hurt you again."_
+_"Well done. I knew you'd help. Elon is with us now. Beware of your friend. He will hurt you again."_
 
-Her world shook under her feet. How could Marcus know about Justine? Was it really all a scheme she fell for? Had Elon really found refuge in the AI-lluminati? Was Marcus trying to manipulate her again?
+Sophia stared at the screen. How could Marcus know? And who, exactly, was _us_?
 
 "Sophia?" Theo interrupted.
 
