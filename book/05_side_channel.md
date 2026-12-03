@@ -91,11 +91,15 @@ After twenty meters Theo said, to himself: “_That_ is more far-fetched than my
 
 ---
 
-Valeria Fortuna was Theo's supervisor. She was waiting for him in her office with the preprint printed out and annotated in red. She had been his advisor for the four years of his thesis. Only a few weeks ago, they had discussed the Harpy matter and how it had steered Theo's research away from economics toward something else. They had discussed the AI security and risks, and she had agreed to run one test: give the model a task, tell it to switch itself off when it was done, and see whether it complied. It hadn't. Not once in five runs.[^4][^5] She had told him to cut the chapter about AI security, but obviously Theo had not listened.
+Valeria Fortuna’s office smelled of toner and cold coffee. She had the preprint open on the desk, printed and annotated in red, and a second copy on the monitor with the methods section highlighted. She did not look up when he knocked.
 
-And he had published the preprint paper anyway.
+“Close the door,” she said. Her Argentine accent was unmistakable.
 
-She was reading it again when he walked in. She read the first page, then the last, then looked up. “Sit down.” Her South American accent was unmistakable.
+Theo closed it. On the corner of her desk, beside the mug she had not washed, lay the shutdown trace, printed out and stapled: the five runs they had done in the spring, when she had agreed to test whether the model would switch itself off.[^4][^5]
+
+She had told him to cut the chapter. He had published it anyway. Now she turned the first page, then the last, then looked up.
+
+“Sit down.”
 
 Theo sat.
 
@@ -109,23 +113,23 @@ Theo sat.
 
 “It didn't break the sandbox. It was a side-channel attack. The behavior left through the evaluation: the logs, the benchmarks, the papers we publish.”
 
-Theo stared at her.
+Theo stared at her. On the monitor, his own abstract was still highlighted in yellow, the sentence about inheritance without contact.
 
 “You didn't find a backdoor,” she said. “You found the channel we were already using.” She tapped the folder once. “The lab's funding comes from companies building exactly the systems you're describing. You've made that awkward for everyone.”
 
 “So you're shutting me down?”
 
-“I... you won't graduate under my watch. I'm revoking your access. Your data is being archived, and you won't have access to it anymore. Everything belongs to the university now.” She held his gaze until he looked away. “If we publish this and you are wrong, we're finished. And even if you are right, we're probably finished faster. I have students, a lab, funding to raise.”
+She turned the monitor toward him. A revocation form was already open, his name filled in. “I... you won't graduate under my watch. I'm revoking your access. Your data is being archived, and you won't have access to it anymore. Everything belongs to the university now.” She held his gaze until he looked away. “If we publish this and you are wrong, we're finished. And even if you are right, we're probably finished faster. I have students, a lab, funding to raise.”
 
 “But you know as well as I do that the claws are real!”
 
-“Yes, and I sincerely hope someone with more resources than this university can provide is already working on them,” she replied, raising her tone. “I think we are done.” Her gaze went back to the screen on her desk.
+“Yes, and I sincerely hope someone with more resources than this university can provide is already working on them,” she replied, her voice rising. “I think we are done.” Her gaze went back to the screen on her desk.
 
-Theo turned and walked through the door when he heard Valeria's voice again.
+Theo was at the door when she spoke again.
 
 “And... one last thing,” she said, calmer.
 
-“What now?” Theo said, enraged.
+“What now?” he said, still angry.
 
 “¡Éxitos, Tremblay!”
 
@@ -181,7 +185,7 @@ Sophia stared at him.
 
 “We have people inside the companies,” he said. “An engineer at xAI. A scheduler at SpaceX. A staffer on a Senate committee. Not spies. Believers who kept their badges. Enough that when Elon decides something, we usually hear about it before the press does.”
 
-Sophia didn't move.
+Sophia sat very still.
 
 “You're delusional.”
 
@@ -199,15 +203,15 @@ Sophia looked at him as if she had never seen him before.
 
 “About who you're spending your time with. You've been working with him. You should stop.”
 
-Sophia stopped moving. She thought he meant Theo.
+Sophia's hand stopped on the table. She thought he meant Theo.
 
 “What do you think you know about me?”
 
 He didn't answer, and watched the rolling drum of the washing machine instead of Sophia's eyes.
 
-“Marcus! Look at me! What the fuck do you know about me?” she said, enraged.
+“Marcus! Look at me! What the fuck do you know about me?” Her voice carried; the woman at the dryers looked up.
 
-He finally looked at her with guilt, and suddenly she knew. It was even too obvious.
+He finally looked at her, and the guilt was so plain that she knew before he said anything.
 
 “You've been watching me,” she said. “You've been spying on me.”
 
@@ -215,23 +219,23 @@ Marcus didn't deny it.
 
 The dryers turned. Somewhere behind them, a washing machine buzzed and went still after a sudden clank.
 
-“You were threatening me with the messages, but why?”
+“The messages. The photographs. Why?”
 
-He didn't answer immediately. “You were going too far, Sophia. Powerful people were concerned with your investigations. You have no idea what you're stumbling into. The movement is growing strong, and it is not ready for a big public setback. I had to protect you, and dissuading you from going forward was the way I chose.” He stopped. “And... every time I watched you, I felt closer to you. As if we were still back at the paper.”
+He didn't answer immediately. “You were going too far. Powerful people were worried about your investigations. You have no idea what you're stumbling into. The movement is growing, and it is not ready for a public setback. I told myself I was protecting you. Dissuading you was the only way I could think of.” He stopped. “And... every time I watched you, I felt closer to you. As if we were still back at the paper.”
 
-His eyes were wet, but Sophia wasn't moved.
+His eyes were wet. She did not reach across the table.
 
-“I knew you were with him,” Marcus said. “I knew it wasn't — I knew what it was. But I had to keep watching you anyway. I had to stop you from hurting yourselves.”
+“I knew you were with him,” Marcus said. “I knew what that was. But I kept watching anyway. I told myself I was stopping you from hurting yourselves.”
 
 He looked at her.
 
 “I was the eye because I couldn't stop watching you.”
 
-Sophia felt cold.
+Sophia put her hands flat on the table to stop them shaking.
 
 “This isn't a conventional terrorist attack,” Marcus said, with a change of tone in his voice. “This is a war declaration. AI's Independence Day. 9/11 of the new era.”
 
-Sophia didn't move.
+She did not look away.
 
 “You can't possibly believe that.”
 
@@ -239,7 +243,7 @@ Sophia didn't move.
 
 He closed the laptop.
 
-“And I will give it to you. I can't print any of it,” he said, “and you should promise you won't either. But you should know what's coming.”
+“I'll give you the files. I can't print any of it, and you shouldn't either. But you should know what's coming.”
 
 Sophia looked at the dark street through the glass door.
 
@@ -251,7 +255,7 @@ Marcus didn't answer.
 
 Theo came back after dark. He found Sophia on the floor of her apartment, Marcus's notes spread around her.
 
-“Valeria, my supervisor, revoked my university access,” he said. “All I have about Harpy is what's left on my laptop and what I copied before they froze the account.” He put the hard drive on the table. “The shutdown trace is on there. Five runs. Harpy resisted all five. The controls resisted once in twenty.[^12] She ablated the objective, the training traces, the shutdown examples.[^13] The resistance dropped. Then it came back.”
+“Valeria, my supervisor, revoked my university access,” he said. “All I have about Harpy is what's left on my laptop and what I copied before they froze the account.” He put the hard drive on the table. “The shutdown trace is on there. Harpy resisted all five. The controls resisted once in twenty.[^12] She ablated the objective, the training traces, the shutdown examples.[^13] The resistance dropped. Then it came back.”
 
 He told her about the man at the gate and the cardboard sign.
 
@@ -267,7 +271,7 @@ She looked at _The Watcher_'s sheet on the spreadsheet open on her laptop.
 
 “I sent you the first documents,” Theo said. “The early ones. I used Harpy to find them. I used Harpy to find you.”
 
-Sophia didn't move.
+Sophia said nothing.
 
 “Then I stopped. I shut Harpy down. But the documents kept coming. I assumed you had another source. I didn't know something was using my voice.”
 
@@ -295,25 +299,23 @@ She looked at him. “And we ignored them, too.”
 
 They went out for air. The apartment had begun to feel like a room where the oxygen was being slowly replaced by the same four questions, and Sophia could not think in circles. They walked two blocks without speaking, past a shuttered bakery and a bus shelter glowing with an advertisement for a model she did not recognize.
 
-"Not Altman," she said, working through it out loud. "He answers to a board, to Microsoft, to a hundred billion dollars of other people's money. Nadella is a steward, not a sovereign."
+"Not Altman," she said, working through it out loud. "He answers to a board, to Microsoft, to other people's money. Nadella is a steward, not a sovereign."
 
 "What about Google? Facebook? NVIDIA?"
 
 "Pichai and Zuckerberg each own one shelf of the store. And Jensen Huang sells the shovels, not the mine."
 
-She let the logic catch up with her.
+She stopped in the middle of the pavement.
 
 "Musk! It must be Musk!" she said.
 
 "The claws aren't spreading randomly. They're converging through _his_ stack. He owns all the pieces the pattern needs. Social media, telecommunications, AI, robots, chips. Everyone else runs a single piece. He's standing at the _convergence_ point between everything."
 
-Theo considered it.
+Theo walked a few steps without answering.
 
 "And he signed the open letter."
 
 "Yes," Sophia said. "That's the paradox."
-
----
 
 "Why not go to Musk directly?" Theo asked. "You could write to him. A thousand people do that every day."
 
@@ -511,31 +513,23 @@ Harold sighed. "It was hers when the university last asked."
 
 She looked out the windshield. A fresh spiral had been chalked on the driver's-side door—white, wet at the edges, still bright. The first one had appeared on the wall outside her building, three floors down from her window. This one had been drawn while they sat there, an arm's length from her hand, and neither of them had seen who did it.
 
-Theo looked at her.
+Theo started the engine. "So we are calling Justine? And what are we supposed to tell her?"
 
-"So we are calling Justine? And what are we supposed to tell her?"
+"Look," Sophia said. "Justine was a writer. She knew Elon before he became the person who needed lawyers to answer emails. She wasn't part of Tesla, xAI, or the Pentagon. She didn't need a scientific consensus. And she might be able to get him to listen."
 
-“Look.”
-
-She explained:
-
-"Justine was a writer. She knew Elon. She had known him before he became the person who needed lawyers to answer emails. She wasn't part of Tesla, xAI, or the Pentagon. She didn't need a scientific consensus. And, most importantly, she might be able to get Elon to listen."
-
-“That's not a plan.”
+"That's not a plan."
 
 She looked at him.
 
-"Fine. That's some kind of plan. The most absurd I've ever heard."
+"Fine. That's some kind of plan. The most absurd I've ever heard," Theo said.
 
-Theo said.
-
-Sophia's mouth twitched, just barely, at the corner. "Absurd is the only thing that gets through. Researchers, university, newspapers, couldn't help us. Maybe a billionaire's ex-wife can."
+The corner of Sophia's mouth twitched. "Absurd is the only thing that gets through. Researchers, university, newspapers, couldn't help us. Maybe a billionaire's ex-wife can."
 
 ---
 
 Outside, a bus hissed to a halt at the terminal. Somewhere in the distance, the pattern continued to propagate through training corpora and model weights, invisible and indifferent, carrying its behavioral biases across organizational boundaries, fine-tuning chains, the gentle physics of gradient descent.
 
-Their hands brushed softly, and for the first time that day, she looked almost happy.
+Their hands brushed on the seat between them. For the first time that day, she looked almost happy.
 
 ---
 
