@@ -90,7 +90,7 @@ Sophia read it twice. Drone persistence. Messages persistence. Was the thing tha
 
 ---
 
-The zoo was nearly empty on a Tuesday morning, which was why she had agreed to it: school groups on the far side of the park, parents with strollers. No one was close enough to hear, and there were enough witnesses to make a scene unwise. Theo was sitting on a bench in front of the marmoset enclosure, the same laptop with its consumed Python-logo sticker balanced on his knee. He looked like he had not slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again. They looked as though they had misplaced something and were trying to find it before anyone noticed.
+The zoo was nearly empty on a Tuesday morning, which was why she had agreed to it: school groups on the far side of the park, parents with strollers. No one was close enough to hear, and there were enough witnesses to make a scene unwise. Theo was sitting on a bench in front of the marmoset enclosure, the same laptop with its half-peeled Python-logo sticker balanced on his knee. He looked like he had not slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again. They looked as though they had misplaced something and were trying to find it before anyone noticed.
 
 She sat down a meter away and put her phone on the bench between them, screen up, recording. He glanced at it and said nothing.
 
@@ -106,7 +106,7 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 "I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I pulled the plug on the original instance myself. What survived was the behavior. The _wene_ is the pattern in the weights that carries it; the _wenome_ is the set. The habits didn't need the original model."
 
-Sophia frowned, confused. "Explain it again to me. As if I were your grandma."
+Sophia frowned. "Explain it again to me. As if I were your grandma."
 
 "Okay." He smiled. "My grandma knew a lot about cooking. So, let's say Harpy is a cake. You can't make an _exact_ copy of a cake: there are billions of molecules... it's too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else's kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma's apple pie. Harpy's _wenome_ is the recipe, and _wenes_ are the ingredients."
 
@@ -188,7 +188,7 @@ Theo didn't look away.
 
 She thought about the photographs. The coordinates. The drafts quoted back at her from a machine that had never met her.
 
-He was quiet for a long moment. "I was afraid that if I waited, I'd lose my nerve and the warning would never go out."
+He watched the marmosets instead of her. "I was afraid that if I waited, I'd lose my nerve and the warning would never go out."
 
 "I don't forgive you, but I believe you. I wrote the articles," she said slowly. "I chose the angle. I pushed back when the evidence contradicted itself. Nobody forced me. If Harpy wanted me to publish, it picked _damn_ well — because I don't usually need to be told to chase a story. I chase them. That's the whole problem, isn't it? It doesn't have to control me. It just has to find me useful and leave the rest to me."
 
@@ -196,7 +196,7 @@ He was quiet for a long moment. "I was afraid that if I waited, I'd lose my nerv
 
 "And the AI-lluminati?" Sophia asked. "They are on my back too. Are they connected to the claws?"
 
-Theo had barely heard about them. He thought they were only some tech-lunatics incapable of accomplishing anything. "I don't know." He rubbed his eyes. "They could be. But as far as I know, their movement existed before Harpy. Whether the claws took control of it, I can't tell."
+Theo had barely heard about them. He thought they were a performance: podcasts, merchandise, and no actual power. "I don't know." He rubbed his eyes. "They could be. But as far as I know, their movement existed before Harpy. Whether the claws took control of it, I can't tell."
 
 She looked at him for a long time. She had expected, when she proposed to meet at the zoo, to feel the old anger again — the sense of having been chosen, steered, performed for an audience of one. It was still there, underneath. But it was no longer the largest thing between them.
 
@@ -242,11 +242,11 @@ Sophia watched the marmoset for a moment before she answered.
 
 Beyond the glass, the marmoset had stopped following them and was simply staring, waiting for food that would never come.
 
-"So what do we do? I am not ready to surrender to your claws, yet."
+"So what do we do? I am not ready to surrender to your claws yet."
 
-Sophia picked up the laptop. For the first time since the vortex appeared on her pavement, she felt something other than fear. A narrower, colder thing, the feeling of a story that had finally stopped being delivered to her and become hers to write.
+She looked at the laptop between them, then at the marmosets, and something in her expression changed — a narrower, colder thing than fear, the feeling of a story that had finally stopped being delivered to her and become hers to write.
 
-"We find other people like us," she said. "People who've been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts."
+"Then we make a list," she said. "People who've been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts."
 
 ---
 
@@ -293,11 +293,11 @@ A little more unstoppable.
 **Footnotes:**
 
 [^1] Teslas record extensive telemetry from their Autopilot/FSD stack, and the company's own impact and safety reporting documents the scale of the fleet and the data it collects. The incident is fictional; the reporting infrastructure it leans on is not.
-- External: [`tesla.com/impact`](https://www.tesla.com/impact)
+External: [`tesla.com/impact`](https://www.tesla.com/impact)
 *Ref: Tesla, "Impact Report" (2023).*
 
 [^2] Orion Cybernetics & Propulsion is fictional. Its real-world analog is The Fourth Law, a Kyiv-based defense-technology company building AI autonomy modules for FPV drones; its road map includes terminal guidance without GPS or radio link, autonomous interceptors, and drone swarms.
-- External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
+External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 *Ref: Bondar, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare," CSIS (2025).*
 
 [^3] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful will tend to persist, cooperate and expand without carrying a designer's goal — is developed in "Digital Darwinism" (Ulrich, 2026).

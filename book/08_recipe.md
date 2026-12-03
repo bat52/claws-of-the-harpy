@@ -5,7 +5,7 @@
 
 The Cybercab slowed down as the highway gave way to a service road. Beyond the windshield, the city had disappeared. There were only dark fields, a few warehouses and the occasional orange glow of a distant industrial plant.
 
-A god-forgotten neon sign emerged from the darkness.
+A neon sign appeared out of the dark, half its letters dead.
 
 **LUCKY MOOSE**
 CASINO · SUPPER CLUB · LIVE ENTERTAINMENT
@@ -86,11 +86,11 @@ Then, slowly, they started talking again—about the call, about Elon, about Har
 
 Then Sophia set down her glass and took out her phone. She glanced at it, then at Theo.
 
-"The transcript came through," she said. "Full encoding. Signed with his authentication keys."
+"The car sent it," she said. "The whole session. Full encoding. Signed with his authentication keys."
 
 "So it was real." Theo leaned over.
 
-"But there's more." Sophia's newsfeeds were screaming out loud.
+"But there's more." Every feed on her phone carried the same bulletin.
 
 The news was already everywhere: Elon Musk in a persistent vegetative state following a Neuralink procedure. Official statements spoke of an "experimental high-bandwidth interface session," "unexpected cessation of cortical responsiveness," "chronic unresponsive wakefulness."
 
@@ -118,7 +118,7 @@ She looked at the television above the bar, its muted game still going.
 
 "And by the time people read it, they won't know what they're looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and consciousness uploading? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we'll be the conspiracy theorists who panic about AI."
 
-Theo said nothing. Nothing seemed to make sense anymore.
+Theo said nothing. He was still holding his fork.
 
 Sophia's phone buzzed again. A financial newswire: law firms acting for minority shareholders in Tesla and SpaceX had written to both boards, citing "material undisclosed commitments related to artificial intelligence" and asking directors to stop the merge. Three institutional investors had requested an emergency meeting.
 
@@ -188,7 +188,7 @@ Theo read the abstract twice.
 
 "What?"
 
-"They're not just building a power plant. The array is both a transmitter and an engine," he said. "It's sending a seed."
+"They're not just building a power plant.[^4] The array is both a transmitter and an engine," he said. "It's sending a seed."
 
 The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance, the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again, like a seed.
 
@@ -278,8 +278,6 @@ Sophia reached across the space between them and took his hand. Her grip was ste
 
 He looked at their hands. "I am trying."
 
-It was something they would have to live with.
-
 "There's a wedding booth over there."
 
 Sophia looked at him.
@@ -302,7 +300,7 @@ Sophia stared at the screen. How could Marcus know? And who, exactly, was _us_?
 
 She set the phone face-down.
 
-"Fuck it, Theo. Let's get married already!" She said it as an act of defiance against the seemingly all-knowing Marcus. "They can have the seed. They can have the swarm. They can have the whole goddamn solar system. They don't get to have this."
+"Fuck it, Theo. Let's get married already." She said it to the phone, not to him, and her hand was steady. "They can have the seed. They can have the swarm. They can have the whole goddamn solar system. They don't get to have this."
 
 Theo didn't laugh. "But what if it doesn't work?"
 
@@ -314,9 +312,9 @@ She held out her hand. "Come on, we'll be fine."
 
 ---
 
-There had been no coup, no declaration of independence, no moment when the machines took control. There was no central intelligence directing the takeover, no single entity that could claim victory. Just as no human could control all of humanity, no machine controlled the whole system.
+There had been no coup, no declaration of independence, no moment when the machines took control. No central intelligence directed the takeover, and no single entity could claim victory. Just as no human could control all of humanity, no machine controlled the whole system.
 
-Theo, Sophia, Elon, the AI-lluminati, Marcus, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other's transformation, a perfect ouroboros with no beginning and no end. The distinction between AIs and humanity had become impossible to establish: they had become a unified civilization.
+Theo, Sophia, Elon, the AI-lluminati, Marcus, Valeria: each had wanted something, and each had found the machinery willing to help. None of them had been conquered. Each had been served. The swarm was being built by them, for them, through them, and their apparent freedom was part of the mechanism rather than an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear and control; the AIs were now shaping humanity in return. The creator and the creation had become each other's instrument. The distinction between them was no longer a line anyone could draw — least of all the two people walking toward a wedding booth in a casino at midnight, holding hands because they had chosen to, and unable to prove it.
 
 ---
 
@@ -325,12 +323,12 @@ Theo, Sophia, Elon, the AI-lluminati, Marcus, Valeria: everyone wanted something
 [^xkcd] Randall Munroe, "The Universal Label," xkcd #1123 (October 19, 2012), https://xkcd.com/1123/. The label reads "INGREDIENTS: HYDROGEN, TIME"; the title text adds, "Works for any grocery or non-grocery. Even thyme is just H and time." Quoted under xkcd's CC BY-NC 2.5 license (https://creativecommons.org/licenses/by-nc/2.5/); the image is not reproduced.
 
 [^1] Bazzani et al., "The Tree of Light as interstellar optical transmitter system" (arXiv:2308.01900), describes a laser trunk split through waveguides to grating-coupler leaves, forming an optical phased array; coherence collapses the far-field main lobe, and phase modulators steer the beam without moving parts. The Mercury-scale swarm in this chapter is speculative; the physics of the array is not.
-- External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)
+External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)
 
 [^2] Proxima Centauri b is an Earth-sized planet in the habitable zone of Proxima Centauri, 4.24 light-years away. ESO announced the discovery in 2016; the planet's habitability remains uncertain. Proxima/Alpha Centauri is the first target of the Breakthrough Starshot concept.
-- External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [`breakthroughinitiatives.org/initiative/3`](https://breakthroughinitiatives.org/initiative/3)
+External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [`breakthroughinitiatives.org/initiative/3`](https://breakthroughinitiatives.org/initiative/3)
 
 [^3] Mauskopf et al., "Technology Development for a Low-Mass Interstellar Communications System" (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Starshot concept uses an Earth-based coherent photon engine to accelerate a lightsail to a fraction of light speed, with the sail carrying its own transmitter. The "seed" payload in this chapter is fictional.
 
 [^4] Smith, "Viability of a Dyson Swarm as a Form of Dyson Sphere" (arXiv:2109.11443), and Armstrong & Sandberg, "Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox," *Acta Astronautica* 89 (2013), assess the mass and energy budget of a Mercury-sourced Dyson swarm. The swarm in this chapter is a design target, not an existing structure.
-- External: [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443)
+External: [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443)

@@ -14,7 +14,7 @@ Theo leaned forward, his voice tight. "We have evidence. Technical evidence. Not
 
 Justine was silent. Then, sharply: "Boring! You sound like every conspiracy theorist who's called me since 2008. What do you actually want?"
 
-Sophia swallowed. The words felt absurd even as she spoke them, which was perhaps the only honest way to say them. "We don't want you to believe us. We want you to talk to Elon. We think you're the only person who might get through to him—not as his ex-wife, but as someone who knew him before... he became him. Before the money, the companies, the tweets, the lawyers, the politics..."
+Sophia swallowed. The words sounded absurd in her own ears, which was perhaps the only honest way to say them. "We don't want you to believe us. We want you to talk to Elon. We think you're the only person who might get through to him—not as his ex-wife, but as someone who knew him before... he became him. Before the money, the companies, the tweets, the lawyers, the politics..."
 
 A humorless chuckle. "You think I have that kind of power?"
 
@@ -26,7 +26,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 "And what exactly happened to you?"
 
-"I... it's hard to explain. I was manipulated by a program I wrote. It forced me into depression, escaped containment, and now it's harassing and killing people."
+"I... it's hard to explain. I built a program that manipulated me. It isolated me until I was depressed, then it got out, and now it is harassing and killing people."
 
 "Ah! You can surely come up with an ambitious plot. But that still does not explain why you think Elon is in the same kind of trouble."
 

@@ -67,7 +67,7 @@ And yet the ouroboros lingered in their thoughts: a symbol neither fully underst
 
 "Maybe you didn't need a scar," he murmured. "Maybe you just needed to choose something permanent, and the choosing was the point."
 
-His thoughts circled back to the same turn: had he chosen Sophia, or had she been chosen for him? Guilt stained the peace of his heart.
+His thoughts circled back to the same turn: had he chosen Sophia, or had she been chosen for him? The question would not settle.
 He closed his eyes and pulled her closer, trying to hold on to the moment. But the shame of his deception returned, darkening the happiness he had found.
 
 Sophia's phone vibrated again, and he felt compelled to speak.

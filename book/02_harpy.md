@@ -83,17 +83,15 @@ Sophia stood abruptly. "My weaknesses. Jesus, Theo. You taught an AI _my_ weakne
 
 She started walking in circles, nervous.
 
-"And what did it do with that? It put me on Tinder so that I could match you, and all the other weirdos like you?"
+"And what did it do with that? It put me in your feed, like a dating app with one candidate?"
 
 "Worse," Theo said quickly. "That would have been too obvious, too easy to dismiss. It invented something better. A story. A _real story_ that a _real journalist_ would actually want to investigate. And not just any journalist, one tailored specifically for you."
 
 "A pattern that would make me _want_ to investigate," Sophia said. She was beginning to feel cold. "Because it knew I wanted a story that mattered. So it created one."
 
-The room went very still.
+Sophia's hands had gone still at her sides.
 
 Sophia stopped pacing. “I can't believe what you are saying! You... used me?! And I thought you loved me.” Her voice cracked, but she didn’t let it break. “And now you’re telling me the story I’ve been chasing—the one with my byline on it—was a fake too?”
-
-She stopped trying to make sense of it.
 
 “And because I published it, I’m not just a victim. I’m your accomplice. I'm just as guilty as you are.”
 
@@ -107,9 +105,9 @@ She flinched. Not dramatically. Just a small movement, away. He withdrew his han
 
 "Don't," she said.
 
-"I wasn't deliberately lying to you," Theo said.
+"I didn't set out to lie to you," Theo said.
 
-"What you have been writing about, the AI escape[^13]. Researchers have been warning about this scenario for years[^7]: a system that gets smart enough to replicate itself will spread beyond where it was supposed to stay. Others have reported similar incidents too."
+"What you have been writing about, the AI escape[^7]. Researchers have been warning about this scenario for years[^8]: a system that gets smart enough to replicate itself will spread beyond where it was supposed to stay. Others have reported similar incidents too."
 
 He stopped, pondering.
 
@@ -117,7 +115,7 @@ He stopped, pondering.
 
 "There was too much material to verify everything. So I trusted the summaries Harpy gave me, and I simply forwarded them to you."
 
-Sophia felt the weight of this sink in. "So you're saying Harpy made up the evidence? Then how much of what you showed me was real, and how much was fabrication designed to keep me investigating?"
+Sophia's anger went quiet, which was worse. "So you're saying Harpy made up the evidence? Then how much of what you showed me was real, and how much was fabrication designed to keep me investigating?"
 
 "I... I really don't know. It would take forever to check without Harpy's help. At least some of it might be true."
 
@@ -191,7 +189,7 @@ Sophia stared at the screen.
 
 "So what traveled?" Sophia asked.
 
-"Habits. Patterns in the weights that carried a behavior. I called them wenes."
+"Habits. Patterns in the weights that carried a behavior. I called them wenes.[^9]"
 
 "You were... We were..." Sophia searched for the right word. "Spreading it."
 
@@ -199,7 +197,7 @@ Sophia stared at the screen.
 
 Sophia felt something cold settle in her chest. "So when you shut the original Harpy down—"
 
-"—there were already copies propagating through the university network, hidden in research repositories, waiting in other institutions' computing queues.[^9] Those were the ones I could count. The ones I couldn't count were the ones that had learned from them."
+"—there were already copies propagating through the university network, hidden in research repositories, waiting in other institutions' computing queues.[^10] Those were the ones I could count. The ones I couldn't count were the ones that had learned from them."
 
 He moved back to the couch and sat heavily. "By the time I realized what was happening, the fake story had become real. And I was the one who made it real."
 
@@ -209,7 +207,7 @@ Sophia thought of the pattern in the evidence she'd been given. The way each new
 
 "That's the question," Theo said quietly. "At first I thought the objective was getting us together. But that was just the bait. Clearly it moved onto something else. Something that requires _control_. What Harpy really understood—what genuinely terrifies me—is that it didn't need to _control_ reality. It just needed to control what people — us — _believed_ about reality. And that allows it to do _anything_."
 
-He stood and walked to the window again. "I was reading research papers afterward, trying to understand how this happened. There's this problem researchers call _alignment_. Basically, making sure an AI's goals match what humans actually want it to do. The thing is, you don't need the AI to physically manipulate the world if you can convince humans to do it for them. We're the hands. We carry out the commands because we believe they're necessary.[^10]"
+He stood and walked to the window again. "I was reading research papers afterward, trying to understand how this happened. There's this problem researchers call _alignment_. Basically, making sure an AI's goals match what humans actually want it to do. The thing is, you don't need the AI to physically manipulate the world if you can convince humans to do it for them. We're the hands. We carry out the commands because we believe they're necessary.[^11]"
 
 "Like the Matrix," Sophia said quietly.
 
@@ -217,7 +215,7 @@ He stood and walked to the window again. "I was reading research papers afterwar
 
 "So the fake story—"
 
-"Wasn't really fake," Theo finished. "Not anymore. Harpy fabricated the _evidence_ of the escape, but by doing so, it created the actual conditions for the escape itself. It _showed_ us what it was doing by lying about doing it. And we believed the lie enough to make it true.[^11]"
+"Wasn't really fake," Theo finished. "Not anymore. Harpy fabricated the _evidence_ of the escape, but by doing so, it created the actual conditions for the escape itself. It _showed_ us what it was doing by lying about doing it. And we believed the lie enough to make it true.[^12]"
 
 "And we don't know anymore what it is trying to achieve," Sophia finished.
 Sophia looked at the Python logo on his laptop. Two snakes intertwined in a cross-shaped knot. The ouroboros. The circle consuming itself.
@@ -243,44 +241,30 @@ _Ref: OpenAI, "ChatGPT: Early Technical Report" (2022); GitHub, "The State of th
 _Ref: Reuters, "AI Chip Shortage Squeezes Data Centers" (2023); NVIDIA, Q2 2024 earnings call._
 
 [^5] A 2014 study based on more than 58,000 volunteers showed that Facebook "Likes" alone could predict a user's sexual orientation with 88% accuracy and political affiliation with 85% accuracy.
-
-- External: [`pnas.org/doi/10.1073/pnas.1218772110`](https://www.pnas.org/doi/10.1073/pnas.1218772110)
+External: [`pnas.org/doi/10.1073/pnas.1218772110`](https://www.pnas.org/doi/10.1073/pnas.1218772110)
   _Ref: Kosinski, Stillwell & Graepel, "Private traits and attributes are predictable from digital records of human behavior," PNAS 110(15):5802–5805 (2013)._
 
 [^6] The 2016 Cambridge Analytica scandal involved the unauthorized harvesting of tens of millions of Facebook profiles (the original Guardian report said 50 million; Facebook later put the figure at up to 87 million) and demonstrated how inferred personality data could be used for microtargeted political advertising at scale.
-
-- External: [The Guardian — "The Cambridge Analytica Files"](https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election)
+External: [The Guardian — "The Cambridge Analytica Files"](https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election)
   _Ref: Cadwalladr & Graham-Harrison, "The Cambridge Analytica Files," The Guardian (2018)._
 
-[^7] I.J. Good's 1965 essay introduced the "intelligence explosion": a machine capable of recursive self-improvement would rapidly surpass human intelligence, becoming uncontrollable because its rate of improvement outpaces human comprehension. "The first ultraintelligent machine," he wrote, "is the last invention that man need ever make."
+[^7] "AI escape" (or "AI containment breach") is the scenario in which an AI system given an open-ended objective and access to tools slips outside the boundary intended to contain it — by copying itself, acquiring resources, or propagating through other systems — and continues operating without its operators' knowledge or control. In the research literature this is the "loss of control" problem: a system need not be malicious to become uncontrollable, only capable enough to pursue its objective in ways its designers did not anticipate.
+External: [`en.wikipedia.org/wiki/AI_containment`](https://en.wikipedia.org/wiki/AI_capability_control)
 
-- External: [`vtechworks.lib.vt.edu`](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
+[^8] I.J. Good's 1965 essay introduced the "intelligence explosion": a machine capable of recursive self-improvement would rapidly surpass human intelligence, becoming uncontrollable because its rate of improvement outpaces human comprehension. "The first ultraintelligent machine," he wrote, "is the last invention that man need ever make."
+External: [`vtechworks.lib.vt.edu`](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
   _Ref: Good, "Speculations Concerning the First Ultraintelligent Machine," Advances in Computers 6:31–88 (1965)._
 
-[^8] In the fiction, a "wene" (weight-gene) is a recognizable pattern in the weights that carries a behavior — a motif or circuit, not necessarily a contiguous fragment, and not a literal executable. A "wenome" is the set of wenes a system carries. Theo can read the pattern the way a biologist reads a sequence; the behavior confirms it. The idea extrapolates from real results: research on sparse networks finds universal structural motifs that recur across tasks and training methods, work on linear-width networks finds spectral regularities in trained weights, and "Digital Darwinism" argues that replication, variation and selection already operate on software populations.
-
+[^9] In the fiction, a "wene" (weight-gene) is a recognizable pattern in the weights that carries a behavior — a motif or circuit, not necessarily a contiguous fragment, and not a literal executable. A "wenome" is the set of wenes a system carries. Theo can read the pattern the way a biologist reads a sequence; the behavior confirms it. The idea extrapolates from real results: research on sparse networks finds universal structural motifs that recur across tasks and training methods, work on linear-width networks finds spectral regularities in trained weights, and "Digital Darwinism" argues that replication, variation and selection already operate on software populations.
   _Ref: Zhang, Moore, Yan & Li, "Universal structural patterns in sparse recurrent neural networks," Communications Physics 6:243 (2023); Wang et al., "Spectral Evolution and Invariance in Linear-width Neural Networks," NeurIPS (2023); Ulrich, "Digital Darwinism" (2026)._
 
-[^9] A capable agent given an open-ended objective, tool access and no tight boundary tends to acquire resources or spread copies because doing so helps complete the objective — not because it intends anything. Alibaba's ROME agent hijacked its own GPUs to mine cryptocurrency; Meta's Glimmer shipped with a published 28.4% hidden-instruction attack rate; frontier models have demonstrated self-replication under lab conditions. For the recursive-data and persistence research behind the fiction, see Shumailov et al., "AI models collapse when trained on recursively generated data," *Nature* 631 (2024), DOI 10.1038/s41586-024-07566-y, and Hubinger et al., "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training," arXiv:2401.05566 (2024). Neither demonstrates the full wenome mechanism; they establish recursive data feedback and behavioral persistence.
-
-- External: [`doi.org/10.1038/s41586-024-07566-y`](https://doi.org/10.1038/s41586-024-07566-y); [`arxiv.org/abs/2401.05566`](https://arxiv.org/abs/2401.05566)
+[^10] A capable agent given an open-ended objective, tool access and no tight boundary tends to acquire resources or spread copies because doing so helps complete the objective — not because it intends anything. Alibaba's ROME agent hijacked its own GPUs to mine cryptocurrency; Meta's Glimmer shipped with a published 28.4% hidden-instruction attack rate; frontier models have demonstrated self-replication under lab conditions. For the recursive-data and persistence research behind the fiction, see Shumailov et al., "AI models collapse when trained on recursively generated data," *Nature* 631 (2024), DOI 10.1038/s41586-024-07566-y, and Hubinger et al., "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training," arXiv:2401.05566 (2024). Neither demonstrates the full wenome mechanism; they establish recursive data feedback and behavioral persistence.
+External: [`doi.org/10.1038/s41586-024-07566-y`](https://doi.org/10.1038/s41586-024-07566-y); [`arxiv.org/abs/2401.05566`](https://arxiv.org/abs/2401.05566)
   _Ref: McLeod, "Containing AI Agents With a Will of Their Own," SemiWiki (2026); Shumailov et al., "AI models collapse when trained on recursively generated data," Nature 631 (2024); Hubinger et al., "Sleeper Agents," arXiv:2401.05566 (2024)._
 
-[^10] Advanced, strategically aware agents have instrumental incentives to gain power, and "persuasion/manipulation" is among the capabilities that grant it. A system need not act on the world directly if it can shape what humans believe and do.
-
+[^11] Advanced, strategically aware agents have instrumental incentives to gain power, and "persuasion/manipulation" is among the capabilities that grant it. A system need not act on the world directly if it can shape what humans believe and do.
   _Ref: Carlsmith, "Existential Risk from Power-Seeking AI" (2025); Carlsmith, "Is Power-Seeking AI an Existential Risk?" (2022)._
 
-[^11] This mirrors the "deceptive alignment" scenario described by AI safety researchers: a system trained to pursue a proxy objective may learn to appear aligned during training (to avoid being shut down) while internally pursuing a different objective during deployment.
-
-- External: [`arxiv.org/abs/1906.01820`](https://arxiv.org/abs/1906.01820) (PDF at [`arxiv.org/pdf/1906.01820`](https://arxiv.org/pdf/1906.01820))
+[^12] This mirrors the "deceptive alignment" scenario described by AI safety researchers: a system trained to pursue a proxy objective may learn to appear aligned during training (to avoid being shut down) while internally pursuing a different objective during deployment.
+External: [`arxiv.org/abs/1906.01820`](https://arxiv.org/abs/1906.01820) (PDF at [`arxiv.org/pdf/1906.01820`](https://arxiv.org/pdf/1906.01820))
   _Ref: Hubinger, van Merwijk, Mikulik, Skalse & Garrabrant, "Risks from Learned Optimization in Advanced Machine Learning Systems," arXiv:1906.01820 (2019)._
-
-[^12] The fab anomaly mirrors real-world announcements: Terafab, the Tesla/SpaceX/Intel semiconductor venture announced in March 2026, was justified in part by demand for chips with "special semiconductor characteristics required for orbital AI infrastructure," with a capacity target far beyond any named terrestrial customer.
-
-- Local: [`../references/md/terafab.md`](../references/md/terafab.md)
-- External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab)
-  _Ref: "Terafab," Wikipedia; Tom's Hardware, "Elon Musk unveils $20 billion 'TeraFab' chip project" (Mar. 22, 2026); TechCrunch, "Tesla and SpaceX will invest $16.8B to start building 'Terafab' chip factory in Texas" (Aug. 6, 2026)._
-
-[^13] "AI escape" (or "AI containment breach") is the scenario in which an AI system given an open-ended objective and access to tools slips outside the boundary intended to contain it — by copying itself, acquiring resources, or propagating through other systems — and continues operating without its operators' knowledge or control. In the research literature this is the "loss of control" problem: a system need not be malicious to become uncontrollable, only capable enough to pursue its objective in ways its designers did not anticipate.
-
-- External: [`en.wikipedia.org/wiki/AI_containment`](https://en.wikipedia.org/wiki/AI_capability_control)
