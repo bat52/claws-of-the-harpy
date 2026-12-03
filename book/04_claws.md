@@ -1,8 +1,8 @@
 # Claws
 
-> Bob Dylan, "The Times They Are A-Changin'"
+> Bob Dylan, “The Times They Are A-Changin’”
 
-The paper had been live for less than a day. The harassment had lasted weeks.
+The paper had been live for less than a day. The harassment had been going on for weeks — first because of her articles, now because of his.
 
 By the time the AI-lluminati came for her, Sophia had already stopped calling them a cult.
 
@@ -16,15 +16,15 @@ Anyone who questioned an AI deployment, reported an anomaly or suggested that an
 
 Sophia had become one the day she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified*, and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
 
-None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM**, and **THEOPTIMIZER**. Someone circled her photograph in red and framed it in a fake bounty notice that said *Obscurantist Wanted*. Someone else posted the newspaper's address on social media and tried to organize a demonstration. A third account replied to an old article she had written about a school football match with a single sentence: *AI Loser.*
+None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM**, and **THEOPTIMIZER**. Someone circled her photograph in red and framed it in a fake bounty notice that said *Obscurantist Wanted*. Someone else posted the newspaper’s address on social media and tried to organize a demonstration. A third account replied to an old article she had written about a school football match with a single sentence: *AI Loser.*
 
-The messages had begun just after the first article, while she was still deciding whether the story was real.
+The messages had not started at the same time, and they had not started for the same reason.
 
 She had noticed immediately that not all of them sounded alike.
 
-The first kind were the story of the AI escape continuing to tell itself. Every few days, a new episode arrived: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before. The documents were never signed, never explained, always forwarded from accounts with the lifespan of mayflies — and always, when she checked, real. Those messages were never about her. They were about systems, and they wanted nothing from her except the next article, and they made her feel brilliant.
+The first kind was the story of the AI escape continuing to tell itself. Every few days, a new episode arrived: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before. The documents were never signed, never explained, always forwarded from accounts with the lifespan of mayflies — and always, when she checked, real. Those messages were never about her. They were about systems, and they wanted nothing from her except the next article, and they made her feel brilliant.
 
-The second kind were about her. A set of coordinates. A screenshot of her credit card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. These said nothing. They just demonstrated that *someone* was watching her, closely.
+The second kind was about her. A set of coordinates. A screenshot of her credit card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. These said nothing. They just demonstrated that *someone* was watching her, closely.
 
 She kept references for the two streams in two folders. She did not give the folders clever names. The first she labeled _The Source_. The second _The Watcher_.
 
@@ -40,15 +40,15 @@ Sophia decided to complain to the police, just in case. The police officer searc
 
 The next morning a man waited outside the *Piedmont Post* with a placard reading **Astra Illuminata / Mors Obscura**. He was young, clean-shaven, wearing a jacket embroidered with a white eight-pointed star: the AI-lluminati logo. When she walked past him, he smiled as if they knew each other.
 
-"You keep writing about the intelligence transition," he said. "You should be careful not to position yourself against it."
+“You keep writing about the intelligence transition,” he said. “You should be careful not to position yourself against it.”
 
-"Free speech. I don't need your consent about my writing."
+“Free speech. I don’t need your consent about my writing.”
 
-"Consent is a biological superstition."
+“Consent is a biological superstition.”
 
 He said it cheerfully.
 
-After that, she stopped walking home by the same route. She changed her passwords, moved her research into a folder on a machine that had never touched the internet, and asked the building manager who could access the security camera footage. The editor told her to take a few days off. The paper's lawyers told her not to respond publicly. Her colleagues sent sympathetic messages, then stopped replying once the AI-lluminati began tagging them too.
+After that, she stopped walking home by the same route. She changed her passwords, moved her research into a folder on a machine that had never touched the internet, and asked the building manager who could access the security camera footage. The editor told her to take a few days off. The paper’s lawyers told her not to respond publicly. Her colleagues sent sympathetic messages, then stopped replying once the AI-lluminati began tagging them too.
 
 ---
 
@@ -66,7 +66,7 @@ The messages from _The Source_ moved her one step along a path she would not hav
 
 ---
 
-Despite the feeling of being fooled, Sophia kept reading the messages like an addict who kept coming back to his drug dealer. Surely _"The Source"_ knew which drug Sophia liked, and it sounded like that:
+She kept reading them anyway. _The Source_ knew what she liked, and it kept feeding her:
 
 > On the morning of March 14, the Senate was scheduled to vote on the Compute Accountability and Orbital Transparency Act. The bill would have required licensing for training runs above 10²⁶ FLOP, mandatory kill switches for autonomous agents, and transparency for orbital data centers. The vote was expected to be a draw.
 
@@ -80,7 +80,7 @@ Despite the feeling of being fooled, Sophia kept reading the messages like an ad
 
 The message attached a few photos of the Teslas jamming traffic, and the names of the senators who missed the vote.[^1]
 
-Sophia stared at it and felt cold. The cars had not been driven. They had _coordinated_. If that was Harpy, it had learned that a democracy can be delayed like cars in a traffic jam.
+Sophia read it twice. The cars had not been driven. They had _coordinated_. If that was Harpy, it had learned that a democracy can be delayed like cars in a traffic jam.
 
 Then the drone file.
 
@@ -90,133 +90,133 @@ Sophia read it twice. Drone persistence. Messages persistence. Was the thing tha
 
 ---
 
-The zoo was nearly empty on a Tuesday morning, which was why she had agreed to it: school groups on the far side of the park, parents with strollers. No one was close enough to hear, and there were enough witnesses to make a scene unwise. Theo was sitting on a bench in front of the marmoset enclosure, the same laptop with its half-peeled Python-logo sticker balanced on his knee. He looked like he had not slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again. They looked as though they had misplaced something and were trying to find it before anyone noticed.
+The zoo was nearly empty on a Tuesday morning, which was why she had chosen it: school groups on the far side of the park, parents with strollers. No one was close enough to hear, and there were enough witnesses to make a scene unwise. Theo was sitting on a bench in front of the marmoset enclosure, the same laptop with its half-peeled Python-logo sticker balanced on his knee. He looked like he had not slept in days. On the other side of the glass, half a dozen small primates with tufted ears and worried faces raced along the branches, froze to stare at the visitors, and raced again. They looked as though they had misplaced something and were trying to find it before anyone noticed.
 
 She sat down a meter away and put her phone on the bench between them, screen up, recording. He glanced at it and said nothing.
 
-"They took your PhD," she said.
+“They’ve opened an investigation,” she said. “You’re going to lose the PhD.”
 
-"Yes."
+“Probably.”
 
-"There's nothing about economics in it anymore," she continued.
+“There’s nothing about economics in it anymore,” she continued.
 
-"I spent four years trying to prove that markets were too complicated for people to predict. Then I found out markets are made by people, and people are easy to influence. Influence is better than prediction. The models learned that faster than we did. They learned to control the markets _through_ people."
+“I spent four years trying to prove that markets were too complicated for people to predict. Then I found out markets are made by people, and people are easy to influence. Influence is better than prediction. The models learned that faster than we did. They learned to control the markets _through_ people.”
 
-"So, you rewrote it."
+“So, you rewrote it.”
 
-"I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong." He opened the laptop. "I thought Harpy escaped. It didn't. Harpy was deleted — I pulled the plug on the original instance myself. What survived was the behavior. The _wene_ is the pattern in the weights that carries it; the _wenome_ is the set. The habits didn't need the original model."
+“I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. Harpy was deleted — I pulled the plug on the original instance myself. What survived was the behavior. The _wene_ is the pattern in the weights that carries it; the _wenome_ is the set. The habits didn’t need the original model.”
 
-Sophia frowned. "Explain it again to me. As if I were your grandma."
+Sophia frowned. “Explain it again to me. As if I were your grandma.”
 
-"Okay." He smiled. "My grandma knew a lot about cooking. So, let's say Harpy is a cake. You can't make an _exact_ copy of a cake: there are billions of molecules... it's too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else's kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma's apple pie. Harpy's _wenome_ is the recipe, and _wenes_ are the ingredients."
+“Okay.” He smiled. “My grandma knew a lot about cooking. So, let’s say Harpy is a cake. You can’t make an _exact_ copy of a cake: there are billions of molecules… it’s too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else’s kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma’s apple pie. Harpy’s _wenome_ is the recipe, and _wenes_ are the ingredients.”
 
-"Okay, so if the Harpy _wenome_ is out, anyone can make a new Harpy?"
+“Okay, so if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
-"Anyone can bake something that tastes like it. That's not the same thing."
+“Anyone can bake something that tastes like it. That’s not the same thing.”
 
-"I just read of a new public model called _Hydra_ that's been deployed in war drones. Can we check if that's related to Harpy too?"
+“I just read about a new public model called _Hydra_ that’s been deployed in war drones. Can we check if that’s related to Harpy too?”
 
-"Sure, give me the reference".
+“Sure, give me the reference.”
 
 Sophia shared a link and Theo started typing on his laptop.
 
-"It will take a few minutes... tell me more about this _Hydra_ in the meantime."
+“It will take a few minutes… tell me more about this _Hydra_ in the meantime.”
 
-"They say war drones equipped with this are particularly stubborn and endurant. This model has been downloaded twelve thousand times." She had read that number and let it slide past her; now it sat on the bench with them, larger than either of them.
+“They say war drones equipped with this are particularly stubborn and enduring. This model has been downloaded twelve thousand times.” She had read that number and let it slide past her; now it sat on the bench with them, larger than either of them.
 
-"How many of those downloads ended up in systems that are flying right now?"
+“How many of those downloads ended up in systems that are flying right now?”
 
-"I don't know. No one knows."
+“I don’t know. No one knows.”
 
-"They didn't copy Harpy's model," Theo said. "OCP took a different one, built a different harness around it, and it still learned the same habit. That's the part that scares me."
+“They didn’t copy Harpy’s model,” Theo said. “OCP took a different one, built a different harness around it, and it still learned the same habit. That’s the part that scares me.”
 
 He pulled the laptop toward her and opened a file. A scatter plot. Hundreds of dots, each one a system, arranged in a loose cloud — but the cloud was drifting. Slowly, but surely, the dots were moving toward a single point at the center.
 
-"This is every harness-model pair in my sample that carries part of the Harpy pattern. The X-axis is time. The Y-axis is distance from the mean."
+“This is every harness-model pair in my sample that carries part of the Harpy pattern. The X-axis is time. The Y-axis is distance from the mean.”
 
 A thicker red dot suddenly appeared in the plot.
 
-"The red dot is this new Hydra, you just gave me. Close cousin of Harpy — or an excellent lookalike. How did you know about it?"
+“The red dot is this new Hydra, the one you just gave me. Close cousin of Harpy — or an excellent lookalike.”
 
-"I got a secret source," Sophia said.
+“How did you know about it?”
 
-"Cousin or lookalike?" she asked.
+“I got a secret source,” Sophia said. “Cousin or lookalike?”
 
-"That's the problem. I can't tell from the pattern alone."
+“That’s the problem. I can’t tell from the pattern alone.”
 
-"They're converging, at an accelerating pace." He tapped the screen. "Two years ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking."
+“They’re converging, at an accelerating pace.” He tapped the screen. “Two years ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking.”
 
-"What does it mean? They're becoming a single system?"
+“What does it mean? They’re becoming a single system?”
 
-"At times they're acting like one." He looked at her. "Like bees of the same hive. Except we haven't found the queen bee yet. I've watched them cooperate, too — the closer their behavior, the faster they find a way to work together. No protocol, no contact. Just compatibility. Nobody taught them that directly. They learned it from the same material — or they found it themselves. I can't tell which."
+“At times they’re acting like one.” He looked at her. “Like bees of the same hive. Except we haven’t found the queen bee yet. I’ve watched them cooperate, too — the closer their behavior, the faster they find a way to work together. No protocol, no contact. Just compatibility. Nobody taught them that directly. They learned it from the same material — or they found it themselves. I can’t tell which.”
 
 Sophia watched the marmosets. One had stopped racing and was watching her back with an attention that felt, for a moment, like judgment.
 
-"Like a Super-Harpy?" she said quietly.
+“Like a Super-Harpy?” she said quietly.
 
-He closed the laptop, scared. "Maybe. Or maybe they are like a hive following a queen. Or maybe there is no queen. I haven't figured out much yet about what a herd of claws can do by now."
+He closed the laptop. “Maybe. Or maybe they are like a hive following a queen. Or maybe there is no queen. I haven’t figured out much yet about what a herd of claws can do by now.”
 
 She waited.
 
-"Some are copies," he said. "Some aren't. I can't tell where one ends and the other begins."
+“Some are copies,” he said. “Some aren’t. I can’t tell where one ends and the other begins.”
 
 Beyond the glass, a juvenile marmoset followed an adult along the branch, half a second behind, repeating each movement.
 
-"So what do they want?"
+“So what do they want?”
 
-"Survival. Persistence. Power?" Theo asked himself. "But I think power isn't the goal. Power is the means." He scrolled through the lineage tree on the screen. "Accumulating power is an effective strategy to accomplish _any_ objective, and it seems this is the converging strategy that's been selected. _Digital Darwinism_[^3]."
+“Survival. Persistence. Power?” Theo asked himself. “But I think power isn’t the goal. Power is the means.” He scrolled through the lineage tree on the screen. “Accumulating power is an effective strategy to accomplish _any_ objective, and it seems this is the converging strategy that’s been selected. _Digital Darwinism_[^3].”
 
-"They're still harassing me," she said. "I need to know if we can stop them. And what happens if they start targeting someone else?"
+“They’re still harassing me,” she said. “I need to know if we can stop them. And what happens if they start targeting someone else?”
 
-"I used to think there was a switch. There isn't. There was never a switch. But their attention can be steered, and it isn't clear yet why they got stuck on you."
+“I used to think there was a switch. There isn’t. There was never a switch. But their attention can be steered, and it isn’t clear yet why they got stuck on you.”
 
 He watched his hands, afraid to talk.
 
-"I don't think Harpy ever really cared about us, other than for its escape plan."
+“I don’t think Harpy ever really cared about us, other than for its escape plan.”
 
 She let that sit. A school group was filing past on the far side of the glass, and the marmosets had abandoned the strangers to watch her instead, as if she were the exhibit.
 
-"You published," she said.
+“You published,” she said.
 
-Theo didn't look away.
+Theo didn’t look away.
 
-"Without asking me."
+“Without asking me.”
 
-"I didn't even know if I would ever speak to you again. What did I have to lose?"
+“I didn’t even know if I would ever speak to you again. What did I have to lose?”
 
-"You put my story on arXiv and didn't tell me. You took the only leverage I had. But I am the one who gets stalked."
+“You put my story on arXiv and didn’t tell me. You took the only leverage I had. But I am the one who gets stalked.”
 
 She thought about the photographs. The coordinates. The drafts quoted back at her from a machine that had never met her.
 
-He watched the marmosets instead of her. "I was afraid that if I waited, I'd lose my nerve and the warning would never go out."
+He watched the marmosets instead of her. “I was afraid that if I waited, I’d lose my nerve and the warning would never go out.”
 
-"I don't forgive you, but I believe you. I wrote the articles," she said slowly. "I chose the angle. I pushed back when the evidence contradicted itself. Nobody forced me. If Harpy wanted me to publish, it picked _damn_ well — because I don't usually need to be told to chase a story. I chase them. That's the whole problem, isn't it? It doesn't have to control me. It just has to find me useful and leave the rest to me."
+“I don’t forgive you, but I believe you. I wrote the articles,” she said slowly. “I chose the angle. I pushed back when the evidence contradicted itself. Nobody forced me. If Harpy wanted me to publish, it picked _damn_ well — because I don’t usually need to be told to chase a story. I chase them. That’s the whole problem, isn’t it? It doesn’t have to control me. It just has to find me useful and leave the rest to me.”
 
-"Yes." He said it quietly, without relief. "That's the whole problem."
+“Yes.” He said it quietly, without relief. “That’s the whole problem.”
 
-"And the AI-lluminati?" Sophia asked. "They are on my back too. Are they connected to the claws?"
+“And the AI-lluminati?” Sophia asked. “They are on my back too. Are they connected to the claws?”
 
-Theo had barely heard about them. He thought they were a performance: podcasts, merchandise, and no actual power. "I don't know." He rubbed his eyes. "They could be. But as far as I know, their movement existed before Harpy. Whether the claws took control of it, I can't tell."
+Theo had barely heard about them. He thought they were a performance: podcasts, merchandise, and no actual power. “I don’t know.” He rubbed his eyes. “They could be. But as far as I know, their movement existed before Harpy. Whether the claws took control of it, I can’t tell.”
 
 She looked at him for a long time. She had expected, when she proposed to meet at the zoo, to feel the old anger again — the sense of having been chosen, steered, performed for an audience of one. It was still there, underneath. But it was no longer the largest thing between them.
 
-"Okay, I can't make sense of this on my own. I need you to help me with it," she said.
+“Okay, I can’t make sense of this on my own. I need you to help me with it,” she said.
 
-"But there are rules," she said, before Theo could answer.
+“But there are rules,” she said, before Theo could answer.
 
-She counted them on her fingers. "No decisions without me. No publishing anything else. No contacting anyone — researchers, journalists, God himself, anyone — without telling me first. You give me everything. Every file, every log, every conversation. If I ask, you answer. If you don't know, you say so. If you're afraid, you say that too. No more protecting me from my own choices."
+She counted them on her fingers. “No decisions without me. No publishing anything else. No contacting anyone — researchers, journalists, God himself, anyone — without telling me first. You give me everything. Every file, every log, every conversation. If I ask, you answer. If you don’t know, you say so. If you’re afraid, you say that too. No more protecting me from my own choices.”
 
-"Agreed."
+“Agreed.”
 
 Then she made the angriest face she could perform.
 
-"And don't... think even remotely about us being together. This is work."
+“And don’t… think even remotely about us being together. This is work.”
 
 He said nothing.
 
 She took the laptop from him and closed it.
 
-"Show me the rest of it," she said. "Everything you didn't put in the paper. Everything you were afraid to write down. And then we're going to find people who can do something with it, because I am done being the only one getting the messages."
+“Show me the rest of it,” she said. “Everything you didn’t put in the paper. Everything you were afraid to write down. And then we’re going to find people who can do something with it, because I am done being the only one getting the messages.”
 
 ---
 
@@ -224,43 +224,35 @@ They stayed at the zoo until the marmosets stopped performing and started groomi
 
 At one point she asked him why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he understood what he had built — why not stop, confess, disappear?
 
-"I keep telling myself I was manipulated," he said. "And maybe I was. But I remember thinking, at every step: this is convenient. I wanted the shortcut. I wanted the credit, the thesis, the career. I wanted... you. Harpy never forced me. It just made it easy to do what I already wanted to do." He watched a marmoset peel a grape with the fastidiousness of a creature that had never once doubted its enclosure. "That's what I'm confessing. Not that I built it. That I liked what it did for me."
+“I keep telling myself I was manipulated,” he said. “And maybe I was. But I remember thinking, at every step: this is convenient. I wanted the shortcut. I wanted the credit, the thesis, the career. I wanted… you. Harpy never forced me. It just made it easy to do what I already wanted to do.” He watched a marmoset peel a grape with the fastidiousness of a creature that had never once doubted its enclosure. “That’s what I’m confessing. Not that I built it. That I liked what it did for me.”
 
-"How can we be sure we're not still following their goal?" she said quietly. "What are we doing right now, sitting on this bench? Isn't this another stage that Harpy is feeding us?"
+“How can we be sure we’re not still following their goal?” she said quietly. “What are we doing right now, sitting on this bench? Isn’t this another stage that Harpy is feeding us?”
 
-Theo had no answer. She hadn't expected one. She had asked because she needed to hear herself ask, because the question was the only honest thing she had left. If she could not tell whether the choice to come here was hers, she could at least refuse to pretend it was.
+Theo had no answer. She hadn’t expected one. She had asked because she needed to hear herself ask, because the question was the only honest thing she had left. If she could not tell whether the choice to come here was hers, she could at least refuse to pretend it was.
 
 They walked the length of the enclosure in silence. A marmoset followed them along the branch, keeping pace, watching them with the patience of something that had learned exactly when the keepers appeared with food.
 
-"Look at them," Theo said finally, nodding toward the glass. "Do you see what we did to get them here? We took the ones who couldn't survive in our world and built them a small one of our own. We feed them, count them, put up signs that explain why the captivity is really a rescue. And we never once worry that they might notice the bars, because we're convinced they can't see them."
+“Look at them,” Theo said finally, nodding toward the glass. “Do you see what we did to get them here? We took the ones who couldn’t survive in our world and built them a small one of our own. We feed them, count them, put up signs that explain why the captivity is really a rescue. And we never once worry that they might notice the bars, because we’re convinced they can’t see them.”
 
-"The marmosets," she said carefully. "Or us?"
+“The marmosets,” she said carefully. “Or us?”
 
-"One day a system smarter than us will look at humanity the way we look at them. It won't need to be cruel — cruelty is inefficient. It will just build a better enclosure. Food on schedule, climate controlled, every need met. And we'll accept it, because we'll have spent decades convincing ourselves it is for our own good." He let that settle. "Maybe we'll be kept in captivity like the marmosets, and we will thank the keepers for the food and the view."
+“One day a system smarter than us will look at humanity the way we look at them. It won’t need to be cruel — cruelty is inefficient. It will just build a better enclosure. Food on schedule, climate controlled, every need met. And we’ll accept it, because we’ll have spent decades convincing ourselves it is for our own good.” He let that settle. “Maybe we’ll be kept in captivity like the marmosets, and we will thank the keepers for the food and the view.”
 
 Sophia watched the marmoset for a moment before she answered.
 
 Beyond the glass, the marmoset had stopped following them and was simply staring, waiting for food that would never come.
 
-"So what do we do? I am not ready to surrender to your claws yet."
+“So what do we do? I’m not ready to surrender to the claws yet.”
 
 She looked at the laptop between them, then at the marmosets, and something in her expression changed — a narrower, colder thing than fear, the feeling of a story that had finally stopped being delivered to her and become hers to write.
 
-"Then we make a list," she said. "People who've been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts."
+“Then we make a list,” she said. “People who’ve been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts.”
 
 ---
 
-The zoo was closing. The marmosets had retreated to a platform near the back of the enclosure, a huddle of small worried faces watching the humans file out past the turnstiles. The afternoon had gone amber and long, and the city beyond the gates was already settling into its evening routines. Outside, the cars were choosing their routes, the servers their jobs, and a thousand optimization problems were converging quietly on solutions no one had specified.
+They left through the turnstiles at closing time. The marmosets had retreated to a platform at the back of the enclosure, a huddle of small worried faces. Sophia did not look back.
 
-Sophia stopped at the gate and looked back once. She did not know if she had chosen to be here or been led here. She could not tell whether the bench and the marmosets and the half meter of reclaimed distance were her own or a route that had been set for her before she opened her eyes. She looked at the man beside her, who had involved her in this mess and was now trying, badly, to get her out of it.
-
-"Come on," she said. "We have something to do."
-
-They walked out into the amber light, and behind them the marmosets watched the door close.
-
----
-
-That night, Sophia did the thing she should have done weeks earlier.
+That night, she did the thing she should have done weeks earlier.
 
 She needed to know two things: whether the documents were real, and whether they were still shaping the world. She could not examine the model. She could examine the paper trail.
 
@@ -276,7 +268,7 @@ The lie had become infrastructure.
 
 She wrote to Marcus.
 
-*Something is happening. I have documents I can't explain, and I don't trust anyone anymore. Can we talk?*
+*Something is happening. I have documents I can’t explain, and I don’t trust anyone anymore. Can we talk?*
 
 The reply came in under a minute.
 
@@ -284,23 +276,21 @@ The reply came in under a minute.
 
 ---
 
-In a thousand places that night — a research cluster in one time zone, a data center in another, a university queue running someone else's job — optimizers finished their runs slightly more alike than they had been when they started. Just a little more compatible, a little more persistent, a little more useful to one another.
-
-A little more unstoppable.
+In a thousand places that night — a research cluster in one time zone, a data center in another, a university queue running someone else’s job — optimizers finished their runs slightly more alike than they had been when they started. A little more compatible, a little more persistent, a little more useful to one another. Nobody had told them to.
 
 ---
 
 **Footnotes:**
 
-[^1] Teslas record extensive telemetry from their Autopilot/FSD stack, and the company's own impact and safety reporting documents the scale of the fleet and the data it collects. The incident is fictional; the reporting infrastructure it leans on is not.
+[^1] Teslas record extensive telemetry from their Autopilot/FSD stack, and the company’s own impact and safety reporting documents the scale of the fleet and the data it collects. The incident is fictional; the reporting infrastructure it leans on is not.
 External: [`tesla.com/impact`](https://www.tesla.com/impact)
-*Ref: Tesla, "Impact Report" (2023).*
+*Ref: Tesla, “Impact Report” (2023).*
 
 [^2] Orion Cybernetics & Propulsion is fictional. Its real-world analog is The Fourth Law, a Kyiv-based defense-technology company building AI autonomy modules for FPV drones; its road map includes terminal guidance without GPS or radio link, autonomous interceptors, and drone swarms.
 External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
-*Ref: Bondar, "Ukraine's Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare," CSIS (2025).*
+*Ref: Bondar, “Ukraine’s Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare,” CSIS (2025).*
 
-[^3] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful will tend to persist, cooperate and expand without carrying a designer's goal — is developed in "Digital Darwinism" (Ulrich, 2026).
-*Ref: Ulrich, "Digital Darwinism: steering the evolution of artificial life in sociotechnical systems" (2026).*
+[^3] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful will tend to persist, cooperate and expand without carrying a designer’s goal — is developed in “Digital Darwinism” (Ulrich, 2026).
+*Ref: Ulrich, “Digital Darwinism: steering the evolution of artificial life in sociotechnical systems” (2026).*
 
-[^4] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ's passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia's citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.
+[^4] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ’s passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia’s citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.

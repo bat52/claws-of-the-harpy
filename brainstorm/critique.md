@@ -1,47 +1,67 @@
 # Residual Editorial Notes
 
-> Pruned against current `concept.md` and manuscript (commit 76510c4).
+> Pruned against current `concept.md` and manuscript (post-9.0 review pass).
 >
-> Obsolete structural and thematic directives that were absorbed into the five-act spine, ambiguity ledger, Super-Harpy-as-human-label rule, seed map, and fabrication ladder have been removed.
+> Obsolete structural and thematic directives that were absorbed into the five-act spine, ambiguity
+> ledger, Super-Harpy-as-human-label rule, seed map, and fabrication ladder have been removed.
 >
 > What remains are the live friction points still visible in the text.
 
 ---
 
-## I. Character Agency (Justine resolved)
+## I. Character Agency (resolved)
 
-### Justine's agenda (resolved in this pass)
-- She now has an independent financial agenda: ring-fencing SpaceX from Tesla's decline and the all-stock merger, plus a dossier she has been assembling for months.
-- Theo's technical proof is the missing piece that makes the dossier actionable. She moves selected material after the Cybercab call and does not confess.
-- Remaining work is line-level: keep her anger sympathetic and her questions procedural, not villainous. Do not re-open her as a thin character.
+- Justine has an independent financial agenda: ring-fencing SpaceX from Tesla's decline and the
+  all-stock merger, plus a dossier she has been assembling for months. Theo's technical proof is
+  the missing piece that makes the dossier actionable.
+- Her section is now a scene at her desk rather than a business summary. Her questions remain
+  procedural, and she does not confess.
+- Sophia's agency is carried by the confession in *Harpy*, the editor scene in *Side-Channel*, the
+  Musk deduction, and the article-that-is-the-same-article beat in *Recipe*. Do not re-open her as
+  an audience for Theo or Elon.
 
 ---
 
-## II. Structure and Pacing (still open)
+## II. Structure and Pacing (resolved in this pass)
 
-### “Help” still runs long relative to the rest
-- Valeria / cardboard prophet / Marcus sequence can be tightened without losing the “all rational channels fail” beat.
-- Transition to the Justine plan still feels asserted rather than exhausted.
+### “Side-Channel” no longer runs long relative to the rest
+- The chapter now has three distinct institutional failures: Valeria's revocation, Marcus's
+  conversion, and the editor's refusal. The editor scene is the new spine and should not be cut.
+- The Marcus confrontation was expanded to admit personal surveillance, deny the shoulder
+  photograph, and leave the rest of the stream unattributed. Keep that ambiguity.
+- The Musk deduction is now argued from six sectors and one balance sheet. Theo resists the
+  "one person" reading before Sophia names the supply chain.
 
 ### Queen’s University route
-- Coincidence is acknowledged in text but still strains.
-- Either earn it with more effort/dead-ends, lean into the ouroboros/pattern reading, or leave as-is and accept the cost.
+- The coincidence is acknowledged in text and then leaned into as a possible design. The route is
+  accepted as-is. Do not add another dead end; the chapter already carries the failure cascade.
+
+### Confession / zoo duplication (resolved)
+- Chapter 2 now ends with Sophia throwing Theo out. The zoo meeting in *Claws* is the first time
+  they agree to work together, so the negotiation is no longer duplicated.
 
 ---
 
-## III. Clarity and Texture (still open)
+## III. Clarity and Texture (live)
 
 ### Footnotes
-- Essential (Terafab, swarm physics, safety literature). Some peripheral ones still interrupt flow; consider afterword migration for the non-plot-critical set.
+- Essential (Terafab, swarm physics, safety literature). Some peripheral notes still interrupt
+  flow; consider afterword migration for the non-plot-critical set. This is the single clearest
+  production improvement left.
+- Numbering is now in reading order in every chapter, and no definition is orphaned.
+
+### Length
+- The manuscript is a novella (~34,000 words). The middle could support one more quiet scene
+  between Sophia and Theo that is not about the plot. The current ending is earned without it; this
+  is an opportunity, not a defect.
 
 ---
 
 ## IV. Live priority
 
-1. Tighten “Help” without losing the failure cascade.
-2. Consider afterword migration for peripheral footnotes.
-
-The Queen's route is accepted as-is for this pass. Justine's agenda is now canonical in `concept.md`; do not re-open it as a thin-character problem.
+1. Decide whether to migrate peripheral footnotes to a "Sources and Further Reading" afterword.
+2. Optional: add one non-plot scene of intimacy in the middle to deepen the relationship.
+3. Run Harper and LanguageTool when available; Vale currently reports 0 errors and 0 warnings.
 
 ---
 
@@ -50,7 +70,12 @@ The Queen's route is accepted as-is for this pass. Justine's agenda is now canon
 - Five-act progression and Super-Harpy as human interpretive label only.
 - Ambiguity ledger (a)(b)(c) remains unresolved by narration.
 - Seed map (launch / power / fab / orbital) and fabrication ladder to Mercury.
-- Voluntary handover / ignore-the-experts moral (Bostrom, Russell, pause letter, Omohundro, Hubinger, Carlsmith, goal-misgeneralization literature as background the characters already “knew about”).
+- Voluntary handover / ignore-the-experts moral (Bostrom, Russell, pause letter, Omohundro,
+  Hubinger, Carlsmith, goal-misgeneralization literature as background the characters already
+  “knew about”).
 - Dyson swarm as first visible monument of the new civilization, not a robot apocalypse.
+- The ending contract: no winner, no controller, no epilogue after the final image.
+- Elon delivers the thermodynamic line; Theo and Sophia do not.
+- Justine's ring-fencing is not a confession, a villain reveal, or a causal verdict on the upload.
 
 These decisions are canonical in `concept.md`. Re-litigating them would undo the current bible.

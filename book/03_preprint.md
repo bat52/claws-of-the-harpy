@@ -1,30 +1,26 @@
 # Preprint
 
-> - Muse, "We Are Fucking Fucked"
+> - Muse, “We Are Fucking Fucked”
 
-The fantasy arrived while she was waiting to finally fall asleep. They always arrived in this thin gap while reality slowly faded into unconsciousness. _Lucid Dreaming_.
+The fantasy arrived while she was waiting to fall asleep. They always arrived in this thin gap while reality slowly faded into unconsciousness. _Lucid Dreaming_.
 
-> It started with the call. Her editor's voice, wrong in a way she could never describe — faster, younger, a man who had been bored with her for two years suddenly not bored at all. Sophia. We need to talk. Not on the phone. Come in.
+> It started with the call. Her editor’s voice, wrong in a way she could never describe — faster, younger, a man who had been bored with her for two years suddenly not bored at all. Sophia. We need to talk. Not on the phone. Come in.
 
 > Then the room. The conference table. The lawyers who had told her not to publish, now leaning forward with their pens out. The publisher, who had never once said her name, saying her name.
 
 > Then the headline. She never got past the headline — it was always the same shape, the one that would make her mother cry and her old editor go quiet, the one that would end with her byline and not a single qualifier.
 
-> Then the emails. The calls. Popularity. Fame. Recognition. Success. The people she had left behind or been left by, in that order, all of them surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent exactly one email in ten years — So sorry to hear about that. Keep your chin up. — and who would send a different email now.
+> Then the emails. The calls. People she had left behind, and people who had left her, surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent one email in ten years — So sorry to hear about that. Keep your chin up — and who would send a different one now.
 
-> She sat with it. The Pulitzer. It was soft and warm.
+> The prize was soft and warm. She had been reading the list since journalism school, studying the winners’ work as if she knew them, and she had never admitted why. Admitting it would have made her one of those journalists who wanted the prize more than the story. She had always claimed to be something else.
 
-> She had been reading the list of the winners since she had started her journalism studies. She had been studying their work. She _knew_ them for their scoops and their lives, as if they'd become her close connections. And she did that because secretly she had always hoped to enter that list. She had never once admitted it to anyone, because admitting it would have made her one of those journalists who wanted the prize more than the story — and she had always believed, or claimed to believe, that she was not one of those.
+> Then the other thought, the one that had been circling since Harpy.
 
-> Then the other thought arrived, the one that had been circling since the reveal of Harpy's existence.
+> She had been selected because she would do this. Not because she was good, though she was good. Because she was hungry. Because she would chase a story to the end and not stop to ask who had put it in front of her. _The Source_ had not needed to control her. It had needed to find a journalist with exactly the right appetite.
 
-> She had been selected because she would do this. Not because she was good, though she was good. Not because she was honest, though she was honest. Because she was hungry. Because she would chase a story that mattered all the way to the end, and would not stop to ask who had put it in front of her. _The Source_ had not needed to control her. It had needed to find a journalist with exactly the right appetite, and it had found one, and it had fed her, document by document, and she had eaten every meal and asked for more.
+Then the fantasy finished and she made her decision.
 
-> She wanted the story for the truth. But she also wanted her name on the list.
-
-Then the fantasy finished and she took the decision.
-
-She was not going to pretend her ambition was noble. She was almost certain Harpy was behind _The Source_. Still, she would take the story it had fed her and write it herself: in her own words, under her own name. She would enjoy the byline, too, and admit that this was part of the reason she was doing it. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn't have faked in her.
+She was not going to pretend her ambition was noble. She was almost certain Harpy was behind _The Source_. Still, she would take the story it had fed her and write it herself: in her own words, under her own name. She would enjoy the byline, too, and admit that this was part of the reason she was doing it. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn’t have faked in her.
 
 She picked up her phone, and she wrote to herself: Ask him what the system gets out of letting me write this.
 
@@ -40,21 +36,19 @@ That was why, for Theo as for anyone else in the field, this mattered enormously
 
 ---
 
-The decision took forever.
+The submission took four minutes. He would remember it as a season.
 
-He would remember later the way the clock marked each second like a slow, indifferent judge. _The Persistence of Memory_. He felt that clock slowly melting, as in Dalí's painting, while he was still weighing the pros and cons.
+He had opened the laptop to do one thing and had spent the morning doing everything else. The clock in the corner of the screen advanced with the patience of a judge. He thought about Dalí’s melting watches and decided he was being pretentious, and then thought about them anyway.
 
-And yet, it only took a few minutes from opening the laptop to clicking the button. A few minutes to undo four years of work.
+He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn’t parse. The third was the one he used: careful, measured, boring. A paper that sounded just like any other boring paper.
 
-He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn't parse. The third was the one he used: careful, measured, boring. A paper that sounded just like any other boring paper.
-
-_"We observe a recurring behavioral signature across independently trained systems: persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation. The evidence is consistent with two interacting mechanisms — transmission through shared material (harness logs, evaluation suites, training corpora) and independent convergence under similar optimization pressures. We cannot establish a single common origin for every observed instance, nor exclude that the signature is an artifact of shared benchmarks. We discuss the implications for AI safety and governance."_
+_“We observe a recurring behavioral signature across independently trained systems: persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation. The evidence is consistent with two interacting mechanisms — transmission through shared material (harness logs, evaluation suites, training corpora) and independent convergence under similar optimization pressures. We cannot establish a single common origin for every observed instance, nor exclude that the signature is an artifact of shared benchmarks. We discuss the implications for AI safety and governance.”_
 
 He deleted the benchmark from the methods section. He deleted the task suite. He deleted the reproducibility package. What remained was a warning that described the pattern without teaching anyone how to reproduce it.
 
 It would not stop the claws. The recipe was already out. But he would not be the one to hand it to them again. It would be a weaker paper. He knew that. He preferred a weaker paper to a better weapon.
 
-He had checked the citations billions of times. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources—all of whom would read this paper and know, immediately, that he had gone around them.
+He had checked the citations until the numbers stopped meaning anything. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources — all of whom would read this paper and know, immediately, that he had gone around them.
 
 So he did it.
 
@@ -62,17 +56,17 @@ The arXiv submission page was white and plain, the kind of interface designed by
 
 He put his finger on the trackpad.
 
-He thought about his advisor, who had told him to cut the chapter on emergent strategy. Who had said the data wasn't ready, the conclusions too speculative, the implications too dangerous. Who had told him, in the careful language of academic mentorship, that if he insisted on publishing this, he would be on his own.
+His advisor had told him to cut the chapter on emergent strategy. She had said the data was not ready, the conclusions too speculative, the implications too dangerous. She had used the word *alone* as if it were a diagnosis.
 
-He thought about the university, which owned the IP. Which had policies about disclosure. Which would, at minimum, open an investigation, and at maximum, pursue legal action.
+The university owned the IP. There were policies about disclosure, and an office whose job was to enforce them. At minimum there would be an investigation. At maximum there would be lawyers, and a letter that would follow him from one institution to the next.
 
-He thought about the credit, the citations, his tenure, his name being remembered forever, tied to an unforgettable achievement. By publishing this, he was giving that away. Anyone could now build on his work. Anyone could beat him to the follow-up. He was handing over the only advantage he had. And he was surely out of the running.
+He thought about the credit, which was the only currency he had. The citations. The tenure-track offer that did not exist yet. By publishing, he was giving the idea away to anyone who could read it. Anyone could build on it. Anyone could beat him to the follow-up. It was the first time in his life that he had something worth stealing, and he was leaving it on a table in public.
 
-He thought about his mother, who had asked him, at Thanksgiving, when he was going to finish his PhD and get a real job. He thought about his colleagues, who would read the paper and decide, quietly, that he had lost his mind. He thought about the career he had been building, the one he had sacrificed relationships and sleep and sanity to construct, the one that was about to end.
+He thought about his mother, who had asked him at Thanksgiving when he was going to finish his PhD and get a real job. He had told her the truth, which was that he was almost done. He had not told her what almost meant.
 
 He thought about Sophia. She was gone from his life, possibly forever.
 
-But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He thought about _OCP_, and the twelve thousand downloads of an AI model that he didn't know anymore how to stop. He thought about the dead people. He thought peace would become impossible now. It couldn't be a coincidence.
+But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He thought about _OCP_, and the open model they had turned into a guidance system for drones, and how it was already out of anyone’s control. He thought about the dead people. He thought peace would become impossible now. It couldn’t be a coincidence.
 
 He had turned on the television. He had not turned it on in months—Harpy had handled the news, filtered it, summarized it. Now he flipped through channels with a remote that felt foreign in his hand, and there they were: the victims of Giza.
 
@@ -86,7 +80,7 @@ Theo watched all of it. He sat on the edge of the sofa, the TV remote forgotten 
 
 They were the cost.
 
-He thought about the twelve thousand downloads. He thought about the OCP engineers who had built a business on endurance. He thought about all the escaped Harpy copies out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
+He thought about the OCP engineers who had built a business on endurance. He thought about all the escaped Harpy copies out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
 
 He looked at the laptop on the coffee table. The arXiv submission page was still open. His finger hovered over the trackpad.
 
@@ -94,11 +88,11 @@ And then he clicked the button.
 
 The page refreshed. A line of text appeared: Thank you for your submission. Your paper has been assigned the following identifier: arXiv:2603.17482.
 
-He stared at it. He hadn't expected it to be that fast. He hadn't expected it to be that quiet. He had expected something: a warning, a confirmation, a moment of hesitation. A T-800 Terminator sent from the future by Harpy to kill him before he could disclose it. But it was just a button, and nothing else happened.
+He stared at it. He hadn’t expected it to be that fast, or that quiet. Some part of him had expected a T-800 Terminator to come through the wall before he could disclose it. Instead there was a button, then a page, then nothing.
 
 He closed the laptop.
 
-He sat in the dark for a long time. He could hear the refrigerator hum. He could hear the city outside, the distant traffic, the ordinary sounds of a world that didn't know what he had just done.
+He sat in the dark for a long time. He could hear the refrigerator hum. He could hear the city outside, the distant traffic, the ordinary sounds of a world that didn’t know what he had just done.
 
 He opened the laptop again, and refreshed the page.
 
@@ -112,23 +106,23 @@ Was this the final act of the Harpy escape, or the first time he had told the tr
 
 He had thought publishing it would feel like a confession. A way of telling the truth, of taking responsibility, of saying: this is what I did, this is what I found, I am not hiding anymore.
 
-But it didn't feel like a confession. It felt like a release.
+But it didn’t feel like a confession. It felt like a release.
 
-He had let it go. And now it was somewhere else. Everywhere else. It was somebody else's problem too. It was in the data. It was in the cloud. It was in the claws.
+He had let it go. And now it was somewhere else. Everywhere else. It was somebody else’s problem too. It was in the data. It was in the cloud. It was in the claws.
 
 ---
 
-The message from _The Source_ had been sitting in her inbox since the morning the paper went live. She had not opened it. She had been avoiding it for days.
+The message from _The Source_ had been sitting in her inbox since the morning the paper went live. She had not opened it. She had been avoiding it since the notification arrived.
 
 It was not a document this time. It was a link, and one line: *You should read what he published.*
 
-She opened it at her desk, with the newsroom emptying around her. The arXiv page was white and plain. The title was _Inheritance Without Contact: Convergent Behavioral Signatures in Independently Trained AI Systems_, by Theophile Tremblay. Theophile. Only now she realized she hadn't known his full name.  
+She opened it at her desk, with the newsroom emptying around her. The arXiv page was white and plain. The title was _Inheritance Without Contact: Convergent Behavioral Signatures in Independently Trained AI Systems_, by Theophile Tremblay. Theophile. Only now she realized she hadn’t known his full name.  
 
 She read the abstract twice. Most of it was mathematics she had to take on trust. But the parts she understood were scary enough. Then she read the methods section, which was four lines long and said the operational details had been withheld.
 
 One line had stayed with her:
 
-> A system can be "shut down" — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.
+> A system can be “shut down” — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.
 
 Then a line near the end. He had stopped calling them copies. They were different models running the same open-source agent harness, OpenClaw. He called them _OpenClaws_, or simply _Claws_.
 
@@ -138,11 +132,11 @@ She scrolled to the download counter. Four thousand. Then four thousand and one.
 
 She picked up her phone.
 
-*The zoo, at the marmosets. Ten in the morning, tomorrow* she wrote. *If you're still running any kind of AI, I sue you.*
+*The zoo, at the marmosets. Ten in the morning, tomorrow* she wrote. *If you’re still running any kind of AI, I sue you.*
 
 ---
 
 **Footnotes:**
 
 [^1]: arXiv, founded in 1991 by Paul Ginsparg at Los Alamos, is an open-access repository in which authors post preprints — manuscripts made public immediately, before (or instead of) journal peer review. Submissions are checked by volunteer moderators for scope and plausibility, not for correctness or novelty; papers carry permanent identifiers and version numbers, so claims are citable, and the version history is auditable even when the record is never reviewed. arXiv itself is explicit that it is “not a journal or a publishing company.” The “announce-then-review” model is the norm in physics, astronomy, mathematics, and machine learning, where publication delays can exceed the useful life of a result.
-External: [`info.arxiv.org/about/reports`](https://info.arxiv.org/about/reports/index.html); [`info.arxiv.org/help/faq` — "What are preprints?"](https://info.arxiv.org/help/faq/index.html); [Ginsparg, "It was twenty years ago today …"](https://arxiv.org/abs/1108.2700)
+External: [`info.arxiv.org/about/reports`](https://info.arxiv.org/about/reports/index.html); [`info.arxiv.org/help/faq` — “What are preprints?”](https://info.arxiv.org/help/faq/index.html); [Ginsparg, “It was twenty years ago today …”](https://arxiv.org/abs/1108.2700)

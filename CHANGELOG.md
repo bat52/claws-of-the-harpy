@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Changed
+- Editorial pass to 9.0/10: rebuilt *Ouroboros* and *Harpy*, added the editor
+  refusal in *Side-Channel*, expanded the Marcus confrontation, rebuilt the
+  Cybercab interview, and rewrote the proposal and marriage beat in *Recipe*.
+- Fixed the preprint/harassment timeline, the PhD revocation order, the
+  wedding-booth hours, and the Hydra download count.
+- Normalized quotation marks, ellipses, and British/American spelling.
+- Updated `brainstorm/review_rating.md` and `brainstorm/critique.md`.
+
 ### Added
 - Initial public release.
 
