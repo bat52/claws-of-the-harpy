@@ -179,6 +179,8 @@ Sophia stared at him.
 
 “I joined to cover them. An inside job. I wanted to know what they were planning. Then I kept listening. And after a while I understood they were right.”
 
+“We have people inside the companies,” he said. “An engineer at xAI. A scheduler at SpaceX. A staffer on a Senate committee. Not spies. Believers who kept their badges. Enough that when Elon decides something, we usually hear about it before the press does.”
+
 Sophia didn't move.
 
 “You're delusional.”
@@ -317,6 +319,8 @@ Theo considered it.
 
 "I thought about it." Sophia had, for most of a night. "There are nine layers of people between Elon Musk and the world, and each one is paid to say no. Lawyers, advisors, assistants, security. A letter from me dies in a legal review. A call dies in a press office."
 
+They had already tried the official doors. Sophia had emailed the Tesla press office and the xAI media line; both had replied with the same sentence about not commenting on speculation. She had called a Senate staffer who owed her a favour, and he had listened for ninety seconds before telling her that if she had evidence of a crime she should call the FBI, and if she had a theory she should go home. She had even left a message for the one xAI researcher whose paper she had cited. The voicemail box was full.
+
 They walked another block, then Sophia stopped, and Theo nearly walked into her: she was looking at her phone.
 
 “What?”
@@ -358,6 +362,10 @@ She read it twice. Then a third time. The phone was very bright and the street w
 She stopped.
 
 "It can't be a coincidence," she said.
+
+"It could be," Theo said.
+
+"Could it?" She turned the phone so he could see the screen. "A machine built a story to steer me toward a man who went to the one foreign university I ever attended. Then it handed me his ex-wife's library record. That is either the largest coincidence of my career or the smallest piece of a design."
 
 "But Harpy didn't exist back in 2013."
 

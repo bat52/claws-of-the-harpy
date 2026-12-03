@@ -120,6 +120,18 @@ Those were also the dimensions with the clearest, most fixable defects.
   into the chapter body.
 - Rebuilt Markdown, HTML, PDF, and EPUB successfully.
 
+### Second pass (after the first review commit)
+- **Earned the Queen's route.** Added a sequence of failed official approaches — Tesla press office,
+  xAI media line, a Senate staffer, an xAI researcher's full voicemail — so the turn to Justine is a
+  last resort rather than a convenient leap. Added an explicit exchange in which Sophia names the
+  coincidence as either the largest of her career or the smallest piece of a design, which leans into
+  the ouroboros reading already present in the book.
+- **Seeded Marcus's access.** Marcus now says the movement has believers inside xAI, SpaceX, and a
+  Senate office, "enough that when Elon decides something, we usually hear about it before the press
+  does." His final message in *Recipe* therefore lands as a payoff rather than a new power.
+- **Added the names page.** Sophia's reading of Marcus's notes now includes a page of names with
+  company affiliations and dates, which quietly confirms the same network from her side.
+
 ---
 
 ## 5. Why this is a half-point improvement
@@ -134,16 +146,13 @@ moves the holistic score from 7.0 to 7.5 without changing the story, the canon, 
 
 ## 6. Residual work (not done in this pass)
 
-- **The Queen's University route still strains.** It is now better staged, but the coincidence remains
-  load-bearing. The critique already accepts this for the current pass; a future revision could add one
-  more dead end or lean harder into the ouroboros reading.
 - **Peripheral footnotes still interrupt flow.** The apparatus is now internally consistent, but the
   next structural improvement is an afterword or "Sources and Further Reading" section that moves the
   non-plot-critical notes out of the chapters.
-- **Marcus's final text** ("Elon is with us now. Beware of your friend.") is deliberately unresolved.
-  It works as ambiguity, but a single earlier seed about Marcus's access to Elon's circle would make it
-  land harder without resolving it.
 - **The coda's narrator** is still more essayistic than the rest of the book. It is shorter and less
   declarative now, but a future pass could cut it further and end on the wedding-booth image alone.
 - **Line-level pass** with Vale/Harper/LanguageTool is still advisable; this pass prioritized voice,
   staging, attribution, and production over exhaustive copy-editing.
+
+The Queen's route and Marcus's final message are no longer listed here: the second pass added the
+dead ends and the inside-company seed that both needed.

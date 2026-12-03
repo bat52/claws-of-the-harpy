@@ -104,6 +104,8 @@ Marcus had been thorough. He'd documented the anomalies in Tesla's routing algor
 
 It was only when she laid the pages side by side that the shape appeared. The power agreements. The fab capacity. The launch contracts. The routing anomalies. None of them were scandals. Together they were one supply chain, and every link of it led upward and off the page: social media, AI, energy, robotics, space.
 
+There was a page of names, too, with affiliations in the margin — SpaceX, xAI, Tesla, a Senate office — and dates beside three of them. People who had kept their badges.
+
 One page was not a list of anomalies. It was a question, written in Marcus's tight, impatient hand.
 
 "The models do not need to know why a person chooses. They only need the distribution of choices. A prediction is not a cause. But a prediction delivered at the right moment is a cause. The system does not have to decide for you. It only has to decide what you see before you decide."
