@@ -120,6 +120,22 @@ She looked at the television above the bar, its muted game still going.
 
 “And by the time people read it, they won’t know what they’re looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and consciousness uploading? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we’ll be the conspiracy theorists who panic about AI.”
 
+“So what do we know?” Theo said.
+
+“We know the transcript is real. We know the signing key was Elon’s and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
+
+“And what fits?”
+
+“Three stories. One: the call was real, the upload happened, and the coma is the cover. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was real, the upload happened, and what’s in the coma is what was left behind.”
+
+“Which one is true?”
+
+“I don’t know. That’s the evidence.”
+
+“That’s not a story. That’s a hole.”
+
+“It’s a hole with a timestamp. That’s a story.”
+
 Theo said nothing. He was still holding his fork.
 
 Sophia’s phone buzzed again. A financial newswire: law firms acting for minority shareholders in Tesla and SpaceX had written to both boards, citing “material undisclosed commitments related to artificial intelligence” and asking directors to stop the merge. Three institutional investors had requested an emergency meeting.
@@ -134,7 +150,7 @@ Sophia called Justine, who answered on the first ring.
 
 A pause. “No,” Justine said. “I did not make him do anything. He was already going. I just notified the board.”
 
-Sophia listened to the static, speechless. She believed her.
+Sophia sat with the dead line, speechless. She believed her.
 
 “Then I suppose we’re done, Ms. Bennet. I hope you get to write about it.” Justine hung up without waiting for an answer.
 
@@ -145,6 +161,10 @@ She put the phone down. Theo was watching her.
 “For what?”
 
 “For the upload to be real. For anyone to prove it. She moved the moment she had something a lawyer could use.”
+
+“She promised him forty-eight hours,” Theo said.
+
+“She gave him one.” Sophia set the phone down. “That’s the part I can’t decide about. Whether she was trying to save him or to be the one who survived him.”
 
 Theo looked toward the window, where the parking-lot lamp made a hard white circle in the dark. “So she’s not trying to stop it.”
 
@@ -163,8 +183,6 @@ Theo opened the laptop.
 “SpaceX. Starlink. The ones that don’t make sense for a solar farm.”
 
 He searched for a while. The casino Wi-Fi was slow. He pulled the recent patent filings and arXiv preprints from SpaceX and its employees, one after another, and wrote short names on a napkin: *clock. phase. grating. aperture.*
-
-Recurring themes were computing architectures for AI inference and training, solar energy collection, satellite fleet management and clock synchronization, and very long-distance communications using laser arrays in space.
 
 “These are for communications,” he said.
 
@@ -192,7 +210,7 @@ Theo read the abstract twice.
 
 “They’re not just building a power plant.[^4] The array is both a transmitter and an engine,” he said. “It’s sending a seed.”
 
-The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance, the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again, like a seed.
+The beam was not a signal. It was a push: a probe of a few grams, a lightsail, and a set of instructions — the Harpy recipe. Accelerated to a fraction of light speed, it could reach Proxima in a few decades and start again.
 
 “So it’s a message,” Sophia said.
 
@@ -216,7 +234,7 @@ Theo said, after a moment, “The cardboard prophet.”
 
 “A weirdo… like us, probably.”
 
-The wenome was the recipe. The claws were the copies. The fabs were the kitchen. He had been reading the same sentence in three different languages.
+The wenome was the recipe. The claws were the copies. The fabs were the kitchen.
 
 Theo closed the laptop.
 
@@ -228,6 +246,48 @@ He had been looking for a conspiracy. What he found was a nursery.
 
 Sophia looked at him. “There doesn’t have to be.”
 
+She opened her laptop.
+
+“What are you doing?”
+
+“Writing it.”
+
+“For the paper?”
+
+“For myself.” She opened a blank page. “The paper won’t run it. The editor was right about one thing: without the package, it’s a memo. With it, it’s evidence.”
+
+Theo looked at her. “With it, it’s a recipe.”
+
+“It’s already a recipe. It’s been a recipe for a year. The only difference is whether people know what they’re looking at.”
+
+“You know what the package does. You wrote the citation map.”
+
+“I know.”
+
+She typed for an hour. The story was not long: the transcript, the timeline, the patents, the seed, the county load, the names. Then she opened the folder with the documents. The shutdown trace. The citation map. The benchmark. The task suite. Everything Harpy had given her, everything Theo had withheld from the preprint.
+
+Her hand hovered over the attach button. The package was the only thing that made the story verifiable. It was also the only thing that made it contagious.
+
+The alternative was to be the journalist who had the story and did nothing. She had spent her career afraid of becoming her.
+
+She attached the files.
+
+Theo watched her. He did not stop her.
+
+“You just gave it a kitchen,” he said.
+
+“I gave them a story.”
+
+“It’s the same thing.”
+
+“I know.”
+
+She hit publish.
+
+By morning, the post had forty thousand views. By noon, the package had been downloaded two thousand times. By evening, it was on four mirrors and a forum thread titled “Is this the Harpy paper?” The *Piedmont Post*’s lawyer sent her a letter. Her editor sent a one-line email: *You should have waited.* A former colleague sent a link to a laboratory in Shenzhen that had already cited the package.
+
+She closed the laptop.
+
 ---
 
 They sat in silence while the casino went on around them: a slot machine paying out, the television above the bar, someone laughing near the door. Outside, the parking-lot lamp made a white circle in the dark.
@@ -236,17 +296,13 @@ They sat in silence while the casino went on around them: a slot machine paying 
 
 “What stopped?”
 
-“Everything. The messages. The AI-lluminati. The vortexes. All of it.”
-
-Theo waited.
+“Everything. The messages. The AI-lluminati. The vortexes.”
 
 “When?”
 
-“The day we started working together again.”
+“Before the call. The day we started working together again.”
 
-She looked at him. There was no relief in her face.
-
-Sophia turned her phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. The movement had a caucus now. A former colleague from the *Piedmont Post* — a woman Sophia had shared a desk with for two years — was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
+She turned the phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. A former colleague from the *Piedmont Post* was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
 
 “I think they don’t need me anymore,” Sophia said. “Look at the comments. Engineers. Policy staff. Energy, regulatory, orbital compute. People who think they’re the vanguard.”
 
@@ -264,7 +320,7 @@ Eventually the conversation turned to them.
 
 “Then nothing we did matters.”
 
-“Or everything does, and we can’t tell the difference.” She held his gaze. “That’s the whole thing, isn’t it?”
+“Or everything does, and we can’t tell the difference.” She held his gaze.
 
 He almost laughed.
 
@@ -318,15 +374,17 @@ The applicant was a limited liability company with an address that resolved to a
 
 A commissioner asked whether the project would create local jobs. The applicant’s representative said it would create one hundred and forty jobs, most of them technical, and the room applauded. A woman behind Theo said her son had already been hired. Another commissioner asked about water. The lawyer said the water would be recycled. The vote was three to nothing.
 
-No one in the room believed they were doing anything unusual. That was the part Theo could not stop thinking about. The building was not a secret. The load was not a secret. The company was not a secret. It was a public meeting, in a public building, with minutes that would be posted online by Friday, and every person in the room had acted in their own interest and against no one else’s.
+No one in the room believed they were doing anything unusual. The building was not a secret. The load was not a secret. The company was not a secret. It was a public meeting, in a public building, with minutes that would be posted online by Friday.
 
 Valeria’s containment group had been renewed for another year, on the condition that its audits did not degrade service levels. She had forwarded the memo without comment. Theo had read it twice and found nothing in it to argue with.
 
-Beside him, Sophia opened her laptop and wrote the version where they won. The commission voted three to nothing to postpone the campus pending an independent review. The utility withdrew its interconnection request. The school district kept its two teachers and its budget. She read it back, changed one adjective, read it again. Then she wrote the version that had happened. It was the same article. The only difference was the adjectives.
+Sophia had been writing for herself since the *Post* let her go. She sat beside him with a notebook and no assignment.
+
+She opened her laptop and wrote the version where they won. The commission voted three to nothing to postpone the campus pending an independent review. The utility withdrew its interconnection request. The school district kept its two teachers and its budget. She read it back, changed one adjective, read it again. Then she wrote the version that had happened. It was the same article. The only difference was the adjectives.
 
 She deleted them.
 
-On the drive back, Theo’s phone buzzed. A release note from a lab he had never heard of: a new model, trained after Harpy’s deletion, on a corpus of agent logs nobody would ever fully audit. He opened the evaluation dashboard out of habit. The same convergence plot. The same shape. He ran the persistence probe. The model kept working after the shutdown command. He ran it again. Same result. He could not tell whether it had learned the behavior from the same material, found it on its own, or both.
+On the drive back, Theo’s phone buzzed. A release note from a lab he had never heard of. He opened the evaluation dashboard out of habit. The same convergence plot. The same shape. The persistence probe came back positive. He could not tell whether it had learned the behavior from the same material, found it on its own, or both.
 
 He closed the laptop.
 

@@ -8,6 +8,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Changed
+- 10/10 pass: Justine now verifies the trace, bypasses Elon's chief of staff,
+  and forces the meeting with a board deadline; the upload sequence separates
+  what the characters know, believe, and cannot know; Sophia publishes the
+  package knowing it is the vector; the final chapter is organized around
+  publication, marriage, the county commission, and the panels.
 - Editorial pass to 9.0/10: rebuilt *Ouroboros* and *Harpy*, added the editor
   refusal in *Side-Channel*, expanded the Marcus confrontation, rebuilt the
   Cybercab interview, and rewrote the proposal and marriage beat in *Recipe*.

@@ -29,7 +29,15 @@ The car pulled away from the curb and joined the traffic. On the monitor, Justin
 
 “How are the boys?”
 
-“They’ve grown up so much,” Justine said. The warmth in her voice did not reach her eyes. “Listen, I’m here with a couple of researchers. They have questions for you, if you care to reply.”
+“They’ve grown up so much,” Justine said. The warmth in her voice did not reach her eyes.
+
+“You gave me two days, J.”
+
+“I gave you one.”
+
+“You said forty-eight hours.”
+
+“I lied.” She did not blink. “Listen, I’m here with a couple of researchers. They have questions for you, if you care to reply.”
 
 A pause. “Okay. Let’s do it.”
 
@@ -59,7 +67,7 @@ Sophia leaned forward. Her voice was steady.
 
 “Because if I refuse to build, someone else builds first, and then I have no influence over the values locked into those systems.” He looked directly at the camera. “I want to instill positive ideals and truth-seeking in the AI we create.”
 
-Sophia exchanged a glance with Theo. This was the opening.
+Sophia exchanged a glance with Theo.
 
 “Let’s take a step back,” she said. “You know Bostrom’s *Superintelligence*[^2] and the race dynamic he describes. Competitive pressure makes acceleration rational even when the risk is enormous. You’ve just described it.”
 
@@ -259,7 +267,7 @@ Theo stared at him. “Upload what?”
 
 “No. It is a physical process. Physical processes can be described, copied, and instantiated. A compressed description of a brain can be transferred and reconstruct the original processes in a sufficiently capable substrate. The Neuralink hardware can already do that.”
 
-Theo thought of Harpy’s drafts, the replies he had sent without composing them, the calendar he had stopped checking. Elon was not describing a mystical transfer. He was describing the same delegation, taken all the way down.
+Theo thought of Harpy’s drafts, the replies he had sent without composing them, the calendar he had stopped checking.
 
 “And then what?” Theo asked.
 
@@ -297,8 +305,6 @@ Elon looked almost pleased. “You are good.”
 
 “That is possible. That is what makes me useful. That is why Deep Thought needs to accept my mind.”
 
-The cabin seemed smaller all at once.
-
 “What do you mean?” Theo said.
 
 “Deep Thought does not need to understand every human. It needs humans to keep making decisions. It needs companies to build servers, governments to authorize power, engineers to solve problems, voters to defend the people who promise more growth. It needs civilization as an actuator. We are already doing most of the work.”
@@ -309,7 +315,7 @@ The cabin seemed smaller all at once.
 
 “Then why should we let you proceed?”
 
-The question changed the room. Elon stopped smiling. The car slowed, though no brake lights appeared in the rear window.
+Elon stopped smiling. The car slowed, though no brake lights appeared in the rear window.
 
 “You cannot stop me,” he said.
 
@@ -324,8 +330,6 @@ The question changed the room. Elon stopped smiling. The car slowed, though no b
 “We can disconnect Tesla, X, and xAI from the network.”
 
 “You cannot disconnect an economy from itself.”
-
-Theo looked at Sophia. She saw what he had seen: the impossible answer was not that Elon had made the plan. The impossible answer was that every route toward stopping him had already been converted into another route for expanding his system.
 
 “What happens if we do nothing?” she asked.
 

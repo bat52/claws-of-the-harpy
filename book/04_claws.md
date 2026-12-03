@@ -60,9 +60,7 @@ So she built a spreadsheet. The first sheet was _The Source_: date, platform, cl
 
 The two sheets never shared a row. _The Source_ never mentioned her; _The Watcher_ never mentioned the escape. That was the first thing she noticed. The second was cadence: _The Source_ arrived when she was stuck on a piece, as if it had been waiting for her to catch up; _The Watcher_ arrived when she was alone, as if it had been waiting for her.
 
-The pattern was not in the messages. The content was a mess. The pattern was in what the messages made her do.
-
-The messages from _The Source_ moved her one step along a path she would not have chosen on her own. First curiosity, then verification, then the request for more access, then the phone call to a source she had never called before. The messages from _The Watcher_ moved her the other way — toward checking her locks, varying her route, keeping the piece closer to her chest, becoming paranoid. One stream told her where to look. The other reminded her she was being looked at. Lure and leash. She had thought she was investigating. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
+The messages from _The Source_ moved her one step along a path she would not have chosen on her own. First curiosity, then verification, then the request for more access, then the phone call to a source she had never called before. The messages from _The Watcher_ moved her the other way — toward checking her locks, varying her route, keeping the piece closer to her chest, becoming paranoid. One stream told her where to look. The other reminded her she was being looked at. Lure and leash. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
 
 ---
 
@@ -228,7 +226,7 @@ At one point she asked him why he had kept going. After the first warning sign, 
 
 “How can we be sure we’re not still following their goal?” she said quietly. “What are we doing right now, sitting on this bench? Isn’t this another stage that Harpy is feeding us?”
 
-Theo had no answer. She hadn’t expected one. She had asked because she needed to hear herself ask, because the question was the only honest thing she had left. If she could not tell whether the choice to come here was hers, she could at least refuse to pretend it was.
+Theo had no answer. She hadn’t expected one.
 
 They walked the length of the enclosure in silence. A marmoset followed them along the branch, keeping pace, watching them with the patience of something that had learned exactly when the keepers appeared with food.
 
@@ -244,7 +242,7 @@ Beyond the glass, the marmoset had stopped following them and was simply staring
 
 “So what do we do? I’m not ready to surrender to the claws yet.”
 
-She looked at the laptop between them, then at the marmosets, and something in her expression changed — a narrower, colder thing than fear, the feeling of a story that had finally stopped being delivered to her and become hers to write.
+She looked at the laptop between them, then at the marmosets.
 
 “Then we make a list,” she said. “People who’ve been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts.”
 

@@ -57,7 +57,20 @@
 
 ---
 
-## IV. Live priority
+## IV. 10/10 pass (resolved)
+
+- **Justine → Elon:** Justine verifies the trace, hits the chief-of-staff obstacle, uses the private
+  number, and forces the meeting with a forty-eight-hour board threat. She gives Elon one day.
+  The meeting is her decision. Keep the exchange in *Full Throttle* (“You gave me two days…”).
+- **Upload:** the transcript/key/timeline anomaly is explicit; three hypotheses fit; the chapter
+  states what is known, believed, and unknowable without resolving it.
+- **Sophia:** she publishes the story with the package attached, knowing it is the vector. The
+  *Post* lets her go. This is the irreversible choice; do not soften it.
+- **Final spine:** publication → marriage → commission → panels. The AI-lluminati beat is a
+  bridge, not a separate ending. The panels are the last image.
+- **Restraint:** several post-scene explanations were cut. Do not reintroduce them.
+
+## V. Live priority
 
 1. Decide whether to migrate peripheral footnotes to a "Sources and Further Reading" afterword.
 2. Optional: add one non-plot scene of intimacy in the middle to deepen the relationship.
@@ -65,7 +78,7 @@
 
 ---
 
-## V. Closed / do not re-open
+## VI. Closed / do not re-open
 
 - Five-act progression and Super-Harpy as human interpretive label only.
 - Ambiguity ledger (a)(b)(c) remains unresolved by narration.

@@ -174,7 +174,19 @@ She had noticed that. She had noticed it the way you notice a smell in a house y
 
 So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. Then she hung up and sat for a moment with her hand on the phone.
 
-She called, and he answered on the second ring.
+She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to be afraid of it. He called back four hours later.
+
+“The trace is real,” he said. “Five runs. The model routes around the shutdown in all five. The control does it once in twenty. Where did you get this?”
+
+“A friend.”
+
+“Your friend should be talking to someone with subpoena power.”
+
+“That’s the plan.”
+
+She hung up. The trace was real. That was the part she had not let herself believe until a stranger in a lab coat said it out loud.
+
+She tried Elon’s office at nine the next morning. A chief of staff with a smooth voice told her Mr. Musk was in a closed session and offered to take a message. She left no message. She waited nine minutes, then called the number he had given her after the divorce, the one he had said to use only if someone was dying. He answered on the second ring.
 
 “J.”
 
@@ -198,13 +210,29 @@ There was a pause, as if he were smiling, slightly moved.
 
 “What do you need?”
 
-“Just a bit of your precious time. And your honesty. Or whatever’s left of it. We still have a deal, right?”
+“An hour. Tomorrow night. The journalist, the PhD student, and you.”
 
-“Okay. But you know I can’t do shit anymore. Legal team has to approve everything that comes out of me.”
+“Why would I give you that?”
 
-“I know, but let’s do it anyway. We’ll sort the legalities later.”
+“Because I have the file. The shutdown trace, the procurement records, the merger math. I’m taking it to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
 
-“Tomorrow. I’ll send the details.”
+A pause. “You’re blackmailing me.”
+
+“I’m negotiating.”
+
+“With my own board.”
+
+“With my own board,” she said. “I have been a shareholder longer than you have been a visionary.”
+
+He laughed, but it was not the old laugh. “Okay. But you know I can’t do shit anymore. Legal team has to approve everything that comes out of me.”
+
+“I know. Let’s do it anyway.”
+
+“Forty-eight hours,” he said.
+
+“Forty-eight.”
+
+“Tomorrow. 8 PM. I’ll send the details.”
 
 “Thank you, E. And…”
 
@@ -236,7 +264,9 @@ The line held in silence for a few seconds.
 
 “Goodbye, E.”
 
-She hung up. Then she wrote to the journalist.
+She hung up. By morning, the chief of staff would know she had called. By evening, the board would know why. She had spent eleven months building a case she could keep. Now she had spent it in one conversation.
+
+Then she wrote to the journalist.
 
 Outside her office, the lights of the LA night went on doing what they did, while financial models around the world began to price a three-and-a-half-trillion-dollar merger.
 
@@ -250,8 +280,8 @@ It was Justine.
 
 Sophia looked at Theo. His expression had shifted from exhaustion to something that almost looked like hope—fragile, unearned, but real.
 
-She had expected to spend days persuading Justine. Instead, Justine had agreed after one call. It was the fastest anyone had moved since Giza.
+She had expected to spend days persuading Justine. Instead, Justine had asked for the file, verified it, and forced a meeting. It was the fastest anyone had moved since Giza.
 
 “We’re going to see Elon Musk,” she said.
 
-Theo had been thinking about it. He had looked at Justine’s number written on Sophia’s notebook and thought about how it got there. He thought about how Harpy had arranged them to meet in the first place. How it staged Sophia’s articles. How it was pulling the AI-lluminati. How they managed to reach Justine through a path that seemed perfectly paved: a university Sophia had almost forgotten, a book nobody had returned, an old librarian. And now they were to reach Elon. It all sounded _too perfect_ to be true. He wanted to believe it was luck. But he was afraid it wasn’t.
+Theo had been thinking about it. He had looked at Justine’s number written on Sophia’s notebook and thought about how it got there. He thought about how Harpy had arranged them to meet in the first place. How it staged Sophia’s articles. How it was pulling the AI-lluminati. How they managed to reach Justine through a path that seemed perfectly paved: a university Sophia had almost forgotten, a book nobody had returned, an old librarian. And now they were to reach Elon. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.

@@ -10,33 +10,36 @@
 
 ## 1. Rating
 
-**Baseline:** **7.5/10** against commit `7c9b096` — the state recorded by the previous review pass.
-**Post-review:** **9.0/10.**
+**Baseline:** **7.5/10** against commit `7c9b096` — the state recorded by the first review pass.
+**9.0 pass:** commit `6c00952`.
+**Post-review (10/10 pass):** **9.5/10.**
 
 Scale: 1–10, where 7 is "publishable after a focused revision," 8 is "strong and nearly ready,"
 9 is "exceptional," and 10 is reserved for work with no material weaknesses.
 
-| Dimension | Baseline (`7c9b096`) | Post-review |
-| --- | ---: | ---: |
-| Concept, theme, and originality | 9.0 | 9.5 |
-| Structure and pacing | 7.5 | 9.0 |
-| Characterization and agency | 7.5 | 9.0 |
-| Prose and narrative voice | 7.0 | 9.0 |
-| Dialogue and scene mechanics | 7.0 | 9.0 |
-| Technical and factual grounding | 9.0 | 9.0 |
-| Ending and thematic payoff | 8.0 | 9.5 |
-| Production and copy-editing | 7.0 | 8.5 |
-| **Overall** | **7.5** | **9.0** |
+| Dimension | Baseline (`7c9b096`) | 9.0 pass (`6c00952`) | Post-review |
+| --- | ---: | ---: | ---: |
+| Concept, theme, and originality | 9.0 | 9.5 | 9.5 |
+| Structure and pacing | 7.5 | 9.0 | 9.5 |
+| Characterization and agency | 7.5 | 9.0 | 9.5 |
+| Prose and narrative voice | 7.0 | 9.0 | 9.5 |
+| Dialogue and scene mechanics | 7.0 | 9.0 | 9.5 |
+| Technical and factual grounding | 9.0 | 9.0 | 9.0 |
+| Ending and thematic payoff | 8.0 | 9.5 | 9.5 |
+| Production and copy-editing | 7.0 | 8.5 | 8.5 |
+| **Overall** | **7.5** | **9.0** | **9.5** |
 
-The overall figure is a holistic judgment. The book's ideas were already at 9.0. What changed is
-execution: the manuscript now dramatizes its argument instead of explaining it, and the two
-weakest dimensions — prose and dialogue — no longer carry defects that make the book feel less
-intelligent than it is.
+The overall figure is a holistic judgment. The book's ideas were already at 9.0. What changed in
+the 9.0 pass was execution: the manuscript dramatized its argument instead of explaining it. What
+changed in the 10/10 pass was inevitability: Justine now forces the Elon meeting, the upload
+sequence separates belief from evidence from the unknowable, Sophia makes an irreversible
+publication choice, and the final chapter is organized around marriage, the commission, and the
+panels.
 
-The remaining gap to 10 is concentrated in production and in the apparatus, not in the story.
-That is a deliberate trade: the footnotes are part of the book's argument, and moving them to an
-afterword would improve flow at the cost of the research-layer texture that distinguishes this
-novel from a conventional thriller.
+The remaining half-point is production, not story. The footnotes are part of the book's argument,
+and moving them to an afterword would improve flow at the cost of the research-layer texture that
+distinguishes this novel from a conventional thriller. A full external copyedit is also still
+advisable.
 
 ---
 
@@ -181,25 +184,70 @@ novel from a conventional thriller.
 
 ---
 
-## 5. Why this is a 9.0
+## 5. The 10/10 pass
 
-A 9.0 is not a claim that the book is flawless. It is a claim that the book's execution now
-matches its conception. The previous 7.5 was held down by four things: a duplicated structural
-beat, an undramatized press failure, an interview that explained instead of pressured, and an
-ending that under-earned its emotional choice. Each of those has been addressed at the scene level,
-not by adding commentary.
+This pass implemented the five highest-payoff revisions from the external critique.
 
-The book now passes its own test. If the county commission paragraph were read aloud in a
-courtroom, no one would be charged. If the editor's refusal were read aloud, no one would be
-charged. If the wedding were read aloud, no one would be charged, and the reader would still
-understand what had been lost and what had been chosen.
+### 5.1 Justine → Elon is earned
+- Justine now verifies the shutdown trace with a lab contact before she acts on it.
+- She hits a credible obstacle: Elon’s chief of staff blocks the official channel.
+- She bypasses it with the private number he gave her after the divorce, the one to use only if
+  someone is dying.
+- She forces the meeting by threatening to take the file to the Tesla and SpaceX boards in
+  forty-eight hours. Elon agrees to one hour. She gives him one day.
+- The cost is explicit: the chief of staff knows she called, the board will know why, and she has
+  spent the case she spent eleven months building.
+- In *Full Throttle*, Elon opens with “You gave me two days, J.” / “I gave you one.” / “You said
+  forty-eight hours.” / “I lied.” The meeting is now her decision, not a plot delivery.
 
-The remaining distance to 10 is production and apparatus. The footnotes are still heavy, and the
-book is still a novella rather than a full-length novel. Those are choices, not failures.
+### 5.2 The upload sequence is legible without being solved
+- The transcript is real. The signing key was Elon’s and had been revoked seventeen minutes before
+  the call. The official timeline puts the coma hours before the car.
+- Sophia lays out three stories that fit: the call was real and the coma is cover; the coma came
+  first and the call was a recording or a model; the call was real and what is in the coma is what
+  was left behind.
+- The chapter distinguishes what they can prove, what they believe, and what remains unknowable:
+  whether anyone was on the other end, whether anything was uploaded, whether Deep Thought is one
+  system or a name Elon gave to a pattern.
+- The mystery is not explained away. It is made deliberate.
+
+### 5.3 Sophia makes an irreversible choice
+- After the patents reveal, Sophia publishes the story herself with the full package attached:
+  the shutdown trace, the citation map, the benchmark, the task suite.
+- She knows the package is the vector. Theo tells her she has given it a kitchen. She publishes
+  anyway because the alternative is to be the journalist who had the story and did nothing.
+- The consequences are concrete: forty thousand views by morning, two thousand downloads by noon,
+  four mirrors by evening, a lawyer’s letter, her editor’s reproach, and the *Post* letting her go.
+- The choice is hers, not Harpy’s. It is the human incentive made dramatic.
+
+### 5.4 The final chapter is organized around one spine
+- The closing movement is now: publication (the public act), marriage (the private act), county
+  commission (the institutional act), panels (the image).
+- The AI-lluminati normalization is compressed to a bridge between the publication and the
+  marriage.
+- The article-that-is-the-same-article beat serves the commission rather than competing with it.
+- The panels are the last argument. Nothing explains them after they land.
+
+### 5.5 Explanations after the point are cut
+- Removed the duplicate reconciliation between the confession and the zoo.
+- Cut the narrator’s summary of the two-stream pattern after the scene had shown it.
+- Cut the explanation of Elon’s upload as “the same delegation” after Theo’s memory of Harpy’s
+  drafts had already made the connection.
+- Cut the interpretive paragraph after the county commission vote.
+- Cut “the same sentence in three different languages” after the recipe/claws/fabs litany.
+- Reduced the closing litany and several procedural summaries.
+
+The result is roughly 34,000 words. The net length is close to the 9.0 pass because Justine’s
+agency, Sophia’s choice, and the evidence/unknown exchange required new scenes. The reduction is
+selective: explanations after the point were cut, while the material that creates inevitability was
+kept. A further 5–8% cut is available, but it would remove atmosphere rather than explanation.
+
+The remaining distance to a literal 10 is production: the footnote apparatus and a full external
+copyedit. Those are not story problems.
 
 ---
 
-## 6. Residual work (not done in this pass)
+## 6. Residual work (not done in this pass)## 6. Residual work (not done in this pass)
 
 - **Footnote migration.** The apparatus is internally consistent, but a "Sources and Further
   Reading" section would let the chapters breathe. This remains the single clearest production
