@@ -156,3 +156,12 @@ moves the holistic score from 7.0 to 7.5 without changing the story, the canon, 
 
 The Queen's route and Marcus's final message are no longer listed here: the second pass added the
 dead ends and the inside-company seed that both needed.
+
+---
+
+## 7. Validation
+
+- `python3 build_ebook.py`: Markdown, HTML, PDF, and EPUB regenerated without errors.
+- Footnote audit: every definition is referenced, and every chapter numbers its notes in reading order.
+- Vale: **0 errors, 0 warnings**; nine Oxford-comma suggestions, all stylistic.
+- Harper and LanguageTool were not installed in this environment, so their checks were not run.
