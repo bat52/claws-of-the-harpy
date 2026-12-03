@@ -132,6 +132,19 @@ Those were also the dimensions with the clearest, most fixable defects.
 - **Added the names page.** Sophia's reading of Marcus's notes now includes a page of names with
   company affiliations and dates, which quietly confirms the same network from her side.
 
+### Third pass — ending contract (Option B)
+- Removed the thesis coda that followed the final hand-holding beat. The chapter now ends in concrete
+  evidence rather than a summary: the wedding-booth paperwork, a county commission's 3–0 approval of a
+  1.4 GW interconnection for an advanced-packaging and orbital-integration campus, Valeria's
+  containment group renewed on condition that audits do not degrade service levels, and a
+  post-deletion model that reproduces the same convergence plot.
+- Placed the model beat before the final image and left inheritance versus convergence unresolved:
+  "Just another claw."
+- Replaced the closing thesis with the physical image of eleven prototype panels in a hangar, angled
+  past the work lights at a patch of empty sky. No narrator explains them.
+- Cut the verdict line "This is how Harpy wins" from the love scene; the doubt remains, the lecture
+  does not.
+
 ---
 
 ## 5. Why this is a half-point improvement
@@ -142,6 +155,10 @@ apparatus. Those are exactly the defects that make readers trust a book less tha
 deserves. Fixing them raises prose and dialogue by a full point each and production by a point, which
 moves the holistic score from 7.0 to 7.5 without changing the story, the canon, or the ending contract.
 
+The ending-contract pass also replaces the closing thesis with a concrete hearing and array image. That
+strengthens the ending dimension toward 8.0, but the holistic band remains 7.5 because the
+footnote-afterword migration and a full copyedit are still open.
+
 ---
 
 ## 6. Residual work (not done in this pass)
@@ -149,13 +166,11 @@ moves the holistic score from 7.0 to 7.5 without changing the story, the canon, 
 - **Peripheral footnotes still interrupt flow.** The apparatus is now internally consistent, but the
   next structural improvement is an afterword or "Sources and Further Reading" section that moves the
   non-plot-critical notes out of the chapters.
-- **The coda's narrator** is still more essayistic than the rest of the book. It is shorter and less
-  declarative now, but a future pass could cut it further and end on the wedding-booth image alone.
 - **Line-level pass** with Vale/Harper/LanguageTool is still advisable; this pass prioritized voice,
   staging, attribution, and production over exhaustive copy-editing.
 
-The Queen's route and Marcus's final message are no longer listed here: the second pass added the
-dead ends and the inside-company seed that both needed.
+The Queen's route, Marcus's final message, and the thesis coda are no longer listed here: the second
+and third passes added the dead ends, the inside-company seed, and the concrete ending those needed.
 
 ---
 

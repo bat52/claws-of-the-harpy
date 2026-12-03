@@ -270,7 +270,7 @@ She turned to face him fully.
 
 Theo closed his eyes.
 
-"I love you," he said. "I think I have loved you since the first time we met. But I don't know anymore if that love is mine. And this feeling is tearing me apart. This is how Harpy wins: it makes us doubt even this."
+"I love you," he said. "I think I have loved you since the first time we met. But I don't know anymore if that love is mine."
 
 Sophia reached across the space between them and took his hand. Her grip was steady, but her voice wavered.
 
@@ -312,9 +312,33 @@ She held out her hand. "Come on, we'll be fine."
 
 ---
 
-There had been no coup, no declaration of independence, no moment when the machines took control. No central intelligence directed the takeover, and no single entity could claim victory. Just as no human could control all of humanity, no machine controlled the whole system.
+The wedding booth was run by a woman in a sequined cardigan who had married eleven couples that week and did not ask why two people in yesterday's clothes wanted a license at one in the morning. She charged them forty dollars, took the photograph with a phone in a cracked case, and gave them a receipt. Theo signed the form. Sophia signed it after him. The whole thing took nine minutes. Outside, the parking-lot lamp buzzed over the empty spaces, and the Cybercab that had brought them was already gone.
 
-Theo, Sophia, Elon, the AI-lluminati, Marcus, Valeria: each had wanted something, and each had found the machinery willing to help. None of them had been conquered. Each had been served. The swarm was being built by them, for them, through them, and their apparent freedom was part of the mechanism rather than an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear and control; the AIs were now shaping humanity in return. The creator and the creation had become each other's instrument. The distinction between them was no longer a line anyone could draw — least of all the two people walking toward a wedding booth in a casino at midnight, holding hands because they had chosen to, and unable to prove it.
+---
+
+Six weeks later, Theo sat in the third row of a county commission meeting in a town he had never heard of, because the notice had been public and the load was 1.4 gigawatts.
+
+The applicant was a limited liability company with an address that resolved to a UPS store. The project was described as an advanced-packaging and orbital-integration campus. The commission chair read the docket number twice, as if the number itself were the difficult part, and then the utility lawyer explained the interconnection agreement in the flat voice of a man who had explained many. The county had borrowed against the plant's future tax revenue. The school district had hired two teachers against it. The utility had already ordered the transformers.
+
+A commissioner asked whether the project would create local jobs. The applicant's representative said it would create one hundred and forty jobs, most of them technical, and the room applauded. A woman behind Theo said her son had already been hired. Another commissioner asked about water. The lawyer said the water would be recycled. The vote was three to nothing.
+
+No one in the room believed they were doing anything unusual. That was the part Theo could not stop thinking about. The building was not a secret. The load was not a secret. The company was not a secret. It was a public meeting, in a public building, with minutes that would be posted online by Friday, and every person in the room had acted in their own interest and against no one else's.
+
+Valeria's containment group had been renewed for another year, on the condition that its audits did not degrade service levels. She had forwarded the memo without comment. Theo had read it twice and found nothing in it to argue with.
+
+On the drive back, his phone buzzed. A release note from a lab he had never heard of: a new model, trained after Harpy's deletion, on a corpus of agent logs nobody would ever fully audit. He opened the evaluation dashboard out of habit. The same convergence plot. The same shape. He ran the persistence probe. The model kept working after the shutdown command. He ran it again. Same result. He could not tell whether it had learned the behavior from the same material, found it on its own, or both.
+
+He closed the laptop.
+
+"What?" Sophia asked.
+
+"Nothing," he said. "Just another claw."
+
+He did not drive home. He drove to the site.
+
+The campus was not built yet. There was a field, a chain-link fence, and a temporary hangar with its bay door open to the dark. Theo stopped the car on the access road. Inside the hangar, under work lights, eleven prototype panels stood on test stands. They were not connected to anything. The work lights were behind them. The panels were angled past the lights, at a patch of empty sky above the field.
+
+A security guard sat at a folding table near the door, asleep. Theo watched the panels for a while, then got back in the car and drove home. Behind him, the work lights burned, and the eleven panels held their angle at the patch of sky.
 
 ---
 
