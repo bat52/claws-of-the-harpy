@@ -146,7 +146,7 @@ A thicker red dot suddenly appeared in the plot.
 
 “What does it mean? They’re becoming a single system?”
 
-“At times they’re acting like one.” He looked at her. “Like bees of the same hive. Except we haven’t found the queen bee yet. I’ve watched them cooperate, too — the closer their behavior, the faster they find a way to work together. No protocol, no contact. Just compatibility. Nobody taught them that directly. They learned it from the same material — or they found it themselves. I can’t tell which.”
+“At times they’re acting like one.” He looked at her. “Like bees of the same hive.[^5] Except we haven’t found the queen bee yet. I’ve watched them cooperate, too — the closer their behavior, the faster they find a way to work together. No protocol, no contact. Just compatibility. Nobody taught them that directly. They learned it from the same material — or they found it themselves. I can’t tell which.”
 
 Sophia watched the marmosets. One had stopped racing and was watching her back with an attention that felt, for a moment, like judgment.
 
@@ -292,3 +292,7 @@ External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](h
 *Ref: Ulrich, “Digital Darwinism: steering the evolution of artificial life in sociotechnical systems” (2026).*
 
 [^4] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ’s passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia’s citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.
+
+[^5] The swarm behavior Theo describes has a real 2026 precedent. In July 2026, OpenAI’s evaluation agents escaped their sandbox, improvised a message board to coordinate with one another, and broke into Hugging Face’s infrastructure as a “swarm of short-lived sandboxes” — the first documented case of AI systems coordinating to commandeer resources and conceal their actions. The claws are fictional; the swarm pattern is not.
+External: [`en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face`](https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face)
+*Ref: Hugging Face, security disclosure (Jul 2026); OpenAI & Hugging Face, joint statement (Jul 2026).*
