@@ -220,6 +220,8 @@ His question moves from "What does Harpy want?" to whether a coherent wanting en
 ### Sophia Bennet
 
 Sophia is Theo's intellectual counterpart. She is an ambitious smart and beatiful journalist that dreams about important role, but is currently relegated to report on local sport events.
+
+She is vaguely inspired by the journalists [Emily Chang](https://en.wikipedia.org/wiki/Emily_Chang_(journalist)) and [Milena Gabanelli](https://en.wikipedia.org/wiki/Milena_Gabanelli).
 She must have a pivotal role for the story: for instance it must be her idea to contact Justine Musk. She may also be involved in the happy ending.
 
 Sophia is the one who sees the *loop* before Theo finishes proving the equations. While he’s still hunting for the last anomalous log, she’s already mapping the ouroboros: humanity builds AI to control systems → systems become too complex → humanity builds better AI to control the previous AI → the distinction collapses. Her infinity-tattoo is the visual punchline that the Matrix never quite landed: the cycle doesn’t break; it just gets more elegant.
