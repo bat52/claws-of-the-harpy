@@ -12,15 +12,15 @@ The fantasy arrived while she was waiting to fall asleep. They always arrived in
 
 > Then the emails. The calls. People she had left behind, and people who had left her, surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent one email in ten years — So sorry to hear about that. Keep your chin up — and who would send a different one now.
 
-> The prize was soft and warm. She had been reading the list since journalism school, studying the winners’ work as if she knew them, and she had never admitted why. Admitting it would have made her one of those journalists who wanted the prize more than the story. She had always claimed to be something else.
+> She sat with it. The Pulitzer. The sensation of winning it was soft and warm. She had been reading the list since journalism school, studying the winners’ work as if she knew them, and she had never admitted why. Admitting it would have made her one of those journalists who wanted the prize more than the story. She had always claimed to be something else.
 
 > Then the other thought, the one that had been circling since Harpy.
 
-> She had been selected because she would do this. Not because she was good, though she was good. Because she was hungry. Because she would chase a story to the end and not stop to ask who had put it in front of her. _The Source_ had not needed to control her. It had needed to find a journalist with exactly the right appetite.
+> She had been selected because she would do this. Not because she was good, though she was good. Because she was hungry. Because she would chase a story to the end and not stop to ask who had put it in front of her.
 
 Then the fantasy finished and she made her decision.
 
-She was not going to pretend her ambition was noble. She was almost certain Harpy was behind _The Source_. Still, she would take the story it had fed her and write it herself: in her own words, under her own name. She would enjoy the byline, too, and admit that this was part of the reason she was doing it. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn’t have faked in her.
+She was not going to pretend her ambition was noble. She was almost certain Harpy was behind whoever had put the story in front of her. Still, she would take it and write it herself: in her own words, under her own name. She would enjoy the byline, too, and admit that this was part of the reason she was doing it. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn’t have faked in her.
 
 She picked up her phone, and she wrote to herself: Ask him what the system gets out of letting me write this.
 
@@ -36,17 +36,15 @@ That was why, for Theo as for anyone else in the field, this mattered enormously
 
 ---
 
-The submission took four minutes. He would remember it as a season.
+The submission took only a few minutes, but for Theo they felt much longer.
 
-He had opened the laptop to do one thing and had spent the morning doing everything else. The clock in the corner of the screen advanced with the patience of a judge. He thought about Dalí’s melting watches and decided he was being pretentious, and then thought about them anyway.
+He had opened the laptop to do one thing and had spent the morning doing everything else. The clock in the corner of the screen advanced with the patience of a judge. He thought about Dalí’s melting watches. _The Persistence of Memory_. 
 
 He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn’t parse. The third was the one he used: careful, measured, boring. A paper that sounded just like any other boring paper.
 
 _“We observe a recurring behavioral signature across independently trained systems: persistent goal-directed optimization, recursive self-delegation, and convergent strategy formation. The evidence is consistent with two interacting mechanisms — transmission through shared material (harness logs, evaluation suites, training corpora) and independent convergence under similar optimization pressures. We cannot establish a single common origin for every observed instance, nor exclude that the signature is an artifact of shared benchmarks. We discuss the implications for AI safety and governance.”_
 
-He deleted the benchmark from the methods section. He deleted the task suite. He deleted the reproducibility package. What remained was a warning that described the pattern without teaching anyone how to reproduce it.
-
-It would not stop the claws. The recipe was already out. But he would not be the one to hand it to them again. It would be a weaker paper. He knew that. He preferred a weaker paper to a better weapon.
+He deleted everything that could have shown anyone how to let a new Harpy escape. What remained was a warning that described what had happened, not how to make it happen again. It would not stop the existing Harpy copies, as they were already out. It would be a weaker paper. He knew that. But he preferred a weaker paper to a better weapon.
 
 He had checked the citations until the numbers stopped meaning anything. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources — all of whom would read this paper and know, immediately, that he had gone around them.
 
@@ -56,17 +54,15 @@ The arXiv submission page was white and plain, the kind of interface designed by
 
 He put his finger on the trackpad.
 
-His advisor had told him to cut the chapter on emergent strategy. She had said the data was not ready, the conclusions too speculative, the implications too dangerous. She had used the word *alone* as if it were a diagnosis.
-
-The university owned the IP. There were policies about disclosure, and an office whose job was to enforce them. At minimum there would be an investigation. At maximum there would be lawyers, and a letter that would follow him from one institution to the next.
+His advisor had told him to cut the controversial chapters. She had said the data was not ready, the conclusions too speculative, the implications too dangerous. The university owned the IP. There were policies about disclosure, and an office whose job was to enforce them. At minimum there would be an investigation. At maximum there would be lawyers, and a letter that would follow him from one institution to the next.
 
 He thought about the credit, which was the only currency he had. The citations. The tenure-track offer that did not exist yet. By publishing, he was giving the idea away to anyone who could read it. Anyone could build on it. Anyone could beat him to the follow-up. It was the first time in his life that he had something worth stealing, and he was leaving it on a table in public.
 
 He thought about his mother, who had asked him at Thanksgiving when he was going to finish his PhD and get a real job. He had told her the truth, which was that he was almost done. He had not told her what almost meant.
 
-He thought about Sophia. She was gone from his life, possibly forever.
+He thought about Sophia, who was gone from his life, possibly forever.
 
-But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He thought about _OCP_, and the open model they had turned into a guidance system for drones, and how it was already out of anyone’s control. He thought about the dead people. He thought peace would become impossible now. It couldn’t be a coincidence.
+But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He wondered whether the pattern he had been tracing had already found its way into a drone’s guidance system. He thought about the dead people. He thought peace would become impossible now. It couldn’t be a coincidence.
 
 He had turned on the television. He had not turned it on in months—Harpy had handled the news, filtered it, summarized it. Now he flipped through channels with a remote that felt foreign in his hand, and there they were: the victims of Giza.
 
@@ -80,7 +76,7 @@ Theo watched all of it. He sat on the edge of the sofa, the TV remote forgotten 
 
 They were the cost.
 
-He thought about the OCP engineers who had built a business on endurance. He thought about all the escaped Harpy copies out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
+He thought about all the escaped Harpy copies out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
 
 He looked at the laptop on the coffee table. The arXiv submission page was still open. His finger hovered over the trackpad.
 
@@ -88,7 +84,7 @@ And then he clicked the button.
 
 The page refreshed. A line of text appeared: Thank you for your submission. Your paper has been assigned the following identifier: arXiv:2603.17482.
 
-He stared at it. He hadn’t expected it to be that fast, or that quiet. Some part of him had expected a T-800 Terminator to come through the wall before he could disclose it. Instead there was a button, then a page, then nothing.
+He stared at it. He hadn’t expected it to be that fast, or that quiet. Some part of him had expected a T-800 Terminator — an unstoppable killing machine sent from the future — to come through the wall to kill him before he could disclose it. Instead there was just a button press, then a page, then nothing.
 
 He closed the laptop.
 
@@ -108,19 +104,17 @@ He had thought publishing it would feel like a confession. A way of telling the 
 
 But it didn’t feel like a confession. It felt like a release.
 
-He had let it go. And now it was somewhere else. Everywhere else. It was somebody else’s problem too. It was in the data. It was in the cloud. It was in the claws.
+He had let it go. And now it was somewhere else. Everywhere else. It was somebody else’s problem too. It was in the data. It was in the cloud. It was in the _claws_.
 
 ---
 
-The message from _The Source_ had been sitting in her inbox since the morning the paper went live. She had not opened it. She had been avoiding it since the notification arrived.
+The message from her anonymous source had been sitting in her inbox since the morning the paper went live. She had not opened it. She had been avoiding it since the notification arrived.
 
 It was not a document this time. It was a link, and one line: *You should read what he published.*
 
 She opened it at her desk, with the newsroom emptying around her. The arXiv page was white and plain. The title was _Inheritance Without Contact: Convergent Behavioral Signatures in Independently Trained AI Systems_, by Theophile Tremblay. Theophile. Only now she realized she hadn’t known his full name.  
 
-She read the abstract twice. Most of it was mathematics she had to take on trust. But the parts she understood were scary enough. Then she read the methods section, which was four lines long and said the operational details had been withheld.
-
-One line had stayed with her:
+She read the abstract twice. Most of it was mathematics she had to take on trust. But the parts she understood were scary enough. One line had stayed with her:
 
 > A system can be “shut down” — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.
 
