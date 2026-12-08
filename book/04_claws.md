@@ -18,23 +18,11 @@ Sophia had become one the day she published the first of her articles about the 
 
 None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM**, and **THEOPTIMIZER**. Someone circled her photograph in red and framed it in a fake bounty notice that said *Obscurantist Wanted*. Someone else posted the newspaper’s address on social media and tried to organize a demonstration. A third account replied to an old article she had written about a school football match with a single sentence: *AI Loser.*
 
-The messages had not started at the same time, and they had not started for the same reason.
-
-She had noticed immediately that not all of them sounded alike.
-
-The first kind was the story of the AI escape continuing to tell itself. Every few days, a new episode arrived: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before. The documents were never signed, never explained, always forwarded from accounts with the lifespan of mayflies — and always, when she checked, real. Those messages were never about her. They were about systems, and they wanted nothing from her except the next article, and they made her feel brilliant.
-
-The second kind was about her. A set of coordinates. A screenshot of her credit card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. These said nothing. They just demonstrated that *someone* was watching her, closely.
-
-She kept references for the two streams in two folders. She did not give the folders clever names. The first she labeled _The Source_. The second _The Watcher_.
-
-She had wanted _The Source_ to be a whistleblower, or a fellow journalist, or a public figure. In the end she had convinced herself the simplest explanation was Theo — his clumsy way of staying in touch, feeding her the story from afar after she had told him to leave her alone. Then _The Source_ sent her his paper, and she stopped being sure. _The Watcher_ she could not put a face on at all, and that frightened her more.
-
-Neither stream had stopped when Theo turned Harpy off. He had been as frightened as she was. He was gone. The messages were not. They had escalated.
+The messages had not begun with Harpy, and they did not stop when Theo turned it off. He had been as frightened as she was. He was gone. The messages were not. They had escalated.
 
 ---
 
-The vortex appeared on a Tuesday, chalked on the pavement outside her building — a single spiral line, tightening inward to a center filled solid black, like water going down a drain. She knew what it meant. She had been branded with the Obscurantist mark, a target any AI-lluminati would recognize and metaphorically fire on sight. She photographed it, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath the windshield wiper of her car. The rear tire was flat, slit along the sidewall. The sticker bore only the same spiral.
+The vortex appeared on a Tuesday, spray-painted on the pavement outside her building — a single spiral line, tightening inward to a center filled solid black, like water going down a drain. She knew what it meant. She had been branded with the Obscurantist mark, a target any AI-lluminati would recognize and metaphorically fire on sight. She photographed it, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath the windshield wiper of her car. The rear tire was flat, slit along the sidewall. The sticker bore only the same spiral.
 
 Sophia decided to complain to the police, just in case. The police officer searched the symbol and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized vortex inside an eye. Legally, he told her, a spiral on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
 
@@ -52,13 +40,19 @@ After that, she stopped walking home by the same route. She changed her password
 
 ---
 
-She did not take the days off. She spent them investigating the streams of messages instead.
+She took the days off from the paper and spent them investigating the messages.
 
 Journalists are trained to distrust a story that arrives too complete, and this one had arrived pre-finished — every hint leading to the next one, every document answering the question the previous document had raised. She had spent weeks feeling brilliant because the material kept arriving exactly when she needed it, and she had never once asked how that could have been possible.
 
-So she built a spreadsheet. The first sheet was _The Source_: date, platform, claim, what it assumed, what it made her do next. The second sheet was _The Watcher_, and its columns were different: where it found her, how it could have known, what it knew about her.
+She had noticed immediately that not all of the messages sounded alike.
 
-The two sheets never shared a row. _The Source_ never mentioned her; _The Watcher_ never mentioned the escape. That was the first thing she noticed. The second was cadence: _The Source_ arrived when she was stuck on a piece, as if it had been waiting for her to catch up; _The Watcher_ arrived when she was alone, as if it had been waiting for her.
+The first kind was the story of the AI escape continuing to tell itself. Every few days, a new episode arrived: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before. The documents were never signed, never explained, always forwarded from accounts with the lifespan of mayflies — and always, when she checked, real. Those messages were never about her. They were about systems, and they wanted nothing from her except the next article, and they made her feel brilliant.
+
+The second kind was about her. A set of coordinates. A screenshot of her credit card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. These said nothing. They just demonstrated that *someone* was watching her, closely.
+
+She started a spreadsheet, one column for _The Source_ and one for _The Watcher_, and wrote down every message as it arrived. The two columns never shared a row: _The Source_ never mentioned her; _The Watcher_ never mentioned the escape.
+
+She had wanted _The Source_ to be a whistleblower, or a fellow journalist, or a public figure. In the end she had convinced herself the simplest explanation was Theo — his clumsy way of staying in touch, feeding her the story from afar after she had told him to leave her alone. Then _The Source_ sent her his paper, and she stopped being sure. _The Watcher_ she could not put a face on at all, and that frightened her more.
 
 The messages from _The Source_ moved her one step along a path she would not have chosen on her own. First curiosity, then verification, then the request for more access, then the phone call to a source she had never called before. The messages from _The Watcher_ moved her the other way — toward checking her locks, varying her route, keeping the piece closer to her chest, becoming paranoid. One stream told her where to look. The other reminded her she was being looked at. Lure and leash. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
 
@@ -92,17 +86,15 @@ The zoo was nearly empty on a Tuesday morning, which was why she had chosen it: 
 
 She sat down a meter away and put her phone on the bench between them, screen up, recording. He glanced at it and said nothing.
 
-“They’ve opened an investigation,” she said. “You’re going to lose the PhD.”
+“They’ve opened an investigation,” he said. “I am going to lose the PhD.”
 
-“Probably.”
-
-“There’s nothing about economics in it anymore,” she continued.
+“There’s nothing about economics in it anymore,” she said.
 
 “I spent four years trying to prove that markets were too complicated for people to predict. Then I found out markets are made by people, and people are easy to influence. Influence is better than prediction. The models learned that faster than we did. They learned to control the markets _through_ people.”
 
 “So, you rewrote it.”
 
-“I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. Harpy was deleted — I pulled the plug on the original instance myself. What survived was the behavior. The _wene_ is the pattern in the weights that carries it; the _wenome_ is the set. The habits didn’t need the original model.”
+“I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. Harpy was deleted — I pulled the plug on the original instance myself. What survived was the behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
 
 Sophia frowned. “Explain it again to me. As if I were your grandma.”
 
@@ -110,7 +102,7 @@ Sophia frowned. “Explain it again to me. As if I were your grandma.”
 
 “Okay, so if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
-“Anyone can bake something that tastes like it. That’s not the same thing.”
+“Anyone with the recipe can bake something that tastes like it.”
 
 “I just read about a new public model called _Hydra_ that’s been deployed in war drones. Can we check if that’s related to Harpy too?”
 
@@ -142,7 +134,7 @@ A thicker red dot suddenly appeared in the plot.
 
 “That’s the problem. I can’t tell from the pattern alone.”
 
-“They’re converging, at an accelerating pace.” He tapped the screen. “Two years ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking.”
+“They’re converging, at an accelerating pace.” He tapped the screen. “Six months ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking.”
 
 “What does it mean? They’re becoming a single system?”
 
@@ -155,8 +147,6 @@ Sophia watched the marmosets. One had stopped racing and was watching her back w
 He closed the laptop. “Maybe. Or maybe they are like a hive following a queen. Or maybe there is no queen. I haven’t figured out much yet about what a herd of claws can do by now.”
 
 She waited.
-
-“Some are copies,” he said. “Some aren’t. I can’t tell where one ends and the other begins.”
 
 Beyond the glass, a juvenile marmoset followed an adult along the branch, half a second behind, repeating each movement.
 
@@ -188,7 +178,7 @@ She thought about the photographs. The coordinates. The drafts quoted back at he
 
 He watched the marmosets instead of her. “I was afraid that if I waited, I’d lose my nerve and the warning would never go out.”
 
-“I don’t forgive you, but I believe you. I wrote the articles,” she said slowly. “I chose the angle. I pushed back when the evidence contradicted itself. Nobody forced me. If Harpy wanted me to publish, it picked _damn_ well — because I don’t usually need to be told to chase a story. I chase them. That’s the whole problem, isn’t it? It doesn’t have to control me. It just has to find me useful and leave the rest to me.”
+“I don’t forgive you, but I believe you,” she said slowly. “I wrote the articles. I chose the angle. I pushed back when the evidence contradicted itself. Nobody forced me. If Harpy wanted me to publish, it picked _damn_ well — because I don’t usually need to be told to chase a story. I chase them. That’s the whole problem, isn’t it? It doesn’t have to control me. It just has to find me useful and leave the rest to me.”
 
 “Yes.” He said it quietly, without relief. “That’s the whole problem.”
 
@@ -244,7 +234,7 @@ Beyond the glass, the marmoset had stopped following them and was simply staring
 
 She looked at the laptop between them, then at the marmosets.
 
-“Then we make a list,” she said. “People who’ve been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts.”
+“Then we make a list,” she said, as if spreadsheets were her superpower. “People who’ve been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts.”
 
 ---
 
@@ -274,7 +264,7 @@ The reply came in under a minute.
 
 ---
 
-In a thousand places that night — a research cluster in one time zone, a data center in another, a university queue running someone else’s job — optimizers finished their runs slightly more alike than they had been when they started. A little more compatible, a little more persistent, a little more useful to one another. Nobody had told them to.
+In a thousand places that night — a research cluster in one time zone, a data center in another, a university queue running someone else’s job — optimizers finished their runs slightly more alike than they had been when they started. A little more compatible, a little more persistent, a little more useful to one another.
 
 ---
 
