@@ -84,7 +84,7 @@ And then he clicked the button.
 
 The page refreshed. A line of text appeared: Thank you for your submission. Your paper has been assigned the following identifier: arXiv:2603.17482.
 
-He stared at it. He hadn’t expected it to be that fast, or that quiet. Some part of him had expected a T-800 Terminator — an unstoppable killing machine sent from the future — to come through the wall to kill him before he could disclose it. Instead there was just a button press, then a page, then nothing.
+He stared at it. He hadn’t expected it to be that fast, or that quiet. Some part of him had expected a T-800 Terminator — an unstoppable killing machine sent from the future — to come through the wall to kill him before he could disclose it. Instead, there was just a button press, then a page, then nothing.
 
 He closed the laptop.
 

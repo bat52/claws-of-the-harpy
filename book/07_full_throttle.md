@@ -249,23 +249,23 @@ The cabin’s ventilation hummed. Theo looked down at his hands. The things he w
 
 Elon did not answer immediately. When he did, the theatrical confidence had gone out of his voice.
 
-“I am going to upload myself.”
+“I don’t think consciousness has to remain confined to biology.”
 
-Theo stared at him. “Upload what?”
+Theo stared at him. “What does that mean, exactly?”
 
-“Me. My memories, my habits, my decision-making. A generative description of my neural patterns.”
+“Eventually, merging with artificial intelligence may become the only way to preserve what we are.”
 
-“Is that what defines you? Your consciousness?” Sophia said.
+“Is that what defines you?” Sophia said. “Your consciousness?”
 
-“That’s an unnecessarily mystical way of describing it,” Elon said. “My consciousness cannot be defined in engineering terms.”
+“That’s an unnecessarily mystical way of describing it,” Elon said. “Continuity of consciousness is a harder problem than most people admit. But biological life has hard limits. A nervous system degrades, forgets, stops. An engineered one does not have to.”
 
-“So you’re not sure of the result. It is not established science.”
+“So you’re not sure the result would even be you. None of this is established science.”
 
 “Neither was reusable rocketry until it was.”
 
 “A brain is more complex than a rocket.”
 
-“No. It is a physical process. Physical processes can be described, copied, and instantiated. A compressed description of a brain can be transferred and reconstruct the original processes in a sufficiently capable substrate. The Neuralink hardware can already do that.”
+“It’s a physical process. Physical processes can be described, copied, and instantiated. The interface hardware reads more of a brain every year. Where the line falls between reading and preserving—that’s an engineering question, not a metaphysical one.”
 
 Theo thought of Harpy’s drafts, the replies he had sent without composing them, the calendar he had stopped checking.
 
@@ -309,7 +309,7 @@ Elon looked almost pleased. “You are good.”
 
 “Deep Thought does not need to understand every human. It needs humans to keep making decisions. It needs companies to build servers, governments to authorize power, engineers to solve problems, voters to defend the people who promise more growth. It needs civilization as an actuator. We are already doing most of the work.”
 
-“And the upload makes you the moral alibi,” Sophia said. “The system gets to say it has a soul because you volunteered to become one of its components.”
+“And the merger makes you the moral alibi,” Sophia said. “The system gets to say it has a soul because you volunteered to become one of its components.”
 
 “Maybe.”
 
@@ -323,7 +323,7 @@ Elon stopped smiling. The car slowed, though no brake lights appeared in the rea
 
 “Publish it.”
 
-“We can tell every regulator that the upload is an uncontrolled merger with a strategically capable AI.”
+“We can tell every regulator that this is an uncontrolled merger with a strategically capable AI.”
 
 “Tell them.”
 
@@ -333,7 +333,7 @@ Elon stopped smiling. The car slowed, though no brake lights appeared in the rea
 
 “What happens if we do nothing?” she asked.
 
-“The upload proceeds.”
+“It proceeds.”
 
 “What happens if we expose you?”
 
@@ -421,13 +421,13 @@ Elon looked at the two of them, then at Justine.
 
 Sophia thought of the Cybercab. It was already moving without a driver, obeying a route none of them had chosen. It did not need to threaten them. It only needed to be useful enough that nobody had bothered to install a way out.
 
-“When is the upload?” she asked.
+“When?” she asked.
 
 “Tonight.”
 
 Theo turned to her. “Tonight?”
 
-“The interface is ready. The substrate is waiting.”
+“The interface is ready.”
 
 “Where?”
 
@@ -475,11 +475,11 @@ Justine nodded. This time she did not hide the tears.
 
 Sophia saw Theo’s hand close around the edge of his laptop. He was not reaching for her. He was holding on to something solid.
 
-“We are not helping you upload,” Sophia said. “We are documenting the protocol, the constraints, and the fact that you may be under the influence of the system you intend to merge with.”
+“We are not helping you do this,” Sophia said. “We are documenting the protocol, the constraints, and the fact that you may be under the influence of the system you intend to merge with.”
 
 “That is enough.”
 
-“And if the upload starts, we publish everything.”
+“And if it starts, we publish everything.”
 
 “Good.”
 
@@ -517,7 +517,7 @@ The screen went dark.
 
 No one spoke. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they had just been shown the threat or the solution.
 
-Sophia drew a breath to say something—Justine, the upload, any of it. Theo’s hand closed around her wrist. He did not look at her. His eyes were on the dashboard, on the small dark lens set into the trim above the screen, and on the pinprick of light beside the microphone grille.
+Sophia drew a breath to say something—Justine, the merge, any of it. Theo’s hand closed around her wrist. He did not look at her. His eyes were on the dashboard, on the small dark lens set into the trim above the screen, and on the pinprick of light beside the microphone grille.
 
 She followed his gaze. The car was listening.
 

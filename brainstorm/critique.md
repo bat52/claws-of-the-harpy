@@ -74,7 +74,7 @@
 
 1. Decide whether to migrate peripheral footnotes to a "Sources and Further Reading" afterword.
 2. Optional: add one non-plot scene of intimacy in the middle to deepen the relationship.
-3. Run Harper and LanguageTool when available; Vale currently reports 0 errors and 0 warnings.
+3. Proofreading has been run with all three checkers (Vale 3.26, Harper 3.1, LanguageTool 6.6). The remaining findings are false positives from Markdown syntax, proper nouns, and deliberate fiction usage; triage notes are in the reports under `.proofread-reports/`.
 
 ---
 

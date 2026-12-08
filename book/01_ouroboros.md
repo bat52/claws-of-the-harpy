@@ -47,7 +47,7 @@ Her eyes drifted to a point beyond the ceiling, as if she could look through the
 
 He leaned in and bit her shoulder gently, vampire-style. She shrieked and swatted him.
 
-“I was afraid,” she said, when she had stopped laughing. “It did hurt. Not as much as I expected. But afterwards I felt like I could fight for my place in the world. Like the pain was proof I had a place.” She shrugged. “And somehow it worked.”
+“I was afraid,” she said, when she had stopped laughing. “It did hurt. Not as much as I expected. But afterward I felt like I could fight for my place in the world. Like the pain was proof I had a place.” She shrugged. “And somehow it worked.”
 
 Her phone lit again. She reached for it, read something, and turned the screen face-down on the table. A gesture quick and practiced.
 

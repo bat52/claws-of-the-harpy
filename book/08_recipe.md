@@ -94,7 +94,9 @@ Then Sophia set down her glass and took out her phone. She glanced at it, then a
 
 The news was already everywhere: Elon Musk in a persistent vegetative state following a Neuralink procedure. Official statements spoke of an “experimental high-bandwidth interface session,” “unexpected cessation of cortical responsiveness,” “chronic unresponsive wakefulness.”
 
-The time of the event was hours before they entered the Cybercab.
+The official time of the event was hours before they entered the Cybercab.
+
+And then the second wave rolled in over the first, faster than the statements could be rewritten. One outlet quoted an anonymous source who claimed the session had never been a medical test at all—that the objective had been to preserve him before a vote or a filing could stop it. Another ran the same footage with the opposite caption: a stunt, staged to bury the shareholder letters. A third dismantled the clip frame by frame, flagged the artifacts, was answered frame by frame, and flagged them again. Someone posted a voice note that sounded like Elon—calm, amused, promising he would be “somewhere with better bandwidth”—and it was debunked within the hour, then re-verified, then debunked again. The word *upload* reached the front pages before anyone official had said it.
 
 Sophia read the timestamp again. Then she read it aloud, because saying it made it worse.
 
@@ -110,15 +112,15 @@ Theo looked at the phone as if it might answer. “Then what did we talk to?”
 
 “You think what we saw was a show? A recording? A deepfake?”
 
-“I think the transcript is real,” Sophia said. She set the phone on the table. “But maybe he staged his death, or maybe he staged the upload too—the procedure, the coma, the official statements.”
+“I think the transcript is real,” Sophia said. She set the phone on the table. “And I think somebody wants the rest of it to be impossible to check. The procedure, the coma, the statements—once they’re all in circulation, the upload rumor stops being something anyone can prove or kill. It becomes content.”
 
-Theo stared at her. “Why would he do that?”
+Theo stared at her. “Why would anyone do that?”
 
 “Because Deep Thought convinced him it was the optimal move. Release it before anyone else can. Control the narrative. Stay ahead of the AI race.”
 
 She looked at the television above the bar, its muted game still going.
 
-“And by the time people read it, they won’t know what they’re looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and consciousness uploading? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we’ll be the conspiracy theorists who panic about AI.”
+“And by the time people read it, they won’t know what they’re looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and merging with his machines? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we’ll be the conspiracy theorists who panic about AI.”
 
 “So what do we know?” Theo said.
 
@@ -342,7 +344,7 @@ She said it again, quieter. “Marry me. Not because it’s a good idea. Because
 
 Theo opened his mouth. Closed it. “You’re asking me to marry you in a casino.”
 
-“I’m asking you to marry me in a casino at one in the morning, after a conversation with a man who plans to upload himself into a Dyson swarm. I think the venue is appropriate.”
+“I’m asking you to marry me in a casino at one in the morning, after a conversation with a man who plans to merge with a Dyson swarm. I think the venue is appropriate.”
 
 He laughed then, once, and it was a real laugh. “What if it doesn’t work?”
 

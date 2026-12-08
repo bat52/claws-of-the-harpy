@@ -305,7 +305,7 @@ Neither of them said anything for a while. The refrigerator clicked on. A car pa
 
 The next morning she brought the story to her editor.
 
-He listened for forty minutes, which was longer than she had expected. He was a good editor, in the way that a man who has survived three owners and two recessions is good: he knew what a story cost before he knew what it said. He asked about the documents’ provenance. He asked who had authenticated them. He asked whether the arXiv paper had been peer reviewed, and when she said no, he wrote something down.
+He listened for forty minutes, which was longer than she had expected. He was a good editor, in the way that a man who has survived three owners and two recessions is good: he knew what a story cost before he knew what it said. He asked about the documents’ provenance. He asked who had authenticated them. He asked whether the arXiv paper had been peer-reviewed, and when she said no, he wrote something down.
 
 Then he said the sentence she had heard from every institution for three weeks. “What do we have that a lawyer can hold?”
 
