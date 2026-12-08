@@ -1,7 +1,6 @@
 # Full Throttle
 
-> “It’s the end of the world as we know it (and I feel fine).”  
-> — R.E.M., “It’s the End of the World as We Know It (And I Feel Fine)”
+> R.E.M., “It’s the End of the World as We Know It (And I Feel Fine)”
 
 The Cybercab arrived without a driver and stopped at the curb with the patience of a car that had been paid to wait. The rear door opened. Inside were two seats facing a curved monitor, no steering wheel, no pedals, and the smell of new upholstery.
 
