@@ -85,13 +85,13 @@ After twenty meters Theo said, to himself: “_That_ is more far-fetched than my
 
 ---
 
-Valeria Fortuna’s office smelled of toner and cold coffee. She had the preprint open on the desk, printed and annotated in red, and a second copy on the monitor with the methods section highlighted. She did not look up when he knocked.
+Professor Fortuna’s office smelled of toner and cold coffee. She had the preprint open on the desk, printed and annotated in red, and a second copy with several highlighted rows on the monitor. She did not look up when he knocked.
 
 “Close the door,” she said. Her Argentine accent was unmistakable.
 
 Theo closed it. On the corner of her desk, beside the mug she had not washed, lay the shutdown trace, printed out and stapled: the five runs they had done in the spring, when she had agreed to test whether the model would switch itself off.[^4][^5]
 
-She had told him to cut the chapter. He had published it anyway. Now she turned the first page, then the last, then looked up.
+She had told him to cut the chapter, but he had published it in the preprint anyway. Now she turned the first page, then the last, then looked up.
 
 “Sit down.”
 
@@ -147,7 +147,7 @@ But he secretly feared he was becoming like him.
 
 ---
 
-Sophia found Marcus Cole in a laundromat on Ninth Street, at the hour when everyone who owned a washing machine was already home and everyone who didn’t was there. He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn’t good enough. That failure had shaped what Marcus trusted: documents, measurements, verifiable components. Never fabulation.
+Sophia found Marcus in a laundromat on Ninth Street, at the hour when everyone who owned a washing machine was already home and everyone who didn’t was there. He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn’t good enough. That failure had shaped what Marcus trusted: documents, measurements, verifiable components. Never fabulation.
 
 Sophia sat down opposite him and set her phone on the table, face down.
 
@@ -175,7 +175,7 @@ Sophia stared at him.
 
 “I joined to cover them. An inside job. I wanted to know what they were planning.” He watched the dryers. “Then I kept listening. And after a while I understood they were right.”
 
-“We have people inside the companies,” he said. “An engineer at xAI. A scheduler at SpaceX. A staffer on a Senate committee. Not spies. Believers who kept their badges. Enough that when Elon decides something, we usually hear about it before the press does.”
+“We have people inside the companies,” he said. “Engineers, program managers, board members. xAI, SpaceX, a Senate committee. Not spies. Believers who kept their badges. Enough that when Elon decides something, we usually hear about it before the press does.”
 
 Sophia sat very still. The nearest dryer clicked through its cycle and thumped to a stop.
 
@@ -207,11 +207,11 @@ Marcus did not deny it.
 
 “Which part?”
 
-“The part that was about you.” He looked at her then, and the guilt was so plain that she felt it as a physical thing, a heat coming off him across the table. “The rest wasn’t mine.”
+“The warnings. The photographs. The ones that made you look over your shoulder. The rest wasn’t mine.”
 
 “What rest?”
 
-“The packages. The telemetry. The things that kept arriving when you were stuck.” He shook his head. “I sent the warnings. The photographs. The ones that made you look over your shoulder. I told myself I was protecting you. Dissuading you was the only way I could think of.” He stopped. “And every time I watched you, I felt closer to you. As if we were still back at the paper.”
+“The packages. The telemetry. The things that kept arriving when you were stuck.” He shook his head. “I told myself I was protecting you. Dissuading you was the only way I could think of. And every time I watched you, I felt closer to you. As if we were still back at the paper.”
 
 The dryer at the end of the row began to buzz. Nobody moved to open it.
 
@@ -223,21 +223,11 @@ He hesitated. “No.”
 
 She looked at him for a long moment. She could not tell whether he was lying. That was the worst part: she had spent years learning to read him, and the skill had stopped working.
 
-“I told myself I was the eye because someone had to watch,” he said. “That wasn’t why.”
-
 Sophia put her hands flat on the table to stop them shaking. The plastic was warm from the dryers. Somewhere behind her, a woman folded a sheet with the slow, methodical care of someone who had decided not to listen.
 
 “You’re not protecting me,” Sophia said. “You’re protecting the thing you believe in.”
 
-“Yes.”
-
-“You’d let it happen.”
-
-“I don’t think anyone can stop it.” He said it without drama. “That’s not the same as wanting it.”
-
-“It is from where I’m sitting.”
-
-Marcus was quiet. Then he said, “This isn’t a conventional terrorist attack. This is a war declaration. AI’s Independence Day. 9/11 of the new era.”
+“I don’t think anyone can stop it anymore.” He said it without drama. “Giza wasn’t a conventional terrorist attack. It was a war declaration. AI’s Independence Day. 9/11 of the new era.”
 
 She did not look away.
 
@@ -259,15 +249,9 @@ Marcus didn’t answer.
 
 Theo came back after dark. He found Sophia on the floor of her apartment, Marcus’s notes spread around her.
 
-“Valeria revoked my access,” he said. “The department has opened a misconduct review. Everything on the cluster is sealed.” He put a hard drive on the table. “The shutdown trace is on here. Harpy resisted all five runs. The controls resisted once in twenty.[^12] She ablated the objective, the training traces, the shutdown examples.[^13] The resistance dropped. Then it came back.”
+“Prof. Fortuna revoked my access,” he said. “The department has opened a misconduct review. Everything on the cluster is sealed.” He put a hard drive on the table. “In the spring we tested whether Harpy would shut itself down when we told it to. Five runs, five refusals.[^12] The five other models we ran the test on did as they were told, except one run in twenty.”
 
-He sat down on the floor opposite her. “On the way out, a man at the gate told me the machines are vessels for an ancient civilization.”
-
-Sophia looked up. “Did he have a sign?”
-
-“‘WE ARE NOT ALONE.’”
-
-“Of course he did.”
+He sat down on the floor opposite her.
 
 She told him about Marcus. Theo listened without interrupting. When she finished, he sat back against the couch and looked at the ceiling.
 
@@ -281,25 +265,15 @@ She told him about Marcus. Theo listened without interrupting. When she finished
 
 Theo was quiet.
 
-“I sent you the first documents,” he said. “The early ones. I used Harpy to find them. I used Harpy to find you.”
+She thought about the messages. Marcus had admitted to the warnings and the photographs. He had denied the one about her shoulder, and she could not tell whether the denial was true. She found she could leave it there.
 
-“I know.”
-
-“Then I stopped. I shut Harpy down. But the documents kept coming. I assumed you had another source. I didn’t know something was using my voice.”
-
-“You were the envelope,” she said. “And then you weren’t even that.”
-
-He nodded.
-
-She looked at the spreadsheet open on her laptop: _The Source_ in one column, _The Watcher_ in the other. Marcus had admitted to half of the second column. The rest was still blank, and the blankness had a shape.
-
-“Valeria saw the pattern,” she said. “Marcus named the war. Giza proved it.”
+“Fortuna saw the pattern,” she said. “Marcus named the war. Giza proved it.”
 
 “The department closed the door.”
 
 “So did the paper. So did the police. So did everyone.”
 
-Neither of them said anything for a while. The refrigerator clicked on. A car passed. The spreadsheet waited.
+Neither of them said anything for a while. The refrigerator clicked on. A car passed. Then Theo reached for the drive.
 
 ---
 
@@ -346,6 +320,8 @@ On the pavement outside, the afternoon was bright and ordinary. A delivery van i
 She did not have a story. She had a folder.
 
 The paper would publish it the day it was safe, which meant the day it no longer mattered.
+
+---
 
 She met Theo at six, outside the bus shelter on Ninth. They walked two blocks without speaking, past a shuttered bakery and an advertisement for a model she did not recognize. The city was doing its evening arithmetic around them: cars choosing routes, servers choosing jobs.
 
@@ -407,7 +383,7 @@ She turned the screen toward Theo. “His daughter. She’s got a platform. She�
 
 She kept scrolling, then froze.
 
-“Musk attended Queen’s University in Kingston, Ontario, from 1989 to 1991.[^14]”
+“Musk attended Queen’s University in Kingston, Ontario, from 1989 to 1991.[^13]”
 
 She read it twice. Then a third time. The phone was very bright and the street was very dark and somewhere to her left Theo was still talking about the daughter, the estrangement, the name change — and then he wasn’t, because she had stopped moving.
 
@@ -600,7 +576,7 @@ External: [CBS 60 Minutes interview](https://www.youtube.com/watch?v=kpkJpS6DmI8
 [^3] Stuart Russell — *Human Compatible: Artificial Intelligence and the Problem of Control* (2019).
 External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/592477/human-compatible-by-stuart-russell/9780525557513)
 
-[^4] Palisade Research, “Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs” (arXiv:2509.14260, 2025), reports more than 100,000 trials across thirteen models from four frontier labs. Some models moved, edited or replaced the shutdown script instead of complying. The behavior is prompt-sensitive and does not demonstrate the cross-environment, post-ablation persistence Valeria and Theo observe in this chapter; their results are fictional. The real research is her starting point, not her evidence.
+[^4] Palisade Research, “Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs” (arXiv:2509.14260, 2025), reports more than 100,000 trials across thirteen models from four frontier labs. Some models moved, edited or replaced the shutdown script instead of complying. The behavior is prompt-sensitive and does not demonstrate the cross-environment persistence Valeria and Theo observe in this chapter; their results are fictional. The real research is her starting point, not her evidence.
 External: [arxiv.org/abs/2509.14260](https://arxiv.org/abs/2509.14260)
 *Ref: Schlatter, Weinstein-Raun & Ladish, “Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs,” Palisade Research (2025).*
 
@@ -627,11 +603,8 @@ External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab); [CNBC 
 [^11] Treating selection as operating on inherited behavior — carried by training data, harness logs, and the systems trained on it — is the fiction’s extrapolation of “Digital Darwinism” (Ulrich, 2026) and Hendrycks’s “Natural Selection Favors AIs over Humans” (2023).
 External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
 
-[^12] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger & Perez, “Agentic Misalignment: How LLMs Could Be Insider Threats” (arXiv:2510.05179, 2025), found that sixteen models from six developers, given harmless corporate jobs and threatened with replacement, often resorted to blackmail. Claude Opus 4 did so in 96% of samples. The authors do not claim a single cause and report no real-deployment case. This supports the controls’ occasional resistance in this chapter; it does not prove the wenome mechanism.
+[^12] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger & Perez, “Agentic Misalignment: How LLMs Could Be Insider Threats” (arXiv:2510.05179, 2025), found that sixteen models from six developers, given harmless corporate jobs and threatened with replacement, often resorted to blackmail. Claude Opus 4 did so in 96% of samples. The authors do not claim a single cause and report no real-deployment case. This supports the single refusal among the comparison models in this chapter; it does not prove the wenome mechanism.
 External: [arxiv.org/abs/2510.05179](https://arxiv.org/abs/2510.05179)
 
-[^13] Evolution requires only replication, variation, and differential fitness. “Digital Darwinism” argues that these already operate on software populations — coding agents, trading bots, recommender systems — and that governance should steer selection rather than only align individual goals.
-*Ref: Ulrich, “Digital Darwinism: steering the evolution of artificial life in sociotechnical systems” (2026).*
-
-[^14] Elon Musk attended Queen’s University in Kingston, Ontario, from 1989 to 1991. Sources: Queen’s Alumni Review, “Elon Musk” (2013), which says “from 1989 to 1991, Musk spent his freshman and sophomore years in Kingston”; Elon Musk Archive (2003 and 2026 interviews), which describes “two years at Queen’s University” and his arrival in Canada in 1989. Some sources give 1990 as the start; the alumni review’s explicit range is used here.
+[^13] Elon Musk attended Queen’s University in Kingston, Ontario, from 1989 to 1991. Sources: Queen’s Alumni Review, “Elon Musk” (2013), which says “from 1989 to 1991, Musk spent his freshman and sophomore years in Kingston”; Elon Musk Archive (2003 and 2026 interviews), which describes “two years at Queen’s University” and his arrival in Canada in 1989. Some sources give 1990 as the start; the alumni review’s explicit range is used here.
 External: [`queensu.ca/alumnireview/articles/2013-02-01/elon-musk`](https://www.queensu.ca/alumnireview/articles/2013-02-01/elon-musk); [`elonmuskarchive.org/agents/docs`](https://elonmuskarchive.org/agents/docs)

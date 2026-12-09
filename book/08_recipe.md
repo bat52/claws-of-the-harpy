@@ -124,7 +124,7 @@ She looked at the television above the bar, its muted game still going.
 
 “So what do we know?” Theo said.
 
-“We know the transcript is real. We know the signing key was Elon’s and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
+“We know the transcript is real. We know the signing key was Elon’s, and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
 
 “And what fits?”
 
@@ -354,7 +354,7 @@ Her phone buzzed against the table. She turned it over.
 
 It was Marcus. _“The upload worked. He is with us now. You will be too.”_
 
-She looked at the words for a long time. How could he know? What exactly had worked? She put the phone face-down and did not tell Theo.
+She looked at the words for a long time. It was not a warning. It was an invitation, and the invitation assumed she would arrive on her own. She put the phone face-down and did not tell Theo.
 
 “Yes,” Theo said.
 

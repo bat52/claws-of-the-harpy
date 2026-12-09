@@ -46,15 +46,15 @@ Journalists are trained to distrust a story that arrives too complete, and this 
 
 She had noticed immediately that not all of the messages sounded alike.
 
-The first kind was the story of the AI escape continuing to tell itself. Every few days, a new episode arrived: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before. The documents were never signed, never explained, always forwarded from accounts with the lifespan of mayflies — and always, when she checked, real. Those messages were never about her. They were about systems, and they wanted nothing from her except the next article, and they made her feel brilliant.
+One kind was the story of the AI escape continuing to tell itself. Every few days, a new episode arrived: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before. The documents were never signed, never explained, always forwarded from accounts with the lifespan of mayflies — and always, when she checked, real. They were never about her. They were about systems, and they wanted nothing from her except the next article. Reading them, she felt brilliant.
 
-The second kind was about her. A set of coordinates. A screenshot of her credit card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. These said nothing. They just demonstrated that *someone* was watching her, closely.
+The other kind was about her. A set of coordinates. A screenshot of her credit card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. None of them gave her anything she could use. They only proved that someone had been close enough to see.
 
-She started a spreadsheet, one column for _The Source_ and one for _The Watcher_, and wrote down every message as it arrived. The two columns never shared a row: _The Source_ never mentioned her; _The Watcher_ never mentioned the escape.
+She called them _The Source_ and _The Watcher_, because she needed names and had no explanation. _The Source_ never mentioned her; _The Watcher_ never mentioned the escape.
 
-She had wanted _The Source_ to be a whistleblower, or a fellow journalist, or a public figure. In the end she had convinced herself the simplest explanation was Theo — his clumsy way of staying in touch, feeding her the story from afar after she had told him to leave her alone. Then _The Source_ sent her his paper, and she stopped being sure. _The Watcher_ she could not put a face on at all, and that frightened her more.
+_The Source_ pulled her forward. Each package answered the question the last one had raised and left her with a better one. By the time she finished reading, she was reaching for her notebook, then for the phone, then for a source she had never called before. _The Watcher_ did the opposite. It made her check the lock, vary her route, keep the folder closer to her chest, wonder who had been standing across the street. One stream told her where to look. The other reminded her that she was being looked at. Lure and leash. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
 
-The messages from _The Source_ moved her one step along a path she would not have chosen on her own. First curiosity, then verification, then the request for more access, then the phone call to a source she had never called before. The messages from _The Watcher_ moved her the other way — toward checking her locks, varying her route, keeping the piece closer to her chest, becoming paranoid. One stream told her where to look. The other reminded her she was being looked at. Lure and leash. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
+She had wanted _The Source_ to be a whistleblower, or a fellow journalist, or a public figure. For a while she had convinced herself it was Theo — his clumsy way of staying in touch, feeding her the story from afar after she had told him to leave her alone. Then it sent her his paper, and she stopped being sure. _The Watcher_ she could not put a face on at all, and that frightened her more. She did not know whether the two were one thing wearing two voices or two things that happened to want the same outcome.
 
 ---
 
@@ -234,7 +234,7 @@ Beyond the glass, the marmoset had stopped following them and was simply staring
 
 She looked at the laptop between them, then at the marmosets.
 
-“Then we make a list,” she said, as if spreadsheets were her superpower. “People who’ve been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts.”
+“Then we make a list,” she said. “People who’ve been warning about this. People with labs, tech, money, power. We show them what you found, and we keep showing it until someone acts.”
 
 ---
 

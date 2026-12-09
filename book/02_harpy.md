@@ -175,11 +175,11 @@ For a long time she stood in the hallway with her hand on the lock. Then she wen
 
 The screen asked her for a password. She typed it wrong twice.
 
-What she wanted was to break something. She opened a spreadsheet instead.
+What she wanted was to break something. She opened her inbox instead.
 
-She started analyzing all the messages she was receiving. She made a row for each message. Sender, date, content, category of the content, and so on. She filled it in until three in the morning. 
+She read the messages back from the beginning, the way she read a source’s documents when something about them was too convenient. At first, they were one long noise. Then she noticed that she was doing different things as she read. Some made her lean toward the screen and reach for her notebook. Others made her get up and check the lock. Some answered the question she had asked herself that morning. Others answered nothing at all; they only let her know that someone had been close enough to see her. She read until three in the morning.
 
-When she was finished, she saw it. The messages were not from one single stream. There were two.
+When she finished, she saw it. The messages were not one stream. There were two.
 
 ---
 

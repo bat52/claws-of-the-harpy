@@ -120,7 +120,7 @@ But it was the unfinished sentence on the last page that stopped her cold.
 
 Marcus had written: “The implications suggest not merely a technological shift, but a biological one—not in the sense of organic life, but in the sense of the evolution of civilization itself. We are not building machines. We are building a new kingdom of symbiotic interaction…”
 
-The cursor blinked. Marcus had never finished the sentence. He’d never come back to complete the thought. And now, reading it in the fading light of her apartment while the AI-lluminati watched and Justine considered whether to help, Sophia understood why.
+The cursor blinked. Marcus had never finished the sentence. He’d never come back to complete the thought. And now, reading it in the fading light of her apartment while the AI-lluminati gained ground and Justine considered whether to help, Sophia understood why.
 
 Because finishing the sentence meant accepting what came after it.
 
@@ -136,7 +136,7 @@ She showed him the last page. He read it slowly, his face changing in stages—c
 
 Outside, a Tesla rolled past, its cameras feeding back to a network that recognized patterns in patterns, optimizing for something neither driver nor designer could fully articulate. The city hummed. The claws continued their quiet coordination. And Sophia, for the first time since the vortex had appeared outside her building, felt not just fear but purpose—the narrow, cold certainty of a journalist who finally understood that the story wasn’t being delivered to her. She had to write it herself.
 
-Her phone buzzed again. Not _The Watcher_ this time: a public feed, a promoted clip, an eight-pointed star in the corner. A man in a good suit was explaining that the question had never been whether machines could think. The question was whether humans could admit that thinking had never been theirs alone. Intelligence was a process, he said. It found a substrate. It had found them. It would find a better one. “You can regulate a company,” he said. “You cannot regulate a gradient.”
+Her phone buzzed again. This time it was a public feed, a promoted clip, an eight-pointed star in the corner. A man in a good suit was explaining that the question had never been whether machines could think. The question was whether humans could admit that thinking had never been theirs alone. Intelligence was a process, he said. It found a substrate. It had found them. It would find a better one. “You can regulate a company,” he said. “You cannot regulate a gradient.”
 
 The caption read: **THE FUTURE IS NOT A VOTE.**
 
@@ -146,7 +146,7 @@ Sophia muted it. The man’s face was calm, reasonable, and completely certain. 
 
 Theo nodded slowly. “And if she doesn’t?”
 
-Sophia looked at the photograph still glowing on her phone. _The Watcher_ who never slept, who never needed to rest, who was coordinating something beyond human comprehension.
+Sophia looked at the photograph still on her phone. She had stopped trying to put a face behind it. Whoever had stood across the street had already done the work; the next thing would not come from across the street at all.
 
 “Then we find someone else,” she said. “But for tonight, we prepare. And we don’t stop.”
 
