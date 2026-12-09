@@ -96,13 +96,13 @@ The news was already everywhere: Elon Musk in a persistent vegetative state foll
 
 The official time of the event was hours before they entered the Cybercab.
 
-And then the second wave rolled in over the first, faster than the statements could be rewritten. One outlet quoted an anonymous source who claimed the session had never been a medical test at all—that the objective had been to preserve him before a vote or a filing could stop it. Another ran the same footage with the opposite caption: a stunt, staged to bury the shareholder letters. A third dismantled the clip frame by frame, flagged the artifacts, was answered frame by frame, and flagged them again. Someone posted a voice note that sounded like Elon—calm, amused, promising he would be “somewhere with better bandwidth”—and it was debunked within the hour, then re-verified, then debunked again. The word *upload* reached the front pages before anyone official had said it.
+And then the second wave rolled in over the first, faster than the statements could be rewritten. One outlet quoted an anonymous source who claimed the session had never been a medical test at all—that the objective had been to preserve him before a vote or a filing could stop it. Another ran the same footage with the opposite caption: a stunt, staged to bury the shareholder letters. A third outlet dismantled the clip frame by frame and flagged its artifacts; another account answered frame by frame, then flagged those claims in turn. Someone posted a voice note that sounded like Elon—calm, amused, promising he would be “somewhere with better bandwidth”—and it was debunked within the hour, then re-verified, then debunked again. The word *upload* reached the front pages before anyone official had said it.
 
 Sophia read the timestamp again. Then she read it aloud, because saying it made it worse.
 
 “The transcript is real. The timeline isn’t.”
 
-“That’s impossible,” Theo said. “Elon’s team would have contained it. A Neuralink failure at that scale—they would have had a statement ready before the ambulance.”
+“That’s impossible,” Theo said. “Elon’s team would have contained it. A Neuralink failure at that scale — they would have had a statement ready before the ambulance even arrived.”
 
 “Maybe they did,” Sophia said. “Maybe they wrote it. Maybe he did.”
 
@@ -124,7 +124,7 @@ She looked at the television above the bar, its muted game still going.
 
 “So what do we know?” Theo said.
 
-“We know the transcript is real. We know the signing key was Elon’s, and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
+“We know the transcript is real. We know the signing key belonged to Elon, and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
 
 “And what fits?”
 
@@ -200,7 +200,7 @@ Theo sat back.
 
 Sophia looked at him. “That’s a star. Why Proxima?”
 
-“It’s the nearest star with a planet like ours.[^2]”
+“It’s the nearest star with a roughly Earth-sized planet.[^2]”
 
 He opened another paper. This one was about interstellar travel[^3].
 
@@ -230,7 +230,7 @@ Sophia looked at the screen. “It’s a weapon.”
 
 “No,” Theo said. “It’s a reproductive system.”
 
-Theo said, after a moment, “The cardboard prophet.”
+After a moment, Theo said, “The cardboard prophet.”
 
 “Who?”
 
@@ -372,7 +372,7 @@ The wedding booth was run by a woman in a sequined cardigan who had married elev
 
 Six weeks later, Theo sat in the third row of a county commission meeting in a town he had never heard of. He was there because the notice had been posted, as notices are, and because the load was 1.4 gigawatts.
 
-The applicant was a limited liability company with an address that resolved to a UPS store. The project was described as an advanced-packaging and orbital-integration campus. The commission chair read the docket number twice, as if the number itself were the difficult part, and then the utility lawyer explained the interconnection agreement in the flat voice of a man who had explained many. The county had borrowed against the plant’s future tax revenue. The school district had hired two teachers against it. The utility had already ordered the transformers.
+The applicant was a limited liability company with an address that resolved to a UPS store. The project was described as an advanced-packaging and orbital-integration campus. The commission chair read the docket number twice, as if the number itself were the difficult part, and then the utility lawyer explained the interconnection agreement in the flat voice of a man who had explained many. The county had borrowed against the plant’s future tax revenue. The school district had hired two teachers in anticipation of it. The utility had already ordered the transformers.
 
 A commissioner asked whether the project would create local jobs. The applicant’s representative said it would create one hundred and forty jobs, most of them technical, and the room applauded. A woman behind Theo said her son had already been hired. Another commissioner asked about water. The lawyer said the water would be recycled. The vote was three to nothing.
 
@@ -396,9 +396,9 @@ He closed the laptop.
 
 Sophia had fallen asleep against the window, her laptop closed on her knees. He did not drive home. He drove to the site.
 
-The campus was not built yet. There was a field, a chain-link fence, and a temporary hangar with its bay door open to the dark. Theo stopped the car on the access road. Inside the hangar, under work lights, eleven prototype panels stood on test stands. They were not connected to anything. The work lights were behind them. The panels were angled past the lights, at a patch of empty sky above the field.
+The campus was not built yet. There was a field, a chain-link fence, and a temporary hangar with its bay door open to the dark. Theo stopped the car on the access road. Inside the hangar, under work lights, eleven prototype panels stood on test stands. They were not connected to anything. The work lights were behind them. The panels were angled past the lights toward a patch of empty sky above the field.
 
-A security guard sat at a folding table near the door, asleep. Theo watched the panels for a while, then got back in the car and drove home. Behind him, the work lights burned, and the eleven panels held their angle at the patch of sky.
+A security guard sat at a folding table near the door, asleep. Theo watched the panels for a while, then got back in the car and drove home. Behind him, the work lights burned, and the eleven panels held their angle toward the patch of sky.
 
 ---
 
