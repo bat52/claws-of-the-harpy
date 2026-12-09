@@ -5,7 +5,7 @@
 
 Theo had been awake for twenty minutes, trying not to move. Sophia’s head was on his shoulder, her breath warm through the cotton of his shirt, one hand curled loose against his chest. His left arm had gone numb somewhere around the elbow. He did not want to wake her by rescuing it.
 
-The apartment was doing its early morning impressions of itself: the refrigerator clicking on, a bus sighing at the corner, the radiator ticking as it cooled. On the coffee table, two glasses held the last inch of wine and a paperback lay face-down with its spine cracked. Her phone, face-up beside the glasses, lit every few seconds with a notification she had stopped bothering to turn over.
+The apartment was doing its early morning impressions of itself: the refrigerator clicking on, a bus sighing at the corner, the radiator ticking as it cooled. On the coffee table, two glasses held the last inch of wine and a paperback lay face-down with its spine cracked. Her phone, face-up beside the glasses, lit every few seconds with notifications she had stopped bothering to check.
 
 He looked at the ceiling. He was happy but afraid he did not deserve it.
 
@@ -31,7 +31,7 @@ She turned her head just enough to look at him. “The ouroboros. That’s what 
 
 Theo waited.
 
-“The tattooist gave me half price. He’d just made the same one. I was drunk and I thought that was fate.” She said it lightly, but her hand had come up to cover the tattoo, and she moved it away again as if she had caught herself.
+“The tattooist gave me half price. He’d just made the same one. I was drunk and I thought that was fate.” She said it lightly, but her hand rose to cover the tattoo. She lowered it again, as if she had caught herself.
 
 “What was the bet?”
 
@@ -51,7 +51,7 @@ He leaned in and bit her shoulder gently, vampire-style. She shrieked and swatte
 
 Her phone lit again. She reached for it, read something, and turned the screen face-down on the table. A gesture quick and practiced.
 
-“At least a little,” she said, quieter.
+“At least a little,” she said more quietly.
 
 Theo’s mouth was still near her shoulder, but he pulled back.
 
