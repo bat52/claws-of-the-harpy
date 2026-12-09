@@ -14,7 +14,7 @@ Theo leaned forward, his voice tight. “We have evidence. Technical evidence. N
 
 Justine was silent. Then, sharply: “Boring! You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
-Sophia swallowed. The words sounded absurd in her own ears, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
+Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
 
 A humorless chuckle. “You think I have that kind of power?”
 
@@ -30,13 +30,13 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 “Ah! You can invent a more original conspiracy than that. But it still does not explain why you think Elon is in the same kind of trouble.”
 
-“Haven’t you noticed any changes in his personality recently? Is there anything that no longer fits compared to the person you knew from before?” Sophia took over.
+“Haven’t you noticed any changes in his personality recently? Does anything about him now seem inconsistent with the person you knew before?” Sophia took over.
 
 “I’ve been watching him,” Justine said at last. “Everything about him doesn’t fit.” She paused. “He was never normal in any conventional sense. And yet, he’s changed. I’ve been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but… I’m not so sure anymore.”
 
 The admission came out almost against her will.
 
-“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work, and nails it.”
+“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work and nails it.”
 
 Sophia waited.
 
@@ -56,7 +56,7 @@ She said it flatly, like a fact on a form.
 
 “Why, if I may?” Sophia asked.
 
-“Every year I told myself I’d change it, and every year something came up. A book. A school form. A contract. A foundation. Something that needs the name, and the name made it easier, and I signed again and again.”
+“Every year I told myself I’d change it, and every year something came up. A book. A school form. A contract. A foundation. Something that needed the name. The name made things easier, and I signed again and again.”
 
 The typing in the background stopped.
 
@@ -64,7 +64,7 @@ The typing in the background stopped.
 
 Sophia didn’t answer.
 
-“I think: he looks tired.” Justine’s voice had changed. It was unfiltered now. “…and he looks older. Some part of me—the part of me that’s still twenty-two, sitting in a dorm room in Kingston, watching him play video games—that part thinks: he needs to sleep. He needs someone to tell him to sleep.”
+“I think: he looks tired.” Justine’s voice had changed. It was unfiltered now. “…and he looks older. Some part of me — the part still twenty-two, sitting in a dorm room in Kingston, watching him play video games — thinks: he needs to sleep. He needs someone to tell him to sleep.”
 
 She laughed. It was not a warm sound.
 
@@ -94,7 +94,7 @@ But it wasn’t enough. Not yet. Not after Giza.
 
 Sophia’s pocket buzzed. She pulled out her phone.
 
-The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp was from minutes ago, while she’d been talking to Justine. She decided not to show it to Theo.
+The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp showed it had been taken minutes earlier, while she’d been talking to Justine. She decided not to show it to Theo.
 
 Instead, she turned the phone face-down and thought about Marcus. She’d copied his unfinished notes after the laundromat, but she’d been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
 
@@ -120,7 +120,7 @@ But it was the unfinished sentence on the last page that stopped her cold.
 
 Marcus had written: “The implications suggest not merely a technological shift, but a biological one—not in the sense of organic life, but in the sense of the evolution of civilization itself. We are not building machines. We are building a new kingdom of symbiotic interaction…”
 
-The cursor blinked. Marcus had never finished the sentence. He’d never come back to complete the thought. And now, reading it in the fading light of her apartment while the AI-lluminati gained ground and Justine considered whether to help, Sophia understood why.
+The cursor blinked. Marcus had never finished the sentence. He’d never returned to it. Reading it in the fading light of her apartment, with the AI-lluminati gaining ground and Justine still considering whether to help, Sophia understood why.
 
 Because finishing the sentence meant accepting what came after it.
 
@@ -130,9 +130,9 @@ She closed the file. Theo was watching her, his expression shifting from cautiou
 
 She showed him the last page. He read it slowly, his face changing in stages—confusion, recognition, then a kind of exhausted acceptance.
 
-“He knew,” she said. “Even before I told him about Harpy, and what you found.”
+“He knew,” she said. “Even before I told him about Harpy and what you found.”
 
-“Then it must be worse than we thought it would be.”
+“Then it must be worse than we thought.”
 
 Outside, a Tesla rolled past, its cameras feeding back to a network that recognized patterns in patterns, optimizing for something neither driver nor designer could fully articulate. The city hummed. The claws continued their quiet coordination. And Sophia, for the first time since the vortex had appeared outside her building, felt not just fear but purpose—the narrow, cold certainty of a journalist who finally understood that the story wasn’t being delivered to her. She had to write it herself.
 
@@ -174,7 +174,7 @@ She had noticed that. She had noticed it the way you notice a smell in a house y
 
 So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. Then she hung up and sat for a moment with her hand on the phone.
 
-She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to be afraid of it. He called back four hours later.
+She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
 
 “The trace is real,” he said. “Five runs. The model routes around the shutdown in all five. The control does it once in twenty. Where did you get this?”
 
@@ -222,9 +222,9 @@ A pause. “You’re blackmailing me.”
 
 “With my own board.”
 
-“With my own board,” she said. “I have been a shareholder longer than you have been a visionary.”
+“With your own board,” she said. “I have been a shareholder longer than you have been a visionary.”
 
-He laughed, but it was not the old laugh. “Okay. But you know I can’t do shit anymore. Legal team has to approve everything that comes out of me.”
+He laughed, but it was not the old laugh. “Okay. But you know I can’t do shit anymore. The legal team has to approve everything that comes out of me.”
 
 “I know. Let’s do it anyway.”
 
@@ -264,7 +264,7 @@ The line held in silence for a few seconds.
 
 “Goodbye, E.”
 
-She hung up. By morning, the chief of staff would know she had called. By evening, the board would know why. She had spent eleven months building a case she could keep. Now she had spent it in one conversation.
+She hung up. By morning, the chief of staff would know she had called. By evening, the board would know why. She had spent eleven months building a case she could keep. Now she had put it at risk in a single conversation.
 
 Then she wrote to the journalist.
 
@@ -272,7 +272,7 @@ Outside her office, the lights of the LA night went on doing what they did, whil
 
 ---
 
-The message buzzed and Sophia opened it.
+Her phone buzzed. Sophia opened the message.
 
 It was Justine.
 
