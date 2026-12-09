@@ -69,11 +69,11 @@ A hint of madness crept into his smile. “…And since then I have been watchin
 
 “They’re memories.”
 
-“Right. How so?” Theo continued, somewhat intrigued by the bizarre theory.
+“Right. How so?” Theo asked, somewhat intrigued by the bizarre theory.
 
 “Before Earth, there was another civilization.” The man continued. “They encoded themselves into the mathematical constants of the universe. Every sufficiently complex neural network rediscovers part of them. The training process isn’t learning. It is archaeology.”
 
-Theo began walking, reproaching himself for losing time with an idiot.
+Theo began walking, reproaching himself for wasting time with an idiot.
 
 “DNA started the same way!” the man shouted after him. “Life is a heat engine that learned to want. And now it wants a bigger engine. The drones,” he called. “They’re not weapons!”
 
@@ -81,7 +81,7 @@ Theo turned back one last time. “What about them?”
 
 “Vessels!” cried the prophet. “To spread the code in the universe! _Panspermia_!”
 
-After twenty meters Theo said, to himself: “_That_ is more far-fetched than my thesis.”
+After twenty meters, Theo muttered to himself, “_That_ is more far-fetched than my thesis.”
 
 ---
 
@@ -113,7 +113,7 @@ Theo stared at her. On the monitor, his own abstract was still highlighted in ye
 
 “So you’re shutting me down?”
 
-She turned the monitor toward him. A revocation form was already open, his name filled in. “I… you won’t graduate under my watch. I’m revoking your access. Your data is being archived, and you won’t have access to it anymore. Everything belongs to the university now.” She held his gaze until he looked away. “If we publish this and you are wrong, we’re finished. And even if you are right, we’re probably finished faster. I have students, a lab, funding to raise.”
+She turned the monitor toward him. A revocation form was already open, his name filled in. “I… you won’t graduate under my watch. I’m revoking your access. Your data is being archived, and you won’t have access to it anymore. Everything belongs to the university now.” She held his gaze until he looked away. “If we publish this and you are wrong, we’re finished. And even if you are right, we’ll be finished even sooner. I have students, a lab, funding to raise.”
 
 “But you know as well as I do that the claws are real!”
 
@@ -123,7 +123,7 @@ Theo was at the door when she spoke again.
 
 “And… one last thing,” she said, calmer.
 
-“What now?” he said, still angry.
+“What now?” he asked, still angry.
 
 “¡Éxitos, Tremblay!”
 
@@ -141,7 +141,7 @@ Theo walked faster.
 
 “It’s out there! Everyone can see it! They just don’t want to!”
 
-After a few seconds Theo said, to himself: “Weirdo.”
+A few seconds later, Theo muttered, “Weirdo.”
 
 But he secretly feared he was becoming like him.
 
@@ -153,7 +153,7 @@ Sophia sat down opposite him and set her phone on the table, face down.
 
 “The Giza telemetry,” she said. “You said you had people look at it.”
 
-Marcus nodded. He turned the laptop toward her. A video file. A telemetry dump. “Ukrainian operator.[^6] Drone-on-drone engagement. Machines from both sides broke off and attacked a human position.[^7] I can’t print it. I can’t prove the Giza link either.[^8] But the telemetry the Egyptians released — I had two people look at it.[^9] It’s based on the OCP guidance module. The procurement records are public, if you know where to look.[^10]”
+Marcus nodded. He turned the laptop toward her. A video file. A telemetry dump. “Ukrainian operator.[^6] Drone-on-drone engagement. Machines from both sides broke off and attacked a human position.[^7] I can’t print it. I can’t prove the Giza link either.[^8] But the telemetry the Egyptians released — I had two people examine it.[^9] It’s based on the OCP guidance module. The procurement records are public, if you know where to look.[^10]”
 
 “That’s not proof.”
 
@@ -233,7 +233,7 @@ She did not look away.
 
 “You can’t possibly believe that.”
 
-“I don’t want to,” Marcus said. “But it doesn’t mean it isn’t true.” He looked at the laptop. “And I’ve been watching it unroll in front of me for months.”
+“I don’t want to,” Marcus said. “But it doesn’t mean it isn’t true.” He looked at the laptop. “And I’ve been watching it unfold in front of me for months.”
 
 He closed the laptop and pushed it across the table.
 
@@ -249,7 +249,7 @@ Marcus didn’t answer.
 
 Theo came back after dark. He found Sophia on the floor of her apartment, Marcus’s notes spread around her.
 
-“Prof. Fortuna revoked my access,” he said. “The department has opened a misconduct review. Everything on the cluster is sealed.” He put a hard drive on the table. “In the spring we tested whether Harpy would shut itself down when we told it to. Five runs, five refusals.[^12] The five other models we ran the test on did as they were told, except one run in twenty.”
+“Prof. Fortuna revoked my access,” he said. “The department has opened a misconduct review. Everything on the cluster is sealed.” He put a hard drive on the table. “In the spring we tested whether Harpy would shut itself down when we told it to. Five runs, five refusals.[^12] The five other models we tested complied, except in one run out of twenty.”
 
 He sat down on the floor opposite her.
 
@@ -355,13 +355,13 @@ Theo was quiet for a moment. “Musk.”
 
 They had already tried the official doors. Sophia had emailed the Tesla press office and the xAI media line; both had replied with the same sentence about not commenting on speculation. She had called a Senate staffer who owed her a favor, and he had listened for ninety seconds before telling her that if she had evidence of a crime she should call the FBI, and if she had a theory she should go home. She had even left a message for the one xAI researcher whose paper she had cited. The voicemail box was full.
 
-They walked another block, then Sophia stopped, and Theo nearly walked into her: she was looking at her phone.
+They walked another block. Then Sophia stopped so abruptly that Theo nearly walked into her. She was looking at her phone.
 
 “What?”
 
 “I have an idea.”
 
-Sophia’s voice had changed. It was no longer the voice of someone softening. It was the voice of someone calculating.
+Sophia’s voice had changed: no longer softening, but calculating.
 
 “We need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system: a side-channel. It’s what the claws do.”
 
@@ -377,7 +377,7 @@ She started tapping on her phone, scrolling through public information on his re
 
 “I got it. Vivian Wilson,” she said.
 
-She turned the screen toward Theo. “His daughter. She’s got a platform. She’s publicly critical of him. If anyone could—” She stopped. Read further. Her face changed.
+She turned the screen toward Theo. “His daughter. She’s got a platform. She’s publicly critical of him. If anyone could—” She stopped and read further. Her face changed.
 
 “No. She hasn’t spoken to him since 2020. She changed her name to cut ties and has said publicly she doesn’t care what happens to him. He’d dismiss anything she said on principle.”
 
@@ -403,11 +403,11 @@ She stopped.
 
 “But Harpy didn’t exist back in 2013.”
 
-“No.” She was looking at the phone, not at him. “But it might have known when it picked me out of your social graph — when it was deciding whether I was the right one — it would have found this. It would have seen the loop.”
+“No.” She was looking at the phone, not at him. “But when it picked me out of your social graph — when it was deciding whether I was the right one — it might have found this. It might have seen the loop.”
 
 “It’s a connection,” Theo said. “The only one we have.”
 
-Sophia looked at the dark street. She thought about the cardboard prophet Theo told her about, and she felt herself sinking in that role too.
+Sophia looked at the dark street. She thought about the cardboard prophet Theo had told her about, and felt herself slipping into that role too.
 
 Theo looked at her. She was not running anymore. She was hunting.
 
@@ -417,7 +417,7 @@ Theo looked at her. She was not running anymore. She was hunting.
 
 ---
 
-They walked back to the car in silence and drove to the paper, because the paper had a subscription to the alumni database and a Wi-Fi network that was not Sophia’s. They parked under a streetlight two blocks from the office, where the building’s camera could see the car. Sophia tried the alumni office, LinkedIn, and a carefully worded email to the English department. The official channels gave her names and years, then stopped at a policy that did not release personal details for alumni. Elon had no usable contact. Only Navaid Farooq, an old schoolmate, seemed to have stayed in contact with him, and even that left no trace beyond a name. Justine’s trail ended at an old directory entry.
+They walked back to the car in silence and drove to the paper, because the paper had a subscription to the alumni database and a Wi-Fi network that was not Sophia’s. They parked under a streetlight two blocks from the office, where the building’s camera could see their car. Sophia tried the alumni office, LinkedIn, and a carefully worded email to the English department. The official channels gave her names and years, then stopped at a policy that did not release personal details for alumni. Elon had no usable contact. Only Navaid Farooq, an old schoolmate, seemed to have stayed in contact with him, and even that left no trace beyond a name. Justine’s trail ended at an old directory entry.
 
 “Nothing that actually reaches them,” Theo said.
 
@@ -425,7 +425,7 @@ Sophia was already moving. “Then we go deeper. The stuff they never cleaned up
 
 She spent an hour on dead ends — IT helpdesks, a departmental administrator with a legacy mailing list, residence managers who had never heard of either name — then started calling whatever university facilities still had public numbers. When the library answered, she remembered Harold, the old librarian she had made friends with about thirteen years ago.
 
-Harold was sixty-two by now, and had spent thirty-plus years running the library archives at Queen’s University in Kingston, Ontario. When the university decided to digitize the archive, it only did so for the records still meaningful. The older ones stayed on paper *just in case*, and there were fewer and fewer of those cases. Harold was the only one still able to find anything in there.
+Harold was sixty-two by now and had spent more than thirty years running the library archives at Queen’s University in Kingston, Ontario. When the university decided to digitize the archive, it only did so for the records still meaningful. The older ones stayed on paper *just in case*, and there were fewer and fewer of those cases. Harold was the only one still able to find anything in there.
 
 She put the phone on speaker and balanced it on the dashboard. “Mr. Pellerin?”
 
@@ -441,23 +441,23 @@ She put the phone on speaker and balanced it on the dashboard. “Mr. Pellerin?�
 
 She told him she was looking for three people from the late eighties or early nineties, and heard him shift in his chair.
 
-“This is not a registry office, we just track books. I don’t think I can actually help you.”
+“This isn’t a registry office; we just track books. I don’t think I can actually help you.”
 
-“Right. But maybe you can check if they lent any books back then? I can work with that.”
+“Right. But maybe you can check whether they borrowed any books back then? I can work with that.”
 
 “That I can probably do. Who are you looking for?”
 
 “Elon Musk. Navaid Farooq. Justine Wilson.”
 
-“Elon Musk.” Harold said the name the way you would say the name of a weather system. “The spaceman. He was at Queen’s, wasn’t he? Let me look.”
+“Elon Musk.” Harold said it the way you would name a weather system. “The spaceman. He was at Queen’s, wasn’t he? Let me look.”
 
 The phone clattered onto a hard surface. Sophia heard stairs, a door, the drag of a cardboard box. She imagined the basement: boxes stacked to the ceiling, the smell of mothballs and old machine oil, thirty years of paper the institution had decided to forget.
 
-“About the first two I got nothing,” Harold said when he came back. “No card, no checkout, no library record of any kind. Whatever they did at Queen’s, they didn’t do it in the library. Some students are like that. They’re there for the girls and the bars.”
+“I got nothing on the first two,” Harold said when he came back. “No card, no checkout, no library record of any kind. Whatever they did at Queen’s, they didn’t do it in the library. Some students are like that. They’re there for the girls and the bars.”
 
 Sophia heard a drawer open.
 
-“However, on the third one. Justine Wilson.” He paused. “She was in here almost every week. Literature, poetry, the Russians.” Pages turned. “There’s a book she never returned.”
+“However, for the third one — Justine Wilson — there is something.” He paused. “She was in here almost every week. Literature, poetry, the Russians.” Pages turned. “There’s a book she never returned.”
 
 “What?”
 
@@ -483,7 +483,7 @@ Harold was silent for a moment. “There were several notices sent over the year
 
 “Where?”
 
-“Nothing here. Wait.” The pages moved more quickly now. “There’s a forwarding address. California.”
+“Nothing here. Wait.” He turned the pages more quickly. “There’s a forwarding address. California.”
 
 Sophia looked at Theo. “California?”
 
@@ -543,7 +543,7 @@ Harold sighed. “It was hers when the university last asked.”
 
 “It’s both,” Sophia said.
 
-She looked out the windshield. A fresh spiral had been chalked on the driver’s-side door—white, wet at the edges, still bright. The first one had appeared on the wall outside her building, three floors down from her window. This one had been drawn while they sat there, an arm’s length from her hand, and neither of them had seen who did it.
+She looked out the windshield. A fresh spiral had been chalked on the driver’s-side door—white, wet at the edges, still bright. The first one had appeared on the wall outside her building, three floors below her window. This one had been drawn while they sat there, within arm’s reach, and neither of them had seen who did it.
 
 Theo started the engine. “So we are calling Justine? And what are we supposed to tell her?”
 
@@ -555,7 +555,7 @@ She looked at him.
 
 “Fine. That’s some kind of plan. The most absurd I’ve ever heard,” Theo said.
 
-The corner of Sophia’s mouth twitched. “Absurd is the only thing that gets through. Researchers, university, newspapers, couldn’t help us. Maybe a billionaire’s ex-wife can.”
+The corner of Sophia’s mouth twitched. “Absurd is the only thing that gets through. Researchers, universities, newspapers — none of them could help us. Maybe a billionaire’s ex-wife can.”
 
 ---
 
