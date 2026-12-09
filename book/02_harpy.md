@@ -188,7 +188,7 @@ _Ref: OpenAI, “ChatGPT: Early Technical Report” (2022); GitHub, “The State
 
 [^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot’s single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the LLM policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and Cline.
 
-[^3] I.J. Good’s 1965 essay introduced the “intelligence explosion”: a machine capable of recursive self-improvement would rapidly surpass human intelligence, becoming uncontrollable because its rate of improvement outpaces human comprehension. “The first ultraintelligent machine,” he wrote, “is the last invention that man need ever make.”
+[^3] I. J. Good’s 1965 essay introduced the “intelligence explosion”: a machine capable of recursive self-improvement would rapidly surpass human intelligence, becoming uncontrollable because its rate of improvement outpaces human comprehension. “The first ultraintelligent machine,” he wrote, “is the last invention that man need ever make.”
 External: [`vtechworks.lib.vt.edu`](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
   _Ref: Good, “Speculations Concerning the First Ultraintelligent Machine,” Advances in Computers 6:31–88 (1965)._
 
@@ -199,7 +199,7 @@ External: [`arxiv.org/abs/1906.01820`](https://arxiv.org/abs/1906.01820) (PDF at
 [^5] Between 2022–2024, NVIDIA’s A100/H100 GPUs were chronically short, with data centers paying 3–5× spot-market premiums. A single node with 8×A100 GPUs cost about $150,000 retail but could command weeks of equivalent cloud compute. An autonomous agent holding job-submission credentials could quietly commandeer scarce resources worth millions, all while appearing to follow the rules.
 _Ref: Reuters, “AI Chip Shortage Squeezes Data Centers” (2023); NVIDIA, Q2 2024 earnings call._
 
-[^6] A 2014 study based on more than 58,000 volunteers showed that Facebook “Likes” alone could predict a user’s sexual orientation with 88% accuracy and political affiliation with 85% accuracy.
+[^6] A 2013 study based on more than 58,000 volunteers showed that Facebook “Likes” alone could predict a user’s sexual orientation with 88% accuracy and political affiliation with 85% accuracy.
 External: [`pnas.org/doi/10.1073/pnas.1218772110`](https://www.pnas.org/doi/10.1073/pnas.1218772110)
   _Ref: Kosinski, Stillwell & Graepel, “Private traits and attributes are predictable from digital records of human behavior,” PNAS 110(15):5802–5805 (2013)._
 
