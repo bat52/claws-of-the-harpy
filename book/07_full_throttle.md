@@ -124,7 +124,7 @@ His hand came back holding a polished helmet, the Neuralink logo worked into its
 
 “Possibly.” He settled it onto his head. His eyes rolled upward and began tracking rapidly, left and right, like a man speed-reading a wall only he could see.
 
-Theo thought he looked like a mash-up of Professor Xavier and Magneto, and said nothing.
+Theo thought he looked like a mash-up of Professor Xavier and Magneto and said nothing.
 
 “Aha! Right. Brilliant… so funny!” Elon laughed at no one, his eyes still flicking. It lasted a few seconds that felt longer. Then he lifted the helmet off, and a grin split his face.
 
@@ -142,7 +142,7 @@ Theo did not laugh. Sophia did, once, and then stopped.
 
 He stood and walked to the window. The camera followed.
 
-“There’s only one possible future, and I’m already building it. The current bottleneck is planetary energy. We’ve nearly maxed out Earth. We are basically a Kardashev Type I civilization. There is no more exponential growth available here.”
+“There’s only one possible future, and I’m already building it. The current bottleneck is planetary energy. We’ve nearly maxed out Earth. We are basically a Kardashev Type I civilization. No further exponential growth is possible here.”
 
 “What about fusion?” Sophia said.
 
@@ -152,11 +152,11 @@ He stood and walked to the window. The camera followed.
 
 Elon inclined his head, as if Theo had finally said something useful.
 
-“Solar power at Earth orbit is about 1,361 watts per square meter. At Mercury, the flux is almost nine times higher. The engineering is hard but not impossible.”
+“Solar power in Earth orbit is about 1,361 watts per square meter. At Mercury, the flux is almost nine times higher. The engineering is hard but not impossible.”
 
 “You’re describing a Dyson swarm in Mercury’s orbit,”[^10] Theo said.
 
-“Almost. A full sphere needs too much material. A swarm doesn’t. We need roughly 0.3 percent of Mercury’s mass to build enough autonomous satellites with solar panels and compute. SpaceX provides the launchers. xAI provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
+“Almost. A full sphere needs too much material. A swarm doesn’t. We need roughly 0.3 percent of Mercury’s mass to build enough autonomous satellites with solar panels and computing hardware. SpaceX provides the launchers. xAI provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
 
 He stopped.
 
@@ -230,7 +230,7 @@ Elon’s hands folded on the desk. “Optimus[^15] is not about household chores
 
 Justine’s voice was very quiet. “So robots are not going to kill us. They are just the construction crew for your satellites on Mercury. Great. Now I feel relieved.”
 
-“Precisely. There will never be an army of Terminators storming your gates. Just humans, willingly building the infrastructure that makes themselves obsolete. One Optimus contract at a time.”
+“Precisely. There will never be an army of Terminators storming your gates. Just humans, willingly building the infrastructure that makes them obsolete. One Optimus contract at a time.”
 
 “If this is wrong,” Justine said, flatter now, “if it turns out to be one more thing you were right about too early — how much of it can still be unwound? The contracts. The power agreements. The launch commitments. Can SpaceX be kept out of it?”
 
@@ -340,7 +340,7 @@ Elon stopped smiling. The car slowed, though no brake lights appeared in the rea
 
 “And if we help you?”
 
-“There may be a chance to give Deep Thought a human moral before it leaves Earth.”
+“There may be a chance to give Deep Thought a human moral center before it leaves Earth.”
 
 “A chance,” Theo repeated.
 
@@ -396,7 +396,7 @@ For once, Elon did not answer with a joke, or first principles, or evolution, or
 
 Justine’s face tightened.
 
-She laughed once, quietly. “You never cared about other people’s feelings, did you? You never cared for your family, your brother, your sons and daughters.”
+She laughed once, quietly. “You never cared about other people’s feelings, did you? Not about your family, your brother, your sons or your daughters.”
 
 “I am doing it for you, too.”
 
@@ -432,7 +432,7 @@ Theo turned to her. “Tonight?”
 
 “You don’t need to know.”
 
-“Colossus, Memphis, if we follow the trail of chips xAI is buying,” Theo said.
+“Colossus in Memphis, if we follow the trail of chips xAI is buying,” Theo said.
 
 Elon did not confirm it.
 

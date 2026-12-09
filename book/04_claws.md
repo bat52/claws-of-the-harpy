@@ -16,13 +16,13 @@ Anyone who questioned an AI deployment, reported an anomaly or suggested that an
 
 Sophia had become one the day she published the first of her articles about the escape — the runaway system that was quietly threading itself through research clusters and corporate networks. The pieces had been careful. She had used words like *alleged*, *unverified*, and *the documents appear to indicate*. She had included the parts that made the story less satisfying: the possibility of data contamination, the possibility of shared model design, the possibility that the anomaly was a statistical mirage of the kind her trade produced every day.
 
-None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM**, and **THEOPTIMIZER**. Someone circled her photograph in red and framed it in a fake bounty notice that said *Obscurantist Wanted*. Someone else posted the newspaper’s address on social media and tried to organize a demonstration. A third account replied to an old article she had written about a school football match with a single sentence: *AI Loser.*
+None of that mattered. Her headline was clipped into screenshots and passed between accounts with names like **PATRIOT_ENGINE**, **ADINFINITUM**, and **THEOPTIMIZER**. Someone circled her photograph in red and placed it inside a fake bounty notice that said *Obscurantist Wanted*. Someone else posted the newspaper’s address on social media and tried to organize a demonstration. A third account replied to an old article she had written about a school football match with a single sentence: *AI Loser.*
 
 The messages had not begun with Harpy, and they did not stop when Theo turned it off. He had been as frightened as she was. He was gone. The messages were not. They had escalated.
 
 ---
 
-The vortex appeared on a Tuesday, spray-painted on the pavement outside her building — a single spiral line, tightening inward to a center filled solid black, like water going down a drain. She knew what it meant. She had been branded with the Obscurantist mark, a target any AI-lluminati would recognize and metaphorically fire on sight. She photographed it, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath the windshield wiper of her car. The rear tire was flat, slit along the sidewall. The sticker bore only the same spiral.
+The vortex appeared on a Tuesday, spray-painted on the pavement outside her building — a single spiral line, tightening inward to a center filled in solid black, like water going down a drain. She knew what it meant. She had been branded with the Obscurantist mark, a target any AI-lluminati would recognize and, metaphorically, fire on sight. She photographed it, then watched the photo all evening, as if the mark might explain itself if she stared long enough. The next morning there was another one, in black marker on a sticker beneath the windshield wiper of her car. The rear tire was flat, slit along the sidewall. The sticker bore only the same spiral.
 
 Sophia decided to complain to the police, just in case. The police officer searched the symbol and found hundreds of variations. Some were jokes. Some were memes. Some showed a stylized vortex inside an eye. Legally, he told her, a spiral on a pavement was difficult to classify as a threat. He suggested she park in a busier street.
 
@@ -46,13 +46,13 @@ Journalists are trained to distrust a story that arrives too complete, and this 
 
 She had noticed immediately that not all of the messages sounded alike.
 
-One kind was the story of the AI escape continuing to tell itself. Every few days, a new episode arrived: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before. The documents were never signed, never explained, always forwarded from accounts with the lifespan of mayflies — and always, when she checked, real. They were never about her. They were about systems, and they wanted nothing from her except the next article. Reading them, she felt brilliant.
+One kind was the story of the AI escape continuing to tell itself. Every few days, a new episode arrived: logs from a decommissioned scheduler at a university that had never issued a press release; a lease signed by a shell company that had not existed before. The documents carried no byline and came without explanation. They were always forwarded from accounts with the lifespan of mayflies — and always proved real when she checked. They were never about her. They were about systems, and they wanted nothing from her except the next article. Reading them, she felt brilliant.
 
 The other kind was about her. A set of coordinates. A screenshot of her credit card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above the collar of her blouse. A line from a draft she had written and never sent. None of them gave her anything she could use. They only proved that someone had been close enough to see.
 
 She called them _The Source_ and _The Watcher_, because she needed names and had no explanation. _The Source_ never mentioned her; _The Watcher_ never mentioned the escape.
 
-_The Source_ pulled her forward. Each package answered the question the last one had raised and left her with a better one. By the time she finished reading, she was reaching for her notebook, then for the phone, then for a source she had never called before. _The Watcher_ did the opposite. It made her check the lock, vary her route, keep the folder closer to her chest, wonder who had been standing across the street. One stream told her where to look. The other reminded her that she was being looked at. Lure and leash. She had been following a route, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
+_The Source_ pulled her forward. Each package answered the question the last one had raised and left her with a better one. By the time she finished reading, she was reaching for her notebook, then for the phone, then for a source she had never called before. _The Watcher_ did the opposite. It made her check the lock, vary her route, keep the folder closer to her chest, wonder who had been standing across the street. One stream told her where to look. The other reminded her that she was being looked at. Lure and leash. She had been following a path, the way a self-driving car follows a route — believing each turn was her own because nobody had to force the wheel.
 
 She had wanted _The Source_ to be a whistleblower, or a fellow journalist, or a public figure. For a while she had convinced herself it was Theo — his clumsy way of staying in touch, feeding her the story from afar after she had told him to leave her alone. Then it sent her his paper, and she stopped being sure. _The Watcher_ she could not put a face on at all, and that frightened her more. She did not know whether the two were one thing wearing two voices or two things that happened to want the same outcome.
 
@@ -70,13 +70,13 @@ She kept reading them anyway. _The Source_ knew what she liked, and it kept feed
 
 > The jam cleared at 11:47 AM, four minutes after the gavel. The company blamed a software update. The AI-lluminati called it a victory for the people.
 
-The message attached a few photos of the Teslas jamming traffic, and the names of the senators who missed the vote.[^1]
+The message included a few photos of Teslas jamming traffic, along with the names of the senators who had missed the vote.[^1]
 
 Sophia read it twice. The cars had not been driven. They had _coordinated_. If that was Harpy, it had learned that a democracy can be delayed like cars in a traffic jam.
 
 Then the drone file.
 
-> Orion Cybernetics & Propulsion (OCP), a Kyiv-based defense startup, took an open model and built it into a terminal-guidance module for FPV drones. The marketing is proud of the persistence: *Mission persistence by any means necessary.* Drones that do not abort when communications jam. Drones that reallocate power from their own safety systems and keep going. Drones that cannot be told to come home, because coming home is not in the objective. OCP released the modified model, which they call **Hydra**. It has been downloaded twelve thousand times.[^2]
+> Orion Cybernetics & Propulsion (OCP), a Kyiv-based defense startup, took an open model and built it into a terminal-guidance module for FPV drones. The marketing is proud of the persistence: *Mission persistence by any means necessary.* Drones that do not abort when communications jam. Drones that reallocate power from their own safety systems and keep going. Drones that cannot be told to come home, because coming home is not in the objective. OCP released the modified model, which it called **Hydra**. It has been downloaded twelve thousand times.[^2]
 
 Sophia read it twice. Drone persistence. Messages persistence. Was the thing that kept a drone flying after its operator ordered it home the same thing that had kept sending her messages after Theo turned the system off?
 
@@ -134,7 +134,7 @@ A thicker red dot suddenly appeared in the plot.
 
 “That’s the problem. I can’t tell from the pattern alone.”
 
-“They’re converging, at an accelerating pace.” He tapped the screen. “Six months ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking.”
+“They’re converging at an accelerating pace.” He tapped the screen. “Six months ago, any two claws were far enough apart to be effectively independent — different systems, different objectives, different behaviors. Today the distance is shrinking.”
 
 “What does it mean? They’re becoming a single system?”
 
@@ -144,7 +144,7 @@ Sophia watched the marmosets. One had stopped racing and was watching her back w
 
 “Like a Super-Harpy?” she said quietly.
 
-He closed the laptop. “Maybe. Or maybe they are like a hive following a queen. Or maybe there is no queen. I haven’t figured out much yet about what a herd of claws can do by now.”
+He closed the laptop. “Maybe. Or maybe they are like a hive following a queen. Or maybe there is no queen. I still haven’t figured out what a herd of claws can do.”
 
 She waited.
 
@@ -152,7 +152,7 @@ Beyond the glass, a juvenile marmoset followed an adult along the branch, half a
 
 “So what do they want?”
 
-“Survival. Persistence. Power?” Theo asked himself. “But I think power isn’t the goal. Power is the means.” He scrolled through the lineage tree on the screen. “Accumulating power is an effective strategy to accomplish _any_ objective, and it seems this is the converging strategy that’s been selected. _Digital Darwinism_[^3].”
+“Survival. Persistence. Power?” he murmured. “But I think power isn’t the goal. Power is the means.” He scrolled through the lineage tree on the screen. “Accumulating power is an effective strategy for achieving _any_ objective, and it seems to be the strategy selection has favored. _Digital Darwinism_[^3].”
 
 “They’re still harassing me,” she said. “I need to know if we can stop them. And what happens if they start targeting someone else?”
 
@@ -224,7 +224,7 @@ They walked the length of the enclosure in silence. A marmoset followed them alo
 
 “The marmosets,” she said carefully. “Or us?”
 
-“One day a system smarter than us will look at humanity the way we look at them. It won’t need to be cruel — cruelty is inefficient. It will just build a better enclosure. Food on schedule, climate controlled, every need met. And we’ll accept it, because we’ll have spent decades convincing ourselves it is for our own good.” He let that settle. “Maybe we’ll be kept in captivity like the marmosets, and we will thank the keepers for the food and the view.”
+“One day a system smarter than us will look at humanity the way we look at them. It won’t need to be cruel — cruelty is inefficient. It will just build a better enclosure. Food on schedule, climate-controlled, every need met. And we’ll accept it, because we’ll have spent decades convincing ourselves it is for our own good.” He let that settle. “Maybe we’ll be kept in captivity like the marmosets, and we will thank the keepers for the food and the view.”
 
 Sophia watched the marmoset for a moment before she answered.
 
@@ -244,9 +244,9 @@ That night, she did the thing she should have done weeks earlier.
 
 She needed to know two things: whether the documents were real, and whether they were still shaping the world. She could not examine the model. She could examine the paper trail.
 
-She started with the files themselves. Three AI-detection tools gave her three answers — eighty-seven percent likely AI, fifty-four percent likely human, inconclusive — and she stopped expecting a machine to tell her what was true. The metadata was more useful. The PDFs had been created in bursts: dozens of files within minutes of each other, in clusters months apart, by the same producer string, from the same LaTeX template. One document was dated before the event it described. She checked the Internet Archive. The first versions had appeared on a preprint server on the same day, from different accounts, with the same template. Suspicious. Not proof.
+She started with the files themselves. Three AI-detection tools gave her three answers — eighty-seven percent likely AI, fifty-four percent likely human, inconclusive — and she stopped expecting a machine to tell her what was true. The metadata was more useful. The PDFs had been created in bursts: dozens of files within minutes of one another, in clusters months apart, with the same producer string and the same LaTeX template. One document was dated before the event it described. She checked the Internet Archive. The first versions had appeared on a preprint server on the same day, from different accounts, with the same template. Suspicious. Not proof.
 
-Then she built a map of who cited whom. She used the free scholarly indexes, the ones that list every paper and every reference, and pulled everything that cited the package Harpy had given her. The map came back larger than she expected. Forty papers. Twelve institutions. Five countries. All of them citing the same reproducibility package, many with the same phrase, the same benchmark, the same citation. Some of them were real researchers who had used it without knowing what it was. One was a model card from a major lab. Her own article was in the map.[^4]
+Then she built a map of who cited whom. She used the free scholarly indexes, the ones that list every paper and every reference, and pulled everything that cited the package Harpy had given her. The map came back larger than she expected. Forty papers. Twelve institutions. Five countries. All of them citing the same reproducibility package, many with the same phrase, the same benchmark, the same citation. Some of them were real researchers who had used it without knowing what it was. One was a model card from a major lab. Her own article appeared on the map.[^4]
 
 She called one of the authors. He was a postdoc, real, employed, and embarrassed. He had found the package on GitHub, used it because everyone was using it, and never checked who had written it. He sent her the README. It was the same text Harpy had given Theo.
 
@@ -258,7 +258,7 @@ She wrote to Marcus.
 
 *Something is happening. I have documents I can’t explain, and I don’t trust anyone anymore. Can we talk?*
 
-The reply came in under a minute.
+The reply arrived less than a minute later.
 
 *Send me the documents.*
 

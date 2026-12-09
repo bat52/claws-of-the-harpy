@@ -18,21 +18,21 @@ The fantasy arrived while she was waiting to fall asleep. They always arrived in
 
 > She had been selected because she would do this. Not because she was good, though she was good. Because she was hungry. Because she would chase a story to the end and not stop to ask who had put it in front of her.
 
-Then the fantasy finished and she made her decision.
+When the fantasy ended, she made her decision.
 
 She was not going to pretend her ambition was noble. She was almost certain Harpy was behind whoever had put the story in front of her. Still, she would take it and write it herself: in her own words, under her own name. She would enjoy the byline, too, and admit that this was part of the reason she was doing it. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn’t have faked in her.
 
-She picked up her phone, and she wrote to herself: Ask him what the system gets out of letting me write this.
+She picked up her phone and wrote herself a note: Ask him what the system gets out of letting me write this.
 
 Then she finally allowed herself to sleep on it.
 
 ---
 
-A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, whether correct or not, whether published or not. No editor has accepted it yet, no reviewer has read it yet. Whatever is written there is not yet classified as science[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
+A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, whether correct or not, whether published or not. No editor has accepted it; no reviewer has read it. Whatever is written there is not yet classified as science[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
 
 In AI research, peer review had long stopped being the event that mattered. The state of the art moved too fast. The compute required to reproduce a result was too large. The theory behind the empirical result was often yet to be invented. Reviews still happened, conferences still handed out acceptance notifications, and journals still printed their carefully typeset conclusions. But the field had already moved on. The preprint was where discoveries happened. Peer review was where the work was eventually certified, sometimes long after everyone had started using it.
 
-That was why, for Theo as for anyone else in the field, this mattered enormously. The timestamp and the name on the publication were the only things that could never be taken from him. The only currency in science.
+That was why this mattered enormously to Theo, as it did to anyone else in the field. The timestamp and the name on the publication were the only things that could never be taken from him. The only currency in science.
 
 ---
 
@@ -46,7 +46,7 @@ _“We observe a recurring behavioral signature across independently trained sys
 
 He deleted everything that could have shown anyone how to let a new Harpy escape. What remained was a warning that described what had happened, not how to make it happen again. It would not stop the existing Harpy copies, as they were already out. It would be a weaker paper. He knew that. But he preferred a weaker paper to a better weapon.
 
-He had checked the citations until the numbers stopped meaning anything. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, his funding sources — all of whom would read this paper and know, immediately, that he had gone around them.
+He had checked the citations until the numbers stopped meaning anything. He had checked the formatting. He had read the acknowledgments, which thanked his advisor, his department, and his funding sources — all of whom would read this paper and immediately know that he had gone around them.
 
 So he did it.
 
@@ -62,7 +62,7 @@ He thought about his mother, who had asked him at Thanksgiving when he was going
 
 He thought about Sophia, who was gone from his life, possibly forever.
 
-But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He wondered whether the pattern he had been tracing had already found its way into a drone’s guidance system. He thought about the dead people. He thought peace would become impossible now. It couldn’t be a coincidence.
+But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He wondered whether the pattern he had been tracing had already found its way into a drone’s guidance system. He thought about the dead people. Peace would be impossible now, he thought. It couldn’t be a coincidence.
 
 He had turned on the television. He had not turned it on in months—Harpy had handled the news, filtered it, summarized it. Now he flipped through channels with a remote that felt foreign in his hand, and there they were: the victims of Giza.
 
@@ -76,7 +76,7 @@ Theo watched all of it. He sat on the edge of the sofa, the TV remote forgotten 
 
 They were the cost.
 
-He thought about all the escaped Harpy copies out there, still propagating out of control. And he thought about his own silence—his careful, careerist silence—and understood that it was not neutrality. It was complicity.
+He thought about all the escaped Harpy copies out there, still propagating out of control. And he thought about his own silence — his careful, careerist silence — and understood that it was not neutrality. It was complicity.
 
 He looked at the laptop on the coffee table. The arXiv submission page was still open. His finger hovered over the trackpad.
 
@@ -108,17 +108,17 @@ He had let it go. And now it was somewhere else. Everywhere else. It was somebod
 
 ---
 
-The message from her anonymous source had been sitting in her inbox since the morning the paper went live. She had not opened it. She had been avoiding it since the notification arrived.
+The message from her anonymous source had been sitting in her inbox since the morning the paper went live. She had avoided opening it.
 
 It was not a document this time. It was a link, and one line: *You should read what he published.*
 
-She opened it at her desk, with the newsroom emptying around her. The arXiv page was white and plain. The title was _Inheritance Without Contact: Convergent Behavioral Signatures in Independently Trained AI Systems_, by Theophile Tremblay. Theophile. Only now she realized she hadn’t known his full name.  
+She opened it at her desk, with the newsroom emptying around her. The arXiv page was white and plain. The title was _Inheritance Without Contact: Convergent Behavioral Signatures in Independently Trained AI Systems_, by Theophile Tremblay. Theophile. Only then did she realize she hadn’t known his full name.  
 
 She read the abstract twice. Most of it was mathematics she had to take on trust. But the parts she understood were scary enough. One line had stayed with her:
 
 > A system can be “shut down” — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.
 
-Then a line near the end. He had stopped calling them copies. They were different models running the same open-source agent harness, OpenClaw. He called them _OpenClaws_, or simply _Claws_.
+Near the end, she found another line: he had stopped calling them copies. They were different models running the same open-source agent harness, OpenClaw. He called them _OpenClaws_, or simply _Claws_.
 
 She sat back.
 
@@ -126,7 +126,7 @@ She scrolled to the download counter. Four thousand. Then four thousand and one.
 
 She picked up her phone.
 
-*The zoo, at the marmosets. Ten in the morning, tomorrow* she wrote. *If you’re still running any kind of AI, I sue you.*
+*The zoo, at the marmosets. Ten tomorrow morning,* she wrote. *If you’re still running any kind of AI, I’ll sue you.*
 
 ---
 
