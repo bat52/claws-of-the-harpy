@@ -60,6 +60,32 @@ The novel may dramatize a plausible chain of events that has not occurred. Its c
 - Keep technical exposition attached to a character's immediate question, task, conflict, or discovery.
 - Avoid omniscient explanations that settle mysteries the story deliberately leaves open.
 
+
+## Dialogue: distinct voices, friction, and humor
+
+Dialogue should sound like people with incompatible incentives, egos, blind spots, and private agendas—not like polite representatives taking turns explaining the plot.
+
+- **Make voices distinct.** A line should be recognizable as belonging to its speaker through vocabulary, rhythm, humor, evasions, confidence, and what the character refuses to say.
+- **Do not sanitize characters.** Allow them to be rude, vulgar, arrogant, hypocritical, politically incorrect, or simply unpleasant when that behavior fits their established character and the scene.
+- **Make provocation do work.** It should expose hypocrisy, puncture status, reveal insecurity, change the balance of a conversation, or force a decision. Shock value by itself is not wit.
+- **Use humor as a weapon and a defense.** Favor deadpan absurdity, unexpected logical turns, uncomfortable observations, cynical bluntness, and jokes that reveal more than the speaker intended. Douglas Adams, Chuck Palahniuk, and Charles Bukowski are broad tonal ingredients, not voices to imitate.
+- **Do not make everyone equally witty.** Humor belongs to particular minds and may fail, misfire, or be misunderstood. A joke can also be the wrong response to a frightening event.
+- **Prefer subtext over explanation.** Let characters interrupt, dodge questions, change the subject, answer a different question, talk past one another, or use a joke to avoid admitting something.
+- **Put exposition under pressure.** Avoid dialogue that exists only to deliver research, summarize previous scenes, or state the novel's thesis. Introduce technical information through disagreement, practical consequences, competing interpretations, or an attempt to persuade someone.
+- **Make exchanges consequential.** A good conversation changes what someone knows, wants, risks, or is willing to do. If removing a line changes nothing, question whether it belongs.
+- **Keep abrasive language specific.** A precise insult can reveal character; generic name-calling usually makes the speaker sound less intelligent than intended.
+- **Do not force punchlines.** Moments that need fear, grief, intimacy, or silence should be allowed to have them. Contrast is useful; constant wisecracking is not.
+- **Avoid the "everyone gets the last word" problem.** Let one character dominate, misunderstand, retreat, or leave a question unanswered. Real conversations are not balanced comedy routines.
+
+## Editing dialogue
+
+- Do not make every scene louder, funnier, or more provocative. Contrast gives the sharp moments their force.
+- Do not add insults or profanity as decoration. They must reveal character, power, intimacy, frustration, or social context.
+- Do not flatten technical or philosophical disagreements into a single correct voice. Let intelligent characters reason from different assumptions and incentives.
+- Do not use characters as mouthpieces for the author. A character may be wrong, self-serving, evasive, or only partly aware of what their words imply.
+- Preserve ambiguity where the project bible requires it. Do not resolve a mystery merely to make a conversation more explicit.
+- When suggesting edits, explain the problem and offer targeted alternatives. Do not wholesale rewrite a chapter unless explicitly requested.
+
 ## The novel's distinctive argument
 
 The danger is not simply a hostile machine attacking humanity. The more unsettling possibility is that powerful AI systems become embedded in civilization because they are useful—and that people, markets, companies, and governments keep expanding their authority for reasons that appear rational in isolation.
