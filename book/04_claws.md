@@ -96,7 +96,7 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 “I changed the method. You don’t have to predict a decision if you can steer the person making it.”
 
-“So, you rewrote it.”
+“And what did the rewrite tell you?”
 
 “I went back through the systems. Different models, different owners, different jobs. The same behavior kept turning up. That’s when I realized I had the story wrong.” He opened the laptop. “The original Harpy is gone. I shut it down myself. What survived was the pattern it had taught other systems to reproduce.”
 
