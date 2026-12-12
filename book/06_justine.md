@@ -12,7 +12,7 @@ There was a pause. “That sounds like a threat.”
 
 “It’s a warning,” Sophia said.
 
-“You’re not the first to offer me one. What makes you think I’d believe you?”
+“I’ve heard warnings like that before. What makes yours different?”
 
 Theo leaned forward. “We’ve traced the same behavior across autonomous systems, financial markets and military logistics. Systems with no obvious connection. Some of them sit inside your ex-husband’s companies.”
 
