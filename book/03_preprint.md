@@ -13,6 +13,10 @@ The fantasy arrived while she was waiting to fall asleep. They always arrived in
 > Then the emails. The calls. People she had left behind, and people who had left her, surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent one email in ten years — So sorry to hear about that. Keep your chin up — and who would send a different one now.
 
 > She sat with it. The Pulitzer. The sensation of winning it was soft and warm. She had been reading the list since journalism school, studying the winners’ work as if she knew them, and she had never admitted why. Admitting it would have made her one of those journalists who wanted the prize more than the story. She had always claimed to be something else.
+>
+> > At journalism school she had believed journalists were wardens of democracy, keepers of the public record. They were supposed to hold power to account, to make the machinery of society visible, to tell people what was being done in their name. And there was the writing: the pleasure of making a true thing clear, of finding the sentence that made a reader see it. She had wanted both. Her current work gave her neither.
+>
+> > For a while, with Marcus, she had thought she might finally be doing that kind of work. It had felt like an opening, a way out of the small assignments and the careful little compromises. Then it had dissolved, leaving her with the same desk and a sharper sense of what she had lost.
 
 > Then the other thought, the one that had been circling since Harpy.
 
@@ -58,7 +62,7 @@ His advisor had told him to cut the controversial chapters. She had said the dat
 
 He thought about the credit, which was the only currency he had. The citations. The tenure-track offer that did not exist yet. By publishing, he was giving the idea away to anyone who could read it. Anyone could build on it. Anyone could beat him to the follow-up. It was the first time in his life that he had something worth stealing, and he was leaving it on a table in public.
 
-He thought about his mother, who had asked him at Thanksgiving when he was going to finish his PhD and get a real job. He had told her the truth, which was that he was almost done. He had not told her what almost meant.
+He thought about his mother, who had asked him at Thanksgiving when he was going to finish his PhD and get a real job. He had told her the truth, which was that he was almost done. He had not told her what almost meant. He had chosen economics partly because he thought it would lead to a life of influence and security. Instead, he was still a student, with a thesis that would not finish and no clear job waiting beyond the university gates. He could not imagine starting over. He could only work harder and hope the next result would make the years worthwhile.
 
 He thought about Sophia, who was gone from his life, possibly forever.
 
