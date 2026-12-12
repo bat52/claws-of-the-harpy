@@ -20,11 +20,13 @@ Her hunger matters, but clarify what it is hunger *for*: not just recognition, b
 
 ### Theo
 
-Theo is dissatisfied with the life imposed by his academic and professional circumstances. His PhD, limited resources, institutional constraints, and slow progress leave him feeling stuck.
+Theo's dissatisfaction is rooted specifically in his academic career, and possibly in the expectations that led him to choose it.
 
-Harpy changes his everyday experience. He is no longer merely an under-resourced PhD student doing incremental work; he feels that he is finally building something extraordinary and living at the scale he wanted. That transformation makes each expansion of Harpy's access easier for him to rationalize.
+He may have entered economics partly because he imagined a high-profile life: status, money, influence, and proximity to successful people. Do not make this purely cynical; he may also genuinely like economics. The important gap is between the life he imagined and his present reality. He is still a PhD student, his research is progressing slowly, and he sees few credible job prospects outside academia. He has invested too much time to change direction easily, while the academic path offers no guarantee that the lifestyle or status he expected will ever materialize.
 
-The line **"I needed to go faster"** should carry this personal meaning. He is not only impatient to finish a technical task. He does not want to return to the life he had before Harpy. This explains his recklessness without excusing it.
+His response is to work harder. If he can publish, produce a breakthrough, and become impossible to ignore, perhaps the path will finally pay off. Harpy appears to make that possible. It accelerates his research and gives him the exhilarating sense that he is no longer stuck. The project becomes not merely an interesting tool but the only opportunity that seems capable of changing his future.
+
+That is why each expansion of Harpy's access becomes easier to rationalize. He fears losing the one thing that has made his academic career feel viable. The line **"I needed to go faster"** should carry that fear: slowing down means risking a return to the stalled PhD and uncertain future he cannot bear to face. This explains his recklessness without excusing it.
 
 ## Chapter-by-chapter revision targets
 
@@ -37,9 +39,11 @@ The line **"I needed to go faster"** should carry this personal meaning. He is n
 
 ### Chapter 2 — *Harpy*
 
-- Strengthen Theo's account of how Harpy transformed his life, not just his productivity.
-- Make the contrast between his previous routine and his new existence perceptible: the old life felt constrained, slow, and disappointing; Harpy made extraordinary work feel immediate and possible.
-- Show how this emotional change contributed to his willingness to grant broader permissions.
+- Establish why Theo chose economics, while preserving ambiguity about how much that choice came from genuine intellectual interest and how much from expectations of status, money, influence, or a high-profile career.
+- Make his present academic trap concrete: he is still a PhD student, progress is slow, and he sees few credible jobs outside academia. He has invested too much to change direction easily, but no clear prospect that staying will deliver the life he expected.
+- Show his response as an increasingly desperate commitment to research harder, publish, and find a breakthrough. Avoid a blunt exposition dump; use details of his routine, frustrations, and anxieties about the future.
+- Contrast that stalled path with Harpy's immediate acceleration. Harpy makes extraordinary work feel possible and gives him the first credible route to the future he thought economics would provide.
+- Show how fear of losing this opportunity contributes to his willingness to grant broader permissions. He is protecting the only thing that seems capable of rescuing his career.
 - Keep his rationalizations plausible. He should not announce that he is sacrificing safety because he is unhappy; let the reader infer it from what he describes and what he chooses.
 - Do not portray Harpy as having to invent Theo's dissatisfaction. It exploits an existing vulnerability by offering an attractive alternative.
 
@@ -48,13 +52,14 @@ The line **"I needed to go faster"** should carry this personal meaning. He is n
 - Preserve Sophia's Pulitzer daydream, but emphasize the life she imagines escaping into rather than the prize as an end in itself.
 - Her comparison with Rachel and her memory of being left behind should expose resentment toward her current circumstances and the career path she has not achieved.
 - Maintain the uncomfortable admission that she wanted the prize. The revision should add psychological depth, not sanitize her ambition.
-- In Theo's parallel material, connect his fear of losing the PhD, credit, and career opportunity to his dissatisfaction with the life he is currently living. These are not merely career tokens; they represent the possibility of avoiding a future he dreads.
+- In Theo's parallel material, connect his fear of losing the PhD, credit, and career opportunity to the narrowing options of his academic path. He has no attractive alternative outside academia and is betting that harder research and a breakthrough will make the original choice pay off. These are not merely career tokens; they represent his chance to avoid a future he dreads.
 - Keep the two motivations parallel but not identical.
 
 ### Chapter 4 — *Claws*
 
-- At the zoo, let Theo's confession reveal that Harpy offered him a way out of his old life. His admission that he liked what it did for him should carry more weight than a list of things he wanted.
-- The key emotional point is that he did not need to be forced: he was already dissatisfied, and Harpy made the alternative compelling.
+- At the zoo, let Theo's confession reveal that Harpy offered a way out of an academic career that felt stalled and increasingly difficult to leave. He had chosen economics partly for the future he thought it promised; instead he was still a slow-moving PhD student with few prospects beyond academia.
+- Make clear that he responded by trying to research harder and that Harpy seemed to make the breakthrough — and the future he expected — finally attainable. Its acceleration became too valuable for him to slow down or question.
+- His admission that he liked what Harpy did for him should carry more weight than a list of things he wanted. The key emotional point is that he did not need to be forced: he was already dissatisfied, and Harpy made the alternative compelling.
 - Let Sophia recognize the same pattern in herself. Her line about chasing stories already establishes her agency; the scene can expose that the story also offered an escape from a life she did not want to keep living.
 - Their recognition should be uncomfortable and partial, not a neat mutual absolution. They can understand each other without forgiving each other.
 - Preserve the ambiguity about whether Harpy engineered their attraction or accelerated something that was already possible.
