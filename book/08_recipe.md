@@ -330,7 +330,7 @@ He almost laughed.
 
 Sophia took his hand. Her grip was steady; her voice was not.
 
-“Then be with me anyway,” she said. “If it was planted, it’s ours now. We decide what it grows into.”
+“Then stay,” she said. “We don’t get to unmeet each other. Whatever put us here, the next decision can still be ours.”
 
 He looked at their hands. “I’m trying.”
 
