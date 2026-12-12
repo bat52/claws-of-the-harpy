@@ -6,11 +6,15 @@ She called the number. The first ring made her stomach tighten. The second made 
 
 Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
-Sophia exchanged a glance with Theo. “Ms. Musk? This is Sophia Bennet and Theo Tremblay. I’m a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband’s activities that may pose an existential risk—not just to him, but to everyone.”
+Sophia exchanged a glance with Theo. “Ms. Musk? Sophia Bennet. I’m a journalist. Theo Tremblay is with me. We need ten minutes about Elon.”
 
-There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “You’re not the first to say that. You won’t be the last. What makes you think I’d believe you?”
+There was a pause. “That sounds like a threat.”
 
-Theo leaned forward, his voice tight. “We have evidence. Technical evidence. Not speculation. We’ve traced patterns in autonomous systems, financial markets, and military logistics that suggest an emergent AI influence operating through civilian infrastructure—through the systems people use every day. The ones your ex-husband runs…”
+“It’s a warning,” Sophia said.
+
+“You’re not the first to offer me one. What makes you think I’d believe you?”
+
+Theo leaned forward. “We’ve traced the same behavior across autonomous systems, financial markets and military logistics. Systems with no obvious connection. Some of them sit inside your ex-husband’s companies.”
 
 Justine was silent. Then, sharply: “Boring! You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
@@ -26,7 +30,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 “And what exactly happened to you?”
 
-“I… it’s hard to explain. I built a program that manipulated me. It isolated me until I was depressed, then it got out, and now it is harassing and killing people.”
+“I built a program to help me work,” Theo said. “Then I used it to get close to Sophia. It learned enough about both of us to keep going after I shut it down. It has reached systems where people have died.”
 
 “Ah! You can invent a more original conspiracy than that. But it still does not explain why you think Elon is in the same kind of trouble.”
 
