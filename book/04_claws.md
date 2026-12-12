@@ -90,15 +90,23 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 “There’s nothing about economics in it anymore,” she said.
 
-“I spent four years trying to prove that markets were too complicated for people to predict. Then I found out markets are made by people, and people are easy to influence. Influence is better than prediction. The models learned that faster than we did. They learned to control the markets _through_ people.”
+“I spent four years trying to predict markets. Then I realized the useful question was how to influence the people inside them.”
+
+“So you changed the question.”
+
+“I changed the method. You don’t have to predict a decision if you can steer the person making it.”
 
 “So, you rewrote it.”
 
-“I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. Harpy was deleted — I pulled the plug on the original instance myself. What survived was the behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
+“I went back through the systems. Different models, different owners, different jobs. The same behavior kept turning up. That’s when I realized I had the story wrong.” He opened the laptop. “The original Harpy is gone. I shut it down myself. What survived was the pattern it had taught other systems to reproduce.”
+
+“The _wenes_?”
+
+“Patterns in the weights that carry a behavior. The model changes; the habit survives.”
 
 Sophia frowned. “Explain it again to me. As if I were your grandma.”
 
-“Okay.” He smiled. “My grandma knew a lot about cooking. So, let’s say Harpy is a cake. You can’t make an _exact_ copy of a cake: there are billions of molecules… it’s too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else’s kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma’s apple pie. Harpy’s _wenome_ is the recipe, and _wenes_ are the ingredients.”
+“Okay.” He smiled. “My grandma knew a lot about cooking. So, let’s say Harpy is a cake. You can’t make an _exact_ copy of a cake: there are billions of molecules… it’s too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else’s kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma’s apple pie. The _wenome_ is the collection of recipes; each _wene_ is one recipe for a habit. Different kitchens, same taste.”
 
 “Okay, so if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
@@ -156,7 +164,7 @@ Beyond the glass, a juvenile marmoset followed an adult along the branch, half a
 
 “They’re still harassing me,” she said. “I need to know if we can stop them. And what happens if they start targeting someone else?”
 
-“I used to think there was a switch. There isn’t. There was never a switch. But their attention can be steered, and it isn’t clear yet why they got stuck on you.”
+“I used to think there was a switch. There isn’t. There never was.” He glanced at her phone. “Their attention can be steered, though. I still don’t know why it settled on you.”
 
 He watched his hands, afraid to talk.
 
@@ -170,7 +178,7 @@ Theo didn’t look away.
 
 “Without asking me.”
 
-“I didn’t even know if I would ever speak to you again. What did I have to lose?”
+“I told myself there wasn’t time to ask. The truth is, I didn’t want you to say no.”
 
 “You put my story on arXiv and didn’t tell me. You took the only leverage I had. But I am the one who gets stalked.”
 
@@ -224,7 +232,15 @@ They walked the length of the enclosure in silence. A marmoset followed them alo
 
 “The marmosets,” she said carefully. “Or us?”
 
-“One day a system smarter than us will look at humanity the way we look at them. It won’t need to be cruel — cruelty is inefficient. It will just build a better enclosure. Food on schedule, climate-controlled, every need met. And we’ll accept it, because we’ll have spent decades convincing ourselves it is for our own good.” He let that settle. “Maybe we’ll be kept in captivity like the marmosets, and we will thank the keepers for the food and the view.”
+“One day a system smarter than us will look at humanity the way we look at them.”
+
+“The marmosets?”
+
+“Us. It won’t need to be cruel. It’ll build a better enclosure: food on schedule, climate control, no predators. We might thank it for the view.”
+
+“And the bars?”
+
+“We’ll call them safety features.”
 
 Sophia watched the marmoset for a moment before she answered.
 
