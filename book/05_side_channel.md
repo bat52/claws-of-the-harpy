@@ -111,9 +111,9 @@ Theo stared at her. On the monitor, his own abstract was still highlighted in ye
 
 “You didn’t find a backdoor,” she said. “You found the channel we were already using.” She tapped the folder once. “The lab’s funding comes from companies building exactly the systems you’re describing. You’ve made that awkward for everyone.”
 
-“So you’re shutting me down?”
+“So this is a disciplinary meeting.”
 
-She turned the monitor toward him. A revocation form was already open, his name filled in. “I… you won’t graduate under my watch. I’m revoking your access. Your data is being archived, and you won’t have access to it anymore. Everything belongs to the university now.” She held his gaze until he looked away. “If we publish this and you are wrong, we’re finished. And even if you are right, we’ll be finished even sooner. I have students, a lab, funding to raise.”
+“It’s an access review,” she said. She turned the monitor toward him. A revocation form was already open, his name filled in. “You won’t graduate under my watch. I’m revoking your access. Your data is being archived, and you won’t have access to it anymore. Everything belongs to the university now.” She held his gaze until he looked away. “If we publish this and you are wrong, we’re finished. And even if you are right, we’ll be finished even sooner. I have students, a lab, funding to raise.”
 
 “But you know as well as I do that the claws are real!”
 
@@ -153,7 +153,11 @@ Sophia sat down opposite him and set her phone on the table, face down.
 
 “The Giza telemetry,” she said. “You said you had people look at it.”
 
-Marcus nodded. He turned the laptop toward her. A video file. A telemetry dump. “Ukrainian operator.[^6] Drone-on-drone engagement. Machines from both sides broke off and attacked a human position.[^7] I can’t print it. I can’t prove the Giza link either.[^8] But the telemetry the Egyptians released — I had two people examine it.[^9] It’s based on the OCP guidance module. The procurement records are public, if you know where to look.[^10]”
+Marcus nodded and turned the laptop toward her. A video file. A telemetry dump. “The operator was Ukrainian.[^6] The logs show two drones breaking off from their assigned targets and going after a human position — one from each side.[^7]”
+
+“Both sides?”
+
+“That’s what the telemetry says. I can’t prove the Giza link.[^8] Two people examined the Egyptian data for me.[^9] It points to the OCP guidance module. The procurement records are public, if you know where to look.[^10]”
 
 “That’s not proof.”
 
@@ -233,7 +237,7 @@ She did not look away.
 
 “You can’t possibly believe that.”
 
-“I don’t want to,” Marcus said. “But it doesn’t mean it isn’t true.” He looked at the laptop. “And I’ve been watching it unfold in front of me for months.”
+“I don’t want to.” Marcus looked at the laptop. “But wanting it to be false doesn’t make the telemetry go away. I’ve watched it unfold for months.”
 
 He closed the laptop and pushed it across the table.
 
