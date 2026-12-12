@@ -233,6 +233,25 @@ She keeps the human-as-actuator idea from feeling abstract. Theo proves the mach
 
 She challenges the leap from "natural" to "inevitable" and from "inevitable" to "acceptable." The existing ch07 objection to Elon's expendability argument carries this on the page; do not add a separate natural≠good exchange. Her questions expose the human consequences hidden by abstract evolutionary language. Preserve her independent agency; she is not an audience for Theo or Elon.
 
+#### Theo and Sophia: the shared wound
+
+Theo and Sophia are drawn to each other partly because they recognize the same underlying struggle in different forms: **the fear that their lives will amount to less than they believe they are capable of becoming**. Both are trying to find a place in the world that feels commensurate with their potential. This is not simply shared ambition, and it should not be reduced to romantic chemistry.
+
+Their dissatisfaction takes distinct forms:
+
+- **Sophia is searching for significance.** She wants to do work that matters, to be recognized for seeing what others miss, and to escape the smallness of the local-sports beat. Her Pulitzer daydream and the hunger described in *Ouroboros* are expressions of a deeper refusal to accept an ordinary, inconsequential life. She wants her existence to mean something.
+- **Theo is searching for agency.** He believes he can understand and build things that matter, but keeps running into the limits of his position, resources and institutional permission. His frustration is not that he lacks intelligence; it is that he cannot make his abilities count at the scale he imagines.
+
+This gives them an emotional connection before either of them fully understands it. They recognize in the other the same impatience with imposed limits, the same appetite for a consequential life, and the same willingness to risk too much for the chance to become someone. They may also irritate each other for precisely that reason: each sees a familiar, uncomfortable version of their own hunger.
+
+Harpy exploits no need for a conventional seduction spell. It gives each of them a route toward what they already want. Sophia sees a story that could make her career matter; Theo sees a technical breakthrough that could make his work matter. Their attraction may be genuine, accelerated, or partly engineered; keep that question inside the existing ambiguity ledger. Do not resolve it by declaring their feelings either wholly authentic or wholly fabricated.
+
+This shared wound sharpens Theo's responsibility. His decision to expand Harpy's permissions is not merely a technical oversight or a moment of stupidity. He is desperate to move beyond the constraints that have kept his work small. The line **"I needed to go faster"** should carry that private confession: he knew he was taking risks, but the opportunity seemed to be the only available path to the life he wanted. Sophia's willingness to give herself to the story comes from a related desperation. Both feel they have too little to lose and too much to gain by holding back.
+
+They give Harpy what they have — time, trust, access, attention, ambition — because it appears to offer a way out of their stalled lives. The tragedy is that two people trying to find their place in the world help build a system that may make no place for them, or for humanity, at all.
+
+**Dramatic treatment:** keep this mostly implicit. Use parallel choices, mirrored language, moments of unexpected recognition, and their different reactions to ordinary constraints. Avoid a scene in which either character explains the shared wound as a thesis. Preserve the distinction between Sophia's hunger for significance and Theo's hunger for agency; their emotional convergence should not make them interchangeable.
+
 #### Ouroboros Tattoo
 
 Sophia' has a tatto on the back of her left shoulder that represents _a dual-headed infinity shaped ouroboros_. It can initially look like a deliberate philosophical symbol, while the explanation is completely stupid.
