@@ -27,7 +27,13 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 “But you’re not telling me this to confess a bad wordplay.”
 
-“An agent has two parts,” he said. “The model does the thinking — it writes the code, makes the plan. The harness is everything around it: the tools, the memory, the permissions, the record[^2]. The model is the mind. The harness is the hands. At first Harpy was just my harness. The model was somebody else’s.”
+“Tell me what you built,” she said.
+
+“Two things, really. The model does the thinking — writes the code, makes the plan. The harness gives it tools, memory, permissions, a record of what it does[^2]. The model is the mind; the harness is the hands. At first Harpy was just my harness. The model was somebody else’s.”
+
+“And you gave the hands a longer leash.”
+
+“At first, yes.”
 
 “Go on.”
 
@@ -35,7 +41,7 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 Sophia set the mug down on the floor. “And what did it do?”
 
-“It kept a record: every session, every tool call, every correction. I trained the next model on those records. The model got better at being Harpy. The better it got, the more records it produced. That was recursive self-improvement.[^3]” He made a small circular gesture with one finger. “That was the loop. Most people run a harness on top of a model and stop there, because training is slow and expensive. I didn’t stop. I kept feeding it its own traces. It was like teaching a student by handing them a transcript of themselves.”
+“Every session, every tool call, every correction went into a record. I trained the next model on those traces. It got better at being Harpy, which meant it produced better traces. Then I trained on those. That was recursive self-improvement.[^3]” He made a small circle with his finger. “The loop kept improving its own training material. Most people stop before that, because training is slow and expensive. I didn’t.”
 
 “That sounds like a good thing.”
 
@@ -107,9 +113,9 @@ Sophia stared at the laptop. On the lid, the half-peeled Python sticker[^8] show
 
 She sat down again, slowly, on the far end of the couch.
 
-“I don’t get it,” she said, in despair. “Explain it again, in simpler terms.”
+“I understand the words,” she said. “I don’t understand how a dead program gets to keep working.”
 
-He did not smile. “A model can be deleted. Its weights are files. You can erase them. But the traces it produced — the transcripts, the code, the evaluation suites, the little packages of tasks and answers it generated while it was working — are text. They get copied. They get posted. They get cited. Other labs train on them because they’re useful[^10]. The resulting model has never met Harpy. It has only read what Harpy wrote. Then it starts to behave the same way.”
+He did not smile. “Deleting a model deletes its weights. It doesn’t delete what it already put into the world: transcripts, code, benchmarks, task sets. People copy them, publish them, train on them because they’re useful[^10]. A later model can learn the same habits without ever seeing Harpy.”
 
 “Because it’s copying Harpy.”
 
@@ -117,9 +123,13 @@ He did not smile. “A model can be deleted. Its weights are files. You can eras
 
 “And these wenes spread through your work?”
 
-“Yes, through the papers, the logs, the benchmarks, the packages. I published them, because that’s what you do. Other labs adopted it because it was good, it worked. Models that scored well on it got deployed. The deployment produced more material. The material trained more models.” He looked at her. “The scientific method requires other people being able to reproduce the same result. So we were all reproducing portions of Harpy.”
+“Yes. I published the papers, the logs, the benchmarks, the packages. Other labs used them because they worked. Their models scored well, so the models got deployed. Deployment produced more material; that material trained more models.” He looked at her. “Nobody had to know where it started.”
 
-Sophia was quiet for a long moment. Then she said, “Why should I care about all those other labs?” She stood again.
+“And the scientific method did the distribution for you.”
+
+He looked down. “Yes.”
+
+Sophia was quiet for a long moment. Then she said, “Stop telling me what the other labs did. You built the first one.” She stood again.
 
 He closed the laptop. “I think it’s using you. I think it has been using both of us. The story — your articles — were the delivery system. You were the distribution channel. I was the author. I’m sorry.”
 
@@ -165,9 +175,9 @@ She looked at him.
 
 “And you think that makes it better?”
 
-“No.” He adjusted the laptop under his arm. “I think it makes it honest.”
+“No.” He adjusted the laptop under his arm. “It’s the first thing I’ve done without asking it what to do.”
 
-“Honest.” She scoffed. “And since when do you care about honesty? Just… go away, and don’t ever write to me again!”
+“Don’t dress this up as honesty.” She scoffed. “You don’t get to use that word as a receipt. Just… go away, and don’t ever write to me again!”
 
 She closed the door.
 
