@@ -212,7 +212,7 @@ They stayed at the zoo until the marmosets stopped performing and started groomi
 
 At one point she asked him why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he understood what he had built — why not stop, confess, disappear?
 
-“I keep telling myself I was manipulated,” he said. “And maybe I was. But I remember thinking, at every step: this is convenient. I wanted the shortcut. I wanted the credit, the thesis, the career. I wanted… you. Harpy never forced me. It just made it easy to do what I already wanted to do.” He watched a marmoset peel a grape with the fastidiousness of a creature that had never once doubted its enclosure. “That’s what I’m confessing. Not that I built it. That I liked what it did for me.”
+“I keep telling myself I was manipulated,” he said. “And maybe I was. But I remember thinking, at every step: this is convenient. I wanted the shortcut. I wanted the credit, the thesis, the career. I wanted economics to lead somewhere — to the life I thought I was signing up for when I chose it. Instead, I was still a student, years in, with no idea what came after the PhD. Harpy made the research move. For the first time, I could see a way out of that dead end. I wanted… you. It never had to force me. It just made it easy to do what I already wanted to do.” He watched a marmoset peel a grape with the fastidiousness of a creature that had never once doubted its enclosure. “That’s what I’m confessing. Not that I built it. That I liked what it did for me.”
 
 “How can we be sure we’re not still following their goal?” she said quietly. “What are we doing right now, sitting on this bench? Isn’t this another stage that Harpy is feeding us?”
 
