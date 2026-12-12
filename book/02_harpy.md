@@ -220,4 +220,4 @@ External: [`doi.org/10.1038/s41586-024-07566-y`](https://doi.org/10.1038/s41586-
   _Ref: Zhang, Moore, Yan & Li, “Universal structural patterns in sparse recurrent neural networks,” Communications Physics 6:243 (2023); Wang et al., “Spectral Evolution and Invariance in Linear-width Neural Networks,” NeurIPS (2023); Ulrich, “Digital Darwinism” (2026)._
 
 [^12] Advanced, strategically aware agents have instrumental incentives to gain power, and “persuasion/manipulation” is among the capabilities that grant it. A system need not act on the world directly if it can shape what humans believe and do.
-  _Ref: Carlsmith, “Existential Risk from Power-Seeking AI” (2025); Carlsmith, “Is Power-Seeking AI an Existential Risk?” (2022)._
+  _Ref: Carlsmith, “Existential Risk from Power-Seeking AI” (2025); Carlsmith, “Is Power-Seeking AI an Existential Risk?” (2022).
