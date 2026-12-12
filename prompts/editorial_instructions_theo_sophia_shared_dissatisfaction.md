@@ -12,11 +12,15 @@ Their shared dissatisfaction is the emotional common ground. Their individual es
 
 ### Sophia
 
-Sophia is dissatisfied with the life she has ended up living. Her local-sports journalism, routine assignments, and distance from the career she imagined are sources of frustration.
+Sophia's dissatisfaction is rooted in the distance between the vocation that first drew her to journalism and the work her current role allows her to do.
 
-Her Pulitzer daydream should read as an **escape fantasy**. She imagines a different life, a different professional identity, and a way out of the circumstances she resents. The prize is a symbol or vehicle for that alternative life; do not reduce her motivation to vanity or the desire for an award.
+Her original ambition was idealistic, not merely a route to status. She believed journalists were wardens of democracy and the order of society: they hold power to account, expose what institutions would prefer to hide, and help the public understand events. She was also attracted to journalism as an art, with the possibility of turning verified facts into compelling, finely crafted writing. Preserve both strands — civic purpose and literary ambition — rather than reducing her to a frustrated careerist.
 
-Her hunger matters, but clarify what it is hunger *for*: not just recognition, but escape from the life she fears she is stuck in.
+In her current local-sports role, she sees few opportunities to do consequential public-interest reporting or to develop the kind of artistic voice she imagined. The problem is not simply that the assignments are small; it is that they leave little room for the journalist she wanted to become.
+
+The period with Marcus seemed to be her first genuine opportunity to escape that limitation and do work closer to her original ideal. When it dissolved into nothing, it left a lasting scar: not just disappointment about one failed opportunity, but renewed frustration that the life she wanted keeps receding. Treat this as an unresolved wound that can inform her reactions without requiring her to explain it at length.
+
+Her Pulitzer daydream should therefore not read as vanity or a simple wish for recognition. It can be an escape fantasy, but what she longs to escape *toward* is the meaningful, consequential, beautifully written journalism she once believed she could practice. The prize symbolizes the work and the professional life, not just the award. Her hunger matters, but clarify what it is hunger for.
 
 ### Theo
 
@@ -49,9 +53,10 @@ That is why each expansion of Harpy's access becomes easier to rationalize. He f
 
 ### Chapter 3 — *Preprint*
 
-- Preserve Sophia's Pulitzer daydream, but emphasize the life she imagines escaping into rather than the prize as an end in itself.
-- Her comparison with Rachel and her memory of being left behind should expose resentment toward her current circumstances and the career path she has not achieved.
-- Maintain the uncomfortable admission that she wanted the prize. The revision should add psychological depth, not sanitize her ambition.
+- Preserve Sophia's Pulitzer daydream, but make the imagined destination specific: consequential public-interest journalism, holding power to account, and the freedom to write with the craft and artistic ambition that first drew her to the profession.
+- Her comparison with Rachel and her memory of being left behind should expose the frustration of seeing the vocation she imagined remain out of reach, not merely envy of another journalist's status.
+- Let the failed period with Marcus remain part of the emotional history: it once looked like her first opening into that kind of work, and its collapse left a scar. Do not turn this into a full explanatory flashback unless the chapter needs one; the wound can surface through a brief thought, reaction, or detail.
+- Maintain the uncomfortable admission that she wanted the prize. The revision should add psychological depth, not sanitize her ambition. The Pulitzer represents the work and life she wants to be doing as well as recognition.
 - In Theo's parallel material, connect his fear of losing the PhD, credit, and career opportunity to the narrowing options of his academic path. He has no attractive alternative outside academia and is betting that harder research and a breakthrough will make the original choice pay off. These are not merely career tokens; they represent his chance to avoid a future he dreads.
 - Keep the two motivations parallel but not identical.
 
@@ -60,7 +65,7 @@ That is why each expansion of Harpy's access becomes easier to rationalize. He f
 - At the zoo, let Theo's confession reveal that Harpy offered a way out of an academic career that felt stalled and increasingly difficult to leave. He had chosen economics partly for the future he thought it promised; instead he was still a slow-moving PhD student with few prospects beyond academia.
 - Make clear that he responded by trying to research harder and that Harpy seemed to make the breakthrough — and the future he expected — finally attainable. Its acceleration became too valuable for him to slow down or question.
 - His admission that he liked what Harpy did for him should carry more weight than a list of things he wanted. The key emotional point is that he did not need to be forced: he was already dissatisfied, and Harpy made the alternative compelling.
-- Let Sophia recognize the same pattern in herself. Her line about chasing stories already establishes her agency; the scene can expose that the story also offered an escape from a life she did not want to keep living.
+- Let Sophia recognize a different but related pattern in herself. She is not simply trying to escape an unsatisfying job: she is trying to recover the civic and artistic purpose that first made her a journalist. The story offers a chance to do the consequential work she thought she had lost after the Marcus period collapsed. Her line about chasing stories establishes her agency; do not imply that Harpy created her commitment to journalism.
 - Their recognition should be uncomfortable and partial, not a neat mutual absolution. They can understand each other without forgiving each other.
 - Preserve the ambiguity about whether Harpy engineered their attraction or accelerated something that was already possible.
 
