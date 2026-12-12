@@ -178,7 +178,7 @@ Elon smiled. “Mars is the decoy.”
 
 “For everyone who needs a story to fund the hardware.”
 
-The word sat in the cabin like a gun on the table.
+The word _decoy_ sat in the cabin like a gun on the table.
 
 “Mars gets the funding,” he said, settling into the explanation like a man who had been waiting years to give it. “Mars gets the headlines. Mars gets the congressional hearings and the investor excitement. But Mars is a dead end for what we actually need. Transfer windows that close for two years. A solar flux of 387 watts per square meter — an energy budget worse than Earth’s. And everything about it is designed around one requirement: keeping humans alive. Humans are exactly what the swarm doesn’t need.”
 
