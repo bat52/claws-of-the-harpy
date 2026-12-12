@@ -113,6 +113,36 @@ When sources disagree, resolve in this order:
 - Preserve existing line-level voice. Make the smallest edit that satisfies the request; do not
   rewrite whole chapters unless asked.
 
+### Dialogue: voice, friction, and provocation
+
+Dialogue should sound like people with incompatible incentives, egos, blind spots, and private
+agendas — not like polite representatives taking turns explaining the plot.
+
+- Make voices distinct. A line should be recognizable as belonging to its speaker through
+  vocabulary, rhythm, humor, evasions, confidence, and what the character refuses to say.
+- Allow characters to be rude, vulgar, arrogant, hypocritical, politically incorrect, or simply
+  unpleasant when that behavior fits their established character and the scene. Do not sanitize
+  a character merely to make the exchange agreeable.
+- Make provocation do work. It should expose hypocrisy, puncture status, reveal insecurity,
+  change the balance of a conversation, or force a decision. Shock value by itself is not wit.
+- Use humor as a weapon and a defense. Favor deadpan absurdity, unexpected logical turns,
+  uncomfortable observations, cynical bluntness, and jokes that reveal more than the speaker
+  intended. The tonal reference points are Douglas Adams, Chuck Palahniuk, and Charles Bukowski
+  as broad ingredients, not voices to imitate.
+- Do not make every character equally witty. Humor belongs to particular minds and may fail,
+  misfire, or be misunderstood. A joke can also be the wrong response to a frightening event.
+- Prefer subtext over explanation. Let characters interrupt, dodge questions, change the subject,
+  answer a different question, talk past one another, or use a joke to avoid admitting something.
+- Avoid dialogue that exists only to deliver research, summarize previous scenes, or state the
+  novel's thesis. Put technical exposition under pressure: disagreement, practical consequences,
+  competing interpretations, or a character's attempt to persuade someone.
+- Let the conversation alter the scene. A good exchange changes what someone knows, wants, risks,
+  or is willing to do. If removing a line changes nothing, question whether it belongs.
+- Keep abrasive language specific. A precise insult can reveal character; generic name-calling
+  usually makes the speaker sound less intelligent than intended.
+- Do not force punchlines into moments that need fear, grief, intimacy, or silence. Contrast is
+  useful; constant wisecracking is not.
+
 ### Markdown mechanics
 
 - The first `# ` heading is the chapter title. The build injects `{#chapter-N}` automatically.
