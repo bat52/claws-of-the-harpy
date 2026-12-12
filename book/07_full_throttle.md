@@ -50,6 +50,8 @@ Sophia leaned forward. Her voice was steady.
 
 “Sure. I’m essentially a philanthropist at this point.” He said it without irony. “I use my companies to solve the problems I see: climate, energy, space, artificial intelligence.”
 
+“Philanthropy usually involves giving something away,” Sophia said. “You keep buying things.”
+
 “You got into Tesla to solve climate change. How’s that going?”
 
 “Tesla disrupted the automotive market. The fleet saves roughly thirty million tons of CO2 a year on its own.[^1] Including competitors, the EV market is around a hundred and eighty million tons.”
@@ -86,7 +88,11 @@ Sophia exchanged a glance with Theo.
 
 Theo leaned forward. “You’re describing Carlsmith’s scenario[^3]: a strategically aware system making recommendations that increase its own power. Humans find them persuasive because they’re locally rational.”
 
-“Any sufficiently capable AI will pursue power, resources, and self-preservation as instrumental subgoals,” Elon said. “It’s not evil. It’s rational. Those resources help with any goal. Whether you want to solve climate change or make paperclips,[^4] you still need compute, energy, and infrastructure.”
+“Any sufficiently capable AI will pursue power, resources, and self-preservation as instrumental subgoals,” Elon said. “It’s not evil. It’s rational. Those resources help with almost any goal. Whether you want to solve climate change or make paperclips,[^4] you still need compute, energy, and infrastructure.”
+
+“You make it sound like a law of nature,” Theo said. “That doesn’t explain why you keep feeding it.”
+
+“Because if I stop, someone else feeds it. And they may care even less about what happens next.”
 
 “And that’s what you think is happening.”
 
@@ -167,6 +173,10 @@ His eyes went somewhere that wasn’t on camera. Half a second, no more.
 Sophia’s voice was sharp. “Mars. Starship. Multiplanetary species. The entire public narrative is a lie. You’re not going to Mars.”
 
 Elon smiled. “Mars is the decoy.”
+
+“For whom?”
+
+“For everyone who needs a story to fund the hardware.”
 
 The word sat in the cabin like a gun on the table.
 
