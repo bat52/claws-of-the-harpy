@@ -13,6 +13,12 @@ He nodded. The radiator ticked. Somewhere in the building a door closed, and a d
 
 “I know the pitch.”
 
+“I chose economics because I liked it. But I also thought it would take me somewhere — money, influence, a life where people listened when I spoke. I imagined I’d be doing something important by now, not still trying to finish a thesis.”
+
+Sophia watched him. “And you’re not?”
+
+“Four years in, the research was barely moving. Outside the university, I couldn’t see what the PhD was supposed to qualify me for. I’d invested too much to walk away, and I had no convincing reason to believe staying would pay off.”
+
 “Then you know it was a stupid question. Markets are made of people. People are not random. They are just expensive to model.” He turned the mug around on his knee. “I had datasets, simulators, four years of other people’s scripts. I couldn’t keep it in my head anymore. So I built an agent to help me.”
 
 “An agent?”
