@@ -330,7 +330,7 @@ He almost laughed.
 
 Sophia took his hand. Her grip was steady; her voice was not.
 
-“Then stay,” she said. “I don’t know what was yours. I don’t know what was mine. I just know I don’t want you to leave tonight.”
+“Then stay,” she said. “I can’t sort out what was real and what wasn’t. Not tonight. I don’t want you to go.”
 
 He looked at their hands. “I’m trying.”
 
