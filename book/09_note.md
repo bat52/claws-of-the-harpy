@@ -45,7 +45,7 @@ My daughter was expected in January 2026, so I gave myself until August 2025 to 
 
 I finally had the time to read “If Anyone Builds It, Everyone Dies” by Eliezer Yudkowsky during the Christmas holidays, just before the birth of my daughter.
 
-Between January and February, I started reading about MoltBot and OpenClaw. I didn’t fully understand what was happening, but one thing was immediately clear: agentic loops, persistent memory, and unrestricted internet access were precisely the kinds of capabilities Bostrom had warned against when discussing how to prevent an AI from escaping human control.
+Between January and February, I started reading about Moltbot and OpenClaw. I didn’t fully understand what was happening, but one thing was immediately clear: agentic loops, persistent memory, and unrestricted internet access were precisely the kinds of capabilities Bostrom had warned against when discussing how to prevent an AI from escaping human control.
 
 I turned the PC on for non-work-related things in May 2026 and realized the world had changed in the meantime, just as Galadriel says in _“The Lord of the Rings”_. In a few minutes, Copilot implemented two new backends for my personal project using libraries I did not know. It worked against my API, read the libraries’ documentation, and produced something that almost worked. At my pace, this would have taken weeks. Instead, I directed the changes while holding my daughter, barely looking at the code or output and checking the PC every five minutes.
 
