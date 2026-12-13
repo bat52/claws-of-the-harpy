@@ -177,7 +177,7 @@ Sophia stared at him.
 
 “The AI-lluminati?” she asked. “You… joined them?”
 
-“I joined to cover them. An inside job. I wanted to know what they were planning.” He watched the dryers. “Then I kept listening. And after a while I understood they were right.”
+“I joined to report on them. I was supposed to be inside the movement, not part of it. I wanted to know what they were planning.” He watched the dryers. “Then I kept listening. And after a while I understood they were right.”
 
 “We have people inside the companies,” he said. “Engineers, program managers, board members. xAI, SpaceX, a Senate committee. Not spies. Believers who kept their badges. Enough that when Elon decides something, we usually hear about it before the press does.”
 
@@ -271,7 +271,7 @@ Theo was quiet.
 
 She thought about the messages. Marcus had admitted to the warnings and the photographs. He had denied the one about her shoulder, and she could not tell whether the denial was true. She found she could leave it there.
 
-“Fortuna saw the pattern,” she said. “Marcus named the war. Giza proved it.”
+“Fortuna saw the pattern,” she said. “Marcus named the war. Giza gave us something concrete to investigate. It didn’t prove what caused it.”
 
 “The department closed the door.”
 
