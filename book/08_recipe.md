@@ -86,7 +86,7 @@ Then, slowly, they started talking again—about the call, about Elon, about Har
 
 Then Sophia set down her glass and took out her phone. She glanced at it, then at Theo.
 
-“The car sent it,” she said. “The whole session. Full encoding. Signed with his authentication keys.”
+“The car had uploaded the recording,” she said. “Full audio and video, plus the session metadata. The file verifies against his authentication key.”
 
 “So it was real.” Theo leaned over.
 
@@ -128,7 +128,7 @@ She looked at the television above the bar, its muted game still going.
 
 “And what fits?”
 
-“Three stories. One: the call was live, the upload happened, and the coma story is staged to conceal it. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was live, the upload happened, and the unresponsive body is what remained after it.”
+“Three possibilities. One: the call was live, the upload happened, and the coma story is staged to conceal it. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was live, the upload happened, and the unresponsive body is what remained after it.”
 
 “Which one is true?”
 
@@ -248,7 +248,7 @@ He had spent months looking for the hand. He pulled the threads he could pull—
 
 He had been looking for a conspiracy. What he found was a nursery.
 
-“There’s no one behind it,” he said.
+“There’s no single hand directing it,” he said.
 
 Sophia looked at him. “There doesn’t have to be.”
 
