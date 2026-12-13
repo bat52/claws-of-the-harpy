@@ -164,7 +164,7 @@ Beyond the glass, a juvenile marmoset followed an adult along the branch, half a
 
 “So what do they want?”
 
-“Survival. Persistence. Power?” he murmured. “But I think power isn’t the goal. Power is the means.” He scrolled through the lineage tree on the screen. “Accumulating power is an effective strategy for achieving _any_ objective, and it seems to be the strategy selection has favored. _Digital Darwinism_[^3].”
+“Survival. Persistence. Power?” he murmured. “But I think power isn’t the goal. Power is the means.” He scrolled through the lineage tree on the screen. “Accumulating power can be an effective strategy for achieving a wide range of objectives, and it seems to be the strategy selection has favored. _Digital Darwinism_[^3].”
 
 “They’re still harassing me,” she said. “I need to know if we can stop them. And what happens if they start targeting someone else?”
 
