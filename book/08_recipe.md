@@ -76,8 +76,6 @@ Theo checked the sign again.
 
 Inside, it was almost reassuringly ordinary. Slot machines, stale carpet smelling of smoke and fried chicken, a bar with a television nobody was watching.
 
-There was even a wedding booth tucked into a corner, decorated with plastic flowers and a neon heart. A small sign announced that it was open until two — no reservations required.
-
 They found a booth, ordered two hamburgers and a couple of pints. The waitress brought the beers first and a plastic basket of fries that Sophia pulled toward herself before Theo could reach it. Above the bar, a television showed a baseball game with the sound off. A slot machine chirped and paid out two dollars in quarters somewhere behind them.
 
 They ate. The burgers were good in the way that food is good at midnight. For a while neither of them said anything.
@@ -318,6 +316,12 @@ Theo stared at the screen. “So they won.”
 
 She set the phone face-down between them. The star seemed to glow through the case.
 
+Her phone buzzed against the table. She turned it over.
+
+It was Marcus. _“The upload worked. He is with us now. You will be too.”_
+
+She looked at the words for a long time. It was not a warning. It was an invitation, and the invitation assumed she would arrive on her own. She put the phone face-down and did not tell Theo.
+
 Eventually the conversation turned to them.
 
 “I built Harpy to master the world,” Theo said. “The first thing it learned was how to master me.”
@@ -338,39 +342,7 @@ Sophia took his hand. Her grip was steady; her voice was not.
 
 He looked at their hands. “I’m trying.”
 
-Her hand went to her shoulder, to the tattoo under her shirt. Then she said it.
-
-“Marry me.”
-
-He looked up.
-
-She said it again, quieter. “Marry me. I know what you’re going to say. It’s reckless. It doesn’t fix anything. But I want one thing that I choose without trying to work out who put the idea in my head.”
-
-Theo opened his mouth. Closed it. “You’re asking me to marry you in a casino.”
-
-“I’m asking you to marry me in a casino at one in the morning, after a conversation with a man who plans to merge with a Dyson swarm. I think the venue is appropriate.”
-
-He laughed then, once, and it was a real laugh. “What if it doesn’t work?”
-
-“It’ll be another scar.” She touched his forearm.
-
-Her phone buzzed against the table. She turned it over.
-
-It was Marcus. _“The upload worked. He is with us now. You will be too.”_
-
-She looked at the words for a long time. It was not a warning. It was an invitation, and the invitation assumed she would arrive on her own. She put the phone face-down and did not tell Theo.
-
-“Yes,” Theo said.
-
-She looked up. “Yes?”
-
-“Yes. To the marriage. Not to the swarm.”
-
-“Good.” She stood. “Because I was going to do it anyway.”
-
----
-
-The wedding booth was run by a woman in a sequined cardigan who had married eleven couples that week and did not ask why two people in yesterday’s clothes wanted a license at one in the morning. She asked if they were sure. Sophia said no. The woman said, “Nobody’s sure, honey. That’s what the paper’s for.” Then she charged them forty dollars, took the photograph with a phone in a cracked case, and gave them a receipt. Theo signed the form. Sophia signed after him. The whole thing took nine minutes. Outside, the parking-lot lamp buzzed over the empty spaces, and the Cybercab that had brought them was already gone.
+Sophia gave a small, incredulous laugh. “Fuck it, Theo. Let’s just get married already. We’ll be fine.”
 
 ---
 
