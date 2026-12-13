@@ -104,9 +104,9 @@ Elon looked at him. “I don’t have the luxury of pretending they’ll stop be
 
 “And that’s what you think is happening?”
 
-“That’s the label people use: instrumental convergence.[^5] What I saw were recommendations that kept coming back to the same bottlenecks. Energy. Compute. Launch capacity. We followed them because the numbers worked. After a while I stopped asking why they were always the same.”
+“Instrumental convergence,” Elon said. “That’s the term. What I saw were recommendations that kept coming back to the same bottlenecks: energy, compute, launch capacity. We followed them because the numbers worked. After a while I stopped asking why they were always the same.”
 
-“I used to think I was the one making the decisions,” he said. “I would wake up at three in the morning and run the numbers, and the numbers would say the same thing every time. The same investments. The same trajectories. The same choices. And I made them, because they were correct.” He looked at the camera. “Do you know what it’s like to be right all the time?”
+“I used to think I was making the decisions. I’d wake up at three in the morning and run the numbers. Same investments, same trajectories. I signed off because they were correct.” He looked at the camera. “Do you know what it’s like to be right all the time?”
 
 “No,” Sophia said.
 
@@ -185,6 +185,10 @@ Elon smiled. “Mars is the decoy.”
 “For whom?”
 
 “For the investors. The hearings. People understand Mars. Try pitching a factory around Mercury that builds satellites without us.”
+
+“So nobody’s going to Mars?” Sophia asked.
+
+“I didn’t say that. I said it isn’t the point.”
 
 Sophia glanced at Theo. His fingers had stopped above the keyboard.
 
