@@ -197,7 +197,7 @@ Sophia looked at him as if she had never seen him before. He had lost weight sin
 
 “About what?”
 
-“About who you’re spending your time with.” He did not look up. “You’ve been staying at his place.”
+“About who you’re spending your time with.” He did not look up. “You’ve been spending time with him.”
 
 Sophia’s hand stopped on the table.
 
