@@ -100,7 +100,7 @@ And then the second wave rolled in over the first, faster than the statements co
 
 Sophia read the timestamp again. Then she read it aloud, because saying it made it worse.
 
-“The transcript is real. The timeline isn’t.”
+“The recording verifies against his key. The timeline doesn’t.”
 
 “That’s impossible,” Theo said. “Elon’s team would have contained it. A Neuralink failure at that scale — they would have had a statement ready before the ambulance even arrived.”
 
@@ -112,7 +112,7 @@ Theo looked at the phone as if it might answer. “Then what did we talk to?”
 
 “You think what we saw was a show? A recording? A deepfake?”
 
-“I think the transcript is real,” Sophia said. She set the phone on the table. “And I think somebody wants the rest of it to be impossible to check. The procedure, the coma, the statements—once they’re all in circulation, the upload rumor stops being something anyone can prove or kill. It becomes content.”
+“I think the recording is authentic,” Sophia said. She set the phone on the table. “That tells us the file was signed with his key. It doesn’t tell us when it was made, or whether the call was live. And I think somebody wants the rest of it to be impossible to check. The procedure, the coma, the statements—once they’re all in circulation, the upload rumor stops being something anyone can prove or kill. It becomes content.”
 
 Theo stared at her. “Why would anyone do that?”
 
@@ -124,11 +124,11 @@ She looked at the television above the bar, its muted game still going.
 
 “So what do we know?” Theo said.
 
-“We know the transcript is real. We know the signing key belonged to Elon, and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
+“We know the recording verifies against a key registered to Elon. We know that key was revoked at 19:42, seventeen minutes before the call. We don’t know when the file was signed; the signature doesn’t timestamp the conversation. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
 
 “And what fits?”
 
-“Three stories. One: the call was real, the upload happened, and the coma is the cover. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was real, the upload happened, and what’s in the coma is what was left behind.”
+“Three stories. One: the call was real, the upload happened, and the coma is the cover. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was live, the upload happened, and the unresponsive body is what remained after it.”
 
 “Which one is true?”
 
