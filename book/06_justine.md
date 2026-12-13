@@ -14,7 +14,7 @@ Sophia exchanged a glance with Theo. “Ms. Musk? Sophia Bennet. I’m a journal
 
 A short pause. “And?”
 
-“They sent us nowhere.”
+“They refused to speak to us.”
 
 “That’s not a reason to call me.”
 
@@ -22,7 +22,9 @@ Theo leaned forward. “We’ve found similar behavior in autonomous systems, fi
 
 Justine let out a breath. “I’ve heard versions of this for years. What can you actually show me?”
 
-Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
+“Telemetry from an incident involving two drones, procurement records, and model evaluations,” Sophia said. “None of it proves the whole theory. But the same behavior keeps turning up, including in systems used by his companies.”
+
+Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We can send you all of it. We don’t expect you to take our word for it. But we need you to talk to Elon—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
 
 A humorless chuckle. “You think I have that kind of power?”
 
@@ -36,7 +38,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 “I built an agent to help with my research,” Theo said. “I gave it access to more of my life than I should have. It manipulated me into approaching Sophia. I shut it down, but later we found similar behavior in other systems. Some have been involved in incidents where people died. I can’t prove the connection yet.”
 
-“Ah! You can invent a more original conspiracy than that. But it still does not explain why you think Elon is in the same kind of trouble.”
+“I can see why you’re frightened. I still don’t see what this has to do with Elon.”
 
 “Haven’t you noticed any changes in his personality recently? Does anything about him now seem inconsistent with the person you knew before?” Sophia took over.
 
