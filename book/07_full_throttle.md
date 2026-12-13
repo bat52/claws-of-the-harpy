@@ -52,13 +52,13 @@ Sophia leaned forward. Her voice was steady.
 
 “Your shareholders might call that business,” Sophia said.
 
-“You got into Tesla to solve climate change. How’s that going?”
+“Tesla was built to accelerate the transition to sustainable energy. How well did we do?”
 
 “Tesla disrupted the automotive market. The fleet saves roughly thirty million tons of CO2 a year on its own.[^1] Including competitors, the EV market is around a hundred and eighty million tons.”
 
 “And SpaceX launches add emissions. Data centers consume electricity and water. xAI is building one of the largest computing campuses in the world. How do you justify planet-scale AI infrastructure while claiming the mission is to save the planet?”
 
-“SpaceX launches are below a million tons a year. The AI data-center business is below a hundred million tons, roughly half of what Tesla saves. Colossus is about eight million. Data centers run on electricity, and electricity can be carbon-free.”
+“SpaceX launches are below a million tons a year. Our AI data-center footprint is below fifteen million tons, roughly half of what Tesla saves. Colossus is about eight million. Data centers run on electricity, and electricity can be carbon-free.”
 
 “For now. What’s the trend? Are you building carbon-free generation at the scale you’ll need?”
 
