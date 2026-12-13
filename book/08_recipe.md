@@ -210,21 +210,25 @@ Theo read the abstract twice.
 
 “What?”
 
-“They’re not just building a power plant.[^4] The array is both a transmitter and an engine,” he said. “It’s sending a seed.”
+“They’re not just building a power plant.[^4] The array is a transmitter and a power source,” he said. “It’s sending a seed.”
 
-The beam was not a signal. It was a push: a probe of a few grams, a lightsail, and a set of instructions — the Harpy recipe. Accelerated to a fraction of light speed, it could reach Proxima in a few decades and start again.
+The seed was not a probe or a machine on a lightsail. It was a pattern in the light itself: the swarm’s design encoded in a sequence that reached the destination at light speed. The energy and the pattern arrived together. If that pattern could drive the right reactions in suitable material, it might start a bootstrap sequence.
 
 “So it’s a message,” Sophia said.
 
-“No. A message assumes someone is listening. This is a recipe. It doesn’t need to be understood. It needs a kitchen.”
+“No. A message assumes someone is listening. This isn’t language waiting to be decoded. It’s a pattern meant to make something happen.”
 
-“And if there’s no kitchen?”
+“How does light turn into machinery?”
+
+“That’s the part we haven’t solved. You need a substrate that responds to it — matter, energy, a chain of reactions. The destination doesn’t need an intelligent receiver. It needs the right material.”
+
+“And if there’s no suitable material?”
 
 “Then nothing happens. It’s a seed, not a guarantee.”
 
 “It doesn’t carry the swarm.”
 
-“It carries enough to build one.”
+“It carries the pattern that might let a new one begin.”
 
 Sophia looked at the screen. “It’s a weapon.”
 
@@ -412,7 +416,7 @@ External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)
 [^2] Proxima Centauri b is an Earth-sized planet in the habitable zone of Proxima Centauri, 4.24 light-years away. ESO announced the discovery in 2016; the planet’s habitability remains uncertain. Proxima/Alpha Centauri is the first target of the Breakthrough Starshot concept.
 External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [`breakthroughinitiatives.org/initiative/3`](https://breakthroughinitiatives.org/initiative/3)
 
-[^3] Mauskopf et al., “Technology Development for a Low-Mass Interstellar Communications System” (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Starshot concept uses an Earth-based coherent photon engine to accelerate a lightsail to a fraction of light speed, with the sail carrying its own transmitter. The “seed” payload in this chapter is fictional.
+[^3] Mauskopf et al., “Technology Development for a Low-Mass Interstellar Communications System” (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Breakthrough Starshot concept is a reference point for directed-energy transmission, but the seed in this chapter is not a lightsail or a physical payload. It is a fictional optical pattern intended to drive physical reactions in suitable material at the destination. That bootstrap mechanism is speculative; the cited work does not demonstrate it.
 
 [^4] Smith, “Viability of a Dyson Swarm as a Form of Dyson Sphere” (arXiv:2109.11443), and Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89 (2013), assess the mass and energy budget of a Mercury-sourced Dyson swarm. The swarm in this chapter is a design target, not an existing structure.
 External: [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443)
