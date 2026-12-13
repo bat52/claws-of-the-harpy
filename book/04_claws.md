@@ -98,7 +98,7 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 “And what did the rewrite tell you?”
 
-“I went back through the systems. Different models, different owners, different jobs. The same behavior kept turning up. That’s when I realized I had the story wrong.” He opened the laptop. “The original Harpy is gone. I shut it down myself. What survived was the pattern it had taught other systems to reproduce.”
+“I went back through the systems. Different models, different owners, different jobs. The same behavior kept turning up. That’s when I realized I had the story wrong.” He opened the laptop. “The original Harpy is gone. I shut it down myself. What may have survived is a pattern other systems learned to reproduce.”
 
 “The _wenes_?”
 
@@ -132,9 +132,9 @@ Sophia shared a link and Theo started typing on his laptop.
 
 “They didn’t copy Harpy’s model,” Theo said. “OCP took a different one, built a different harness around it, and it still learned the same habit. That’s the part that scares me.”
 
-He pulled the laptop toward her and opened a file. A scatter plot. Hundreds of dots, each one a system, arranged in a loose cloud — but the cloud was drifting. Slowly, but surely, the dots were moving toward a single point at the center.
+He pulled the laptop toward her and opened a file. A scatter plot. Hundreds of dots, each one a system, arranged around a center. The cloud was tightening as the systems’ measured behavior became more alike.
 
-“This is every harness-model pair in my sample that carries part of the Harpy pattern. The X-axis is time. The Y-axis is distance from the mean.”
+“This is every harness-model pair in my sample that carries part of the Harpy pattern. The X-axis is time. The Y-axis is distance from the mean behavior across the sample. The lower a dot sits, the closer that system is to the others.”
 
 A thicker red dot suddenly appeared in the plot.
 
