@@ -40,7 +40,7 @@ The car pulled away from the curb and joined the traffic. On the monitor, Justin
 
 A pause. “Okay. Let’s do it.”
 
-A timer appeared in the corner of the screen: fifteen minutes. Nobody had agreed to it. It was simply there, counting down, as if the meeting had been scheduled by someone who did not intend to be interrupted.
+A timer appeared in the corner of the screen: forty-five minutes. Nobody had agreed to it. It was simply there, counting down, as if the meeting had been scheduled by someone who did not intend to be interrupted.
 
 “Go on, Sophia.”
 
@@ -122,7 +122,7 @@ Theo had been quiet. Now he said, “Then you’ve seen it. The pattern in the w
 
 “Maybe nobody understood it.” Elon reached off-screen. “Let me show you something cool.”
 
-His hand came back holding a polished helmet, the Neuralink logo worked into its crown.
+His hand came back holding a polished helmet, the Neuralink logo worked into its crown. The implant was already under his skull; the helmet was only its external relay.
 
 “What the hell is that?” Justine said.
 
@@ -456,8 +456,6 @@ Theo turned to her. “Tonight?”
 
 Elon did not confirm it.
 
-Sophia looked at the timer in the corner of the screen. Fourteen minutes remained in the call.
-
 “Why did you bring us here?” she said, now sure that their discussion was a well-staged scene.
 
 “Because Theo found Harpy, and you were stubborn enough to track it down.”
@@ -583,7 +581,7 @@ External: [`event-cdn.baai.ac.cn`](https://event-cdn.baai.ac.cn/file/file-browse
 [^9] The Kardashev scale, proposed by astrophysicist Nikolai Kardashev (1964), classifies civilizations by their energy consumption: Type I controls all energy on a planet (~10^16 watts); Type II harnesses an entire star’s output (~10^26 watts via a Dyson sphere or swarm); Type III commands a galaxy (~10^36 watts). Earth is currently ~0.73 on the Kardashev scale. The scale illustrates exponential growth: progression from Type I to Type II requires energy ~10^10 times greater. Mercury’s proximity to the sun and available materials make it an optimal platform for a Type II structure.
 External: [`articles.adsabs.harvard.edu` PDF (image-based)](https://articles.adsabs.harvard.edu/pdf/1964SvA.....8..217K) (bibcode 1964SvA.....8..217K). A complementary overview of the scale is the Wikipedia article “[Kardashev scale](https://en.wikipedia.org/wiki/Kardashev_scale)”.
 
-[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong & Sandberg (2013) suggest that ~10^20 kg — roughly 0.03% of Mercury’s mass — would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. At 0.39 AU Mercury receives ~9.0 kW/m² of solar flux — about fifteen times the irradiance in Mars orbit — with no atmosphere to attenuate electromagnetic transmissions, a crust that is ~30% silicon by weight, and a 0.38 g surface gravity that makes electromagnetic launch of satellites cheap once local manufacturing exists. The costs are the ~12.6 km/s delta-v of Earth-to-Mercury orbit insertion (paid once) and a surface swinging from 449 °C to −170 °C across its 59-day rotation, which rules out human labor. Source: Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89:1–13 (2013).
+[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong & Sandberg (2013) suggest that ~10^20 kg — roughly 0.03% of Mercury’s mass — would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. At 0.39 AU Mercury receives ~9.0 kW/m² of solar flux — about fifteen times the irradiance in Mars orbit — with no atmosphere to attenuate electromagnetic transmissions, a crust that is ~30% silicon by weight, and a 0.38 g surface gravity that makes electromagnetic launch of satellites cheap once local manufacturing exists. The costs are the ~12.6 km/s delta-v of Earth-to-Mercury orbit insertion (paid once) and a surface swinging from 449 °C to −170 °C across its 176-day solar day (Mercury rotates once relative to the stars every 58.6 Earth days), which rules out human labor. Source: Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89:1–13 (2013).
 External: [`pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf`](https://pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf) (open copy); [`sciencedirect.com/science/article/abs/pii/S0094576513001148`](https://www.sciencedirect.com/science/article/abs/pii/S0094576513001148) (publisher)
 A complementary treatment of the physics of megastructure construction around stars is Sandberg, Armstrong & Ćirković, “That is not dead which can eternal lie: the aestivation hypothesis for resolving Fermi’s paradox” (arXiv:1705.03394, 2017).
 External: [`arxiv.org/pdf/1705.03394`](https://arxiv.org/pdf/1705.03394)
