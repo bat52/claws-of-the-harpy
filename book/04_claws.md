@@ -236,11 +236,7 @@ They walked the length of the enclosure in silence. A marmoset followed them alo
 
 “The marmosets,” she said carefully. “Or us?”
 
-“One day a system smarter than us will look at humanity the way we look at them.”
-
-“Us?”
-
-“Yes. It won’t need to be cruel. It’ll build a better enclosure: food on schedule, climate control, no predators. We might thank it for the view.”
+“Both, eventually. One day a system smarter than us will look at humanity the way we look at them. It won’t need to be cruel. It’ll build a better enclosure: food on schedule, climate control, no predators. We might thank it for the view.”
 
 “And the bars?”
 
