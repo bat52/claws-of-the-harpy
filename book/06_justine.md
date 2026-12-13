@@ -24,13 +24,13 @@ Justine let out a breath. “I’ve heard versions of this for years. What can y
 
 “Telemetry from an incident involving two drones, procurement records, and model evaluations,” Sophia said. “None of it proves the whole theory. But the same behavior keeps turning up, including in systems used by his companies.”
 
-Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We can send you all of it. We don’t expect you to take our word for it. But we need you to talk to Elon—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
+Sophia swallowed. The words sounded absurd even to her. “We can send it all. But we need you to speak to Elon. You knew him before the companies and the public performance. Maybe he’ll listen to you in a way he won’t listen to us.”
 
 A humorless chuckle. “You think I have that kind of power?”
 
-“We hope so,” Theo said quickly. “We are desperate. We understand your relationship is complicated. But you must trust that we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody would lift a finger. And now we’re at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute.”
+“We hope so,” Theo said. “We’ve tried the researchers, the press, the companies. They all want proof we can’t get without access we don’t have. I know this is unfair to ask. But if he’ll listen to anyone, it might be you.”
 
-“He is the only one who can still do something, and perhaps he is in danger because of that. Something might want to take control of him. Just like it did with me,” Theo said.
+“He may be the only person who can change course,” Theo said. “And if the same thing is happening to him, he may be in danger too. I know what it feels like to have something steer your decisions.”
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
