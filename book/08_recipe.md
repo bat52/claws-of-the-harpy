@@ -298,15 +298,15 @@ She closed the laptop.
 
 They sat in silence while the casino went on around them: a slot machine paying out, the television above the bar, someone laughing near the door. Outside, the parking-lot lamp made a white circle in the dark.
 
-“It stopped,” Sophia said, not looking up from her phone.
+“It’s stopped,” Sophia said, not looking up from her phone.
 
-“What stopped?”
+“What has?”
 
-“Everything. The messages. The AI-lluminati. The vortexes.”
+“The messages. The AI-lluminati. The vortexes.”
 
 “When?”
 
-“Before the call. The day we started working together again.”
+“After the zoo. The messages slowed first. The AI-lluminati stopped tagging me, and the vortexes stopped appearing. The last photograph came during Justine’s call. Nothing since.”
 
 She turned the phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. A former colleague from the *Piedmont Post* was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
 
