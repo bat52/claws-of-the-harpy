@@ -115,7 +115,7 @@ She sat down again, slowly, on the far end of the couch.
 
 “I understand the words,” she said. “I don’t understand how a dead program gets to keep working.”
 
-He did not smile. “Deleting a model deletes its weights. It doesn’t delete what it already put into the world: transcripts, code, benchmarks, task sets. People copy them, publish them, train on them because they’re useful[^10]. A later model can learn the same habits without ever seeing Harpy.”
+He did not smile. “Deleting a model deletes its weights. It doesn’t delete the examples it left behind: transcripts, code, benchmarks, task sets. Those don’t preserve Harpy itself. They preserve traces of how it solved problems. People copy them, publish them, train on them because they’re useful[^10]. A later model can learn some of the same habits from those examples without ever seeing Harpy.”
 
 “Because it’s copying Harpy.”
 
@@ -175,9 +175,9 @@ She looked at him.
 
 “And you think that makes it better?”
 
-“No.” He adjusted the laptop under his arm. “It’s the first thing I’ve done without asking it what to do.”
+“No.” He adjusted the laptop under his arm. “I don’t know how to make any of this right.”
 
-“Don’t dress this up as honesty.” She scoffed. “You don’t get to use that word as a receipt. Just… go away, and don’t ever write to me again!”
+“Then don’t pretend losing your PhD is payment.” She scoffed. “Just… go away, and don’t ever write to me again!”
 
 She closed the door.
 
