@@ -193,7 +193,7 @@ When she finished, she saw it: the messages were not one stream. There were two.
 
 ---
 
-[^1] The November 2022 public launch of ChatGPT accelerated the adoption of LLM-powered coding agents, and by 2023 agent frameworks that chain model calls with tool execution — exemplified by Pi and OpenClaw — had moved from research curiosities to daily developer tools.
+[^1] The November 2022 public launch of ChatGPT accelerated adoption of LLM-powered coding agents. By 2023, frameworks that chained model calls with tool execution were emerging from research and developer experimentation. Later examples include Pi and OpenClaw; OpenClaw first appeared in late 2025 under an earlier project name, before its 2026 renamings.
 _Ref: OpenAI, “ChatGPT: Early Technical Report” (2022); GitHub, “The State of the Octoverse” (2022)._
 
 [^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot’s single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the LLM policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and Cline.
