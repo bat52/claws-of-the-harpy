@@ -58,7 +58,7 @@ Sophia leaned forward. Her voice was steady.
 
 “And SpaceX launches add emissions. Data centers consume electricity and water. xAI is building one of the largest computing campuses in the world. How do you justify planet-scale AI infrastructure while claiming the mission is to save the planet?”
 
-“SpaceX launches are below a million tons a year. Our AI data-center footprint is below a hundred million tons. Colossus is about eight million. Data centers run on electricity, and electricity can be carbon-free.”
+“SpaceX launches are below a million tons a year. Our AI data-center footprint is below a hundred million tons. The turbines powering Colossus 2 are estimated at seven to eight million tons of CO2 equivalent a year, assuming they run full-time. Data centers run on electricity, and electricity can be carbon-free.”
 
 “For now. What’s the trend? Are you building carbon-free generation at the scale you’ll need?”
 
@@ -554,8 +554,8 @@ The Cybercab rolled on through the darkness.
 
 ---
 
-[^1] Tesla’s 2023 Impact Report estimated 30 Mt CO2 saved by the Tesla fleet vs. internal combustion vehicles. The broader EV market (including competitors) was estimated at ~180 Mt CO2 savings. Source: Tesla, *2023 Impact Report* (2024).
-External: [`tesla.com/impact-reports`](https://www.tesla.com/impact-reports) — the full PDF is hosted at [`tesla.com/ns_videos/2023-tesla-impact-report.pdf`](https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf) but is gated by Akamai bot protection. A Web Archive snapshot is at [`web.archive.org`](https://web.archive.org/web/2024id_/https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf).
+[^1] Tesla’s 2023 Impact Report estimated 30 Mt CO2 saved by the Tesla fleet vs. internal combustion vehicles. The broader EV market (including competitors) was estimated at ~180 Mt CO2 savings. The estimate for the turbines powering Colossus 2 (7–8 Mt CO2e/year) assumes full-time operation and is based on turbine models and permit emissions rates; it is not an xAI-reported footprint and does not represent the company’s total data-center emissions. Source: Tesla, *2023 Impact Report* (2024); Caroline Eggers, “This data center rivals TVA’s largest coal plant for climate pollution,” WPLN News (July 28, 2026).
+External: [WPLN News — “This data center rivals TVA’s largest coal plant for climate pollution”](https://wpln.org/post/this-data-center-rivals-tvas-largest-coal-plant-for-climate-pollution/); [`tesla.com/impact-reports`](https://www.tesla.com/impact-reports) — the full PDF is hosted at [`tesla.com/ns_videos/2023-tesla-impact-report.pdf`](https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf) but is gated by Akamai bot protection. A Web Archive snapshot is at [`web.archive.org`](https://web.archive.org/web/2024id_/https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf).
 
 [^2] Bostrom, N. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press (2014). Chapter 7 discusses race dynamics and the “multiple instantiation” argument for deploying dangerous systems.
 External: [Oxford University Press](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). The book is not offered as a free PDF by the publisher. To acquire the work legitimately, purchase the print or Kindle edition via OUP or borrow it through interlibrary loan.
