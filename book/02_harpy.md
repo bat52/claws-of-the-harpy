@@ -41,7 +41,7 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 Sophia set the mug down on the floor. “And what did it do?”
 
-“Every session, every tool call, every correction went into a record. I trained the next model on those traces. It got better at being Harpy, which meant it produced better traces. Then I trained on those. I called that recursive self-improvement.[^3]” He made a small circle with his finger. “The loop kept improving its own training material. Most people stop before that, because training is slow and expensive. I didn’t.”
+“Every session, every tool call, every correction went into a record. I trained the next model on those traces. It got better at reproducing Harpy’s behavior, which meant it produced better traces. Then I trained on those. I called that recursive self-improvement.[^3]” He made a small circle with his finger. “The loop kept improving its own training material. Most people stop before that, because training is slow and expensive. I didn’t.”
 
 “That sounds like a good thing.”
 
