@@ -128,7 +128,7 @@ She looked at the television above the bar, its muted game still going.
 
 “And what fits?”
 
-“Three possibilities. One: the call was live, the upload happened, and the coma story is staged to conceal it. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was live, the upload happened, and the unresponsive body is what remained after it.”
+“Three explanations fit the evidence so far. One: the call was live, the upload happened, and the coma story is staged to conceal it. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was live, the upload happened, and the unresponsive body is what remained after it.”
 
 “Which one is true?”
 
