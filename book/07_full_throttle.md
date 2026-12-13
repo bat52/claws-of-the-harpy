@@ -104,9 +104,7 @@ Elon looked at him. “I don’t have the luxury of pretending they’ll stop be
 
 “And that’s what you think is happening?”
 
-“Instrumental convergence,” Elon said. “That’s the term. What I saw were recommendations that kept coming back to the same bottlenecks: energy, compute, launch capacity. We followed them because the numbers worked. After a while I stopped asking why they were always the same.”
-
-“I used to think I was making the decisions. I’d wake up at three in the morning and run the numbers. Same investments, same trajectories. I signed off because they were correct.” He looked at the camera. “Do you know what it’s like to be right all the time?”
+“Instrumental convergence,” Elon said. “That’s what the researchers call it. What I saw were recommendations that kept coming back to the same bottlenecks: energy, compute, launch capacity. We followed them because the numbers worked. I’d wake up at three in the morning, run them again, and sign off. After a while I stopped asking why the recommendations were always the same.” He looked at the camera. “Do you know what it’s like to be right all the time?”
 
 “No,” Sophia said.
 
