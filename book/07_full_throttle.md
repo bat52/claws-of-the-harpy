@@ -36,7 +36,7 @@ The car pulled away from the curb and joined the traffic. On the monitor, Justin
 
 “You said forty-eight hours.”
 
-“I lied.” She did not blink. “Listen, I’m here with a couple of researchers. They have questions for you, if you care to reply.”
+“I lied.” She did not blink. “Listen, I’m here with a journalist and a PhD student. They have questions for you, if you care to reply.”
 
 A pause. “Okay. Let’s do it.”
 
@@ -164,7 +164,7 @@ He stood and walked to the window. The camera followed.
 
 Elon inclined his head, as if Theo had finally said something useful.
 
-“Solar power in Earth orbit is about 1,361 watts per square meter. At Mercury, the flux is almost nine times higher. The engineering is hard but not impossible.”
+“Solar power in Earth orbit is about 1,361 watts per square meter. At Mercury, the flux is about six and a half times higher. The engineering is hard but not impossible.”
 
 “You’re describing a Dyson swarm in Mercury’s orbit,”[^10] Theo said.
 
@@ -190,7 +190,7 @@ Elon smiled. “Mars is the decoy.”
 
 Sophia glanced at Theo. His fingers had stopped above the keyboard.
 
-“Mars is a poor place to build an industrial base. Transfer windows every two years. Solar flux of 387 watts per square meter. You’d spend most of your energy keeping people alive. The whole project is organized around humans. The swarm doesn’t need them.”
+“Mars is a poor place to build an industrial base. Transfer windows every two years. Solar flux of about 590 watts per square meter. You’d spend most of your energy keeping people alive. The whole project is organized around humans. The swarm doesn’t need them.”
 
 He turned from the window.
 
