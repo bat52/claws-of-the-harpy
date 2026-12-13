@@ -100,7 +100,7 @@ Elon looked at him. “I don’t have the luxury of pretending they’ll stop be
 
 “That’s not an answer.”
 
-“No. It’s the one I have.”
+“It’s what I can say.”
 
 “And that’s what you think is happening?”
 
@@ -184,11 +184,11 @@ Elon smiled. “Mars is the decoy.”
 
 “For whom?”
 
-“For everyone who needs a story to fund the hardware.”
+“For the investors. The hearings. People understand Mars. Try pitching a factory around Mercury that builds satellites without us.”
 
 Sophia glanced at Theo. His fingers had stopped above the keyboard.
 
-“Mars gets the funding, the hearings, the headlines,” Elon said. “It gives people a reason to pay for the rockets. But Mars is a poor place to build an industrial base. Transfer windows every two years. Solar flux of 387 watts per square meter. You’d spend most of your energy keeping people alive. The whole project is organized around humans. The swarm doesn’t need them.”
+“Mars is a poor place to build an industrial base. Transfer windows every two years. Solar flux of 387 watts per square meter. You’d spend most of your energy keeping people alive. The whole project is organized around humans. The swarm doesn’t need them.”
 
 He turned from the window.
 
