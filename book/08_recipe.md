@@ -342,7 +342,23 @@ Sophia took his hand. Her grip was steady; her voice was not.
 
 He looked at their hands. “I’m trying.”
 
-Sophia gave a small, incredulous laugh. “Fuck it, Theo. Let’s just get married already. We’ll be fine.”
+Sophia's phone buzzed against the table.
+
+She turned it over and the screen lit her face.
+
+“Sophia?”
+
+She set the phone face-down.
+
+“Fuck it, Theo. Let’s get married already!” She said it like a dare. “They can have the seed. They can have the swarm. They can have the whole goddamn solar system. They don’t get to have this.”
+
+Theo didn’t laugh. “But what if it doesn’t work?”
+
+Sophia reached across the table and touched the scar on his forearm.
+
+“It will just be another scar,” she said. “At least this one we choose.”
+
+She held out her hand. “Come on, we’ll be fine.”
 
 ---
 
