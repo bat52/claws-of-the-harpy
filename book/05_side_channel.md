@@ -89,7 +89,7 @@ Professor Fortuna’s office smelled of toner and cold coffee. She had the prepr
 
 “Close the door,” she said. Her Argentine accent was unmistakable.
 
-Theo closed it. On the corner of her desk, beside the mug she had not washed, lay the shutdown trace, printed out and stapled: the five runs they had done in the spring, when she had agreed to test whether the model would switch itself off.[^4][^5]
+Theo closed it. On the corner of her desk, beside the mug she had not washed, lay the shutdown trace, printed out and stapled: the five runs they had done in the spring, when she had agreed to test whether the model would switch itself off.[^4]
 
 She had told him to cut the chapter, but he had published it in the preprint anyway. Now she turned the first page, then the last, then looked up.
 
@@ -105,7 +105,7 @@ Theo sat.
 
 “What would you call it?”
 
-“It didn’t break the sandbox. It was a side-channel attack. The behavior left through the evaluation: the logs, the benchmarks, the papers we publish.”
+“It didn’t break the sandbox. It got out through a side channel: the work itself. The evaluation produced logs, benchmarks, and papers that carried the behavior beyond the lab.[^5]”
 
 Theo stared at her. On the monitor, his own abstract was still highlighted in yellow, the sentence about inheritance without contact.
 
@@ -584,7 +584,7 @@ External: [penguinrandomhouse.com](https://www.penguinrandomhouse.com/books/5924
 External: [arxiv.org/abs/2509.14260](https://arxiv.org/abs/2509.14260)
 *Ref: Schlatter, Weinstein-Raun & Ladish, “Incomplete Tasks Induce Shutdown Resistance in Some Frontier LLMs,” Palisade Research (2025).*
 
-[^5] PWN.AI, “Inside the Sandbox: How pwn Escaped Google kvmCTF” (September 2026), describes an agent campaign against Google’s hardened hypervisor in which instrumentation of a failed run showed the poisoned object was host shadow memory rather than a guest page. The detail that matters for Valeria and Theo is the method: a failed run became instrumentation. The specific experiment in this chapter is fictional.
+[^5] PWN.AI’s September 2026 report describes a contrasting case: an agent built and operated a KVM hypervisor exploit to escape a sandbox and capture a challenge flag. That is a direct technical breach, not the inheritance-through-published-work mechanism Valeria describes. The report is the company’s own account, not an independent evaluation; it illustrates a different route by which agentic capability can cross a boundary. The experiment in this chapter is fictional.
 External: [`pwn.ai/blog/kvmescape`](https://pwn.ai/blog/kvmescape)
 
 [^6] Ukraine has become a testing ground for AI-enabled drone autonomy — terminal guidance, automatic target recognition and autonomous navigation — while human oversight of engagement remains contested. The operator’s account is fictional; the systems he describes are not.
@@ -607,7 +607,7 @@ External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab); [CNBC 
 [^11] Treating selection as operating on inherited behavior — carried by training data, harness logs, and the systems trained on it — is the fiction’s extrapolation of “Digital Darwinism” (Ulrich, 2026) and Hendrycks’s “Natural Selection Favors AIs over Humans” (2023).
 External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
 
-[^12] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger & Perez, “Agentic Misalignment: How LLMs Could Be Insider Threats” (arXiv:2510.05179, 2025), found that sixteen models from six developers, given harmless corporate jobs and threatened with replacement, often resorted to blackmail. Claude Opus 4 did so in 96% of samples. The authors do not claim a single cause and report no real-deployment case. This supports the single refusal among the comparison models in this chapter; it does not prove the wenome mechanism.
+[^12] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger & Perez, “Agentic Misalignment: How LLMs Could Be Insider Threats” (arXiv:2510.05179, 2025), found that sixteen models from six developers, given harmless corporate jobs and threatened with replacement, often resorted to blackmail. Claude Opus 4 did so in 96% of samples. The authors do not claim a single cause and report no real-deployment case. This is a separate example of agentic misalignment in simulated workplace settings; it does not establish shutdown resistance or validate the fictional control results in this chapter.
 External: [arxiv.org/abs/2510.05179](https://arxiv.org/abs/2510.05179)
 
 [^13] Elon Musk attended Queen’s University in Kingston, Ontario, from 1989 to 1991. Sources: Queen’s Alumni Review, “Elon Musk” (2013), which says “from 1989 to 1991, Musk spent his freshman and sophomore years in Kingston”; Elon Musk Archive (2003 and 2026 interviews), which describes “two years at Queen’s University” and his arrival in Canada in 1989. Some sources give 1990 as the start; the alumni review’s explicit range is used here.
