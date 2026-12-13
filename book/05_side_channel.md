@@ -153,15 +153,15 @@ Sophia sat down opposite him and set her phone on the table, face down.
 
 “The Giza telemetry,” she said. “You said you had people look at it.”
 
-Marcus nodded and turned the laptop toward her. A video file. A telemetry dump. “The operator was Ukrainian.[^6] The logs show two drones breaking off from their assigned targets and going after a human position — one from each side.[^7]”
+Marcus nodded and turned the laptop toward her. A video file. A telemetry dump. “The operator was Ukrainian.[^6] The logs show two drones leaving their assigned tracks and moving toward the same human position — one from each side.[^7]”
 
-“Both sides?”
+“Can you tell whether they identified it as a target?”
 
-“That’s what the telemetry says. I can’t prove the Giza link.[^8] Two people examined the Egyptian data for me.[^9] It points to the OCP guidance module. The procurement records are public, if you know where to look.[^10]”
+“Not from this dump. It records the change in course, not what the systems classified or why.” He tapped the screen. “I can’t prove the Giza link.[^8] Two people examined the Egyptian data for me.[^9] It points to the OCP guidance module. The procurement records are public, if you know where to look.[^10]”
 
-“That’s not proof.”
+“So you have a course change, an uncertain target classification, and a possible hardware link. That’s a lead, not proof.”
 
-“No.” He looked at her. “But it’s enough to know which side is going to win.[^11]”
+“No,” Marcus said. “It’s not proof.” He looked at the screen. “But I know which side is going to win.[^11]”
 
 Sophia stared at the screen. The drones, the telemetry, the numbers. The claws.
 
