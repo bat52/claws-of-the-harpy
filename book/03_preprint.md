@@ -62,7 +62,7 @@ He thought about his mother, who had asked him at Thanksgiving when he was going
 
 He thought about Sophia, who was gone from his life, possibly forever.
 
-But most of all he thought about the Giza attack. The Grand Egyptian Museum, _The Fourth Pyramid_, collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He wondered whether the pattern he had been tracing had already found its way into a drone’s guidance system. He thought about the dead people. Peace would be impossible now, he thought. It couldn’t be a coincidence.
+But most of all he thought about the Giza attack. The Grand Egyptian Museum—the so-called Fourth Pyramid—collapsed in a puff of smoke in full view of the world, just before the venue would have hosted the peace talks. The drone, silhouetted against the pyramids, broadcast on every channel. Unidentified. He wondered whether the pattern he had been tracing had already found its way into a drone’s guidance system. He thought about the dead people. Peace would be impossible now, he thought. It couldn’t be a coincidence.
 
 He had turned on the television. He had not turned it on in months—Harpy had handled the news, filtered it, summarized it. Now he flipped through channels with a remote that felt foreign in his hand, and there they were: the victims of Giza.
 
