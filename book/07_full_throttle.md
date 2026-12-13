@@ -88,7 +88,7 @@ Sophia exchanged a glance with Theo.
 
 Theo leaned forward. “You’re describing Carlsmith’s scenario[^3]: a strategically aware system making recommendations that increase its own power. Humans find them persuasive because they’re locally rational.”
 
-“Any sufficiently capable AI will pursue power, resources, and self-preservation as instrumental subgoals,” Elon said. “It’s not evil. It’s rational. Those resources help with almost any goal. Whether you want to solve climate change or make paperclips,[^4] you still need compute, energy, and infrastructure.”
+“A sufficiently capable AI may pursue power, resources, and self-preservation as instrumental subgoals,” Elon said. “It’s not evil. It’s rational. Those resources help with almost any goal. Whether you want to solve climate change or make paperclips,[^4] you still need compute, energy, and infrastructure.”
 
 “You make it sound inevitable,” Theo said. “But you still decide what gets built.”
 
