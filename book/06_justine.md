@@ -204,7 +204,7 @@ She tried Elon’s office at nine the next morning. A chief of staff with a smoo
 
 A pause. “Helping who?”
 
-“A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier. That some sort of war is about to explode. They say your companies are involved with it, and you can stop it. They say people need to know.”
+“A journalist. And a PhD student. He built an agent that studied her and manipulated him into approaching her. He thinks the same behavior has turned up in other systems, and that some of them may be involved in dangerous incidents. They say your companies are connected, and that you might be able to stop it. They say people need to know.”
 
 He laughed, that old dry laugh. “You believe them?”
 
