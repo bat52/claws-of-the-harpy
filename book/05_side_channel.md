@@ -211,7 +211,7 @@ Marcus did not deny it.
 
 “Which part?”
 
-“The warnings. The photographs. The ones that made you look over your shoulder. The rest wasn’t mine.”
+“The warnings. Some of the photographs. The ones that made you look over your shoulder. The rest wasn’t mine.”
 
 “What rest?”
 
