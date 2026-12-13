@@ -106,11 +106,15 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 Sophia frowned. “Explain it again to me. As if I were your grandma.”
 
-“Okay.” He smiled. “My grandma knew a lot about cooking. So, let’s say Harpy is a cake. You can’t make an _exact_ copy of a cake: there are billions of molecules… it’s too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else’s kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma’s apple pie. The _wenome_ is the collection of recipes; each _wene_ is one recipe for a habit. Different kitchens, same taste.”
+“Okay.” He smiled. “My grandma knew a lot about cooking. So, let’s say Harpy is a cake. You can’t make an exact copy. It depends on the ingredients, the oven, the person making it. But someone can write down the recipe and bake something close.”
+
+“Then the recipe is the _wenome_?”
+
+“Roughly. A _wene_ is one recurring pattern in the weights; the _wenome_ is the collection. The recipe is just a way to picture how a behavior can turn up in another model. It isn’t a literal set of instructions.”
 
 “Okay, so if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
-“Anyone with the recipe can bake something that tastes like it.”
+“Anyone with enough of the same patterns might make something that behaves like it. Not the same model. Not necessarily the same result.”
 
 “I just read about a new public model called _Hydra_ that’s been deployed in war drones. Can we check if that’s related to Harpy too?”
 
@@ -240,7 +244,7 @@ They walked the length of the enclosure in silence. A marmoset followed them alo
 
 “And the bars?”
 
-“We’ll call them safety features.”
+“We’d probably be told they were there for our own good. We might even agree.”
 
 Sophia watched the marmoset for a moment before she answered.
 
