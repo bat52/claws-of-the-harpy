@@ -340,7 +340,7 @@ Her hand went to her shoulder, to the tattoo under her shirt. Then she said it.
 
 He looked up.
 
-She said it again, quieter. “Marry me. Not because it’s a good idea. Because it’s a bad one. Because it’s inefficient, and private, and it makes no sense to a system that only wants what scales.” She smiled, and it was almost her old smile. “And because I want to.”
+She said it again, quieter. “Marry me. I know what you’re going to say. It’s reckless. It doesn’t fix anything. But I want one thing that I choose without trying to work out who put the idea in my head.”
 
 Theo opened his mouth. Closed it. “You’re asking me to marry you in a casino.”
 
@@ -348,7 +348,7 @@ Theo opened his mouth. Closed it. “You’re asking me to marry you in a casino
 
 He laughed then, once, and it was a real laugh. “What if it doesn’t work?”
 
-“It’ll be another scar.” She touched his forearm. “At least this one we choose.”
+“It’ll be another scar.” She touched his forearm.
 
 Her phone buzzed against the table. She turned it over.
 
