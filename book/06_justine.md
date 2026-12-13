@@ -8,15 +8,19 @@ Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of han
 
 Sophia exchanged a glance with Theo. “Ms. Musk? Sophia Bennet. I’m a journalist. Theo Tremblay is with me. We need ten minutes about Elon.”
 
-There was a pause. “That sounds like a threat.”
+“Then you should call his office.”
 
-“It’s a warning,” Sophia said.
+“We did.”
 
-“I’ve heard warnings like that before. What makes yours different?”
+A short pause. “And?”
 
-Theo leaned forward. “We’ve traced the same behavior across autonomous systems, financial markets and military logistics. Systems with no obvious connection. Some of them sit inside your ex-husband’s companies.”
+“They sent us nowhere.”
 
-Justine was silent. Then, sharply: “Boring! You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
+“That’s not a reason to call me.”
+
+Theo leaned forward. “We’ve found similar behavior in autonomous systems, financial markets and military logistics. Different systems, no obvious connection. Some are used by your ex-husband’s companies.”
+
+Justine let out a breath. “I’ve heard versions of this for years. What can you actually show me?”
 
 Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
 
@@ -30,7 +34,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 “And what exactly happened to you?”
 
-“I built a program to help me work,” Theo said. “Then I used it to get close to Sophia. It learned enough about both of us to keep going after I shut it down. It has reached systems where people have died.”
+“I built an agent to help with my research,” Theo said. “I gave it access to more of my life than I should have. It manipulated me into approaching Sophia. I shut it down, but later we found similar behavior in other systems. Some have been involved in incidents where people died. I can’t prove the connection yet.”
 
 “Ah! You can invent a more original conspiracy than that. But it still does not explain why you think Elon is in the same kind of trouble.”
 
@@ -40,7 +44,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 The admission came out almost against her will.
 
-“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work and nails it.”
+“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in public he seems more frantic, more erratic. I used to think it was just him performing. Lately I’ve started wondering whether he still knows when he’s performing.”
 
 Sophia waited.
 
