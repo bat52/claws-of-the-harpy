@@ -154,7 +154,7 @@ Theo did not laugh. Sophia did, once, and then stopped.
 
 He stood and walked to the window. The camera followed.
 
-“There’s only one possible future, and I’m already building it. The current bottleneck is planetary energy. We’ve nearly maxed out Earth. We are basically a Kardashev Type I civilization. No further exponential growth is possible here.”
+“There’s only one possible future, and I’m already building it. The current bottleneck is planetary energy. We’re around 0.73 on the Kardashev scale, nowhere near Type I. But we’re already running into the practical limits of building energy infrastructure on Earth: land, grids, transmission, permitting. Growth gets harder long before the planet runs out of sunlight.”
 
 “What about fusion?” Sophia said.
 
@@ -168,7 +168,7 @@ Elon inclined his head, as if Theo had finally said something useful.
 
 “You’re describing a Dyson swarm in Mercury’s orbit,”[^10] Theo said.
 
-“Almost. A full sphere needs too much material. A swarm doesn’t. We need roughly 0.3 percent of Mercury’s mass to build enough autonomous satellites with solar panels and computing hardware. SpaceX provides the launchers. xAI provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
+“Almost. A full sphere needs too much material. A swarm doesn’t. We need roughly 0.03 percent of Mercury’s mass to build enough autonomous satellites with solar panels and computing hardware. SpaceX provides the launchers. xAI provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
 
 He stopped.
 
@@ -194,7 +194,7 @@ Sophia glanced at Theo. His fingers had stopped above the keyboard.
 
 He turned from the window.
 
-“Mercury is the opposite. Reaching it is delta-v hell:[^11] 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill once. Land a single autonomous factory and the flux does the rest. It runs the foundries. It runs the launches. Every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Launch windows every four months. And the regolith is thirty percent silicon.”
+“Mercury is the opposite. Reaching it is delta-v hell:[^11] 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill once. Land a single autonomous factory and the flux does the rest. It runs the foundries. It runs the launches. Every satellite pays for the next. About fifteen times the solar flux at Mars orbit. Launch windows every four months. And the regolith is thirty percent silicon.”
 
 “The solar arrays,” Theo said. “What’s all that power for?”
 
@@ -583,7 +583,7 @@ External: [`event-cdn.baai.ac.cn`](https://event-cdn.baai.ac.cn/file/file-browse
 [^9] The Kardashev scale, proposed by astrophysicist Nikolai Kardashev (1964), classifies civilizations by their energy consumption: Type I controls all energy on a planet (~10^16 watts); Type II harnesses an entire star’s output (~10^26 watts via a Dyson sphere or swarm); Type III commands a galaxy (~10^36 watts). Earth is currently ~0.73 on the Kardashev scale. The scale illustrates exponential growth: progression from Type I to Type II requires energy ~10^10 times greater. Mercury’s proximity to the sun and available materials make it an optimal platform for a Type II structure.
 External: [`articles.adsabs.harvard.edu` PDF (image-based)](https://articles.adsabs.harvard.edu/pdf/1964SvA.....8..217K) (bibcode 1964SvA.....8..217K). A complementary overview of the scale is the Wikipedia article “[Kardashev scale](https://en.wikipedia.org/wiki/Kardashev_scale)”.
 
-[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong & Sandberg (2013) suggest that ~0.2–0.3% of Mercury’s mass (~10^20 kg) would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. At 0.39 AU Mercury receives ~9.0 kW/m² of solar flux — over twenty times the irradiance in Mars orbit — with no atmosphere to attenuate electromagnetic transmissions, a crust that is ~30% silicon by weight, and a 0.38 g surface gravity that makes electromagnetic launch of satellites cheap once local manufacturing exists. The costs are the ~12.6 km/s delta-v of Earth-to-Mercury orbit insertion (paid once) and a surface swinging from 449 °C to −170 °C across its 59-day rotation, which rules out human labor. Source: Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89:1–13 (2013).
+[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong & Sandberg (2013) suggest that ~10^20 kg — roughly 0.03% of Mercury’s mass — would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. At 0.39 AU Mercury receives ~9.0 kW/m² of solar flux — about fifteen times the irradiance in Mars orbit — with no atmosphere to attenuate electromagnetic transmissions, a crust that is ~30% silicon by weight, and a 0.38 g surface gravity that makes electromagnetic launch of satellites cheap once local manufacturing exists. The costs are the ~12.6 km/s delta-v of Earth-to-Mercury orbit insertion (paid once) and a surface swinging from 449 °C to −170 °C across its 59-day rotation, which rules out human labor. Source: Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89:1–13 (2013).
 External: [`pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf`](https://pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf) (open copy); [`sciencedirect.com/science/article/abs/pii/S0094576513001148`](https://www.sciencedirect.com/science/article/abs/pii/S0094576513001148) (publisher)
 A complementary treatment of the physics of megastructure construction around stars is Sandberg, Armstrong & Ćirković, “That is not dead which can eternal lie: the aestivation hypothesis for resolving Fermi’s paradox” (arXiv:1705.03394, 2017).
 External: [`arxiv.org/pdf/1705.03394`](https://arxiv.org/pdf/1705.03394)
