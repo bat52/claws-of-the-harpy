@@ -330,7 +330,7 @@ He almost laughed.
 
 Sophia took his hand. Her grip was steady; her voice was not.
 
-“Then stay,” she said. “We don’t get to unmeet each other. Whatever put us here, the next decision can still be ours.”
+“Then stay,” she said. “I don’t know what was yours. I don’t know what was mine. I just know I don’t want you to leave tonight.”
 
 He looked at their hands. “I’m trying.”
 
