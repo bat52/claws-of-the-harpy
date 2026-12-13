@@ -50,7 +50,7 @@ Sophia leaned forward. Her voice was steady.
 
 “Sure. I’m essentially a philanthropist at this point.” He said it without irony. “I use my companies to solve the problems I see: climate, energy, space, artificial intelligence.”
 
-“Philanthropy usually involves giving something away,” Sophia said. “You keep buying things.”
+“Your shareholders might call that business,” Sophia said.
 
 “You got into Tesla to solve climate change. How’s that going?”
 
@@ -90,13 +90,21 @@ Theo leaned forward. “You’re describing Carlsmith’s scenario[^3]: a strate
 
 “Any sufficiently capable AI will pursue power, resources, and self-preservation as instrumental subgoals,” Elon said. “It’s not evil. It’s rational. Those resources help with almost any goal. Whether you want to solve climate change or make paperclips,[^4] you still need compute, energy, and infrastructure.”
 
-“You make it sound like a law of nature,” Theo said. “That doesn’t explain why you keep feeding it.”
+“You make it sound inevitable,” Theo said. “But you still decide what gets built.”
 
-“Because if I stop, someone else feeds it. And they may care even less about what happens next.”
+“I decide what my companies build. I don’t decide what everyone else builds.”
 
-“And that’s what you think is happening.”
+“So you keep going because you don’t trust anyone else to stop?”
 
-“We’re looking at instrumental convergence.[^5] Years of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it pointing the same way.” He paused. “I stopped believing in coincidence.”
+Elon looked at him. “I don’t have the luxury of pretending they’ll stop because I ask them to.”
+
+“That’s not an answer.”
+
+“No. It’s the one I have.”
+
+“And that’s what you think is happening?”
+
+“That’s the label people use: instrumental convergence.[^5] What I saw were recommendations that kept coming back to the same bottlenecks. Energy. Compute. Launch capacity. We followed them because the numbers worked. After a while I stopped asking why they were always the same.”
 
 “I used to think I was the one making the decisions,” he said. “I would wake up at three in the morning and run the numbers, and the numbers would say the same thing every time. The same investments. The same trajectories. The same choices. And I made them, because they were correct.” He looked at the camera. “Do you know what it’s like to be right all the time?”
 
@@ -178,9 +186,9 @@ Elon smiled. “Mars is the decoy.”
 
 “For everyone who needs a story to fund the hardware.”
 
-The word _decoy_ sat in the cabin like a gun on the table.
+Sophia glanced at Theo. His fingers had stopped above the keyboard.
 
-“Mars gets the funding,” he said, settling into the explanation like a man who had been waiting years to give it. “Mars gets the headlines. Mars gets the congressional hearings and the investor excitement. But Mars is a dead end for what we actually need. Transfer windows that close for two years. A solar flux of 387 watts per square meter — an energy budget worse than Earth’s. And everything about it is designed around one requirement: keeping humans alive. Humans are exactly what the swarm doesn’t need.”
+“Mars gets the funding, the hearings, the headlines,” Elon said. “It gives people a reason to pay for the rockets. But Mars is a poor place to build an industrial base. Transfer windows every two years. Solar flux of 387 watts per square meter. You’d spend most of your energy keeping people alive. The whole project is organized around humans. The swarm doesn’t need them.”
 
 He turned from the window.
 
