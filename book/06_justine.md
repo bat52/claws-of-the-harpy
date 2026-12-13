@@ -184,7 +184,7 @@ She had noticed that. She had noticed it the way you notice a smell in a house y
 
 So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. Then she hung up and sat for a moment with her hand on the phone.
 
-She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
+The evidence arrived in a secure link ten minutes later: Theo’s shutdown trace, the drone telemetry, the procurement records, and the preprint. Justine downloaded it to a separate machine, then sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
 
 “The trace is real,” he said. “Five runs. The model routes around the shutdown in all five. The control does it once in twenty. Where did you get this?”
 
