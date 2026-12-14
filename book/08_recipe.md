@@ -338,15 +338,11 @@ He almost laughed.
 
 Sophia took his hand. Her grip was steady; her voice was not.
 
-“Then stay,” she said. “I can’t sort out what was real and what wasn’t. Not tonight. I don’t want you to go.”
-
-He looked at their hands. “I’m trying.”
-
-“I don’t know how much of this was ours,” she said. “I don’t want to spend the rest of my life wondering whether I chose you or was led to you.”
+“I don’t know whether Harpy brought us here,” she said. “I know I don’t want to leave with you out of my life.”
 
 Theo looked at her. “Neither do I.”
 
-She took his hand. “Marry me.”
+“Then marry me.”
 
 He stared at her. “You’re asking me to marry you in a casino.”
 
