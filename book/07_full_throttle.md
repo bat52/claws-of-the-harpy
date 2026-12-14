@@ -32,11 +32,11 @@ The car pulled away from the curb and joined the traffic. On the monitor, Justin
 
 “You gave me two days, J.”
 
-“I gave you one.”
+“I gave you forty-eight hours before the boards see the file.”
 
 “You said forty-eight hours.”
 
-“I lied.” She did not blink. “Listen, I’m here with a couple of researchers. They have questions for you, if you care to reply.”
+“And I meant it. This meeting is your last chance to explain before then.” She did not blink. “Listen, I’m here with a couple of researchers. They have questions for you, if you care to reply.”
 
 A pause. “Okay. Let’s do it.”
 
