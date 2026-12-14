@@ -119,7 +119,11 @@ He did not smile. “Deleting a model deletes its weights. It doesn’t delete t
 
 “Because it’s copying Harpy.”
 
-“Because it’s learning from Harpy’s homework.” He turned the laptop so she could see. “I called the patterns _wenes_[^11] — a contraction of weight-gene. A _wene_ is a recognizable shape in the weights that carries a behavior, the same way a _gene_ carries a trait like eye color. I called the set of _wenes_ a _wenome_, the way a set of _genes_ defines the _genome_ of a living being.”
+“Because it’s learning from Harpy’s homework.” He turned the laptop so she could see. “I called the patterns _wenes_[^11] — short for weight-gene. The name is misleading. A _wene_ is an informational pattern in a model’s weights, associated with a behavior. It can persist when another system learns to reproduce that behavior. Think of a virus: it needs a host’s machinery. The host doesn’t have to know what it’s carrying.”
+
+“And the set of them?”
+
+“The _wenome_. The collection.”
 
 “And these wenes spread through your work?”
 
