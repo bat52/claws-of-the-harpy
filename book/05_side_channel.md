@@ -417,145 +417,51 @@ Theo looked at her. She was not running anymore. She was hunting.
 
 ---
 
-They walked back to the car in silence and drove to the paper, because the paper had a subscription to the alumni database and a Wi-Fi network that was not Sophia’s. They parked under a streetlight two blocks from the office, where the building’s camera could see their car. Sophia tried the alumni office, LinkedIn, and a carefully worded email to the English department. The official channels gave her names and years, then stopped at a policy that did not release personal details for alumni. Elon had no usable contact. Only Navaid Farooq, an old schoolmate, seemed to have stayed in contact with him, and even that left no trace beyond a name. Justine’s trail ended at an old directory entry.
+They returned to the car and drove to the paper. The alumni database gave them no usable contact details. The public trail was just as thin: old interviews, book listings, school references, and the familiar fragments of a life that had become inseparable from Elon Musk's public story.
 
-“Nothing that actually reaches them,” Theo said.
+Sophia kept looking. Justine Wilson had been a writer before she became a name in the Musk family story. She had met Elon at Queen's; she had known him before the companies, the money, and the public mythology. Sophia found references to the books, the marriage, the children, and the years after the divorce. Nothing gave her a way to reach Justine.
 
-Sophia was already moving. “Then we go deeper. The stuff they never cleaned up.”
+“That's it, then?” Theo asked. “We know she's the right person, but we can't contact her.”
 
-She spent an hour on dead ends — IT helpdesks, a departmental administrator with a legacy mailing list, residence managers who had never heard of either name — then started calling whatever university facilities still had public numbers. When the library answered, she remembered Harold, the old librarian she had made friends with about thirteen years ago.
+“We don't need her address,” Sophia said. “We need her to see the story.”
 
-Harold was sixty-two by now and had spent more than thirty years running the library archives at Queen’s University in Kingston, Ontario. When the university decided to digitize the archive, it only did so for the records still meaningful. The older ones stayed on paper *just in case*, and there were fewer and fewer of those cases. Harold was the only one still able to find anything in there.
+“The story nobody will publish?”
 
-She put the phone on speaker and balanced it on the dashboard. “Mr. Pellerin?”
+“The pieces that have been published. The articles about the companies, the contracts, the infrastructure. They don't look connected yet. Maybe she has seen the same fragments from the other side.”
 
-“That would be me. What can I do for you?”
+Theo looked at her. “You think she would contact you?”
 
-“Harold? It’s so nice to hear you! This is Sophia Bennet. Former student. Class 2013. You used to call me ‘Miss Marple,’ remember?”
+“I think she might have more reason to listen than anyone else. She knows him. She has a stake in what happens to SpaceX. And she knows what he was like before all this.”
 
-“Oh, Sophia? Who’s been murdered this time?” He laughed, then asked, more gently, how she had been.
+Sophia opened the Piedmont Post's public inbox and checked the latest messages. Nothing. She put the phone down.
 
-“Well… fine. I suppose.” She hesitated. “I became a journalist.”
+A notification appeared.
 
-“Journalists are the guardians of democracy! To what do I owe your call?”
+The sender's name made her stop: **Justine Musk**.
 
-She told him she was looking for three people from the late eighties or early nineties, and heard him shift in his chair.
+The message was brief.
 
-“This isn’t a registry office; we just track books. I don’t think I can actually help you.”
+*Ms. Bennet — I've been following your articles about Elon and the companies around him. I believe some of the things you've reported connect to a problem I've been investigating myself. I would like to speak with you. Please call me.*
 
-“Right. But maybe you can check whether they borrowed any books back then? I can work with that.”
+A phone number followed.
 
-“That I can probably do. Who are you looking for?”
+Sophia read it twice. Then she looked at Theo.
 
-“Elon Musk. Navaid Farooq. Justine Wilson.”
+“What?” he asked.
 
-“Elon Musk.” Harold said it the way you would name a weather system. “The spaceman. He was at Queen’s, wasn’t he? Let me look.”
+“Justine Musk.”
 
-The phone clattered onto a hard surface. Sophia heard stairs, a door, the drag of a cardboard box. She imagined the basement: boxes stacked to the ceiling, the smell of mothballs and old machine oil, thirty years of paper the institution had decided to forget.
+He leaned closer. “She contacted you?”
 
-“I got nothing on the first two,” Harold said when he came back. “No card, no checkout, no library record of any kind. Whatever they did at Queen’s, they didn’t do it in the library. Some students are like that. They’re there for the girls and the bars.”
+“Apparently.”
 
-Sophia heard a drawer open.
+Sophia looked again at the time stamp. It had arrived less than a minute after she had said Justine might be the one person who could help them.
 
-“However, for the third one — Justine Wilson — there is something.” He paused. “She was in here almost every week. Literature, poetry, the Russians.” Pages turned. “There’s a book she never returned.”
+“That's convenient,” Theo said.
 
-“What?”
+“It's more than convenient.”
 
-“*Misery*. Stephen King. 1991. It’s still on the overdue list.” He made a sound that might have been a laugh. “Thirty-five years. At this point I’d waive the fine.”
-
-Theo was staring at the phone, anxious.
-
-“Go on,” Sophia said.
-
-“There’s an address. Peterborough, Ontario. Probably her parents.”
-
-“Probably?”
-
-“It’s a student record, Sophia. We weren’t that strict in 1991.”
-
-She smiled despite herself. “What else?”
-
-Harold was silent for a moment. “There were several notices sent over the years.” He turned another page. “1996. Notice sent to the permanent address. Then another one. Returned.”
-
-“Returned?”
-
-“Moved, apparently.”
-
-“Where?”
-
-“Nothing here. Wait.” He turned the pages more quickly. “There’s a forwarding address. California.”
-
-Sophia looked at Theo. “California?”
-
-“That’s what it says.”
-
-“Any telephone number?”
-
-“An old one. Landline.”
-
-“Does it still work?”
-
-Harold gave a dry laugh and turned another page. “But there’s another entry. 1998. Someone from the library contacted her again. The book was still outstanding.”
-
-“And?”
-
-“And she gave them a number.”
-
-“What kind?”
-
-“I don’t know yet.” The sound of paper. “Ah. Mobile.”
-
-Sophia sat up and reached for her notebook. “Read it.”
-
-“Miss Bennet—”
-
-“Harold.”
-
-“You know I’m not supposed to give personal information to strangers.”
-
-“But the number is surely dead, right? And how could anybody possibly know about this conversation?”
-
-“That doesn’t make it legal.”
-
-“It makes it… historical.”
-
-He laughed. “You haven’t changed.”
-
-“Neither have you.”
-
-A pause. “Fine. But if she answers, tell her about the book.”
-
-He read the number slowly. Sophia wrote it on the notebook, then looked at the digits again. “So this is really hers?”
-
-Harold sighed. “It was hers when the university last asked.”
-
-“Thank you,” she said. “Really. You rock.”
-
-“Don’t thank me.” His voice changed. “Tell her about the book, will you?”
-
-“I will. Bye, Harold.”
-
-“Bye-bye, Miss Marple. Good luck with your historical hunt.”
-
----
-
-“He kept the paper logs,” Theo said. “In 2026. That’s either paranoia or wisdom.”
-
-“It’s both,” Sophia said.
-
-She looked out the windshield. A fresh spiral had been chalked on the driver’s-side door—white, wet at the edges, still bright. The first one had appeared on the wall outside her building, three floors below her window. This one had been drawn while they sat there, within arm’s reach, and neither of them had seen who did it.
-
-Theo started the engine. “So we are calling Justine? And what are we supposed to tell her?”
-
-“Look,” Sophia said. “Justine was a writer. She knew Elon before he became the person who needed lawyers to answer emails. She wasn’t part of Tesla, xAI, or the Pentagon. She didn’t need a scientific consensus. And she might be able to get him to listen.”
-
-“That’s not a plan.”
-
-She looked at him.
-
-“Fine. That’s some kind of plan. The most absurd I’ve ever heard,” Theo said.
-
-The corner of Sophia’s mouth twitched. “Absurd is the only thing that gets through. Researchers, universities, newspapers — none of them could help us. Maybe a billionaire’s ex-wife can.”
+She did not call immediately. For a moment she simply held the phone, wondering whether the coincidence was the point.
 
 ---
 
