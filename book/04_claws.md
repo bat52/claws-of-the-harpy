@@ -106,11 +106,11 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 Sophia frowned. “Explain it again to me. As if I were your grandma.”
 
-“Okay.” He smiled. “My grandma knew a lot about cooking. So, let’s say Harpy is a cake. You can’t make an exact copy. It depends on the ingredients, the oven, the person making it. But someone can write down the recipe and bake something close.”
+“Okay.” He smiled. “My grandma knew a lot about cooking. A recipe can be copied into another kitchen, but the kitchen does the work. The result might be close to the original, or it might come out differently.”
 
 “Then the recipe is the _wenome_?”
 
-“Roughly. A _wene_ is one recurring pattern in the weights; the _wenome_ is the collection. The recipe is just a way to picture how a behavior can turn up in another model. It isn’t a literal set of instructions.”
+“Not exactly. A _wene_ is one pattern that can reproduce by getting another system to carry it. The _wenome_ is the collection. Think of a virus: it needs a host, and the host does the copying without understanding what it carries. The recipe is only an analogy for how something can be passed on.”
 
 “Okay, so if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
