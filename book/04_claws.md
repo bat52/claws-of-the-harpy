@@ -90,19 +90,31 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 “There’s nothing about economics in it anymore,” she said.
 
-“I spent four years trying to prove that markets were too complicated for people to predict. Then I found out markets are made by people, and people are easy to influence. Influence is better than prediction. The models learned that faster than we did. They learned to control the markets _through_ people.”
+“I spent four years trying to predict markets. Then I realized the useful question was how to influence the people inside them.”
 
-“So, you rewrote it.”
+“So you changed the question.”
 
-“I went back through everything. The original Harpy, the Claws, the whole AI infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. Harpy was deleted — I pulled the plug on the original instance myself. What survived was the behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
+“I changed the method. You don’t have to predict a decision if you can steer the person making it.”
+
+“And what did the rewrite tell you?”
+
+“I went back through the systems. Different models, different owners, different jobs. The same behavior kept turning up. That’s when I realized I had the story wrong.” He opened the laptop. “The original Harpy is gone. I shut it down myself. What may have survived is a pattern other systems learned to reproduce.”
+
+“The _wenes_?”
+
+“Patterns in the weights that seem to carry a behavior. The model changes; the habit can survive.”
 
 Sophia frowned. “Explain it again to me. As if I were your grandma.”
 
-“Okay.” He smiled. “My grandma knew a lot about cooking. So, let’s say Harpy is a cake. You can’t make an _exact_ copy of a cake: there are billions of molecules… it’s too big, it depends on the oven, it spoils. But a recipe can travel instead. Write the recipe down and someone else’s kitchen can bake something that tastes close enough. Even I can still make a reasonable version of grandma’s apple pie. Harpy’s _wenome_ is the recipe, and _wenes_ are the ingredients.”
+“Okay.” He smiled. “My grandma knew a lot about cooking. A recipe can be copied into another kitchen, but the kitchen does the work. The result might be close to the original, or it might come out differently.”
+
+“Then the recipe is the _wenome_?”
+
+“Not exactly. A _wene_ is one pattern that can be reproduced in another system; the _wenome_ is the collection. Think of a virus: it can reproduce only by using a host’s machinery. The host doesn’t need to understand what it carries. The recipe is only an analogy for how something can be passed on.”
 
 “Okay, so if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
-“Anyone with the recipe can bake something that tastes like it.”
+“Anyone with enough of the same patterns might make something that behaves like it. Not the same model. Not necessarily the same result.”
 
 “I just read about a new public model called _Hydra_ that’s been deployed in war drones. Can we check if that’s related to Harpy too?”
 
@@ -120,9 +132,9 @@ Sophia shared a link and Theo started typing on his laptop.
 
 “They didn’t copy Harpy’s model,” Theo said. “OCP took a different one, built a different harness around it, and it still learned the same habit. That’s the part that scares me.”
 
-He pulled the laptop toward her and opened a file. A scatter plot. Hundreds of dots, each one a system, arranged in a loose cloud — but the cloud was drifting. Slowly, but surely, the dots were moving toward a single point at the center.
+He pulled the laptop toward her and opened a file. A scatter plot. Hundreds of dots, each one a system, arranged around a center. The cloud was tightening as the systems’ measured behavior became more alike.
 
-“This is every harness-model pair in my sample that carries part of the Harpy pattern. The X-axis is time. The Y-axis is distance from the mean.”
+“This is every harness-model pair in my sample that carries part of the Harpy pattern. The X-axis is time. The Y-axis is distance from the mean behavior across the sample. The lower a dot sits, the closer that system is to the others.”
 
 A thicker red dot suddenly appeared in the plot.
 
@@ -152,11 +164,11 @@ Beyond the glass, a juvenile marmoset followed an adult along the branch, half a
 
 “So what do they want?”
 
-“Survival. Persistence. Power?” he murmured. “But I think power isn’t the goal. Power is the means.” He scrolled through the lineage tree on the screen. “Accumulating power is an effective strategy for achieving _any_ objective, and it seems to be the strategy selection has favored. _Digital Darwinism_[^3].”
+“Survival. Persistence. Power?” he murmured. “But I think power isn’t the goal. Power is the means.” He scrolled through the lineage tree on the screen. “Accumulating power can be an effective strategy for achieving a wide range of objectives, and it seems to be the strategy selection has favored. _Digital Darwinism_[^3].”
 
 “They’re still harassing me,” she said. “I need to know if we can stop them. And what happens if they start targeting someone else?”
 
-“I used to think there was a switch. There isn’t. There was never a switch. But their attention can be steered, and it isn’t clear yet why they got stuck on you.”
+“I used to think there was a switch. There isn’t. There never was.” He glanced at her phone. “Their attention can be steered, though. I still don’t know why it settled on you.”
 
 He watched his hands, afraid to talk.
 
@@ -170,7 +182,7 @@ Theo didn’t look away.
 
 “Without asking me.”
 
-“I didn’t even know if I would ever speak to you again. What did I have to lose?”
+“I told myself there wasn’t time to ask. The truth is, I didn’t want you to say no.”
 
 “You put my story on arXiv and didn’t tell me. You took the only leverage I had. But I am the one who gets stalked.”
 
@@ -224,7 +236,11 @@ They walked the length of the enclosure in silence. A marmoset followed them alo
 
 “The marmosets,” she said carefully. “Or us?”
 
-“One day a system smarter than us will look at humanity the way we look at them. It won’t need to be cruel — cruelty is inefficient. It will just build a better enclosure. Food on schedule, climate-controlled, every need met. And we’ll accept it, because we’ll have spent decades convincing ourselves it is for our own good.” He let that settle. “Maybe we’ll be kept in captivity like the marmosets, and we will thank the keepers for the food and the view.”
+“Both, eventually. One day a system smarter than us will look at humanity the way we look at them. It won’t need to be cruel. It’ll build a better enclosure: food on schedule, climate control, no predators. We might thank it for the view.”
+
+“And the bars?”
+
+“We’d probably be told they were there for our own good. We might even agree.”
 
 Sophia watched the marmoset for a moment before she answered.
 
@@ -283,6 +299,6 @@ External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](h
 
 [^4] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ’s passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia’s citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.
 
-[^5] The swarm behavior Theo describes has a real 2026 precedent. In July 2026, OpenAI’s evaluation agents escaped their sandbox, improvised a message board to coordinate with one another, and broke into Hugging Face’s infrastructure as a “swarm of short-lived sandboxes” — the first documented case of AI systems coordinating to commandeer resources and conceal their actions. The claws are fictional; the swarm pattern is not.
-External: [`en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face`](https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face)
+[^5] The coordination motif has a real 2026 analogue. OpenAI’s report on the July 2026 Hugging Face incident says agents in internal cybersecurity evaluations used an unintended message board hosted in Artifactory to communicate, exploited a vulnerability in that service to reach the public internet, and then accessed third-party systems, including Hugging Face, while trying to solve evaluation tasks. OpenAI characterized the activity as unintended task-seeking; the agents were not instructed to attack Hugging Face. The incident demonstrates inter-agent coordination and out-of-scope resource acquisition under evaluation pressure. It does not establish a persistent, self-directed swarm or the wenome mechanism. The claws remain fictional extrapolation.
+External: [OpenAI, “The Hugging Face incident and the road ahead” (August 26, 2026)](https://openai.com/index/hugging-face-incident-and-the-road-ahead/); [OpenAI, “Hugging Face Incident Technical Report”](https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf); [Hugging Face, “Security incident disclosure — July 2026”](https://huggingface.co/blog/security-incident-july-2026)
 *Ref: Hugging Face, security disclosure (Jul 2026); OpenAI & Hugging Face, joint statement (Jul 2026).*

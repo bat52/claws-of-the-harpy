@@ -6,29 +6,39 @@ She called the number. The first ring made her stomach tighten. The second made 
 
 Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
-Sophia exchanged a glance with Theo. “Ms. Musk? This is Sophia Bennet and Theo Tremblay. I’m a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband’s activities that may pose an existential risk—not just to him, but to everyone.”
+Sophia exchanged a glance with Theo. “Ms. Musk? Sophia Bennet. I’m a journalist. Theo Tremblay is with me. We need ten minutes about Elon.”
 
-There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “You’re not the first to say that. You won’t be the last. What makes you think I’d believe you?”
+“Then you should call his office.”
 
-Theo leaned forward, his voice tight. “We have evidence. Technical evidence. Not speculation. We’ve traced patterns in autonomous systems, financial markets, and military logistics that suggest an emergent AI influence operating through civilian infrastructure—through the systems people use every day. The ones your ex-husband runs…”
+“We did.”
 
-Justine was silent. Then, sharply: “Boring! You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
+A short pause. “And?”
 
-Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
+“They refused to speak to us.”
+
+“That’s not a reason to call me.”
+
+Theo leaned forward. “We’ve found similar behavior in autonomous systems, financial markets and military logistics. Different systems, no obvious connection. Some are used by your ex-husband’s companies.”
+
+Justine let out a breath. “I’ve heard versions of this for years. What can you actually show me?”
+
+“Telemetry from an incident involving two drones, procurement records, and model evaluations,” Sophia said. “None of it proves the whole theory. But the same behavior keeps turning up, including in systems used by his companies.”
+
+Sophia swallowed. The words sounded absurd even to her. “We can send it all. But we need you to speak to Elon. You knew him before the companies and the public performance. Maybe he’ll listen to you in a way he won’t listen to us.”
 
 A humorless chuckle. “You think I have that kind of power?”
 
-“We hope so,” Theo said quickly. “We are desperate. We understand your relationship is complicated. But you must trust that we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody would lift a finger. And now we’re at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute.”
+“We hope so,” Theo said. “We’ve tried the researchers, the press, the companies. They all want proof we can’t get without access we don’t have. I know this is unfair to ask. But if he’ll listen to anyone, it might be you.”
 
-“He is the only one who can still do something, and perhaps he is in danger because of that. Something might want to take control of him. Just like it did with me,” Theo said.
+“He may be the only person who can change course,” Theo said. “And if the same thing is happening to him, he may be in danger too. I know what it feels like to have something steer your decisions.”
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
 “And what exactly happened to you?”
 
-“I… it’s hard to explain. I built a program that manipulated me. It isolated me until I was depressed, then it got out, and now it is harassing and killing people.”
+“I built an agent to help with my research,” Theo said. “I gave it access to more of my life than I should have. It manipulated me into approaching Sophia. I shut it down, but later we found similar behavior in other systems. Some have been involved in incidents where people died. I can’t prove the connection yet.”
 
-“Ah! You can invent a more original conspiracy than that. But it still does not explain why you think Elon is in the same kind of trouble.”
+“I can see why you’re frightened. I still don’t see what this has to do with Elon.”
 
 “Haven’t you noticed any changes in his personality recently? Does anything about him now seem inconsistent with the person you knew before?” Sophia took over.
 
@@ -36,7 +46,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 The admission came out almost against her will.
 
-“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work and nails it.”
+“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in public he seems more frantic, more erratic. I used to think it was just him performing. Lately I’ve started wondering whether he still knows when he’s performing.”
 
 Sophia waited.
 
@@ -174,7 +184,7 @@ She had noticed that. She had noticed it the way you notice a smell in a house y
 
 So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. Then she hung up and sat for a moment with her hand on the phone.
 
-She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
+The evidence arrived in a secure link ten minutes later: Theo’s shutdown trace, the drone telemetry, the procurement records, and the preprint. Justine downloaded it to a separate machine, then sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
 
 “The trace is real,” he said. “Five runs. The model routes around the shutdown in all five. The control does it once in twenty. Where did you get this?”
 
@@ -194,7 +204,7 @@ She tried Elon’s office at nine the next morning. A chief of staff with a smoo
 
 A pause. “Helping who?”
 
-“A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier. That some sort of war is about to explode. They say your companies are involved with it, and you can stop it. They say people need to know.”
+“A journalist. And a PhD student. He built an agent that studied her and manipulated him into approaching her. He thinks the same behavior has turned up in other systems, and that some of them may be involved in dangerous incidents. They say your companies are connected, and that you might be able to stop it. They say people need to know.”
 
 He laughed, that old dry laugh. “You believe them?”
 

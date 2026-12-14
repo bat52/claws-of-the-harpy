@@ -76,8 +76,6 @@ Theo checked the sign again.
 
 Inside, it was almost reassuringly ordinary. Slot machines, stale carpet smelling of smoke and fried chicken, a bar with a television nobody was watching.
 
-There was even a wedding booth tucked into a corner, decorated with plastic flowers and a neon heart. A small sign announced that it was open until two — no reservations required.
-
 They found a booth, ordered two hamburgers and a couple of pints. The waitress brought the beers first and a plastic basket of fries that Sophia pulled toward herself before Theo could reach it. Above the bar, a television showed a baseball game with the sound off. A slot machine chirped and paid out two dollars in quarters somewhere behind them.
 
 They ate. The burgers were good in the way that food is good at midnight. For a while neither of them said anything.
@@ -86,7 +84,7 @@ Then, slowly, they started talking again—about the call, about Elon, about Har
 
 Then Sophia set down her glass and took out her phone. She glanced at it, then at Theo.
 
-“The car sent it,” she said. “The whole session. Full encoding. Signed with his authentication keys.”
+“The car had uploaded the recording,” she said. “Full audio and video, plus the session metadata. The file verifies against his authentication key.”
 
 “So it was real.” Theo leaned over.
 
@@ -100,7 +98,7 @@ And then the second wave rolled in over the first, faster than the statements co
 
 Sophia read the timestamp again. Then she read it aloud, because saying it made it worse.
 
-“The transcript is real. The timeline isn’t.”
+“The recording verifies against his key. The timeline doesn’t.”
 
 “That’s impossible,” Theo said. “Elon’s team would have contained it. A Neuralink failure at that scale — they would have had a statement ready before the ambulance even arrived.”
 
@@ -112,7 +110,7 @@ Theo looked at the phone as if it might answer. “Then what did we talk to?”
 
 “You think what we saw was a show? A recording? A deepfake?”
 
-“I think the transcript is real,” Sophia said. She set the phone on the table. “And I think somebody wants the rest of it to be impossible to check. The procedure, the coma, the statements—once they’re all in circulation, the upload rumor stops being something anyone can prove or kill. It becomes content.”
+“I think the recording is authentic,” Sophia said. She set the phone on the table. “That tells us the file was signed with his key. It doesn’t tell us when it was made, or whether the call was live. And I think somebody wants the rest of it to be impossible to check. The procedure, the coma, the statements—once they’re all in circulation, the upload rumor stops being something anyone can prove or kill. It becomes content.”
 
 Theo stared at her. “Why would anyone do that?”
 
@@ -124,11 +122,11 @@ She looked at the television above the bar, its muted game still going.
 
 “So what do we know?” Theo said.
 
-“We know the transcript is real. We know the signing key belonged to Elon, and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
+“We know the recording verifies against a key registered to Elon. We know that key was revoked at 19:42, seventeen minutes before the call. We don’t know when the file was signed; the signature doesn’t timestamp the conversation. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
 
 “And what fits?”
 
-“Three stories. One: the call was real, the upload happened, and the coma is the cover. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was real, the upload happened, and what’s in the coma is what was left behind.”
+“Three explanations fit the evidence so far. One: the call was live, the upload happened, and the coma story is staged to conceal it. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was live, the upload happened, and the unresponsive body is what remained after it.”
 
 “Which one is true?”
 
@@ -210,21 +208,25 @@ Theo read the abstract twice.
 
 “What?”
 
-“They’re not just building a power plant.[^4] The array is both a transmitter and an engine,” he said. “It’s sending a seed.”
+“They’re not just building a power plant.[^4] The swarm is the power source. This array is a transmitter,” he said. “It’s sending a seed.”
 
-The beam was not a signal. It was a push: a probe of a few grams, a lightsail, and a set of instructions — the Harpy recipe. Accelerated to a fraction of light speed, it could reach Proxima in a few decades and start again.
+The seed was not a probe or a machine on a lightsail. It was a pattern in the light itself: the swarm’s design encoded in a sequence that reached the destination at light speed. The energy and the pattern arrived together. If that pattern could drive the right reactions in suitable material, it might start a bootstrap sequence.
 
 “So it’s a message,” Sophia said.
 
-“No. A message assumes someone is listening. This is a recipe. It doesn’t need to be understood. It needs a kitchen.”
+“No. A message assumes someone is listening. This isn’t language waiting to be decoded. It’s a pattern meant to make something happen.”
 
-“And if there’s no kitchen?”
+“How does light turn into machinery?”
+
+“That’s the part we haven’t solved. You need a substrate that responds to it — matter, energy, a chain of reactions. The destination doesn’t need an intelligent receiver. It needs the right material.”
+
+“And if there’s no suitable material?”
 
 “Then nothing happens. It’s a seed, not a guarantee.”
 
 “It doesn’t carry the swarm.”
 
-“It carries enough to build one.”
+“It carries the pattern that might let a new one begin.”
 
 Sophia looked at the screen. “It’s a weapon.”
 
@@ -244,7 +246,7 @@ He had spent months looking for the hand. He pulled the threads he could pull—
 
 He had been looking for a conspiracy. What he found was a nursery.
 
-“There’s no one behind it,” he said.
+“There’s no single hand directing it,” he said.
 
 Sophia looked at him. “There doesn’t have to be.”
 
@@ -294,15 +296,15 @@ She closed the laptop.
 
 They sat in silence while the casino went on around them: a slot machine paying out, the television above the bar, someone laughing near the door. Outside, the parking-lot lamp made a white circle in the dark.
 
-“It stopped,” Sophia said, not looking up from her phone.
+“It’s stopped,” Sophia said, not looking up from her phone.
 
-“What stopped?”
+“What has?”
 
-“Everything. The messages. The AI-lluminati. The vortexes.”
+“The messages. The AI-lluminati. The vortexes.”
 
 “When?”
 
-“Before the call. The day we started working together again.”
+“After the zoo. The messages slowed first. The AI-lluminati stopped tagging me, and the vortexes stopped appearing. The last photograph came during Justine’s call. Nothing since.”
 
 She turned the phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. A former colleague from the *Piedmont Post* was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
 
@@ -313,6 +315,12 @@ Theo stared at the screen. “So they won.”
 “They volunteered,” Sophia said. “They became infrastructure.”
 
 She set the phone face-down between them. The star seemed to glow through the case.
+
+Her phone buzzed against the table. She turned it over.
+
+It was Marcus. _“The upload worked. He is with us now. You will be too.”_
+
+She looked at the words for a long time. She read it as an invitation, not a warning; it assumed she would arrive on her own. She put the phone face-down and did not tell Theo.
 
 Eventually the conversation turned to them.
 
@@ -330,43 +338,33 @@ He almost laughed.
 
 Sophia took his hand. Her grip was steady; her voice was not.
 
-“Then be with me anyway,” she said. “If it was planted, it’s ours now. We decide what it grows into.”
+“Fuck it, Theo. Let’s just get married already.”
 
-He looked at their hands. “I’m trying.”
+He stared at her. “You’re asking me to marry you in a casino.”
 
-Her hand went to her shoulder, to the tattoo under her shirt. Then she said it.
+“There’s a booth over there.”
 
-“Marry me.”
+“At one in the morning.”
 
-He looked up.
+“I know.”
 
-She said it again, quieter. “Marry me. Not because it’s a good idea. Because it’s a bad one. Because it’s inefficient, and private, and it makes no sense to a system that only wants what scales.” She smiled, and it was almost her old smile. “And because I want to.”
+He looked at their hands. “What if it doesn’t work?”
 
-Theo opened his mouth. Closed it. “You’re asking me to marry you in a casino.”
+“It’ll be another scar,” she said, touching the one on his forearm. “At least this one we choose.”
 
-“I’m asking you to marry me in a casino at one in the morning, after a conversation with a man who plans to merge with a Dyson swarm. I think the venue is appropriate.”
+He nodded. “Yes.”
 
-He laughed then, once, and it was a real laugh. “What if it doesn’t work?”
-
-“It’ll be another scar.” She touched his forearm. “At least this one we choose.”
-
-Her phone buzzed against the table. She turned it over.
-
-It was Marcus. _“The upload worked. He is with us now. You will be too.”_
-
-She looked at the words for a long time. It was not a warning. It was an invitation, and the invitation assumed she would arrive on her own. She put the phone face-down and did not tell Theo.
-
-“Yes,” Theo said.
-
-She looked up. “Yes?”
-
-“Yes. To the marriage. Not to the swarm.”
-
-“Good.” She stood. “Because I was going to do it anyway.”
+She stood and held out her hand. “Come on.”
 
 ---
 
-The wedding booth was run by a woman in a sequined cardigan who had married eleven couples that week and did not ask why two people in yesterday’s clothes wanted a license at one in the morning. She asked if they were sure. Sophia said no. The woman said, “Nobody’s sure, honey. That’s what the paper’s for.” Then she charged them forty dollars, took the photograph with a phone in a cracked case, and gave them a receipt. Theo signed the form. Sophia signed after him. The whole thing took nine minutes. Outside, the parking-lot lamp buzzed over the empty spaces, and the Cybercab that had brought them was already gone.
+The wedding booth was run by a woman in a sequined cardigan who had married eleven couples that week. She did not ask why two people in yesterday’s clothes wanted a license at one in the morning. She asked if they were sure.
+
+“No,” Sophia said.
+
+“Nobody’s sure, honey. That’s what the paper’s for.”
+
+She charged them forty dollars, took their photograph with a phone in a cracked case, and gave them a receipt. Theo signed the form. Sophia signed after him. The whole thing took nine minutes. Outside, the parking-lot lamp buzzed over the empty spaces, and the Cybercab that had brought them was already gone.
 
 ---
 
@@ -412,7 +410,7 @@ External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)
 [^2] Proxima Centauri b is an Earth-sized planet in the habitable zone of Proxima Centauri, 4.24 light-years away. ESO announced the discovery in 2016; the planet’s habitability remains uncertain. Proxima/Alpha Centauri is the first target of the Breakthrough Starshot concept.
 External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [`breakthroughinitiatives.org/initiative/3`](https://breakthroughinitiatives.org/initiative/3)
 
-[^3] Mauskopf et al., “Technology Development for a Low-Mass Interstellar Communications System” (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Starshot concept uses an Earth-based coherent photon engine to accelerate a lightsail to a fraction of light speed, with the sail carrying its own transmitter. The “seed” payload in this chapter is fictional.
+[^3] Mauskopf et al., “Technology Development for a Low-Mass Interstellar Communications System” (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Breakthrough Starshot concept is a reference point for directed-energy transmission, but the seed in this chapter is not a lightsail or a physical payload. It is a fictional optical pattern intended to drive physical reactions in suitable material at the destination. That bootstrap mechanism is speculative; the cited work does not demonstrate it.
 
 [^4] Smith, “Viability of a Dyson Swarm as a Form of Dyson Sphere” (arXiv:2109.11443), and Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89 (2013), assess the mass and energy budget of a Mercury-sourced Dyson swarm. The swarm in this chapter is a design target, not an existing structure.
 External: [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443)

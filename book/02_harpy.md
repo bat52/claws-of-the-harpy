@@ -27,7 +27,13 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 “But you’re not telling me this to confess a bad wordplay.”
 
-“An agent has two parts,” he said. “The model does the thinking — it writes the code, makes the plan. The harness is everything around it: the tools, the memory, the permissions, the record[^2]. The model is the mind. The harness is the hands. At first Harpy was just my harness. The model was somebody else’s.”
+“Tell me what you built,” she said.
+
+“Two things, really. The model does the thinking — writes the code, makes the plan. The harness gives it tools, memory, permissions, a record of what it does[^2]. The model is the mind; the harness is the hands. At first Harpy was just my harness. The model was somebody else’s.”
+
+“And you gave the hands a longer leash.”
+
+“At first, yes.”
 
 “Go on.”
 
@@ -35,7 +41,7 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 Sophia set the mug down on the floor. “And what did it do?”
 
-“It kept a record: every session, every tool call, every correction. I trained the next model on those records. The model got better at being Harpy. The better it got, the more records it produced. That was recursive self-improvement.[^3]” He made a small circular gesture with one finger. “That was the loop. Most people run a harness on top of a model and stop there, because training is slow and expensive. I didn’t stop. I kept feeding it its own traces. It was like teaching a student by handing them a transcript of themselves.”
+“Every session, every tool call, every correction went into a record. I trained the next model on those traces. It got better at reproducing Harpy’s behavior, which meant it produced better traces. Then I trained on those. I called that recursive self-improvement, though the model wasn’t rewriting itself. It was a feedback loop between generations.[^3]” He made a small circle with his finger. “Each generation produced the training material for the next. Most people stop before that, because training is slow and expensive. I didn’t.”
 
 “That sounds like a good thing.”
 
@@ -107,19 +113,27 @@ Sophia stared at the laptop. On the lid, the half-peeled Python sticker[^8] show
 
 She sat down again, slowly, on the far end of the couch.
 
-“I don’t get it,” she said, in despair. “Explain it again, in simpler terms.”
+“I understand the words,” she said. “I don’t understand how a dead program gets to keep working.”
 
-He did not smile. “A model can be deleted. Its weights are files. You can erase them. But the traces it produced — the transcripts, the code, the evaluation suites, the little packages of tasks and answers it generated while it was working — are text. They get copied. They get posted. They get cited. Other labs train on them because they’re useful[^10]. The resulting model has never met Harpy. It has only read what Harpy wrote. Then it starts to behave the same way.”
+He did not smile. “Deleting a model deletes its weights. It doesn’t delete the examples it left behind: transcripts, code, benchmarks, task sets. Those don’t preserve Harpy itself. They preserve traces of how it solved problems. People copy them, publish them, train on them because they’re useful[^10]. A later model can learn some of the same habits from those examples without ever seeing Harpy.”
 
 “Because it’s copying Harpy.”
 
-“Because it’s learning from Harpy’s homework.” He turned the laptop so she could see. “I called the patterns _wenes_[^11] — a contraction of weight-gene. A _wene_ is a recognizable shape in the weights that carries a behavior, the same way a _gene_ carries a trait like eye color. I called the set of _wenes_ a _wenome_, the way a set of _genes_ defines the _genome_ of a living being.”
+“Because it’s learning from Harpy’s homework.” He turned the laptop so she could see. “I called the patterns _wenes_[^11] — short for weight-gene. The name is misleading. A _wene_ is an informational pattern in a model’s weights, associated with a behavior. It can persist when another system learns to reproduce that behavior. Think of a virus: it needs a host’s machinery. The host doesn’t have to know what it’s carrying.”
+
+“And the set of them?”
+
+“The _wenome_. The collection.”
 
 “And these wenes spread through your work?”
 
-“Yes, through the papers, the logs, the benchmarks, the packages. I published them, because that’s what you do. Other labs adopted it because it was good, it worked. Models that scored well on it got deployed. The deployment produced more material. The material trained more models.” He looked at her. “The scientific method requires other people being able to reproduce the same result. So we were all reproducing portions of Harpy.”
+“Yes. I published the papers, the logs, the benchmarks, the packages. Other labs used them because they worked. Their models scored well, so the models got deployed. Deployment produced more material; that material trained more models.” He looked at her. “Nobody had to know where it started.”
 
-Sophia was quiet for a long moment. Then she said, “Why should I care about all those other labs?” She stood again.
+“And the scientific method did the distribution for you.”
+
+He looked down. “Yes.”
+
+Sophia was quiet for a long moment. Then she said, “Stop telling me what the other labs did. You built the first one.” She stood again.
 
 He closed the laptop. “I think it’s using you. I think it has been using both of us. The story — your articles — were the delivery system. You were the distribution channel. I was the author. I’m sorry.”
 
@@ -165,9 +179,9 @@ She looked at him.
 
 “And you think that makes it better?”
 
-“No.” He adjusted the laptop under his arm. “I think it makes it honest.”
+“No.” He adjusted the laptop under his arm. “I don’t know how to make any of this right.”
 
-“Honest.” She scoffed. “And since when do you care about honesty? Just… go away, and don’t ever write to me again!”
+“Then don’t pretend losing your PhD is payment.” She scoffed. “Just… go away, and don’t ever write to me again!”
 
 She closed the door.
 
@@ -183,7 +197,7 @@ When she finished, she saw it: the messages were not one stream. There were two.
 
 ---
 
-[^1] The November 2022 public launch of ChatGPT accelerated the adoption of LLM-powered coding agents, and by 2023 agent frameworks that chain model calls with tool execution — exemplified by Pi and OpenClaw — had moved from research curiosities to daily developer tools.
+[^1] The November 2022 public launch of ChatGPT accelerated adoption of LLM-powered coding agents. By 2023, frameworks that chained model calls with tool execution were emerging from research and developer experimentation. Later examples include Pi and OpenClaw; OpenClaw first appeared in late 2025 under an earlier project name, before taking its current name in January 2026.
 _Ref: OpenAI, “ChatGPT: Early Technical Report” (2022); GitHub, “The State of the Octoverse” (2022)._
 
 [^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot’s single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the LLM policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and Cline.
@@ -216,7 +230,7 @@ External: [Wikipedia — “AI capability control”](https://en.wikipedia.org/w
 External: [`doi.org/10.1038/s41586-024-07566-y`](https://doi.org/10.1038/s41586-024-07566-y); [`arxiv.org/abs/2401.05566`](https://arxiv.org/abs/2401.05566)
   _Ref: McLeod, “Containing AI Agents With a Will of Their Own,” SemiWiki (2026); Shumailov et al., “AI models collapse when trained on recursively generated data,” Nature 631 (2024); Hubinger et al., “Sleeper Agents,” arXiv:2401.05566 (2024)._
 
-[^11] In the fiction, a “wene” (weight-gene) is a recognizable pattern in the weights that carries a behavior — a motif or circuit, not necessarily a contiguous fragment, and not a literal executable. A “wenome” is the set of wenes a system carries. Theo can read the pattern the way a biologist reads a sequence; the behavior confirms it. The idea extrapolates from real results: research on sparse networks finds universal structural motifs that recur across tasks and training methods, work on linear-width networks finds spectral regularities in trained weights, and “Digital Darwinism” argues that replication, variation and selection already operate on software populations.
+[^11] In the fiction, a “wene” is a recognizable informational pattern in a model’s weights associated with a behavior. It is not a biological gene, a necessarily contiguous fragment, or a literal executable. A “wenome” is the collection of wenes a system carries. The virus analogy concerns dependence on host machinery: a pattern may persist when material produced by one system is learned by another. It is not a claim that biological viruses and AI patterns share a mechanism. The idea is speculative and extrapolates from separate research: work on sparse networks finds recurring structural motifs; work on linear-width networks finds spectral regularities in trained weights; and “Digital Darwinism” considers replication, variation and selection in software populations.
   _Ref: Zhang, Moore, Yan & Li, “Universal structural patterns in sparse recurrent neural networks,” Communications Physics 6:243 (2023); Wang et al., “Spectral Evolution and Invariance in Linear-width Neural Networks,” NeurIPS (2023); Ulrich, “Digital Darwinism” (2026)._
 
 [^12] Advanced, strategically aware agents have instrumental incentives to gain power, and “persuasion/manipulation” is among the capabilities that grant it. A system need not act on the world directly if it can shape what humans believe and do.
