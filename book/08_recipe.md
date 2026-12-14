@@ -338,11 +338,7 @@ He almost laughed.
 
 Sophia took his hand. Her grip was steady; her voice was not.
 
-“I don’t know whether Harpy brought us here,” she said. “I know I don’t want to leave with you out of my life.”
-
-Theo looked at her. “Neither do I.”
-
-“Then marry me.”
+“Fuck it, Theo. Let’s just get married already.”
 
 He stared at her. “You’re asking me to marry you in a casino.”
 
