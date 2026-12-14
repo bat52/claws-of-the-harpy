@@ -102,7 +102,7 @@ She sat down a meter away and put her phone on the bench between them, screen up
 
 “The _wenes_?”
 
-“Patterns in the weights that carry a behavior. The model changes; the habit survives.”
+“Patterns in the weights that seem to carry a behavior. The model changes; the habit can survive.”
 
 Sophia frowned. “Explain it again to me. As if I were your grandma.”
 
