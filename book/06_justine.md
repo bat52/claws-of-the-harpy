@@ -206,7 +206,7 @@ Silence.
 
 “So it’s not really about them, is it?”
 
-“Probably not. Although… She studied at Queen’s. That’s how she found me. They still have my contacts there. They are cute. They remind me of us, before we got old and fucked up.”
+“Probably not. Although… I recognized her name from her articles. Then I saw she’d studied at Queen’s. That made her seem oddly familiar. They are cute. They remind me of us, before we got old and fucked up.”
 
 There was a pause, as if he were smiling, slightly moved.
 
