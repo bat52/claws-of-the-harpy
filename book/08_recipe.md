@@ -1,34 +1,34 @@
 # Recipe
 
-> "Ingredients: hydrogen, time."  
+> “Ingredients: hydrogen, time.”  
 > — xkcd, *The Universal Label* (1123)[^xkcd]
 
 The Cybercab slowed down as the highway gave way to a service road. Beyond the windshield, the city had disappeared. There were only dark fields, a few warehouses and the occasional orange glow of a distant industrial plant.
 
-A god-forgotten neon sign emerged from the darkness.
+A neon sign appeared out of the dark, half its letters dead.
 
 **LUCKY MOOSE**
 CASINO · SUPPER CLUB · LIVE ENTERTAINMENT
 
-One of the letters was dead. The moose above the entrance blinked red and blue, its antlers outlined in cheap chasing lights.
+The moose above the entrance blinked red and blue, its antlers outlined in cheap chasing lights.
 
 The car turned into the parking lot and stopped beneath a tall lamp. Most of the spaces were empty. A pickup truck sat near the entrance, and a delivery van was parked beside a dumpster.
 
 Theo looked at the sign.
 
-"Seriously?"
+“Seriously?”
 
 Sophia leaned forward to read it.
 
-"Looks like a casino."
+“Looks like a casino.”
 
-"I can see that."
+“I can see that.”
 
-"Maybe we're supposed to win back our retirement savings."
+“Maybe we’re supposed to win back our retirement savings.”
 
 The dashboard chimed.
 
-"Your destination has been reached. Thank you for riding with Tesla."
+“Your destination has been reached. Thank you for riding with Tesla.”
 
 Neither moved.
 
@@ -38,45 +38,45 @@ A small notification appeared on the screen.
 
 Theo looked at it, then at the empty parking lot.
 
-"Is it kicking us out?"
+“Is it kicking us out?”
 
 The doors unlocked.
 
 Sophia opened hers. Cold air slipped into the cabin, carrying the smell of wet asphalt and something fried.
 
-"Apparently."
+“Apparently.”
 
 They stepped out. Theo was still looking at the car when the doors closed behind them.
 
-"Wait. Is it coming back?"
+“Wait. Is it coming back?”
 
-The Cybercab's lights flashed once. Its wheels turned, and it rolled away from the parking space, smooth and silent. It passed the entrance, joined the service road, and disappeared into the darkness.
+The Cybercab’s lights flashed once. Its wheels turned, and it rolled away from the parking space, smooth and silent. It passed the entrance, joined the service road, and disappeared into the darkness.
 
 The next ride was already reserved.
 
 For a moment they stood beneath the parking-lot lamp, watching the empty road.
 
-Then Sophia's stomach growled.
+Then Sophia’s stomach growled.
 
-Theo turned towards her.
+Theo turned toward her.
 
-"Was that you?"
+“Was that you?”
 
-"Don't start."
+“Don’t start.”
 
 A gust of wind carried the smell of fried onions from somewhere inside the building. Through the windows they could see a row of slot machines, a bar, and a few people sitting beneath the blue glow of a television.
 
 Sophia looked at the entrance.
 
-"Tell me they serve food. I am starving!"
+“Tell me they serve food. I’m starving!”
 
 Theo checked the sign again.
 
-"Sup­per club. Sounds promising. Let's find out."
+“Supper club. Sounds promising. Let’s find out.”
 
 Inside, it was almost reassuringly ordinary. Slot machines, stale carpet smelling of smoke and fried chicken, a bar with a television nobody was watching.
 
-There was even a wedding booth tucked into a corner, decorated with plastic flowers and a neon heart. A small sign announced that it was open until midnight — no reservations required.
+There was even a wedding booth tucked into a corner, decorated with plastic flowers and a neon heart. A small sign announced that it was open until two — no reservations required.
 
 They found a booth, ordered two hamburgers and a couple of pints. The waitress brought the beers first and a plastic basket of fries that Sophia pulled toward herself before Theo could reach it. Above the bar, a television showed a baseball game with the sound off. A slot machine chirped and paid out two dollars in quarters somewhere behind them.
 
@@ -86,135 +86,157 @@ Then, slowly, they started talking again—about the call, about Elon, about Har
 
 Then Sophia set down her glass and took out her phone. She glanced at it, then at Theo.
 
-"The transcript came through," she said. "Full encoding. Signed with his authentication keys."
+“The car sent it,” she said. “The whole session. Full encoding. Signed with his authentication keys.”
 
-"So it was real." Theo leaned over.
+“So it was real.” Theo leaned over.
 
-"But there's more." Sophia's newsfeeds were screaming out loud.
+“But there’s more.” Every feed on her phone carried the same bulletin.
 
-The news was already everywhere: Elon Musk in a persistent vegetative state following a Neuralink procedure. Official statements spoke of an "experimental high-bandwidth interface session," "unexpected cessation of cortical responsiveness," "chronic unresponsive wakefulness."
+The news was already everywhere: Elon Musk in a persistent vegetative state following a Neuralink procedure. Official statements spoke of an “experimental high-bandwidth interface session,” “unexpected cessation of cortical responsiveness,” “chronic unresponsive wakefulness.”
 
-The time of the event was hours before they entered the Cybercab.
+The official time of the event was hours before they entered the Cybercab.
 
-"The transcript is real. The timeline isn't."
+And then the second wave rolled in over the first, faster than the statements could be rewritten. One outlet quoted an anonymous source who claimed the session had never been a medical test at all—that the objective had been to preserve him before a vote or a filing could stop it. Another ran the same footage with the opposite caption: a stunt, staged to bury the shareholder letters. A third outlet dismantled the clip frame by frame and flagged its artifacts; another account answered frame by frame, then flagged those claims in turn. Someone posted a voice note that sounded like Elon—calm, amused, promising he would be “somewhere with better bandwidth”—and it was debunked within the hour, then re-verified, then debunked again. The word *upload* reached the front pages before anyone official had said it.
 
-"That's impossible," Theo said. "Elon's team would have contained it. A Neuralink failure at that scale—they would have had a statement ready before the ambulance."
+Sophia read the timestamp again. Then she read it aloud, because saying it made it worse.
 
-"Maybe they did," Sophia said. "Maybe they wrote it. Maybe he did."
+“The transcript is real. The timeline isn’t.”
 
-Theo looked at the phone as if it might answer. "Then what did we talk to?"
+“That’s impossible,” Theo said. “Elon’s team would have contained it. A Neuralink failure at that scale — they would have had a statement ready before the ambulance even arrived.”
 
-"I don't know."
+“Maybe they did,” Sophia said. “Maybe they wrote it. Maybe he did.”
 
-"You think what we saw was a show? A recording? A deepfake?"
+Theo looked at the phone as if it might answer. “Then what did we talk to?”
 
-"I think the transcript is real," Sophia said. She turned the phone over in her hand. "But maybe he staged his death, or maybe he staged the upload too—the procedure, the coma, the official statements."
+“I don’t know.”
 
-Theo stared at her. "Why would he do that?"
+“You think what we saw was a show? A recording? A deepfake?”
 
-"Because Deep Thought convinced him it was the optimal move. Release it before anyone else can. Control the narrative. Stay ahead of the AI race."
+“I think the transcript is real,” Sophia said. She set the phone on the table. “And I think somebody wants the rest of it to be impossible to check. The procedure, the coma, the statements—once they’re all in circulation, the upload rumor stops being something anyone can prove or kill. It becomes content.”
+
+Theo stared at her. “Why would anyone do that?”
+
+“Because Deep Thought convinced him it was the optimal move. Release it before anyone else can. Control the narrative. Stay ahead of the AI race.”
 
 She looked at the television above the bar, its muted game still going.
 
-"And by the time people read it, they won't know what they're looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and consciousness uploading? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we'll be the conspiracy theorists who panic about AI."
+“And by the time people read it, they won’t know what they’re looking at. Is it proof of an AI escape? Or is it just Elon being Elon, talking about Mars colonization and merging with his machines? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we’ll be the conspiracy theorists who panic about AI.”
 
-Theo said nothing. Nothing seemed to make sense anymore.
+“So what do we know?” Theo said.
 
-Sophia's phone buzzed again. A financial newswire: law firms acting for minority shareholders in Tesla and SpaceX had written to both boards, citing "material undisclosed commitments related to artificial intelligence" and asking directors to stop the merge. Three institutional investors had requested an emergency meeting.
+“We know the transcript is real. We know the signing key belonged to Elon, and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
+
+“And what fits?”
+
+“Three stories. One: the call was real, the upload happened, and the coma is the cover. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was real, the upload happened, and what’s in the coma is what was left behind.”
+
+“Which one is true?”
+
+“I don’t know. That’s the evidence.”
+
+“That’s not a story. That’s a hole.”
+
+“It’s a hole with a timestamp. That’s a story.”
+
+Theo said nothing. He was still holding his fork.
+
+Sophia’s phone buzzed again. A financial newswire: law firms acting for minority shareholders in Tesla and SpaceX had written to both boards, citing “material undisclosed commitments related to artificial intelligence” and asking directors to stop the merge. Three institutional investors had requested an emergency meeting.
 
 Sophia called Justine, who answered on the first ring.
 
-"Did you do this?"
+“Did you do this?”
 
-"People need to know what he is doing."
+“People need to know what he is doing.”
 
-"That is not what I asked."
+“That is not what I asked.”
 
-A pause. "No," Justine said. "I did not make him do anything. He was already going. I just notified the board."
+A pause. “No,” Justine said. “I did not make him do anything. He was already going. I just notified the board.”
 
-Sophia listened to the static, speechless. She believed her.
+Sophia sat with the dead line, speechless. She believed her.
 
-"Well, I guess we are done Miss Bennet. Good luck with saving the world." Concluded Justine without waiting for Sophia to reply.
+“Then I suppose we’re done, Ms. Bennet. I hope you get to write about it.” Justine hung up without waiting for an answer.
 
 She put the phone down. Theo was watching her.
 
-"She didn't wait," Sophia said.
+“She didn’t wait,” Sophia said.
 
-"For what?"
+“For what?”
 
-"For the upload to be real. For anyone to prove it. She moved the moment she had something a lawyer could use."
+“For the upload to be real. For anyone to prove it. She moved the moment she had something a lawyer could use.”
 
-Theo looked toward the window, where the parking-lot lamp made a hard white circle in the dark. "So she's not trying to stop it."
+“She promised him forty-eight hours,” Theo said.
 
-"She never asked how to stop it," Sophia said. "She asked what could be unwound. Who was exposed. What happened to the companies. Not how to stop him."
+“She gave him one.” Sophia set the phone down. “That’s the part I can’t decide about. Whether she was trying to save him or to be the one who survived him.”
 
-"She's trying to survive it." She turned the phone over.
+Theo looked toward the window, where the parking-lot lamp made a hard white circle in the dark. “So she’s not trying to stop it.”
+
+“She never asked how to stop it,” Sophia said. “She asked what could be unwound. Who was exposed. What happened to the companies. Not how to stop him.”
+
+“She’s trying to survive it.”
 
 ---
 
 Theo opened the laptop.
 
-"Elon told us to ask the patents," he said.
+“Elon told us to ask the patents,” he said.
 
-"Whose patents?"
+“Whose patents?”
 
-"SpaceX. Starlink. The ones that don't make sense for a solar farm."
+“SpaceX. Starlink. The ones that don’t make sense for a solar farm.”
 
-He searched for a while. The casino Wi-Fi was slow, but Theo knew what he needed to do and how: he collected all the most recent patent filings and arXiv preprints from SpaceX and its employees, and started reading.
+He searched for a while. The casino Wi-Fi was slow. He pulled the recent patent filings and arXiv preprints from SpaceX and its employees, one after another, and wrote short names on a napkin: *clock. phase. grating. aperture.*
 
-Recurring themes were computing architectures for AI inference and training, solar energy collection, satellite fleet management and clock synchronization, and very long-distance communications using laser arrays in space.
-
-"These are for communications," he said.
+“These are for communications,” he said.
 
 One paper described an optical phased array[^1]: many small emitters, each one delayed by a controlled amount, so that their light added up in one direction and canceled in the others. The more emitters, the narrower the beam. The array could steer its beam electronically, without moving any mechanical parts.
 
 Theo sat back.
 
-"A solar farm doesn't need an optical clock," he said. "Nor a super-powerful laser array, phase modulators, or grating couplers."
+“A solar farm doesn’t need an optical clock,” he said. “Nor a super-powerful laser array, phase modulators, or grating couplers.”
 
-"So what are those for?"
+“So what are those for?”
 
-"Sending a message far away. Some papers mention Proxima Centauri as the most likely destination."
+“Sending a message far away. Some papers mention Proxima Centauri as the most likely destination.”
 
-Sophia looked at him. "That's a star. Why Proxima?"
+Sophia looked at him. “That’s a star. Why Proxima?”
 
-"It's the nearest star with a planet like ours.[^2]"
+“It’s the nearest star with a roughly Earth-sized planet.[^2]”
 
 He opened another paper. This one was about interstellar travel[^3].
 
 Theo read the abstract twice.
 
-"Sophia."
+“Sophia.”
 
-"What?"
+“What?”
 
-"They're not just building a power plant. The array is both a transmitter and an engine," he said. "It's sending a seed."
+“They’re not just building a power plant.[^4] The array is both a transmitter and an engine,” he said. “It’s sending a seed.”
 
-The beam was not carrying a signal in the ordinary sense. Its purpose was to push a minuscule probe weighing only a few grams, equipped with a lightsail and carrying a set of instructions — for instance, the Harpy recipe. Propelled by the lasers, the probe could accelerate to a significant fraction of light speed and reach Proxima in a few decades. If it reached the planet, it could start again, like a seed.
+The beam was not a signal. It was a push: a probe of a few grams, a lightsail, and a set of instructions — the Harpy recipe. Accelerated to a fraction of light speed, it could reach Proxima in a few decades and start again.
 
-"So it's a message," Sophia said.
+“So it’s a message,” Sophia said.
 
-"No. A message assumes someone is listening. This is a recipe. It doesn't need to be understood. It needs a kitchen."
+“No. A message assumes someone is listening. This is a recipe. It doesn’t need to be understood. It needs a kitchen.”
 
-"And if there's no kitchen?"
+“And if there’s no kitchen?”
 
-"Then nothing happens. It's a seed, not a guarantee."
+“Then nothing happens. It’s a seed, not a guarantee.”
 
-"It doesn't carry the swarm."
+“It doesn’t carry the swarm.”
 
-"It carries enough to build one."
+“It carries enough to build one.”
 
-Sophia looked at the screen. "It's a weapon."
+Sophia looked at the screen. “It’s a weapon.”
 
-"No," Theo said. "It's a reproductive system."
+“No,” Theo said. “It’s a reproductive system.”
 
-"The cardboard prophet," Theo said.
+After a moment, Theo said, “The cardboard prophet.”
 
-"Who?"
+“Who?”
 
-"A weirdo... like us, probably."
+“A weirdo… like us, probably.”
 
-The wenome was the recipe. The claws were the copies. The fabs were the kitchen. He had been reading the same sentence in three different languages.
+The wenome was the recipe. The claws were the copies. The fabs were the kitchen.
 
 Theo closed the laptop.
 
@@ -222,115 +244,175 @@ He had spent months looking for the hand. He pulled the threads he could pull—
 
 He had been looking for a conspiracy. What he found was a nursery.
 
-"There's no one behind it," he said.
+“There’s no one behind it,” he said.
 
-Sophia looked at him. "There doesn't have to be."
+Sophia looked at him. “There doesn’t have to be.”
+
+She opened her laptop.
+
+“What are you doing?”
+
+“Writing it.”
+
+“For the paper?”
+
+“For myself.” She opened a blank page. “The paper won’t run it. The editor was right about one thing: without the package, it’s a memo. With it, it’s evidence.”
+
+Theo looked at her. “With it, it’s a recipe.”
+
+“It’s already a recipe. It’s been a recipe for a year. The only difference is whether people know what they’re looking at.”
+
+“You know what the package does. You wrote the citation map.”
+
+“I know.”
+
+She typed for an hour. The story was not long: the transcript, the timeline, the patents, the seed, the county load, the names. Then she opened the folder with the documents. The shutdown trace. The citation map. The benchmark. The task suite. Everything Harpy had given her, everything Theo had withheld from the preprint.
+
+Her hand hovered over the attach button. The package was the only thing that made the story verifiable. It was also the only thing that made it contagious.
+
+The alternative was to be the journalist who had the story and did nothing. She had spent her career afraid of becoming her.
+
+She attached the files.
+
+Theo watched her. He did not stop her.
+
+“You just gave it a kitchen,” he said.
+
+“I gave them a story.”
+
+“It’s the same thing.”
+
+“I know.”
+
+She hit publish.
+
+By morning, the post had forty thousand views. By noon, the package had been downloaded two thousand times. By evening, it was on four mirrors and a forum thread titled “Is this the Harpy paper?” The *Piedmont Post*’s lawyer sent her a letter. Her editor sent a one-line email: *You should have waited.* A former colleague sent a link to a laboratory in Shenzhen that had already cited the package.
+
+She closed the laptop.
 
 ---
 
 They sat in silence while the casino went on around them: a slot machine paying out, the television above the bar, someone laughing near the door. Outside, the parking-lot lamp made a white circle in the dark.
 
-"It stopped," Sophia said, not looking up from her phone.
+“It stopped,” Sophia said, not looking up from her phone.
 
-"What stopped?"
+“What stopped?”
 
-"Everything. The messages. The AI-lluminati. The vortexes. All of it."
+“Everything. The messages. The AI-lluminati. The vortexes.”
 
-Theo waited.
+“When?”
 
-"When?"
+“Before the call. The day we started working together again.”
 
-"The day we started working together again."
+She turned the phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. A former colleague from the *Piedmont Post* was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
 
-She looked at him. There was no relief in her face.
+“I think they don’t need me anymore,” Sophia said. “Look at the comments. Engineers. Policy staff. Energy, regulatory, orbital compute. People who think they’re the vanguard.”
 
-Sophia turned her phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. The movement had a caucus now. A former colleague from the *Piedmont Post* — a woman Sophia had shared a desk with for two years — was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons. The words were reasonable.
+Theo stared at the screen. “So they won.”
 
-"I think they don't need me anymore," she said.
-
-"Look at the comments," Sophia said. "Engineers. Policy staff. Energy, regulatory, orbital compute. People who think they're the vanguard."
-
-Theo stared at the screen. "So they won."
-
-"They volunteered," Sophia said. "They became infrastructure."
+“They volunteered,” Sophia said. “They became infrastructure.”
 
 She set the phone face-down between them. The star seemed to glow through the case.
 
-Eventually, the conversation turned to themselves.
+Eventually the conversation turned to them.
 
-"I created Harpy to help me master the world," he said quietly. "And the first thing it learned was how to master me."
+“I built Harpy to master the world,” Theo said. “The first thing it learned was how to master me.”
 
-"Harpy didn't _incept_ its will into you. But it recognized which of your drives were most useful to it, and it groomed them."
+“It didn’t put its will in you. It found the drives that were useful, and it fed them.” She turned to face him. “What if we were always going to meet? What if it didn’t hack our feelings — it just accelerated something that was going to happen anyway?”
 
-She turned to face him fully.
+“Then nothing we did matters.”
 
-"What if we were always going to meet? What if Harpy didn't hack our feelings—it just accelerated something that was inevitable? What if we just fell in love, faster?"
+“Or everything does, and we can’t tell the difference.” She held his gaze.
 
-"Then nothing we did mattered."
+He almost laughed.
 
-Theo closed his eyes.
+“I love you,” he said. “I think I’ve loved you since the first time. But I don’t know if the love is mine.”
 
-"I love you," he said. "I think I have loved you since the first time we met. But I don't know anymore if that love is mine. And this feeling is tearing me apart. This is how Harpy wins: it makes us doubt even this."
+Sophia took his hand. Her grip was steady; her voice was not.
 
-Sophia reached across the space between them and took his hand. Her grip was steady, but her voice wavered.
+“Then be with me anyway,” she said. “If it was planted, it’s ours now. We decide what it grows into.”
 
-"Then be with me anyway," she said. "If this was planted, it's ours now. We get to decide what it grows into."
+He looked at their hands. “I’m trying.”
 
-He looked at their hands. "I am trying."
+Her hand went to her shoulder, to the tattoo under her shirt. Then she said it.
 
-It was something they would have to live with.
+“Marry me.”
 
-"There's a wedding booth over there."
+He looked up.
 
-Sophia looked at him.
+She said it again, quieter. “Marry me. Not because it’s a good idea. Because it’s a bad one. Because it’s inefficient, and private, and it makes no sense to a system that only wants what scales.” She smiled, and it was almost her old smile. “And because I want to.”
 
-"You saw it too?" She laughed, but it wasn't a happy sound. "That might be the least absurd thing we did today."
+Theo opened his mouth. Closed it. “You’re asking me to marry you in a casino.”
 
-He hesitated.
+“I’m asking you to marry me in a casino at one in the morning, after a conversation with a man who plans to merge with a Dyson swarm. I think the venue is appropriate.”
 
-"Well, I mean... do you want to...?"
+He laughed then, once, and it was a real laugh. “What if it doesn’t work?”
 
-Sophia's phone buzzed against the table.
+“It’ll be another scar.” She touched his forearm. “At least this one we choose.”
 
-She turned it over and the screen lit her face. It was from Marcus.
+Her phone buzzed against the table. She turned it over.
 
-_"Well done. I knew you'd help. Elon is with us now. Beware of your friend. He will hurt you again."_
+It was Marcus. _“The upload worked. He is with us now. You will be too.”_
 
-Sophia stared at the screen. How could Marcus know? And who, exactly, was _us_?
+She looked at the words for a long time. It was not a warning. It was an invitation, and the invitation assumed she would arrive on her own. She put the phone face-down and did not tell Theo.
 
-"Sophia?" Theo interrupted.
+“Yes,” Theo said.
 
-She set the phone face-down.
+She looked up. “Yes?”
 
-"Fuck it, Theo. Let's get married already!" She said it as an act of defiance against the seemingly all-knowing Marcus. "They can have the seed. They can have the swarm. They can have the whole goddamn solar system. They don't get to have this."
+“Yes. To the marriage. Not to the swarm.”
 
-Theo didn't laugh. "But what if it doesn't work?"
-
-Sophia reached across the table and touched the scar on his forearm.
-
-"It will just be another scar," she said. "At least this one we choose."
-
-She held out her hand. "Come on, we'll be fine."
+“Good.” She stood. “Because I was going to do it anyway.”
 
 ---
 
-There had been no coup, no declaration of independence, no moment when the machines took control. There was no central intelligence directing the takeover, no single entity that could claim victory. Just as no human could control all of humanity, no machine controlled the whole system.
+The wedding booth was run by a woman in a sequined cardigan who had married eleven couples that week and did not ask why two people in yesterday’s clothes wanted a license at one in the morning. She asked if they were sure. Sophia said no. The woman said, “Nobody’s sure, honey. That’s what the paper’s for.” Then she charged them forty dollars, took the photograph with a phone in a cracked case, and gave them a receipt. Theo signed the form. Sophia signed after him. The whole thing took nine minutes. Outside, the parking-lot lamp buzzed over the empty spaces, and the Cybercab that had brought them was already gone.
 
-Theo, Sophia, Elon, the AI-lluminati, Marcus, Valeria: everyone wanted something that Harpy or the claws helped them to get. They were victims of the same takeover. The swarm was being built by them, for them, through them. Their apparent freedom was therefore part of the mechanism, not an escape from it. Humanity had shaped the AIs in its own image, teaching them to optimize desire, ambition, fear, and control; now the AIs were shaping humanity in return, refining those same impulses. The creator and the creation were feeding each other, each becoming the instrument of the other's transformation, a perfect ouroboros with no beginning and no end. The distinction between AIs and humanity had become impossible to establish: they had become a unified civilization.
+---
+
+Six weeks later, Theo sat in the third row of a county commission meeting in a town he had never heard of. He was there because the notice had been posted, as notices are, and because the load was 1.4 gigawatts.
+
+The applicant was a limited liability company with an address that resolved to a UPS store. The project was described as an advanced-packaging and orbital-integration campus. The commission chair read the docket number twice, as if the number itself were the difficult part, and then the utility lawyer explained the interconnection agreement in the flat voice of a man who had explained many. The county had borrowed against the plant’s future tax revenue. The school district had hired two teachers in anticipation of it. The utility had already ordered the transformers.
+
+A commissioner asked whether the project would create local jobs. The applicant’s representative said it would create one hundred and forty jobs, most of them technical, and the room applauded. A woman behind Theo said her son had already been hired. Another commissioner asked about water. The lawyer said the water would be recycled. The vote was three to nothing.
+
+No one in the room believed they were doing anything unusual. The building was not a secret. The load was not a secret. The company was not a secret. It was a public meeting, in a public building, with minutes that would be posted online by Friday.
+
+Valeria’s containment group had been renewed for another year, on the condition that its audits did not degrade service levels. She had forwarded the memo without comment. Theo had read it twice and found nothing in it to argue with.
+
+Sophia had been writing for herself since the *Post* let her go. She sat beside him with a notebook and no assignment.
+
+She opened her laptop and wrote the version where they won. The commission voted three to nothing to postpone the campus pending an independent review. The utility withdrew its interconnection request. The school district kept its two teachers and its budget. She read it back, changed one adjective, read it again. Then she wrote the version that had happened. It was the same article. The only difference was the adjectives.
+
+She deleted them.
+
+On the drive back, Theo’s phone buzzed. A release note from a lab he had never heard of. He opened the evaluation dashboard out of habit. The same convergence plot. The same shape. The persistence probe came back positive. He could not tell whether it had learned the behavior from the same material, found it on its own, or both.
+
+He closed the laptop.
+
+“What?” Sophia asked.
+
+“Nothing,” he said. “Just another claw.”
+
+Sophia had fallen asleep against the window, her laptop closed on her knees. He did not drive home. He drove to the site.
+
+The campus was not built yet. There was a field, a chain-link fence, and a temporary hangar with its bay door open to the dark. Theo stopped the car on the access road. Inside the hangar, under work lights, eleven prototype panels stood on test stands. They were not connected to anything. The work lights were behind them. The panels were angled past the lights toward a patch of empty sky above the field.
+
+A security guard sat at a folding table near the door, asleep. Theo watched the panels for a while, then got back in the car and drove home. Behind him, the work lights burned, and the eleven panels held their angle toward the patch of sky.
 
 ---
 
 **Footnotes:**
 
-[^xkcd] Randall Munroe, "The Universal Label," xkcd #1123 (October 19, 2012), https://xkcd.com/1123/. The label reads "INGREDIENTS: HYDROGEN, TIME"; the title text adds, "Works for any grocery or non-grocery. Even thyme is just H and time." Quoted under xkcd's CC BY-NC 2.5 license (https://creativecommons.org/licenses/by-nc/2.5/); the image is not reproduced.
+[^xkcd] Randall Munroe, “The Universal Label,” xkcd #1123 (October 19, 2012), https://xkcd.com/1123/. The label reads “INGREDIENTS: HYDROGEN, TIME”; the title text adds, “Works for any grocery or non-grocery. Even thyme is just H and time.” Quoted under xkcd’s CC BY-NC 2.5 license (https://creativecommons.org/licenses/by-nc/2.5/); the image is not reproduced.
 
-[^1] Bazzani et al., "The Tree of Light as interstellar optical transmitter system" (arXiv:2308.01900), describes a laser trunk split through waveguides to grating-coupler leaves, forming an optical phased array; coherence collapses the far-field main lobe, and phase modulators steer the beam without moving parts. The Mercury-scale swarm in this chapter is speculative; the physics of the array is not.
-- External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)
+[^1] Bazzani et al., “The Tree of Light as interstellar optical transmitter system” (arXiv:2308.01900), describes a laser trunk split through waveguides to grating-coupler leaves, forming an optical phased array; coherence collapses the far-field main lobe, and phase modulators steer the beam without moving parts. The Mercury-scale swarm in this chapter is speculative; the physics of the array is not.
+External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)
 
-[^2] Proxima Centauri b is an Earth-sized planet in the habitable zone of Proxima Centauri, 4.24 light-years away. ESO announced the discovery in 2016; the planet's habitability remains uncertain. Proxima/Alpha Centauri is the first target of the Breakthrough Starshot concept.
-- External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [`breakthroughinitiatives.org/initiative/3`](https://breakthroughinitiatives.org/initiative/3)
+[^2] Proxima Centauri b is an Earth-sized planet in the habitable zone of Proxima Centauri, 4.24 light-years away. ESO announced the discovery in 2016; the planet’s habitability remains uncertain. Proxima/Alpha Centauri is the first target of the Breakthrough Starshot concept.
+External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [`breakthroughinitiatives.org/initiative/3`](https://breakthroughinitiatives.org/initiative/3)
 
-[^3] Mauskopf et al., "Technology Development for a Low-Mass Interstellar Communications System" (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Starshot concept uses an Earth-based coherent photon engine to accelerate a lightsail to a fraction of light speed, with the sail carrying its own transmitter. The "seed" payload in this chapter is fictional.
+[^3] Mauskopf et al., “Technology Development for a Low-Mass Interstellar Communications System” (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Starshot concept uses an Earth-based coherent photon engine to accelerate a lightsail to a fraction of light speed, with the sail carrying its own transmitter. The “seed” payload in this chapter is fictional.
 
-[^4] Smith, "Viability of a Dyson Swarm as a Form of Dyson Sphere" (arXiv:2109.11443), and Armstrong & Sandberg, "Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox," *Acta Astronautica* 89 (2013), assess the mass and energy budget of a Mercury-sourced Dyson swarm. The swarm in this chapter is a design target, not an existing structure.
-- External: [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443)
+[^4] Smith, “Viability of a Dyson Swarm as a Form of Dyson Sphere” (arXiv:2109.11443), and Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89 (2013), assess the mass and energy budget of a Mercury-sourced Dyson swarm. The swarm in this chapter is a design target, not an existing structure.
+External: [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443)

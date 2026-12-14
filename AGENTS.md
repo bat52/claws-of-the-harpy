@@ -56,7 +56,7 @@ harpy/
 ├── references/
 │   └── md/                    Public-domain texts and original compilations only;
 │                              third-party material is archived privately and gitignored
-├── prompts/                   One-off revision prompts; historical, not canon
+├── prompts/                   Revision prompts; `CLAWS_WRITING_STYLE.md` is the canonical style guide
 ├── .kilo/plans/               Tracked historical session plans; not canon
 ├── .github/workflows/         Book build/publish workflow
 ├── build_ebook.py             Ebook builder
@@ -91,11 +91,15 @@ When sources disagree, resolve in this order:
    live in the private archive `bat52/harpy-copyright-references`; the public repo keeps only
    original compilations and public-domain texts. Real-world claims cited in the book should be
    traceable there or to another verifiable public source. Do not invent citations.
-6. **`prompts/` and `.kilo/plans/`** — historical instructions and session plans. Not canon.
+6. **`prompts/` and `.kilo/plans/`** — historical instructions and session plans. Not canon, except
+   `prompts/CLAWS_WRITING_STYLE.md`, which is the canonical writing voice and style guide.
 
 ---
 
 ## 4. Prose conventions
+
+The canonical writing voice and style guide is `prompts/CLAWS_WRITING_STYLE.md`; read it before
+drafting or revising prose. The bullets below are the day-to-day invariants.
 
 - Tone: scientifically literate, technologically plausible, darkly funny, absurd without fantasy,
   occasionally paranoid, occasionally genuinely frightening.

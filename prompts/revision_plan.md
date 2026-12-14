@@ -10,6 +10,10 @@ superseded; its partial-Source Marcus and three-column taxonomy are not canon.
 deferred pending the §5 ending decision. The build completed; the pre-implementation state in §0.2
 is retained for traceability.
 
+**Implementation status (2026-12-03):** §5 Option B is now applied. The ouroboros/thesis coda in
+`book/08_recipe.md` has been replaced by the concrete county-hearing sequence, the post-deletion
+model beat, and the final array image. §3.3 is no longer deferred.
+
 **Scope:** The structural “Side-Channel” rewrite, the remaining behavioral-inheritance work, the
 continuity reconciliation the two source plans missed, canon sync, validation, and build.
 
@@ -797,6 +801,11 @@ the final note. Use only if the author explicitly overrides the ending contract 
 
 If Option B is out of scope for this pass, **defer §3.3**. Do not attach the beat to a paragraph
 that is slated for replacement.
+
+**Applied 2026-12-03 — Option B.** The thesis coda was removed; the county hearing, the post-deletion
+model beat, and the final array image are now in `book/08_recipe.md`. The final image is the
+prototypes in the hangar, not the wedding. Acceptance criterion 18 (the old ouroboros paragraph) is
+superseded by this decision.
 
 ---
 
