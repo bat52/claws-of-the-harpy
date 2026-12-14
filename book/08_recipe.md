@@ -320,7 +320,7 @@ Her phone buzzed against the table. She turned it over.
 
 It was Marcus. _“The upload worked. He is with us now. You will be too.”_
 
-She looked at the words for a long time. It was not a warning. It was an invitation, and the invitation assumed she would arrive on her own. She put the phone face-down and did not tell Theo.
+She looked at the words for a long time. She read it as an invitation, not a warning; it assumed she would arrive on her own. She put the phone face-down and did not tell Theo.
 
 Eventually the conversation turned to them.
 
