@@ -399,7 +399,7 @@ She stopped.
 
 “It could be,” Theo said.
 
-“Could it?” She turned the phone so he could see the screen. “A machine built a story to steer me toward a man who went to the one campus outside the country I ever attended. Then it handed me his ex-wife’s library record. That is either the largest coincidence of my career or the smallest piece of a design.”
+“Could it?” She turned the phone so he could see the screen. “A machine built a story to steer me toward a man who went to the one campus outside the country I ever attended. And his ex-wife was part of that same history. That is either the largest coincidence of my career or the smallest piece of a design.”
 
 “But Harpy didn’t exist back in 2013.”
 
