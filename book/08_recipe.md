@@ -208,7 +208,7 @@ Theo read the abstract twice.
 
 “What?”
 
-“They’re not just building a power plant.[^4] The array is a transmitter and a power source,” he said. “It’s sending a seed.”
+“They’re not just building a power plant.[^4] The swarm is the power source. This array is a transmitter,” he said. “It’s sending a seed.”
 
 The seed was not a probe or a machine on a lightsail. It was a pattern in the light itself: the swarm’s design encoded in a sequence that reached the destination at light speed. The energy and the pattern arrived together. If that pattern could drive the right reactions in suitable material, it might start a bootstrap sequence.
 
