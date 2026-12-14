@@ -342,23 +342,37 @@ Sophia took his hand. Her grip was steady; her voice was not.
 
 He looked at their hands. “I’m trying.”
 
-Sophia's phone buzzed against the table.
+“I don’t know how much of this was ours,” she said. “I don’t want to spend the rest of my life wondering whether I chose you or was led to you.”
 
-She turned it over and the screen lit her face.
+Theo looked at her. “Neither do I.”
 
-“Sophia?”
+She took his hand. “Marry me.”
 
-She set the phone face-down.
+He stared at her. “You’re asking me to marry you in a casino.”
 
-“Fuck it, Theo. Let’s get married already!” She said it like a dare. “They can have the seed. They can have the swarm. They can have the whole goddamn solar system. They don’t get to have this.”
+“There’s a booth over there.”
 
-Theo didn’t laugh. “But what if it doesn’t work?”
+“At one in the morning.”
 
-Sophia reached across the table and touched the scar on his forearm.
+“I know.”
 
-“It will just be another scar,” she said. “At least this one we choose.”
+He looked at their hands. “What if it doesn’t work?”
 
-She held out her hand. “Come on, we’ll be fine.”
+“It’ll be another scar,” she said, touching the one on his forearm. “At least this one we choose.”
+
+He nodded. “Yes.”
+
+She stood and held out her hand. “Come on.”
+
+---
+
+The wedding booth was run by a woman in a sequined cardigan who had married eleven couples that week. She did not ask why two people in yesterday’s clothes wanted a license at one in the morning. She asked if they were sure.
+
+“No,” Sophia said.
+
+“Nobody’s sure, honey. That’s what the paper’s for.”
+
+She charged them forty dollars, took their photograph with a phone in a cracked case, and gave them a receipt. Theo signed the form. Sophia signed after him. The whole thing took nine minutes. Outside, the parking-lot lamp buzzed over the empty spaces, and the Cybercab that had brought them was already gone.
 
 ---
 
