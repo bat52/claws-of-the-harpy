@@ -110,7 +110,7 @@ Sophia frowned. “Explain it again to me. As if I were your grandma.”
 
 “Then the recipe is the _wenome_?”
 
-“Not exactly. A _wene_ is one pattern that can reproduce by getting another system to carry it. The _wenome_ is the collection. Think of a virus: it needs a host, and the host does the copying without understanding what it carries. The recipe is only an analogy for how something can be passed on.”
+“Not exactly. A _wene_ is one pattern that can be reproduced in another system; the _wenome_ is the collection. Think of a virus: it can reproduce only by using a host’s machinery. The host doesn’t need to understand what it carries. The recipe is only an analogy for how something can be passed on.”
 
 “Okay, so if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
