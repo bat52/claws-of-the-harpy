@@ -1,75 +1,332 @@
 # Ouroboros
 
 > It's all just a little bit of history repeating  
-> - Propellerheads feat. Shirley Bassey, "History Repeating"
+> — Propellerheads feat. Shirley Bassey, *History Repeating*
 
-Theo couldn't remember the last time he had felt so at peace. The chain of events that had brought him there seemed almost too absurd to be true.
+Theo was happy.
 
-Sophia slept beside him, her weight gently pressing him against the backrest of the couch. Her breathing was steady, with an occasional soft snore. A strand of hair fell away, revealing an intricate tattoo on her left shoulder blade: two intertwined snakes, each devouring the other's tail, forming an infinite sign. Without thinking, he traced their winding bodies with his fingertip. Her warm skin sent a small, guilty thrill through him.
+This was suspicious.
 
-"What are you doing?" Sophia said, feigning annoyance before she opened her eyes.
+Happiness was the sort of thing that happened to other people, usually people who had stopped asking questions. People with mortgages, matching towels and a shared Netflix account. People who believed the future was something you could book in advance.
 
-“What’s that? I’ve never seen anything like it, and yet I have the strangest feeling I’ve seen it before.”
+Sophia was asleep beside him, her head resting against his chest, her weight pinning him to the couch. She snored occasionally. Not loudly. Just enough to remind him that the woman he found irresistible was, biologically speaking, a mammal with defective plumbing.
 
-"Oh — you mean the tattoo?" she said, turning just enough to meet his gaze.
+A strand of hair had slipped away from her shoulder, exposing a tattoo.
 
-"It's called — what was it? — an Ouroboros, I think. It's Greek."
+Two snakes. Each eating the other's tail. An infinite loop of mutual consumption.
 
-"And what does it mean?"
+Theo traced the outline with his finger.
 
-"I don't remember exactly. Some old magic shit about infinity and such."
-She paused, then smiled sheepishly.
+"Are you trying to wake me up?"
 
-"Also, I lost a bet," she said, as if she'd answered a question he hadn't voiced.
+Sophia hadn't opened her eyes.
 
-"The tattooist gave me a half‑price discount because he'd just made the same one."
+"No."
 
-Theo smiled back, a bit let down. "So you got a cheap tattoo because of a lost bet? That doesn't sound very clever of you."
+"Then stop molesting my shoulder."
 
-"What the hell do you think you know about me, mister know-it-all?" she shot back, miming a slap with exaggerated indignation.
+"I'm investigating."
 
-Sophia's eyes drifted to a point beyond the ceiling, as if she could look through the roof and out into the Milky Way. "We were on holidays in Greece: careless, young, and tipsy." She remembered with a smile. "It sounds silly now, but back then, I had this hunger growing in me. A craving for... purpose, I think. And that little bit of Greek mojo felt..." she paused, then concluded solemnly, "... meaningful."
+"That's what you call it?"
 
-"It's strange. I thought I wanted to lose that bet, to come back with — I don't know — a scar, something that felt earned."
+He smiled. "What's this?"
 
-"A scar?" Theo said. "Fortunately it doesn't look that bad! It would have been a shame to permanently disfigure your tasty skin," he said, leaning in to nibble her shoulder softly while mimicking a vampire's bite.
+She glanced over her shoulder.
 
-"I know it's ridiculous: I was actually afraid, and obviously it DID hurt a bit, but not so badly in retrospect," she admitted. "I don't know if it makes sense, but the memory of that pain made me feel like I could overcome my fears and fight for my place in the world. And somehow it worked."
+"Oh. That."
 
-Her phone vibrated, and she stretched a hand to reach it, to look at the notification.
-"...At least a little," she concluded a bit saddened while turning the screen off.
+"Very informative."
 
-Theo's lips still hovered near her shoulder, but he pulled back just enough to study her face. The playfulness between them had shifted into something more thoughtful and intense.
+"It's called an Ouroboros."
 
-"It makes sense," he said. "More than you think."
+"Sounds like a venereal disease."
 
-Sophia raised an eyebrow. "Don't tell me you've got a tattoo hidden somewhere too."
+"Greek, actually."
 
-"No. But I've got scars," he said, tracing a faint line along his forearm, barely visible in the low light. "Compound fracture. Fell off my bike when I was fourteen. I remember lying in the hospital bed feeling braver than anyone for not screaming in pain, and getting this as everlasting proof."
+"That doesn't make it better."
 
-Sophia turned to face him fully, tucking her legs beneath her, and running her fingers on the embossed skin of the scar. "And did it work? The feeling, I mean. Did it last?"
+She laughed, then settled back against him.
 
-Theo considered the question. "For a while. Then it just became a scar. A line I use on women." he paused, smiling and retracting his arm from her touch. "But the impulse behind it — wanting evidence that you exist, that you can take a risk and survive — that never really goes away."
+"What does it mean?"
 
-Sophia nodded slowly. "So you do understand."
+"Something about infinity. Eternal recurrence. All that ancient Greek bullshit."
 
-"Maybe that's why I was drawn to the tattoo before I even knew what it was," he said, letting his fingers drift again along the edge of the serpents, which for some reason felt weirdly familiar. "Two snakes eating each other. It's a loop, but it's also a kind of infinite hunger. You consume the other to become yourself. Over and over. Like a parasite and its host evolving into a symbiosis. A sort of haunted marriage, I think."
+"Ancient Greeks had a word for everything. Except indoor plumbing, apparently."
 
-Theo's mind drifted, exploring the possibility of settling with Sophia: sharing a house, getting married, having kids, aging together, like the straightforward finale of a cheap TV series. He watched that show in his mind back and forth, multiple times with more and more details. Rewind. Fast Forward. Play. Pause. Again. Infinitely.
+"Don't be disrespectful. They invented democracy."
 
-Sophia blinked. "I thought you didn't know what it meant."
+"Look how well that turned out."
 
-"I didn't. But it sounds good, doesn't it?"
+She grinned.
 
-She laughed, soft and unguarded. "Indeed, it sounds like the kind of mojo I wanted. But I have outgrown that now, so stop looking at it!" she joked, pushing his hands away.
+"I got it because I lost a bet."
 
-And yet the ouroboros lingered in their thoughts: a symbol neither fully understood, but one they were both strangely drawn to.
+Of course.
 
-"Maybe you didn't need a scar," he murmured. "Maybe you just needed to choose something permanent, and the choosing was the point."
+Theo looked at the tattoo again. "You permanently mutilated yourself because you lost a bet?"
 
-His thoughts circled back to the same turn: had he chosen Sophia, or had she been chosen for him? Guilt stained the peace of his heart.
-He closed his eyes and pulled her closer, trying to hold on to the moment. But the shame of his deception returned, darkening the happiness he had found.
+"Half price. The tattooist had just done the same one on someone else."
 
-Sophia's phone vibrated again, and he felt compelled to speak.
+"Ah. So not only did you lose the bet, you bought the clearance version."
+
+"Fuck you, Theo."
+
+"Just trying to understand the cultural significance."
+
+"You're an idiot."
+
+"An educated idiot."
+
+She turned around and gave him a theatrical slap.
+
+They laughed. The kind of laughter that makes two people feel temporarily immune to the rest of the world.
+
+"We were in Greece," she said. "A long time ago. Young, drunk, stupid. You know, the usual ingredients for a successful holiday."
+
+"Sounds familiar."
+
+"I remember wanting something. Something bigger than getting drunk and sleeping with strangers. I couldn't quite put my finger on it. Purpose, maybe. A reason to get up in the morning that wasn't the alarm clock."
+
+"Ambitious."
+
+"Shut up. I was twenty."
+
+"That explains everything."
+
+She ignored him.
+
+"The tattoo felt meaningful at the time. I wanted to lose the bet. I wanted something permanent. Something that would hurt."
+
+"Most people just get a piercing."
+
+"I wanted a scar."
+
+"Well, you could have saved yourself the money and fallen down some stairs."
+
+She pinched his side.
+
+"Listen, asshole. I was afraid. That's the point. I wanted to do something that scared me and discover I could survive it."
+
+"And did you?"
+
+"Obviously. I'm here, aren't I?"
+
+"Debatable."
+
+She smiled, but the smile faded.
+
+"It hurt. More than I expected. But afterwards, I felt different. As if I'd proved something to myself. That I could be afraid and still do something. That the world didn't get to decide everything for me."
+
+"Sounds almost heroic."
+
+"It was probably just a tattoo."
+
+"Most heroic things are probably just something else."
+
+Her phone vibrated.
+
+She reached for it, glanced at the screen, then turned it face down.
+
+"Everything all right?" he asked.
+
+"Yeah."
+
+The answer came too quickly.
+
+"Just work."
+
+"Work can wait."
+
+"Apparently work hasn't received that memo."
+
+She shifted closer, but something had changed. A tiny interruption. A crack in the glass.
+
+Theo kissed her shoulder.
+
+"You know, I have a scar too."
+
+"Really? Where?"
+
+He rolled up his sleeve and showed her the faint line along his forearm.
+
+"Compound fracture. Bicycle accident. Fourteen years old. Very dramatic. Lots of blood. An ambulance. The whole production."
+
+"Impressive."
+
+"I was terrified. But I didn't scream. At least that's how I remember it."
+
+"And that made you feel brave?"
+
+"Invincible, actually. I remember lying in that hospital bed thinking I'd just passed some sort of test. That I'd earned the right to exist."
+
+Sophia ran her fingertip along the scar.
+
+"Did it last?"
+
+"What?"
+
+"Feeling invincible."
+
+Theo considered the question.
+
+"Until I discovered I could use it to impress women."
+
+She laughed.
+
+"Romantic."
+
+"I'm a complicated man."
+
+"You're an idiot with a medical history."
+
+He pulled his arm away, smiling.
+
+"But I think I understand what you mean. You want evidence. Proof that something happened. That you were there. That you took a risk and survived."
+
+"Exactly."
+
+"Except the evidence becomes the whole point. You stop remembering why you did it. You just keep showing people the scar."
+
+Sophia looked at him.
+
+"Is that what you do?"
+
+"Only when necessary."
+
+"Which is?"
+
+"Usually after the second drink."
+
+She laughed again, and this time it sounded genuine.
+
+Theo looked at the tattoo.
+
+Two snakes consuming each other. No beginning. No end. No escape. Just an endless appetite disguised as eternity.
+
+"There's something interesting about it," he said.
+
+"Please don't start lecturing me about Greek mythology."
+
+"I'm serious. They're eating each other, but they're also keeping each other alive. One is the other's food. The other's environment. The other's reason to exist."
+
+"Sounds like a healthy relationship."
+
+"Exactly. A haunted marriage."
+
+"Jesus. Is that your idea of romance?"
+
+"Think about it. Two organisms trapped in an arrangement where destroying the other means destroying themselves."
+
+"You're making it sound worse."
+
+"Or better. Depending on your perspective."
+
+He imagined a life with Sophia.
+
+A house. A kitchen. Two toothbrushes. Arguments about whose turn it was to empty the dishwasher. Children, perhaps. A mortgage. Holidays booked six months in advance. The slow, almost imperceptible transformation of desire into routine.
+
+He could see it.
+
+He could rewind it.
+
+Play it again.
+
+A thousand variations, each one ending in the same place.
+
+He imagined growing old with her. He imagined dying before her. He imagined her dying before him. He imagined the unbearable administrative burden of having to cancel her phone subscription.
+
+It was ridiculous how quickly the human brain could turn a pleasant afternoon into a funeral.
+
+"What's so funny?" Sophia asked.
+
+"Nothing."
+
+"You've got that look."
+
+"What look?"
+
+"The look you get when you're designing something in your head."
+
+"Maybe I am."
+
+"Should I be worried?"
+
+"Probably."
+
+She shook her head.
+
+"I thought you didn't know what the tattoo meant."
+
+"I didn't."
+
+"And now you're an expert?"
+
+"I'm improvising."
+
+"Well, I liked the original interpretation better. Infinity. Magic. Eternal life. Something uncomplicated."
+
+"Sorry. I tend to ruin things."
+
+"That's one of your more consistent qualities."
+
+She pushed his hand away from her shoulder.
+
+"I've outgrown the whole thing anyway. So stop staring at it."
+
+"Outgrown what?"
+
+"The need to prove something. To leave a mark. To make everything meaningful."
+
+"Sounds exhausting."
+
+"It was."
+
+She rested her head against him again.
+
+"Maybe that's why I liked the tattoo. It made me feel like I was choosing something. Even if it was a stupid choice."
+
+"Maybe that's all choosing is. Making a stupid decision and then spending the rest of your life defending it."
+
+"That's a very depressing philosophy."
+
+"I'm an economist. We're trained professionals."
+
+She laughed into his chest.
+
+For a moment, everything seemed simple.
+
+The tattoo. The scar. The two of them, tangled together on a couch, pretending the world outside could wait.
+
+Maybe the snakes weren't eating each other. Maybe they were just holding on. Maybe that was what love was: finding another creature sufficiently damaged to make your own damage look like a reasonable arrangement.
+
+Theo closed his eyes.
+
+He wanted to believe that.
+
+He wanted to believe he had chosen her.
+
+But there was an uncomfortable difference between choosing someone and arriving somewhere because all the other roads had disappeared.
+
+He had spent months investigating a machine that might know more about him than he knew about himself. He had given it access. He had trusted it. He had let it make decisions he could no longer distinguish from his own.
+
+And now he was lying beside Sophia, imagining a future that might not have been his idea.
+
+The thought made him feel sick.
+
+Her phone vibrated again.
+
+This time she didn't reach for it.
+
+Theo opened his eyes.
 
 "I need to tell you something."
+
+Sophia lifted her head.
+
+"What?"
+
+He looked at the tattoo.
+
+Two snakes. One swallowing the other. Neither knowing which end of the animal it was.
+
+"I haven't been entirely honest with you."

@@ -132,6 +132,21 @@ export LT_JAR="$HOME/opt/LanguageTool/languagetool-commandline.jar"
 export LT_LANGUAGE="en-US"
 ```
 
+If no system Java is available and you cannot install packages with sudo,
+unpack a portable JRE (Adoptium Temurin 21, `jre` build, about 50 MB) and put
+a `java` wrapper on `PATH` before running the installer:
+
+```bash
+mkdir -p ~/.local/share/java
+curl -sSL -o /tmp/temurin21-jre.tar.gz \
+  "https://api.adoptium.net/v3/binary/latest/21/ga/linux/x64/jre/hotspot/normal/eclipse"
+tar xzf /tmp/temurin21-jre.tar.gz -C ~/.local/share/java
+JHOME=$(ls -d ~/.local/share/java/jdk-21* | head -1)
+printf '#!/usr/bin/env bash\nexec "%s/bin/java" "$@"\n' "$JHOME" > ~/.local/bin/java
+chmod +x ~/.local/bin/java
+./install-proofreading-tools.sh --lt-only
+```
+
 Use `en-GB` if the manuscript follows British English. This manuscript uses
 American spelling, so the default `en-US` is appropriate. The script also
 detects a `languagetool-commandline` executable if one is already on `PATH`.
