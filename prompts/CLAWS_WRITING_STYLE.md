@@ -114,3 +114,46 @@ For every substantial passage, ask:
 **Could a non-technical reader follow what is happening, why it matters, and what the characters stand to lose—while still feeling that they are reading a compelling novel rather than a disguised lecture?**
 
 If not, clarify the mechanism, ground it in a human situation, or let the scene demonstrate the idea.
+
+## The *Ouroboros* voice: intimate, abrasive, and quietly corrosive
+
+The revised *Ouroboros* chapter establishes a more specific narrative mode than the general tonal blend above. Use it as the primary reference when a scene calls for intimacy, character friction, or a transition from apparent normality into unease. The target is not a continuous stream of jokes. It is a voice that can make the reader laugh, then leave the laugh hanging.
+
+### Narration and rhythm
+
+- Open scenes or beats with blunt, declarative observations. Follow them with a dry contradiction, qualification, or unexpected consequence. Let the second sentence reframe the first.
+- Use a close, sardonic narrative voice that notices the ridiculous physical and social details other narrators would omit: snoring, bodily awkwardness, cheap decisions, domestic habits, minor humiliations.
+- Let the prose move between full, flowing paragraphs and very short sentences or isolated fragments. Short lines should land a reversal, expose a thought, or change the emotional temperature—not merely make the page look punchy.
+- Build comic observations through specificity and escalation. An absurdly practical detail is usually funnier than an abstract joke; an unexpected administrative or mundane consequence can puncture grand emotion.
+- Allow a thought or image to develop beyond its first punchline. A metaphor can begin as a joke, acquire emotional meaning, and eventually become disturbing.
+- Use repetition and parallel phrasing sparingly to create a sense of recurrence, fixation, or inevitability. The rhythm should feel deliberate, not like a collection of slogans.
+- Keep the language direct and unornamented. Prefer a sharp concrete image to a decorative adjective or an elaborate metaphor that explains itself.
+
+### Dialogue and character chemistry
+
+- Make intimacy visible through friction: teasing, interruptions, mock irritation, irreverence, casual profanity, and the freedom to say unflattering things.
+- Let characters insult each other in ways that reveal familiarity and specific knowledge. The exchange should sound impossible between strangers; generic abuse does not create chemistry.
+- Give dialogue room to turn. A joke may invite a retort, expose a vulnerability, be misunderstood, or collapse into silence. Do not force every exchange to end on a clever line.
+- Keep each speaker's wit individual. One character may be dry and analytical; another may be more direct, evasive, or emotionally exposed. Do not make them interchangeable stand-up comedians.
+- Let humor function as cover. Characters can use a joke to avoid a confession, soften a frightening thought, regain control, or test whether the other person is willing to listen.
+- Allow emotional statements to arrive plainly after the banter has exhausted itself. Do not decorate a sincere admission with another punchline.
+
+### The tonal turn: comedy into dread
+
+- Begin with an ordinary human situation and let the larger implications emerge from details already present in the scene.
+- Use a recurring object, gesture, scar, tattoo, phone notification, or domestic detail as a hinge between the intimate scene and the novel's larger ideas.
+- Let a character make an interpretation that is funny or apparently overblown, then gradually reveal the serious logic inside it. The metaphor should earn its darker meaning through the conversation and the character's thoughts.
+- Shift from humor to unease by changing what the character notices, not by abruptly switching into horror language. A phone vibrating again, an answer arriving too quickly, or a familiar gesture becoming strange can be enough.
+- Make the final emotional turn specific to the character's fear or desire. In *Ouroboros*, the idea that a future with someone may not have been freely chosen turns a playful discussion of mutual consumption into a question of agency and control.
+- End on a live emotional or narrative pressure point when the scene requires it. Do not explain the implication after the strongest line; trust the reader to feel the gap.
+
+### Guardrails
+
+- Do not imitate Chuck Palahniuk or any other named author. Reproduce only the broad craft qualities relevant here: clipped momentum, abrasive humor, grotesque or mundane specificity, psychological discomfort, and the ability to turn an ordinary image into an unsettling idea.
+- Do not make every sentence a punchline, every paragraph a twist, or every conversation a duel. Constant cleverness destroys contrast and makes characters sound written rather than alive.
+- Do not confuse cynicism with depth. A bleak observation needs a human target, an emotional consequence, or a meaningful connection to the scene.
+- Do not let the narrator explain the joke, underline the metaphor, or state the theme immediately after the reader has understood it.
+- Do not sacrifice clarity, established plot facts, technical accuracy, point of view, or deliberate ambiguity for a sharper line.
+- Preserve the scene's emotional truth. The humor should make vulnerability more exposed, not make vulnerability disappear.
+
+**Practical test:** Does the scene begin in recognizable human behavior, develop its own comic and emotional logic, and then allow that same logic to become unsettling? If the wit can be removed without changing the scene's emotional movement, it is probably decoration. If the scene has no room for an unguarded moment, the voice has become a gimmick.
