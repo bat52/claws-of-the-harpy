@@ -2,7 +2,7 @@ name: Publish-Book
 
 on:
   push:
-    branches: [main]
+    branches: ['**']
 
 permissions:
   contents: write
@@ -38,13 +38,32 @@ jobs:
         run: python build_ebook.py --kindle
 
       - name: Set release metadata
-        run: echo "RELEASE_ID=$(date -u +%Y.%m.%d-%H%M%S)-${{ github.run_number }}" >> "$GITHUB_ENV"
+        shell: bash
+        run: |
+          BRANCH_NAME="$GITHUB_REF_NAME"
+          BRANCH_SUFFIX=""
+          if [[ "$BRANCH_NAME" != "main" ]]; then
+            BRANCH_SLUG="$(printf '%s' "$BRANCH_NAME" | sed -E 's/[^A-Za-z0-9._-]+/-/g; s/^-+//; s/-+$//')"
+            BRANCH_SUFFIX="-$BRANCH_SLUG"
+          fi
+          RELEASE_ID="$(date -u +%Y.%m.%d-%H%M%S)-${GITHUB_RUN_NUMBER}${BRANCH_SUFFIX}"
+          echo "RELEASE_ID=$RELEASE_ID" >> "$GITHUB_ENV"
+          echo "BRANCH_NAME=$BRANCH_NAME" >> "$GITHUB_ENV"
+
+      - name: Package release ZIP
+        run: |
+          cd dist
+          zip -j "harpy-${{ env.RELEASE_ID }}.zip" \
+            harpy.md harpy.html harpy.pdf harpy.epub harpy.azw3
 
       - name: Publish outputs to a GitHub release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ env.RELEASE_ID }}
           name: Book build ${{ env.RELEASE_ID }}
+          body: |
+            Source branch: ${{ env.BRANCH_NAME }}
+            Commit: ${{ github.sha }}
           prerelease: true
           files: |
             dist/harpy.md
@@ -52,3 +71,4 @@ jobs:
             dist/harpy.pdf
             dist/harpy.epub
             dist/harpy.azw3
+            dist/harpy-${{ env.RELEASE_ID }}.zip
