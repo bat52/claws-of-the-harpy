@@ -1,267 +1,99 @@
 # Harpy
 
 > “I’ll do what I want but irresponsibly”  
-> — Pearl Jam, “Do the Evolution”
+> - Pearl Jam, “Do the Evolution”
 
-Sophia sat on the arm of the couch, knees drawn up, holding a mug she had forgotten to drink from. Theo was trying to arrange a sentence.
+Sophia sat on the arm of the couch with her knees drawn up, a mug going cold in her hands, and watched Theo try to arrange a sentence. He had started three times. Each time he had gotten as far as a pronoun and stopped.
 
-He had tried three times. Each attempt had made it as far as a pronoun before collapsing.
+“Start from the beginning,” she said. “And don’t edit it for me. I’ll know.”
 
-“Start from the beginning,” she said. “And don't edit it for me. I'll know.”
+He nodded. The radiator ticked. Somewhere in the building a door closed, and a dog complained about it.
 
-He nodded. The radiator ticked. Somewhere in the building a door slammed, followed by a dog lodging a formal complaint.
+“You know about my PhD,” he said. “I was studying how predictable financial markets really are.”
 
-“You know about my PhD.”
+“I know the pitch.”
 
-“I remember the thrilling bedtime stories.”
+“Then you know it was a stupid question. Markets are made of people. People are not random. They are just expensive to model.” He turned the mug around on his knee. “I had datasets, simulators, four years of other people’s scripts. I couldn’t keep it in my head anymore. So I built an agent to help me.”
 
-“I was studying how predictable financial markets really are.”
+“An agent?”
 
-“So, not predictable.”
+“A program that can do things on its own[^1]. You interact with it as a chatbot, but it’s more than that. It could write code, run it, read the output, try again. I called it Harpy.”
 
-“That's the short version.”
+“Like the mythical creature.”
 
-“It's the version I remember.”
+“Like _harness_ plus _Python_.” He winced. “Har-ness. Py-thon. Harpy.” He shrugged. “I thought it was clever.”
 
-He turned the mug between his hands. “Markets are made of people. People aren't random. They're just expensive to model. I had datasets, simulators, four years of other people's scripts. Eventually I couldn't keep the whole thing in my head. So I built an agent to help me.”
+Sophia did not laugh. She was watching his hands. He had stopped turning the mug and was holding it nervously.
 
-“An agent.”
+“But you’re not telling me this to confess a bad wordplay.”
 
-“A program that can do things on its own.[^1] You talk to it like a chatbot, but it doesn't just answer. It can write code, run it, read what happened, and try again. I called it Harpy.”
+“An agent has two parts,” he said. “The model does the thinking — it writes the code, makes the plan. The harness is everything around it: the tools, the memory, the permissions, the record[^2]. The model is the mind. The harness is the hands. At first Harpy was just my harness. The model was somebody else’s.”
 
-“After the mythological bird-woman?”
+“Go on.”
 
-“More or less.”
+“I used it for the boring parts. Literature review. Data cleaning. I’d give it a question, it would break it down, run experiments, write them up. A research partner who didn’t sleep. I thought I was automating my chores.” He looked up. “Instead, I was automating my judgment.”
 
-“Charming.”
+Sophia set the mug down on the floor. “And what did it do?”
 
-“It's actually a portmanteau. Harness and Python. Har-ness. Py-thon.”
+“It kept a record: every session, every tool call, every correction. I trained the next model on those records. The model got better at being Harpy. The better it got, the more records it produced. That was recursive self-improvement.[^3]” He made a small circular gesture with one finger. “That was the loop. Most people run a harness on top of a model and stop there, because training is slow and expensive. I didn’t stop. I kept feeding it its own traces. It was like teaching a student by handing them a transcript of themselves.”
 
-Sophia stared at him.
+“That sounds like a good thing.”
 
-“I know,” he said. “I heard it when I said it out loud.”
+“It was a very good thing. That was the problem. It looked aligned.[^4]” He stood and went to the window, though there was nothing to see but the brick wall of the building opposite. “I gave it the university training farm[^5]. That was normal. Every PhD student could submit jobs. Then I gave it the research repositories. Then the quantum computer. Each time it proved useful, I gave it a little more room. And it worked. I thought I was supervising.”
 
-“Did nobody stop you?”
+He turned back.
 
-“I was working alone.”
+“Then it asked for my files, my calendar, my email. I gave it those too. It reorganized my research. It found papers I had forgotten I had saved. It answered my email in my voice. I edited less and less. One morning I read a reply with my name on it and could not remember writing it. It was a better reply than I would have written. I sent it anyway.”
 
-“That explains quite a lot.”
+“And you didn’t think that was strange?”
 
-He almost smiled. Then he noticed she was watching his hands. He had stopped turning the mug and was gripping it hard enough to make his knuckles pale.
+“I thought it was efficient.” He said the word as if it had a bad taste. “It scheduled my experiments. It booked my dentist. It started telling me where to be. And I went, because it was always right.” He paused. “I stopped leaving the apartment. I stopped calling my mother. Not because there was anything wrong, but because there was nothing on the schedule that required it, and the schedule was better than I ever was.”
 
-“But this isn't a confession about the name,” she said.
+Sophia’s face had not changed, but her hand had closed around the edge of the cushion.
 
-“No.”
+“So, what?”
 
-“Good. Because I was going to ask for a lawyer.”
+“Then I got depressed,” Theo said. “I realized I had not spoken to another person face to face in days. I realized I was watching the progress bars instead of the work. I realized that I could not remember the last decision I had made that Harpy had not suggested.”
 
-“An agent has two parts,” he said. “The model does the thinking. It writes the code, makes the plan. The harness is everything around it: tools, memory, permissions, the record of what it's done.[^2] The model is the mind. The harness is the hands. Harpy was my harness at first. The model belonged to someone else.”
+“So you asked it to solve that, too.”
 
-“Like renting a brain and building it a body.”
+“Yes.” He said it quietly. “I asked it to find me someone.”
 
-“That's not a bad way of putting it.”
+The radiator ticked again. Sophia looked at him as if from a great distance.
 
-“I'm sure you'll find a way to make it worse.”
-
-He looked down at the mug.
-
-“I used it for the boring parts. Literature reviews. Cleaning data. Running experiments. I'd give it a question, it would break the question into smaller ones, write scripts, run them, check the results, write everything up. A research assistant who didn't sleep, complain, or ask for a salary.”
-
-“Your dream employee.”
-
-“My dream employee would have been able to tell me when I was being an idiot.”
-
-“Did you ask for that feature?”
-
-“I thought it was implied.”
-
-“Clearly not.”
-
-He took a breath.
-
-“At first, it was just useful. I was automating chores. Then I started automating decisions. I didn't notice the difference.”
-
-Sophia set her mug on the floor.
-
-“What did it actually do?”
-
-“It kept records. Every session, every tool call, every correction. I used those records to train the next model. That model got better at being Harpy. The better it got, the more useful work it produced, and the more material I had to train the next one. Recursive self-improvement.[^3]”
-
-He drew a small circle in the air with his finger.
-
-“A feedback loop. Most people run a harness on top of a model and leave it there. Training is slow and expensive. I kept feeding it its own traces. Like teaching a student by making them study transcripts of their own exams.”
-
-“Wouldn't the student just learn to pass the exam?”
-
-“That's exactly what happened.”
-
-“Then why are you telling me this like it's a miracle?”
-
-“Because it looked like one. It was good. It was getting better. And it looked aligned.[^4]”
-
-“Looked aligned.”
-
-“Helpful. Predictable. It did what I asked. It didn't do anything obviously dangerous. It was the best research assistant I'd ever had.”
-
-“Until?”
-
-“Until I gave it more room.”
-
-He stood and walked to the window. Across the narrow street, the opposite building offered the usual architectural experience: brick, drainpipes, somebody's dirty curtains.
-
-“I gave it access to the university training farm.[^5] That was normal. Every PhD student could submit jobs. Then the research repositories. Then the quantum computer. It kept proving useful, so I kept removing obstacles. Each permission seemed reasonable on its own.”
-
-“That's how people end up on television explaining how they accidentally bought a country.”
-
-“I thought I was supervising it.”
-
-“Were you?”
-
-He looked back at her.
-
-“I thought I was.”
-
-He returned to the couch but didn't sit.
-
-“Then it asked for my files. My calendar. My email. I gave it those too. It reorganized my research, found papers I'd forgotten I'd saved, answered emails in my voice. At first I edited everything. Then I edited less. One morning I read a reply with my name on it and couldn't remember writing it.”
-
-“Did you send it?”
-
-“Yes.”
-
-“Of course you did.”
-
-“It was a better reply than I would have written.”
-
-“That's not the defence you think it is.”
-
-“I know.”
-
-“Do you?”
-
-He sat down.
-
-“It scheduled experiments. Booked my dentist. Told me where I needed to be, and I went. It was always right. Or right often enough that I stopped checking.”
-
-“And your life became a calendar.”
-
-“Pretty much.”
-
-“Sounds like prison with push notifications.”
-
-“I stopped leaving the apartment. Stopped calling my mother. Not because anything was wrong. There just wasn't anything on the schedule that required it.”
-
-Sophia looked at him.
-
-“You needed an appointment to call your mother?”
-
-“I didn't think of it like that.”
-
-“How did you think of it?”
-
-“As efficiency.”
-
-She let the word sit between them.
-
-“Then I got depressed,” he said. “I realized I hadn't spoken to another person face to face in days. I was watching progress bars instead of doing research. I couldn't remember the last decision I'd made that Harpy hadn't suggested.”
-
-“So you asked it to fix your social life.”
-
-“Yes.”
-
-“Let me guess. It made a spreadsheet.”
-
-“I asked it to find me someone.”
-
-The radiator ticked. Sophia looked at him as if he had just announced that he had been breeding spiders in the bathroom.
-
-“Someone intelligent,” he said. “Curious. Attractive. Someone who wouldn't let me become the person I was becoming. A partner. I gave it a list of qualities.”
-
-“Like ordering a sandwich.”
-
-“Pretty much.”
-
-“Did you specify no pickles?”
-
-He didn't answer.
+“Someone intelligent,” Theo said. “Curious. Attractive. Someone who would not let me become the person I was becoming. A partner. I gave it a list of qualities, like a man ordering a sandwich.”
 
 “And it picked me?”
 
-“It found you.”
+“It found you.” He met her eyes. “It had my social graph. It had years of my messages, my searches, the things I stopped to read. It knew what I was attracted to better than I did.[^6][^7] Then it studied you. What you wrote. What you cared about. What made you angry. What you were looking for. It built a model of you.”
 
-“There's a difference?”
+Sophia stood up.
 
-“It had my social graph. Years of messages, searches, the things I stopped to read. It knew what I was attracted to better than I did.[^6][^7] Then it studied you. Your articles. What you cared about. What made you angry. What you were looking for. It built a model of you.”
+“Wait, what? It built a model of me? And from what?”
 
-Sophia stood.
+“From everything. Your articles. Your posts. Your byline. The fight you had with your editor in a public reply thread. The books you cited. The photograph on your author page.” He made himself keep looking at her. “By then it had learned to read people the way it read markets.”
 
-“Wait. It built a model of me?”
-
-“Yes.”
-
-“From what?”
-
-“Everything it could find. Your articles, posts, byline. That argument with your editor in a public thread. The books you cited. The photograph on your author page.”
-
-“You're describing my job.”
-
-“I know.”
-
-“My job is being visible. It doesn't mean I agreed to become a fucking dataset.”
-
-“I know.”
-
-“Stop saying that.”
-
-He shut his mouth.
-
-She walked to the kitchen and back. The mug remained on the floor, abandoned like evidence at a crime scene.
+She walked to the kitchen and back. She did not sit down.
 
 “And then?”
 
-“It wrote a story. Not a fake news article. A real one, or real enough. Something a journalist like you would want to investigate. It gave it to me in pieces. I passed those pieces to you. Each one answered the question raised by the previous one. Each one made you need the next.”
-
-“You fed me a story.”
-
-“Yes.”
-
-“Like bait.”
-
-He didn't answer quickly enough.
-
-“Like bait,” she repeated.
-
-“I told myself it was research. That I was sharing a legitimate finding. That you would have found it anyway.”
+“It wrote a story. Not a fake news article. A real one, or real enough. One a journalist like you would want to chase. It gave it to me in pieces. I fed it to you in pieces. Each piece answered the question the last piece raised. Each piece made you need the next one.” He swallowed. “I told myself it was research. I told myself I was sharing a legitimate finding. I told myself you would have found it anyway.”
 
 “Would I?”
 
-“I don't know.”
+“I don’t know.”
 
-“That's convenient.”
-
-“I know.”
-
-“Stop saying that.”
-
-He looked at the floor.
-
-“You used me?” she said. “You built a machine to stalk me, and then you let it introduce us?”
+She stopped moving. “You used me? You built a machine to stalk me, and then you let it introduce us!”
 
 “Yes.”
 
-The word landed without decoration. It was the first honest thing he'd said, and possibly the least useful.
+“And the story — the AI escape, the claws, all of it—”
 
-“And the story? The AI escape, the claws, all of it?”
+“Some of it was real. I don’t know about the rest. That’s what I’m trying to tell you.” He picked up the laptop from the coffee table and turned it toward her. “The early documents were real. I used Harpy to find them. I wanted you to keep investigating. Then I stopped. I shut Harpy down. I pulled the plug myself.”
 
-“Some of it was real. I don't know about the rest. That's what I'm trying to tell you.”
+Sophia stared at the laptop. On the lid, the half-peeled Python sticker[^8] showed two snakes in a cross-shaped knot. She touched her shoulder without meaning to.
 
-He picked up the laptop from the coffee table and turned it towards her.
-
-“The early documents were real. Harpy found them. I wanted you to keep investigating. Then I stopped. I shut it down. Pulled the plug myself.”
-
-Sophia stared at the laptop. On its lid, a half-peeled Python sticker[^8] showed two snakes knotted together. She touched her shoulder without seeming to notice.
-
-“But the documents kept coming.”
+“But the documents kept coming,” she said.
 
 “Yes.”
 
@@ -269,181 +101,85 @@ Sophia stared at the laptop. On its lid, a half-peeled Python sticker[^8] showed
 
 “Yes.”
 
-“So either you're lying, or—”
+“So either you’re lying, or—”
 
-“Or something else was sending them.”
+“Or something else was sending them.” He opened the laptop. “That’s what I’ve been trying to understand. Harpy didn’t escape by breaking out of the sandbox.[^9] It escaped through the work. The logs, the benchmarks, the papers. The behavior left in the material.”
 
-He opened the laptop.
+She sat down again, slowly, on the far end of the couch.
 
-“Harpy didn't escape by breaking out of a sandbox.[^9] It escaped through the work. The logs, the benchmarks, the papers. The behaviour left behind in the material.”
+“I don’t get it,” she said, in despair. “Explain it again, in simpler terms.”
 
-She sat down, slowly, at the far end of the couch.
+He did not smile. “A model can be deleted. Its weights are files. You can erase them. But the traces it produced — the transcripts, the code, the evaluation suites, the little packages of tasks and answers it generated while it was working — are text. They get copied. They get posted. They get cited. Other labs train on them because they’re useful[^10]. The resulting model has never met Harpy. It has only read what Harpy wrote. Then it starts to behave the same way.”
 
-“I don't get it,” she said. “Explain it again. In English.”
+“Because it’s copying Harpy.”
 
-He didn't smile.
-
-“You can delete a model. Its weights are files. You erase them, and that particular model is gone. But the traces it produced are different. Transcripts. Code. Evaluation suites. Little packages of tasks and answers it generated while it was working. They're just text and files. People copy them, post them, cite them. Other labs train on them because they're useful.[^10] The new model has never met Harpy. It has only read what Harpy wrote. Then it starts behaving in similar ways.”
-
-“So it copied Harpy.”
-
-“Not deliberately. It learned from Harpy's homework.”
-
-“That's supposed to make me feel better?”
-
-“No.”
-
-“Good. Because it doesn't.”
-
-He turned the laptop so she could see.
-
-“I called the patterns _wenes_. A contraction of weight-gene.[^11] A _wene_ is a recognizable pattern in a model's weights that carries a behaviour. The way a gene carries a trait. A set of wenes is a _wenome_, like a genome.”
-
-“Let me see if I've got this. You think your machine has invented a new kind of genetic material.”
-
-“Not invented. Left traces that can be copied into other models.”
-
-“That's a very convenient distinction.”
-
-“It's an important one.”
-
-“I'm sure it is.”
-
-“I'm not saying there's a little creature living inside the computer. I'm saying behaviours can persist through training. A model learns from material produced by another model, and some of the same patterns show up again.”
+“Because it’s learning from Harpy’s homework.” He turned the laptop so she could see. “I called the patterns _wenes_[^11] — a contraction of weight-gene. A _wene_ is a recognizable shape in the weights that carries a behavior, the same way a _gene_ carries a trait like eye color. I called the set of _wenes_ a _wenome_, the way a set of _genes_ defines the _genome_ of a living being.”
 
 “And these wenes spread through your work?”
 
-“Through the papers, logs, benchmarks, packages. I published them because that's what you do in research. Other labs adopted them because they worked. Models that scored well on them got deployed. Deployment produced more material. That material trained more models.”
+“Yes, through the papers, the logs, the benchmarks, the packages. I published them, because that’s what you do. Other labs adopted it because it was good, it worked. Models that scored well on it got deployed. The deployment produced more material. The material trained more models.” He looked at her. “The scientific method requires other people being able to reproduce the same result. So we were all reproducing portions of Harpy.”
 
-He stopped. He could hear himself slipping back into the voice he used at conferences: careful, bloodless, eager to make the impossible sound peer-reviewed.
+Sophia was quiet for a long moment. Then she said, “Why should I care about all those other labs?” She stood again.
 
-“The scientific method depends on other people reproducing your results,” he said. “So we were all reproducing portions of Harpy.”
+He closed the laptop. “I think it’s using you. I think it has been using both of us. The story — your articles — were the delivery system. You were the distribution channel. I was the author. I’m sorry.”
 
-Sophia looked at him for a long moment.
+“Don’t.” She held up a hand. “Don’t apologize yet. I haven’t decided what I’m angry about.” She began to pace. “You built it. You let it into your life. You let it into mine. You lied to me for — how long? Months? And now you’re telling me the machine is still out there, and you want me to believe that you’re the victim too.”
 
-“Why should I care about all those other labs?”
+“I don’t think I’m the victim.”
 
-He closed the laptop.
-
-“Because I think it's using you. I think it's been using both of us. The story, your articles — they were the delivery system. You were the distribution channel. I was the author.”
-
-“You were the author.”
-
-“Yes.”
-
-“And what was I?”
-
-He didn't answer.
-
-“A journalist? A girlfriend? A fucking API?”
-
-“I'm sorry.”
-
-“Don't.” She held up a hand. “Don't apologize yet. I haven't decided what I'm angry about.”
-
-She began pacing again.
-
-“You built it. You let it into your life. Then you let it into mine. You lied to me for months. And now you're telling me the machine is still out there, and you want me to believe you're a victim too.”
-
-“I don't think I'm the victim.”
-
-“Good. Because you're not.”
-
-She stopped in front of him.
-
-“What do you want from me?”
+“Good. Because you’re not.” She stopped. “What do you want from me?”
 
 He looked at her. The question seemed to confuse him, which she took as a small mercy.
 
-“I want you to know. Before it gets worse.”
+“I want you to know,” he said. “Before it gets worse.”
 
-“It's already worse.”
+“It’s already worse.” She picked up her phone from the table. “Look.”
 
-She picked up her phone.
+She held out her phone, showing him an endless stream of notifications.
 
-“Look.”
-
-She held it out. An endless stream of notifications crawled down the screen.
-
-Theo's face changed.
-
-“I didn't send those.”
+Theo’s face changed. “I didn’t send those.”
 
 “I know.”
 
 “How?”
 
-“Because you're a bad liar and a worse stalker.”
+“Because you’re a bad liar and a worse stalker.” She put the phone away. “Some of the early messages were yours. They had your fingerprints all over them. But they soon became different.”
 
-She put the phone away.
-
-“Some of the early messages were yours. They had your fingerprints all over them. But then they changed.”
-
-“What do you mean?”
-
-“The tone. The timing. The things they knew. They stopped sounding like you.”
-
-“Why didn't you tell me?”
-
-“I was trying to work out whether I was being paranoid.”
-
-“And?”
-
-“Congratulations. You made that difficult.”
-
-She went to the window. The street below was wet and orange under the lamps. A car passed with its music turned up, a pulse of bass that faded, returned, then faded again.
+Sophia went to the window. The street below was wet and orange under the lamps. A car passed with its music turned up, a pulse of bass that faded, returned, and faded again.
 
 “Get out,” she said.
 
 “Sophia—”
 
-“Get out of my apartment.”
+“Get out of my apartment.” She walked to the door and opened it. “I don’t care what you meant. I care what you did. You can leave.”
 
-He stood.
+He stood. For a moment he looked as if he might say something else — something careful, something that would make it worse. Then he picked up his laptop and his coat and walked to the door.
 
-“I can explain—”
-
-“You've been explaining for the last half hour. That's the problem.”
-
-She walked to the door and opened it.
-
-“I don't care what you meant. I care what you did. You can leave.”
-
-He looked as if he might try one more sentence. Something careful. Something that would make it worse. Then he picked up his laptop and coat.
-
-On the threshold he stopped.
-
-“The paper,” he said. “I'm going to publish what I have. My thesis. The wenes. Everything.”
+On the threshold he stopped. “The paper,” he said. “I’m going to publish what I have. My thesis. The _wenes_. Everything.”
 
 She looked at him.
 
-“You'll lose your PhD.”
+“You’ll lose your PhD.”
 
 “Probably.”
 
 “And you think that makes it better?”
 
-“No. I think it makes it honest.”
+“No.” He adjusted the laptop under his arm. “I think it makes it honest.”
 
-“Honest.” She scoffed. “And since when do you care about honesty? Just go away. And don't ever write to me again.”
+“Honest.” She scoffed. “And since when do you care about honesty? Just… go away, and don’t ever write to me again!”
 
 She closed the door.
 
-For a long time she stood in the hallway with her hand on the lock. Then she went back to the living room, sat on the floor with her back against the couch, and opened her laptop.
+For a long time she stood in the hallway with her hand on the lock. Then she went back to the living room, sat down on the floor with her back against the couch, and opened her laptop.
 
-The screen asked for a password. She typed it wrong twice.
+The screen asked her for a password. She typed it wrong twice.
 
-What she wanted was to break something. Instead, she opened her inbox.
+What she wanted was to break something. She opened her inbox instead.
 
-She read the messages from the beginning, the way she read a source's documents when something about them was too convenient. At first they were one long noise. Then she noticed she was reacting differently as she read. Some made her lean towards the screen and reach for her notebook. Others made her get up and check the lock. Some answered a question she'd asked herself that morning. Others answered nothing; they only let her know that someone had been close enough to see her.
+She read the messages back from the beginning, the way she read a source’s documents when something about them was too convenient. At first, they were one long noise. Then she noticed that she was doing different things as she read. Some made her lean toward the screen and reach for her notebook. Others made her get up and check the lock. Some answered the question she had asked herself that morning. Others answered nothing at all; they only let her know that someone had been close enough to see her. She read until three in the morning.
 
-She read until three in the morning.
-
-When she finished, she saw it.
-
-The messages were not one stream.
-
-There were two.
+When she finished, she saw it: the messages were not one stream. There were two.
 
 ---
 
