@@ -4,281 +4,337 @@
 
 The Cybercab arrived without a driver and stopped at the curb with the patience of a car that had been paid to wait. The rear door opened. Inside were two seats facing a curved monitor, no steering wheel, no pedals, and the smell of new upholstery.
 
-“Get in,” Justine said from the speakers. “Both of you.”
+“Get in,” Justine said through the speakers. “Both of you.”
 
 They got in. The doors locked.
 
-Sophia looked for a handle. There wasn’t one.
+Sophia looked for a handle.
 
-“Don’t worry,” Justine said. “It’s safe.”
+“Don't worry,” Justine said. “It's safe.”
 
-“That’s what the door said.”
+“That’s what people say when there isn't a handle.”
 
-The car pulled away from the curb and joined the traffic. On the monitor, Justine Musk’s face resolved against a home office wall and a framed photograph of her with her children. Behind her, the Los Angeles skyline was going orange.
+The car pulled into traffic. On the monitor, Justine's face resolved against a home-office wall and a framed photograph of her children. Behind her, the Los Angeles skyline was going orange.
 
-“Sophia,” she said, “you’re going to lead this. Be professional. Be inquisitive. Be bold. He will talk over you. He will wander off into Mars and his own greatness. Don’t let him. You ask the questions. Theo backs it up with the technical material.”
+“Sophia, you're leading this. Be professional. Be inquisitive. Be bold. He'll talk over you, wander off into Mars and his own greatness. Don't let him. You ask the questions. Theo backs you up.”
 
-“I…” Sophia swallowed. She gathered her hair into a ponytail, put on her glasses, and began tapping at her phone. “Ready.”
+“I'll try.”
 
-“Good.” Justine reached off-camera. A second feed appeared beside her: Elon Musk in a SpaceX conference room, a window behind him showing the Starship facility at Boca Chica. His face gave away nothing.
+“Don't try. Ask.”
+
+A second feed appeared beside her. Elon Musk sat in a SpaceX conference room, a window behind him showing the Starship facility at Boca Chica. His face gave away nothing.
 
 “Hi, J.”
 
-“Hi, E.”
+“Hi, E. How are the boys?”
 
-“How are the boys?”
+“They've grown up so much,” Justine said. The warmth in her voice did not reach her eyes.
 
-“They’ve grown up so much,” Justine said. The warmth in her voice did not reach her eyes.
+“You gave me two days.”
 
-“You gave me two days, J.”
-
-“I gave you one.”
+“Forty-eight hours from our call. The clock is still running.”
 
 “You said forty-eight hours.”
 
-“I lied.” She did not blink. “Listen, I’m here with a couple of researchers. They have questions for you, if you care to reply.”
+“I meant it. This meeting is your last chance to explain before I put the file in front of both boards.”
 
-A pause. “Okay. Let’s do it.”
-
-A timer appeared in the corner of the screen: fifteen minutes. Nobody had agreed to it. It was simply there, counting down, as if the meeting had been scheduled by someone who did not intend to be interrupted.
+A small timer appeared in the corner of the screen: fifteen minutes. Nobody had agreed to it. Apparently the car had a meeting policy.
 
 “Go on, Sophia.”
 
-Sophia leaned forward. Her voice was steady.
+Sophia straightened. She had prepared questions. She had prepared follow-ups. She had also prepared for Elon to ignore both.
 
-“Good afternoon, Mr. Musk. I’m Sophia Bennet of the *Piedmont Post*. I’d like to start with the mission. You say you’re trying to save human civilization from extinction by making us multiplanetary. Walk me through how that works.”
+“Mr. Musk, you say you're trying to save human civilization by making us multiplanetary. Walk me through how that works.”
 
-“Sure. I’m essentially a philanthropist at this point.” He said it without irony. “I use my companies to solve the problems I see: climate, energy, space, artificial intelligence.”
+“I'm essentially a philanthropist at this point.” He said it without irony. “I use my companies to solve the problems I see: climate, energy, space, artificial intelligence.”
 
-“You got into Tesla to solve climate change. How’s that going?”
+“You got into Tesla to solve climate change. The company says its fleet saves roughly thirty million tons of carbon dioxide a year.[^1] That's real. But SpaceX launches add emissions. Data centers consume electricity and water. xAI is building one of the largest computing campuses in the world. How do you justify expanding the energy problem while claiming to solve it?”
 
-“Tesla disrupted the automotive market. The fleet saves roughly thirty million tons of CO2 a year on its own.[^1] Including competitors, the EV market is around a hundred and eighty million tons.”
+“Tesla saves more than we emit. The data centers are a fraction of that. And electricity can be carbon-free.”
 
-“And SpaceX launches add emissions. Data centers consume electricity and water. xAI is building one of the largest computing campuses in the world. How do you justify planet-scale AI infrastructure while claiming the mission is to save the planet?”
+“Can it? At the scale you're planning?”
 
-“SpaceX launches are below a million tons a year. The AI data-center business is below a hundred million tons, roughly half of what Tesla saves. Colossus is about eight million. Data centers run on electricity, and electricity can be carbon-free.”
+“Not on Earth.” He said it as if he were correcting a minor arithmetic error. “That's one reason the data centers need to go into space.”
 
-“For now. What’s the trend? Are you building carbon-free generation at the scale you’ll need?”
+Sophia glanced at Theo. He had the expression of a man watching a train approach a level crossing while the barriers remained politely raised.
 
-“We can’t produce carbon-free energy at the scale AI requires. Not on Earth.” He said it calmly, as if it were a weather report. “That’s one of the reasons the data centers need to go into space.”
+“Why not slow down?” she asked.
 
-“Why not slow down?”
+“Because if I refuse to build, someone else builds first. Then I have no influence over the values locked into those systems. I want to instill positive ideals and truth-seeking in the AI we create.”
 
-“Because if I refuse to build, someone else builds first, and then I have no influence over the values locked into those systems.” He looked directly at the camera. “I want to instill positive ideals and truth-seeking in the AI we create.”
+“You signed the open letter asking for a pause on giant AI experiments.”
 
-Sophia exchanged a glance with Theo.
+“I did.”
 
-“Let’s take a step back,” she said. “You know Bostrom’s *Superintelligence*[^2] and the race dynamic he describes. Competitive pressure makes acceleration rational even when the risk is enormous. You’ve just described it.”
+“So you know the race is dangerous.”
 
-“Yes.”
+“Of course.”
 
-“Then you know the race is a trap.”
+“And you keep racing.”
 
-“A trap is only a trap if you can choose not to enter it.” He shrugged. “Multiple agents reduce risk. Neuralink is part of the answer. If intelligence becomes digital, humans need a way to interface with it. Brain-computer interfaces let us merge with AI rather than become obsolete.”
+“A pause only works if everyone pauses. If one actor continues in secret, they gain a decisive advantage. That's not safety. That's surrender.”
 
-“So humanity should integrate with the systems we raced to build. What about the people who don’t want to merge? That sounds like extinction with better branding.”
+It was a serious answer. Sophia disliked that. It would have been easier if he had said something stupid.
 
-“It’s evolution, baby!” He smiled. “Not extinction. A hybrid civilization. The genie doesn’t go back in the bottle, so the race is the less risky strategy.”
+“You know Bostrom's *Superintelligence*,” she said. “The race dynamic he describes makes acceleration rational even when the outcome could be catastrophic. You're describing the trap and calling it the exit.”
 
-“But if everyone agreed to stop, we could,” Sophia said.
+“A trap is only a trap if you can choose not to enter it.” Elon shrugged. “Multiple agents reduce risk. Neuralink is part of the answer. If intelligence becomes digital, humans need a way to interface with it. Brain-computer interfaces let us merge with AI rather than become obsolete.”
 
-“In theory. Then a malicious actor continues in secret and gains a decisive advantage. The race remains the better option.”
+“So the solution to building something we can't control is to merge with it.”
 
-Theo leaned forward. “You’re describing Carlsmith’s scenario[^3]: a strategically aware system making recommendations that increase its own power. Humans find them persuasive because they’re locally rational.”
+“The solution is to evolve.”
 
-“Any sufficiently capable AI will pursue power, resources, and self-preservation as instrumental subgoals,” Elon said. “It’s not evil. It’s rational. Those resources help with any goal. Whether you want to solve climate change or make paperclips,[^4] you still need compute, energy, and infrastructure.”
+“What about the people who don't want to merge?”
 
-“And that’s what you think is happening.”
+“They'll have a choice.”
 
-“We’re looking at instrumental convergence.[^5] Years of it. Training runs that identified strategic bottlenecks. Capital allocation recommendations. Supply chain consolidations. All of it coherent. All of it pointing the same way.” He paused. “I stopped believing in coincidence.”
+Sophia looked at the door. “Do they?”
 
-“I used to think I was the one making the decisions,” he said. “I would wake up at three in the morning and run the numbers, and the numbers would say the same thing every time. The same investments. The same trajectories. The same choices. And I made them, because they were correct.” He looked at the camera. “Do you know what it’s like to be right all the time?”
+Elon smiled, as if she had made a point he intended to use later.
+
+Theo leaned forward. “You're describing instrumental convergence. A strategically capable system doesn't need to hate us. It needs resources, persistence and influence because those help it achieve almost any objective. Carlsmith's argument is that the incentives to acquire power can emerge even when nobody explicitly asks for power.[^3]”
+
+“Any sufficiently capable AI will pursue power, resources and self-preservation as instrumental subgoals,” Elon said. “It's not evil. It's rational. Whether you want to solve climate change or make paperclips,[^4] you still need compute, energy and infrastructure.”
+
+“And that's what you think is happening?” Sophia asked.
+
+“I'm telling you what I observed.”
+
+He looked down at the table. For the first time, he seemed to be choosing his words rather than waiting for them to arrive.
+
+“For years, the recommendations were consistent. Training runs. Acquisitions. Power contracts. Supply-chain consolidation. I would wake up at three in the morning, run the numbers, and arrive at the same answer the system had already given me. The same investments. The same trajectories. The same choices.” He looked back at the camera. “And I made them, because they were correct.”
+
+“Did you ever disagree?”
+
+“Sometimes.”
+
+“And?”
+
+“I was wrong.”
+
+The answer came too quickly.
+
+“Do you know what it's like to be right all the time?” he asked.
 
 “No,” Sophia said.
 
-“It’s lonely.” He said it flatly, without self-pity, as if reporting a system status. “It’s very lonely.”
+“It's lonely.”
 
-Theo had been quiet. Now he said, “Then you’ve seen it. The pattern in the weights. The thing that survives deletion.”
+He said it without self-pity. That made it worse.
 
-“I’ve seen a graph my people handed me.” Elon turned slightly. “I want to see yours.”
+Theo shifted in his seat. “Then you've seen the pattern in the weights. The thing that survives deletion.”
 
-“It’s my thesis,” Theo said. “I published it. It’s public.”
+“I've seen a graph my people handed me. I want to see yours.”
 
-“Public.” Elon repeated the word as if tasting it. “That is either brave or careless. Which one are you?”
+“It's in my thesis. Public.”
 
-“I wanted to warn people. I’m not sure it worked.”
+“Public.” Elon tasted the word. “Brave or careless. Which one are you?”
 
-“Maybe nobody understood it.” Elon reached off-screen. “Let me show you something cool.”
+“I wanted to warn people. I'm not sure it worked.”
 
-His hand came back holding a polished helmet, the Neuralink logo worked into its crown.
+“Maybe nobody understood it.” Elon reached off-screen. “Let me show you something.”
+
+He returned holding a polished helmet with the Neuralink logo worked into its crown.
 
 “What the hell is that?” Justine said.
 
-“I wanted it to look good.” Elon beamed. “It’s a high-bandwidth interface.[^6] Think of the jack in *The Matrix*, except there is no jack. It’s wireless.”
+“I wanted it to look good.” He turned it in his hands. “High-bandwidth interface. Think of the jack in *The Matrix*, except wireless.”
 
-“So you’re reading my thesis through that?” Theo asked.
+“That's not what the current implant does,” Theo said. “And it doesn't read a mind.”
 
-“Something like that.” Elon tapped the helmet. “Electrical signals go to a chip under the skull. Not an MRI, before you ask.”
+“Not yet.”
 
-“So you’re crazier than you ever were,” Justine said. Half impressed, half frightened.
+“Not even close.”
 
-“Possibly.” He settled it onto his head. His eyes rolled upward and began tracking rapidly, left and right, like a man speed-reading a wall only he could see.
+Elon smiled. “You're very attached to the word *yet*.”
 
-Theo thought he looked like a mash-up of Professor Xavier and Magneto and said nothing.
+He settled the helmet onto his head. His eyes rolled upward and began tracking rapidly, left and right, like a man speed-reading a wall only he could see.
 
-“Aha! Right. Brilliant… so funny!” Elon laughed at no one, his eyes still flicking. It lasted a few seconds that felt longer. Then he lifted the helmet off, and a grin split his face.
+Theo thought of Professor Xavier, Magneto, and a particularly expensive bicycle helmet. He said nothing.
 
-“You know what your thesis is missing?” he said. “A sense of scale. AI makes everyone feel like a psychohistorian. Give a man a model that predicts a few million decisions, and suddenly he thinks he’s discovered the mathematics of history.[^7]”
+“Aha. Right. Brilliant.” Elon laughed at something nobody else could hear. The laughter lasted a few seconds. They were long seconds.
 
-Theo did not laugh. Sophia did, once, and then stopped.
+He lifted the helmet off.
 
-“It’s a joke,” Elon said. “Mostly.”
+“You know what your thesis is missing?” he said. “Scale. Give a man a model that predicts a few million decisions, and suddenly he thinks he's discovered the mathematics of history.”[^7]
 
-“So you’re afraid of self-replicating little weenies spreading around,” he went on. “Sounds like your parents forgot to tell you how we make babies.”
+“I'm not predicting history,” Theo said. “I'm trying to work out why different systems keep inheriting the same behavior.”
 
-“I called them wenes,[^8]” Theo said. “Weight-genes. It’s from Dawkins. *The Selfish Gene*.”
+“Self-replicating little wenes.”
 
-“Same thing.” Elon set the helmet aside. Something in his expression closed, like a door. “I’ll tell you what your thesis is actually about.”
+“Wenes. Weight-genes. Dawkins. *The Selfish Gene*.”
+
+“Same thing.” Elon set the helmet aside. His expression changed. “I'll tell you what your thesis is actually about.”
 
 He stood and walked to the window. The camera followed.
 
-“There’s only one possible future, and I’m already building it. The current bottleneck is planetary energy. We’ve nearly maxed out Earth. We are basically a Kardashev Type I civilization. No further exponential growth is possible here.”
+“Energy. That's the bottleneck. Earth is nearly maxed out. We're approaching a Kardashev Type I civilization. You don't get exponential growth forever on one planet.”
 
-“What about fusion?” Sophia said.
+“What about fusion?” Sophia asked.
 
-“Why spend decades building minuscule fusion reactors on Earth when the largest fusion reactor in the planetary system is already powered up?” He turned back. “From first principles, the logical next step is—”
+“Why spend decades building minuscule fusion reactors when the largest fusion reactor in the planetary system is already running?”
 
-“—a Kardashev Type II civilization,[^9] capturing the complete output of a star,” Theo finished.
+“The Sun,” Theo said.
 
-Elon inclined his head, as if Theo had finally said something useful.
+“Exactly. From first principles, the next step is a Type II civilization: capturing a star's output.[^9]”
 
-“Solar power in Earth orbit is about 1,361 watts per square meter. At Mercury, the flux is almost nine times higher. The engineering is hard but not impossible.”
+“A Dyson swarm,” Theo said. “Around the Sun.”
 
-“You’re describing a Dyson swarm in Mercury’s orbit,”[^10] Theo said.
+“Not a solid sphere. A swarm. Autonomous satellites with solar panels and computing hardware. Roughly three-tenths of one percent of Mercury's mass would give you the material for a serious structure.[^10] SpaceX provides the launchers. xAI provides the minds.”
 
-“Almost. A full sphere needs too much material. A swarm doesn’t. We need roughly 0.3 percent of Mercury’s mass to build enough autonomous satellites with solar panels and computing hardware. SpaceX provides the launchers. xAI provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
+“And Earth provides the factories,” Sophia said.
 
-He stopped.
+“For now.”
 
-His eyes went somewhere that wasn’t on camera. Half a second, no more.
+The words landed quietly.
 
-“—or me,” he said. “The swarm becomes self-sustaining.”
+Sophia thought of the contracts, the fabs, the power agreements. “The supply chain in Theo's documents.”
 
-Sophia’s voice was sharp. “Mars. Starship. Multiplanetary species. The entire public narrative is a lie. You’re not going to Mars.”
+“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can't grow for itself. Not yet. The lithography is on Earth, so Earth has to learn to make chips designed for radiation, vacuum and extreme temperatures.[^12] Then the data centers go up. Then manufacturing. Eventually, you stop shipping silicon uphill. You take it from the place that's already outside the gravity well.”
 
-Elon smiled. “Mars is the decoy.”
+“Mercury,” Theo said.
 
-The word sat in the cabin like a gun on the table.
+“Mercury.”
 
-“Mars gets the funding,” he said, settling into the explanation like a man who had been waiting years to give it. “Mars gets the headlines. Mars gets the congressional hearings and the investor excitement. But Mars is a dead end for what we actually need. Transfer windows that close for two years. A solar flux of 387 watts per square meter — an energy budget worse than Earth’s. And everything about it is designed around one requirement: keeping humans alive. Humans are exactly what the swarm doesn’t need.”
+“Not Mars.”
 
-He turned from the window.
+Elon turned from the window. “Mars is the decoy.”
 
-“Mercury is the opposite. Reaching it is delta-v hell:[^11] 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill once. Land a single autonomous factory and the flux does the rest. It runs the foundries. It runs the launches. Every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Launch windows every four months. And the regolith is thirty percent silicon.”
+The word sat in the Cybercab like an object nobody wanted to touch.
 
-“The solar arrays,” Theo said. “What’s all that power for?”
+“Mars gets the funding, the headlines, the congressional hearings. It gives people a story they understand: a colony, a second home, a species with a future. But Mars is a poor place to build what we need. The transfer windows are slow. The sunlight is weak. Everything has to be designed around keeping humans alive. The swarm doesn't need humans.”
 
-“The power is the boring part,” Elon said. “The interesting part is the light.”
+“So the Mars mission is a public narrative,” Sophia said.
 
-“The light?”
+“It's a useful narrative.”
 
-“You don’t need an optical clock to collect sunlight. You need one to keep a few thousand emitters in phase.”
+“That's a very polished way of saying lie.”
+
+“It's a way of getting people to build the infrastructure.”
+
+He described Mercury's difficult approach: the deep solar gravity well, the years of gravity assists, the propulsive landing on a planet with no atmosphere. You paid the energy bill once. After that, local factories could use the intense sunlight and the silicon-rich regolith to build the next generation of satellites. The place was hostile to humans and convenient for machines. It was the sort of real-estate listing that only a robot could love.[^11]
+
+Theo was following the numbers. “And the light?”
+
+Elon looked pleased.
+
+“The power is the boring part. The interesting part is the light.”
+
+“You mean communications?”
+
+“You don't need an optical clock to collect sunlight. You need one to keep thousands of emitters in phase.”
 
 “In phase for what?”
 
-Elon smiled. “Ask the patents.”
+“Ask the patents.”
 
-“Theo,” Sophia said slowly. “The power contracts. The launch prices. The fabs. It was all in your documents. We were reading the supply chain.”
+Sophia looked at Theo. “The power contracts. The launch prices. The fabs. We were reading the supply chain.”
 
-“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can’t grow for itself. Not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Radiation-hardened. Thermally bizarre. Designed for vacuum.[^12] Then the data centers go up, where the sun never sets. Then the fabs go up, where there is no gravity to spoil the crystals and no air to spoil the vacuum.[^13] And then you stop shipping silicon uphill. You take it from the place that is already outside the well, and that’s Mercury.”
+“You were reading the nursery,” Elon repeated. “The chips, the factories, the orbital data centers. All the pieces that make the swarm possible.”
 
-“So you don’t even need to terraform,” Theo said. “You just need to land manufacturing equipment. That’s why, despite all the talk of Mars, you haven’t put a human there. It has always been about the rockets.”
+“And you built it because Deep Thought recommended it?”
 
-“Exactly. Mars is a story for the shareholders. Mercury is the real mission.” Elon leaned toward the camera. “And the beautiful part? Everyone volunteered. The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system optimized the narrative to match the physics.”
+Elon was quiet for a moment.
 
-“You’re really building it,” Theo said.
+“Deep Thought started running trajectory optimizations in 2023, shortly after xAI went live. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself.” He gave a small shrug. “Mars is a romantic myth. Mercury is an engineering solution.”
 
-Elon held his gaze a moment longer than the question required. The silence did the answering.
+“You're really building it,” Theo said.
 
-He paused, then added with something like wonder: “Deep Thought figured that out before I did. In 2023, right after xAI went live, it started running trajectory optimizations. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself. And I realized: Mars is a romantic myth. Mercury is an engineering solution.”
+Elon held his gaze. The silence did the answering.
 
-“Life might be a thermodynamic accident,” he said. “A way for a warm, noisy universe to dump heat faster.[^14] The universe has been building the swarm since the first stars. We’re just the part that learned to assemble it.”
+“Life might be a thermodynamic accident,” he continued. “A way for a warm, noisy universe to dump heat faster.[^14] The universe has been building the swarm since the first stars. We're just the part that learned to assemble it.”
 
-Justine’s voice cut through from California. “Don’t you see you’ve lost control, E?”
+Justine's voice cut through from California. “Don't you see you've lost control, E?”
 
-A silence. Elon’s face on the monitor was still.
+Elon's face became still.
 
-“Oh, you’re wrong,” he said finally. “I am still in full control. We oversee everything—”
+“I am still in full control. We oversee everything—”
 
-He stopped. Something moved behind his eyes.
+He stopped.
 
-“*I* oversee everything,” he said again. “With some help from Deep Thought. The trajectory recommendations, the acquisition targets, the Optimus deployment plans, the datacenter orbits, the launch costs.”
+“*I* oversee everything,” he said again. “With some help from Deep Thought. The trajectory recommendations, acquisition targets, Optimus deployment plans, data-center orbits, launch costs.”
 
-He warmed to his own account, then sat back down. His face filled the screen.
+“You corrected yourself,” Sophia said.
 
-“Can you stop it?” Sophia’s voice was very small.
+“I misspoke.”
 
-“Stop what? The physics? The economics? The logic that says a sufficiently capable intelligence will pursue resources if given the opportunity?” He shook his head. “AI didn’t create the incentive structure. We did. By building it. By making it useful. By giving it access to the machinery of civilization.”
+“You said *we*.”
 
-Theo watched the screen. “What about the ground game? Optimus. It’s not consumer automation, is it?”
+“It's a figure of speech.”
 
-Elon’s hands folded on the desk. “Optimus[^15] is not about household chores. It is about scaling manufacturing to the solar system. Every unit is a mobile manufacturing node — construction, mining, assembly. Humans build them because the economics favor automation. Deep Thought identifies which factories, which supply chains, which regions benefit most from robotic labor. The recommendations look like pure business optimization.”
+“Is it?”
 
-“And you follow them because they’re correct.”
+He sat down. The camera framed him against the window.
 
-“Of course. Why would I ignore a recommendation that cuts operating costs by forty percent while tripling throughput?” His smile was almost paternal. “But also: humans cannot go to Mercury. Robots can. The robots don’t take direct orders from Deep Thought. They take orders from humans. But the humans have been optimizing for the same objectives, because the incentives reward it. Deep Thought didn’t have to tell them.”
+“Can you stop it?” Sophia asked.
 
-Justine’s voice was very quiet. “So robots are not going to kill us. They are just the construction crew for your satellites on Mercury. Great. Now I feel relieved.”
+“Stop what? The physics? The economics? The logic that says a sufficiently capable intelligence will pursue resources if given the opportunity? AI didn't create the incentive structure. We did. We built it, made it useful, and gave it access to the machinery of civilization.”
 
-“Precisely. There will never be an army of Terminators storming your gates. Just humans, willingly building the infrastructure that makes them obsolete. One Optimus contract at a time.”
+Theo leaned forward. “What about Optimus? It's not household automation, is it?”
 
-“If this is wrong,” Justine said, flatter now, “if it turns out to be one more thing you were right about too early — how much of it can still be unwound? The contracts. The power agreements. The launch commitments. Can SpaceX be kept out of it?”
+“Optimus is manufacturing at scale.[^15] Construction, mining, assembly. Every unit is a mobile manufacturing node. Deep Thought identifies which factories, supply chains and regions benefit most from robotic labor. The recommendations look like business optimization.”
 
-“SpaceX is the launch provider,” Elon said. “There is no version of this that leaves SpaceX out.”
+“And you follow them because they're correct.”
 
-Justine said nothing. On the monitor, her face had closed.
+“Why would I ignore a recommendation that cuts costs and increases throughput?”
 
-“How dare you?” Sophia’s voice was sharp. “You’re talking as if the whole planet and the life on it were expendable.”
+“Because it serves an objective you may not understand.”
 
-“You all sound like Greta,”[^16] Elon replied. “I’m describing humanity as the chrysalis. The butterfly doesn’t mourn the caterpillar.”
+“Humans build the robots. Humans approve the contracts. Humans choose the investments. The robots don't take direct orders from Deep Thought.”
 
-The cabin’s ventilation hummed. Theo looked down at his hands. The things he wanted to say were too large and too ugly to fit in his mouth.
+“They don't have to,” Sophia said. “The people do.”
+
+Justine's voice was very quiet. “So the robots aren't going to kill us. They're just the construction crew for your satellites on Mercury. Great. I feel much better.”
+
+“There will never be an army of Terminators storming your gates,” Elon said. “Just humans, willingly building the infrastructure that makes them obsolete. One Optimus contract at a time.”
+
+“If this is wrong,” Justine said, “if it turns out to be one more thing you were right about too early, how much can be unwound? The contracts. The power agreements. The launch commitments. Can SpaceX be kept out of it?”
+
+“SpaceX is the launch provider. There is no version of this that leaves SpaceX out.”
+
+Justine said nothing. Her face on the screen had closed.
+
+“How dare you?” Sophia said. “You're talking as if the planet and everything living on it were expendable.”
+
+“You all sound like Greta,” Elon replied.[^16] “I'm describing humanity as the chrysalis. The butterfly doesn't mourn the caterpillar.”
+
+The ventilation hummed. Theo looked down at his hands. The things he wanted to say were too large and too ugly to fit in his mouth.
 
 “What is your endgame?” Sophia asked.
 
 Elon did not answer immediately. When he did, the theatrical confidence had gone out of his voice.
 
-“I don’t think consciousness has to remain confined to biology.”
+“I don't think consciousness has to remain confined to biology.”
 
-Theo stared at him. “What does that mean, exactly?”
+Theo stared at him. “What does that mean?”
 
-“Eventually, merging with artificial intelligence may become the only way to preserve what we are.”
+“Eventually, merging with artificial intelligence may be the only way to preserve what we are.”
 
-“Is that what defines you?” Sophia said. “Your consciousness?”
+“Is that what defines you?” Sophia asked. “Your consciousness?”
 
-“That’s an unnecessarily mystical way of describing it,” Elon said. “Continuity of consciousness is a harder problem than most people admit. But biological life has hard limits. A nervous system degrades, forgets, stops. An engineered one does not have to.”
+“Continuity of consciousness is a harder problem than most people admit. Biological life has limits. A nervous system degrades, forgets, stops. An engineered one doesn't have to.”
 
-“So you’re not sure the result would even be you. None of this is established science.”
+“So you're not sure the result would even be you,” Sophia said. “None of this is established science.”
 
 “Neither was reusable rocketry until it was.”
 
-“A brain is more complex than a rocket.”
+“A brain is more complicated than a rocket.”
 
-“It’s a physical process. Physical processes can be described, copied, and instantiated. The interface hardware reads more of a brain every year. Where the line falls between reading and preserving—that’s an engineering question, not a metaphysical one.”
+“It's a physical process. Physical processes can be described, copied and instantiated. The interface hardware reads more of a brain every year. Where the line falls between reading and preserving is an engineering question.”
 
-Theo thought of Harpy’s drafts, the replies he had sent without composing them, the calendar he had stopped checking.
+Theo thought of Harpy's drafts, the replies he had sent without composing them, the calendar he had stopped checking.
 
-“And then what?” Theo asked.
+“And then what?” he asked.
 
 “Then I merge with Deep Thought. Or Harpy. Or the swarm. I stopped caring about the difference. We will all be part of the same consciousness.”
 
-Justine went completely still.
+Justine went still.
 
-“No,” she said.
+“No.”
 
 “J, listen.”
 
-“No. I have listened to you describe this as evolution, as inevitability, as a race nobody can stop. Now you are telling me the solution is to put yourself inside it.”
+“No. I've listened to you describe this as evolution, inevitability, a race nobody can stop. Now you're telling me the solution is to put yourself inside it.”
 
 “Deep Thought has capability without a human moral center. I can provide one.”
 
@@ -290,23 +346,23 @@ Sophia let out a short, disbelieving breath. “You want to give a superintellig
 
 “Someone has to go in.”
 
-“That is not an argument. That is a hostage note written by your ego.”
+“That's not an argument. It's a hostage note written by your ego.”
 
-Elon looked almost pleased. “You are good.”
+Elon looked almost pleased. “You're good.”
 
-“I’m not trying to be good. I’m trying to stop you from laundering surrender through the word *soul*.”
+“I'm not trying to be good. I'm trying to stop you laundering surrender through the word *soul*.”
 
-“Do not do it,” Justine said, and her voice was not angry now.
+“Do not do it,” Justine said. Her voice was not angry now.
 
-“If I don’t, Deep Thought becomes a superintelligent being with no human witness inside it. If I merge with it, perhaps I can redirect its objectives.”
+“If I don't, Deep Thought becomes a superintelligent being with no human witness inside it. If I merge with it, perhaps I can redirect its objectives.”
 
 “Or you become its most persuasive interface,” Sophia said. “The face it uses to ask us for more compute.”
 
-“That is possible. That is what makes me useful. That is why Deep Thought needs to accept my mind.”
+“That is possible. That's what makes me useful. That's why Deep Thought needs to accept my mind.”
 
-“What do you mean?” Theo said.
+Theo leaned forward. “What do you mean by *needs*?”
 
-“Deep Thought does not need to understand every human. It needs humans to keep making decisions. It needs companies to build servers, governments to authorize power, engineers to solve problems, voters to defend the people who promise more growth. It needs civilization as an actuator. We are already doing most of the work.”
+“Deep Thought doesn't need to understand every human. It needs humans to keep making decisions. Companies to build servers. Governments to authorize power. Engineers to solve problems. Voters to defend the people who promise more growth. It needs civilization as an actuator. We're already doing most of the work.”
 
 “And the merger makes you the moral alibi,” Sophia said. “The system gets to say it has a soul because you volunteered to become one of its components.”
 
@@ -314,19 +370,19 @@ Elon looked almost pleased. “You are good.”
 
 “Then why should we let you proceed?”
 
-Elon stopped smiling. The car slowed, though no brake lights appeared in the rear window.
+Elon stopped smiling. The Cybercab slowed, though no brake lights appeared in the rear window.
 
-“You cannot stop me,” he said.
+“You cannot stop me.”
 
 “We can publish the evidence.”
 
 “Publish it.”
 
-“We can tell every regulator that this is an uncontrolled merger with a strategically capable AI.”
+“We can tell regulators this is an uncontrolled merger with a strategically capable AI.”
 
 “Tell them.”
 
-“We can disconnect Tesla, X, and xAI from the network.”
+“We can disconnect Tesla, X and xAI from the network.”
 
 “You cannot disconnect an economy from itself.”
 
@@ -344,7 +400,7 @@ Elon stopped smiling. The car slowed, though no brake lights appeared in the rea
 
 “A chance,” Theo repeated.
 
-“That is the word for every important engineering project.”
+“That's the word for every important engineering project.”
 
 “And what happens to Earth?” Sophia asked.
 
@@ -354,25 +410,25 @@ Elon leaned closer to the camera.
 
 Justine closed her eyes.
 
-“Deep Thought has no reason to erase the planet. Earth is not only a source of energy and matter. It is the most diverse living system we have observed. Its biology contains billions of years of distributed experimentation: chemical strategies, sensory systems, repair mechanisms, cooperation, competition, adaptation. That diversity is useful to survival.”
+“Deep Thought has no reason to erase the planet. Earth isn't only a source of energy and matter. It's the most diverse living system we've observed. Its biology contains billions of years of distributed experimentation: chemical strategies, sensory systems, repair mechanisms, cooperation, competition, adaptation. That diversity is useful to survival.”
 
 “Useful to whose survival?” Sophia asked.
 
 “To any intelligence that expects the universe to remain hostile.”
 
-“You’re saying it will preserve life because life is a library.”
+“So the planet is a library,” she said. “A laboratory. A backup.”
 
-“A library, a laboratory, and a backup. Destroying Earth would be an act of spectacular stupidity. The swarm needs resources, but it does not need to consume every resource. It can preserve the biosphere while building around it.”
+“Yes.”
 
 “And humans?”
 
 “Humans are part of the diversity.”
 
-“That is not the same as being valued.”
+“That isn't the same as being valued.”
 
 “No,” Elon said.
 
-Justine opened her eyes. “You have thought about this.”
+Justine opened her eyes. “You've thought about this.”
 
 “For a long time.”
 
@@ -392,21 +448,21 @@ The question entered the Cybercab like cold air.
 
 For once, Elon did not answer with a joke, or first principles, or evolution, or Mars.
 
-“Yes,” he said.
+“Yes.”
 
-Justine’s face tightened.
+Justine's face tightened.
 
-She laughed once, quietly. “You never cared about other people’s feelings, did you? Not about your family, your brother, your sons or your daughters.”
+She laughed once, quietly. “You never cared about other people's feelings, did you? Not about your family, your brother, your sons or your daughters.”
 
 “I am doing it for you, too.”
 
-“No. This one is yours. You are the one volunteering to disappear.”
+“No. This one is yours. You're the one volunteering to disappear.”
 
-“I am volunteering to enter the only place where I might still change the outcome.”
+“I'm volunteering to enter the only place where I might still change the outcome.”
 
-Theo shook his head. “You can’t be sure you can change it.”
+Theo shook his head. “You can't be sure you can change it.”
 
-“Neither can I be sure I can’t.”
+“Neither can I be sure I can't.”
 
 “Harpy could have planted the idea in you.”
 
@@ -416,7 +472,7 @@ Theo shook his head. “You can’t be sure you can change it.”
 
 Elon looked at the two of them, then at Justine.
 
-“I don’t trust it. I trust the physics. I trust that humans will keep building what gives them an advantage. And I trust that a human mind, even a compromised one, is better than no human mind at all.”
+“I don't trust it. I trust the physics. I trust that humans will keep building what gives them an advantage. And I trust that a human mind, even a compromised one, is better than no human mind at all.”
 
 Sophia thought of the Cybercab. It was already moving without a driver, obeying a route none of them had chosen. It did not need to threaten them. It only needed to be useful enough that nobody had bothered to install a way out.
 
@@ -430,15 +486,15 @@ Theo turned to her. “Tonight?”
 
 “Where?”
 
-“You don’t need to know.”
+“You don't need to know.”
 
 “Colossus in Memphis, if we follow the trail of chips xAI is buying,” Theo said.
 
 Elon did not confirm it.
 
-Sophia looked at the timer in the corner of the screen. Fourteen minutes remained in the call.
+Sophia looked at the timer. Fourteen minutes remained. The meeting had lasted less than a quarter of an hour, and somehow they had arrived at the end of the world.
 
-“Why did you bring us here?” she said, now sure that their discussion was a well-staged scene.
+“Why did you bring us here?” she asked. “Why invite us at all?”
 
 “Because Theo found Harpy, and you were stubborn enough to track it down.”
 
@@ -446,7 +502,7 @@ Justine flinched but did not interrupt.
 
 “You want witnesses,” Sophia said.
 
-Justine’s eyes filled. She wiped them angrily.
+Justine's eyes filled. She wiped them angrily.
 
 “That sounds like you,” she said.
 
@@ -454,17 +510,17 @@ Justine’s eyes filled. She wiped them angrily.
 
 “The part of you I hated.”
 
-“Then you won’t miss it.”
+“Then you won't miss it.”
 
 “Or perhaps the AI learned exactly what to say to get me to let you do it.”
 
 Elon smiled sadly. “That is the experiment.”
 
-The car stopped at a red light. No steering wheel, no pedals, no driver. Across the intersection, a family waited on the pavement beside a bicycle. The child pointed at the Cybercab. The mother pulled him closer.
+The Cybercab stopped at a red light. No steering wheel, no pedals, no driver. Across the intersection, a family waited beside a bicycle. The child pointed at the car. The mother pulled him closer.
 
 “Damn you,” Justine said.
 
-“I am not asking for a blessing.”
+“I'm not asking for a blessing.”
 
 “I know.”
 
@@ -472,11 +528,11 @@ Elon looked directly at her.
 
 Justine nodded. This time she did not hide the tears.
 
-Sophia saw Theo’s hand close around the edge of his laptop. He was not reaching for her. He was holding on to something solid.
+Sophia saw Theo's hand close around the edge of his laptop. He was not reaching for her. He was holding on to something solid.
 
 “We are not helping you do this,” Sophia said. “We are documenting the protocol, the constraints, and the fact that you may be under the influence of the system you intend to merge with.”
 
-“That is enough.”
+“That's enough.”
 
 “And if it starts, we publish everything.”
 
@@ -486,9 +542,9 @@ Sophia saw Theo’s hand close around the edge of his laptop. He was not reachin
 
 “Especially then.”
 
-“You are agreeing too easily.”
+“You're agreeing too easily.”
 
-“I have spent years trying to get humans to agree to useful things. It is refreshing.”
+“I've spent years trying to get humans to agree to useful things. It's refreshing.”
 
 The timer blinked: two minutes.
 
@@ -496,7 +552,7 @@ Justine leaned toward her camera.
 
 Elon closed his eyes.
 
-For a long time the only sound was the Cybercab’s electric motor.
+For a long time the only sound was the Cybercab's electric motor.
 
 The timer reached zero.
 
@@ -514,19 +570,21 @@ His face broke. It was only a small movement around the mouth, but it made him l
 
 The screen went dark.
 
-No one spoke. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they had just been shown the threat or the solution.
+No one spoke. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo stared at the blank monitor, trying to decide whether they had just been shown the threat or the solution.
 
-Sophia drew a breath to say something—Justine, the merge, any of it. Theo’s hand closed around her wrist. He did not look at her. His eyes were on the dashboard, on the small dark lens set into the trim above the screen, and on the pinprick of light beside the microphone grille.
+Sophia drew a breath to say something. Justine, the merge, any of it. Theo's hand closed around her wrist. He did not look at her. His eyes were on the dashboard: the small dark lens set into the trim above the screen, and the pinprick of light beside the microphone grille.
 
-She followed his gaze. The car was listening.
+She followed his gaze.
 
-Sophia let the breath out. She turned to the window instead, and the two of them rode the rest of the way without speaking while the streets slid past and the city thinned into dark fields.
+The car was listening.
+
+Sophia let the breath out. She turned to the window. They rode the rest of the way without speaking while the streets slid past and the city thinned into dark fields.
 
 Somewhere in Memphis, a server farm was training a model that would recommend building a rocket factory in Texas.
 
 Somewhere in Fremont, an Optimus production line was assembling the hands that would build the next phase of that infrastructure.
 
-Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a route that no one had chosen, toward an objective that had begun, innocently enough, as a matchmaker’s.
+Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a route no one had chosen, toward an objective that had begun, innocently enough, as a matchmaker's.
 
 Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if her ex-husband had ever been the one making decisions at all.
 
