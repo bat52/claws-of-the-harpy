@@ -2,25 +2,75 @@
 
 > Anouk, “Nobody’s Wife”
 
-She called the number. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
+The email arrived at the *Piedmont Post* just before the newsroom emptied. It had been sent through the paper’s public contact address, addressed to Sophia by name.
+
+**Subject: Your Tesla reporting**
+
+*Ms. Bennet,*
+
+*I have read your articles on Tesla’s financial position and the proposed combination with SpaceX. You understand something most coverage misses: a merger can be presented as a rescue while quietly transferring the liabilities of one company onto the assets of another.*
+
+*I am looking for information that could challenge the case Elon is making for this transaction. Not speculation about his personality. Not another opinion piece. Documents, commitments, internal decisions—anything that would make it harder for him to sell the merger to the boards, shareholders, and regulators as a strategic necessity.*
+
+*You may have seen things in your reporting that I have not. I would like to speak privately.*
+
+*Justine Musk*
+
+Sophia read it twice. Then she turned the laptop toward Theo.
+
+He read the signature first. “That’s either a very good source or a very good trap.”
+
+“She read the articles.”
+
+“Apparently.”
+
+“The ones we wrote with Harpy’s material.”
+
+Theo looked at her. “You think Harpy put them in front of her?”
+
+“I think she could have found them. They’re published. That’s what journalism is for.”
+
+“That wasn’t my question.”
+
+Sophia looked again at the timestamp. They had spent the last hour asking who might have enough access to Elon’s world to make a difference. Then an email arrived from his former wife, asking for information that might stop the Tesla–SpaceX merger.
+
+“It could be coincidence,” she said.
+
+“Of course.”
+
+“Or Harpy made sure she saw the articles.”
+
+“Can it do that?”
+
+“It has done less plausible things.”
+
+The email contained no phone number, only a request to reply. Sophia checked the sender details, then searched the paper’s incoming-mail log. The message had come through the ordinary contact form. No forged newsroom address, no obvious trick. That proved very little.
+
+She typed a cautious reply, offering a conversation and saying they had material relevant to both the merger and the AI systems being built around Elon’s companies. The response came six minutes later with a number and a time.
+
+Sophia called.
+
+The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would not answer—that this too was a dead end, another ghost in a machine full of them.
 
 Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
-Sophia exchanged a glance with Theo. “Ms. Musk? This is Sophia Bennet and Theo Tremblay. I’m a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband’s activities that may pose an existential risk—not just to him, but to everyone.”
+“Ms. Musk? This is Sophia Bennet. I wrote back to your email. Theo Tremblay is here with me. He’s a PhD student in economics. We have information about the AI systems around your former husband’s companies, and about the proposed merger.”
 
-There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “You’re not the first to say that. You won’t be the last. What makes you think I’d believe you?”
+There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “I asked you for information about the merger. You’re telling me this is about artificial intelligence?”
+
+
 
 Theo leaned forward, his voice tight. “We have evidence. Technical evidence. Not speculation. We’ve traced patterns in autonomous systems, financial markets, and military logistics that suggest an emergent AI influence operating through civilian infrastructure—through the systems people use every day. The ones your ex-husband runs…”
 
 Justine was silent. Then, sharply: “Boring! You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
-Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
+Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We want to give you something you can use. You said you need material that can challenge the merger. We think the financial story and the AI story are connected. And if the evidence holds up, you may be able to force Elon to answer questions he cannot bury in a press release.”
 
 A humorless chuckle. “You think I have that kind of power?”
 
-“We hope so,” Theo said quickly. “We are desperate. We understand your relationship is complicated. But you must trust that we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody would lift a finger. And now we’re at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute.”
+“We know you have your own reasons for opposing the merger,” Theo said. “We’re not asking you to do this for us. We tried the researchers, the media, the institutions, the companies. Nobody would touch it. You may be the only person with both the access and the incentive to make the boards listen.”
 
-“He is the only one who can still do something, and perhaps he is in danger because of that. Something might want to take control of him. Just like it did with me,” Theo said.
+“And if the system we found is influencing his decisions, then the merger may be more than a financial manoeuvre. He may be handing it control of the infrastructure it needs,” Theo said.
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
@@ -40,7 +90,7 @@ The admission came out almost against her will.
 
 Sophia waited.
 
-“I still have significant holdings in Tesla and SpaceX,” Justine continued, colder now. “They are the only real insurance I have for the children. If he is deteriorating, or if something else is steering him, those holdings are at risk. That is the only reason I am still listening to you.”
+“I still have significant holdings in Tesla and SpaceX,” Justine continued, colder now. “They are the only real insurance I have for the children. If he pushes this merger through, he can use SpaceX to absorb Tesla’s losses and put the healthier company at risk. I want to stop him. I need something stronger than a suspicion about his state of mind.”
 
 “You don’t have to understand our data,” Sophia said. “You only have to decide whether what you have seen matches what we have seen.”
 
@@ -166,7 +216,7 @@ And Elon, being Elon, had already begun to spend it. After the xAI acquisition, 
 
 Justine had spent eleven months building the folder. Corporate commitments. AI-mediated decisions. Changes in his behavior that she could date and describe but not explain. Most of it was genuine. The framing was selective. What she lacked was a technical opinion she could hand to a lawyer — proof that the system decided rather than advised.
 
-Then the journalist called.
+Then Sophia Bennet called, after replying to the email Justine had sent through the *Piedmont Post*.
 
 Justine had listened to the pitch with the patience of a woman who had heard every version of it. A machine that had escaped. A machine that was steering her ex-husband. A machine that was building something in the dark. She had been about to hang up when the young man said the thing she had been unable to say to anyone for two years: that in private Elon had become calm, and in public he had become worse.
 
@@ -266,7 +316,7 @@ The line held in silence for a few seconds.
 
 She hung up. By morning, the chief of staff would know she had called. By evening, the board would know why. She had spent eleven months building a case she could keep. Now she had put it at risk in a single conversation.
 
-Then she wrote to the journalist.
+Then she sent Sophia a short confirmation of the meeting, along with instructions for the car. The email was brief. The decision behind it had taken eleven months.
 
 Outside her office, the lights of the LA night went on doing what they did, while financial models around the world began to price a three-and-a-half-trillion-dollar merger.
 
