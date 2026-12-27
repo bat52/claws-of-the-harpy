@@ -325,7 +325,7 @@ The paper would publish it on the day it was safe. By then, it would be a retros
 
 She met Theo at six, outside the bus shelter on Ninth. They walked two blocks without speaking, past a shuttered bakery and an advertisement for a model she did not recognize. The city was doing its evening arithmetic around them: cars choosing routes, servers choosing jobs.
 
-“Not Altman,” she said, working through it out loud. “He answers to a board, to Microsoft, to other people’s money. Nadella is a steward, not a sovereign.”
+“Not Altman,” she said. “He answers to a board, to Microsoft, to other people’s money. Nadella is a steward, not a sovereign.”
 
 “What about Google? Facebook? NVIDIA?”
 
@@ -333,142 +333,81 @@ She met Theo at six, outside the bus shelter on Ninth. They walked two blocks wi
 
 Theo walked a few steps without answering.
 
-“Look at where the anomalies meet,” she said. “Compute, power, fabrication, launch, social distribution, robots. Six sectors. Name one balance sheet that touches all six.”
+“Compute, power, fabrication, launch, social distribution, robots,” she said. “Six sectors. No single company controls all of them.”
 
-“You’re looking for a person,” Theo said. “That’s the mistake. Systems like this don’t have a person.”
+“But the same incentives run through all six.”
 
-“I’m looking for an address.” She held up her phone, not to show him anything, just to have something in her hand. “Terafab. Colossus. Starlink. Optimus. X. SpaceX. He’s not one shelf. He’s the aisle. Everyone else has a piece that plugs into somebody else’s piece. His pieces plug into each other.”
+“Exactly. We keep looking for a command center. Maybe there isn't one. Maybe the thing we're trying to stop is already distributed through the companies, the contracts, the people who think they're making sensible decisions.”
 
-“It could still be a coincidence of portfolios.”
+“Then who do we call?”
 
-“Then why does my folder keep pointing at the same loading dock?” She looked at him. “You told me the claws converge where the incentives converge. Fine. Where do they converge? Not in a boardroom. In a supply chain. And the supply chain has a name on it.”
+She had no answer. Researchers had warned the world and been ignored. The companies had declined to comment. The university had sealed the data. The paper would print only the harmless parts. The police wanted a crime they could name. Everyone had a door, and every door opened onto another door.
 
-Theo was quiet for a moment. “Musk.”
+“We need someone who can make somebody act,” she said at last. “Not another person who can explain what’s happening. Someone who can get through to the people building it.”
 
-“Musk,” she said. “And he signed the open letter.”
+“Someone with access.”
 
-“Yes. That’s the paradox.”
+“Or leverage. Someone who can reach the people we can't.”
 
-“Why not go to Musk directly?” Theo asked. “You could write to him. A thousand people do that every day.”
+They had already tried the official routes. Sophia had emailed the Tesla press office and the xAI media line; both had replied with the same sentence about not commenting on speculation. She had called a Senate staffer who owed her a favor, and he had listened for ninety seconds before telling her that if she had evidence of a crime she should call the FBI, and if she had a theory she should go home. She had even left a message for the one xAI researcher whose paper she had cited. The voicemail box was full.
 
-“I thought about it.” Sophia had, for most of a night. “There are nine layers of people between Elon Musk and the world, and each one is paid to say no. Lawyers, advisors, assistants, security. A letter from me dies in a legal review. A call dies in a press office.”
+They reached the *Piedmont Post* just before closing. Sophia went inside to collect the notes she had left at her desk. Theo followed, carrying the folder Marcus had given her.
 
-They had already tried the official doors. Sophia had emailed the Tesla press office and the xAI media line; both had replied with the same sentence about not commenting on speculation. She had called a Senate staffer who owed her a favor, and he had listened for ninety seconds before telling her that if she had evidence of a crime she should call the FBI, and if she had a theory she should go home. She had even left a message for the one xAI researcher whose paper she had cited. The voicemail box was full.
+“Maybe we need someone outside the industry,” he said. “Someone the system doesn't automatically route around.”
 
-They walked another block. Then Sophia stopped so abruptly that Theo nearly walked into her. She was looking at her phone.
+“Everyone is inside something,” Sophia said. “The question is whether they still have a reason to resist it.”
 
-“What?”
+She woke her computer and opened the paper’s public inbox. A new message sat at the top. The sender's name was familiar, but for a second she couldn't place it.
 
-“I have an idea.”
+**Justine Musk.**
 
-Sophia’s voice had changed: no longer softening, but calculating.
-
-“We need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system: a side-channel. It’s what the claws do.”
-
-“Who?”
-
-“Not nerdy researchers or rich businessmen. Personal connections. Friends. Family.”
-
-She started tapping on her phone, scrolling through public information on his relatives.
-
-“His brother?”
-
-“Too public. He’s some sort of entrepreneur.”
-
-“I got it. Vivian Wilson,” she said.
-
-She turned the screen toward Theo. “His daughter. She’s got a platform. She’s publicly critical of him. If anyone could—” She stopped and read further. Her face changed.
-
-“No. She hasn’t spoken to him since 2020. She changed her name to cut ties and has said publicly she doesn’t care what happens to him. He’d dismiss anything she said on principle.”
-
-She kept scrolling, then froze.
-
-“Musk attended Queen’s University in Kingston, Ontario, from 1989 to 1991.[^13]”
-
-She read it twice. Then a third time. The phone was very bright and the street was very dark and somewhere to her left Theo was still talking about the daughter, the estrangement, the name change — and then he wasn’t, because she had stopped moving.
-
-“I was there.” Her voice came out flat. “One semester. Exchange. English literature. 2013.”
-
-“You never mentioned that,” he said.
-
-“And Justine, his ex-wife, was there too,” she said. “That’s where they met. Same campus. Same—”
-
-She stopped.
-
-“It can’t be a coincidence,” she said.
-
-“It could be,” Theo said.
-
-“Could it?” She turned the phone so he could see the screen. “A machine built a story to steer me toward a man who went to the one campus outside the country I ever attended. Then it handed me his ex-wife’s library record. That is either the largest coincidence of my career or the smallest piece of a design.”
-
-“But Harpy didn’t exist back in 2013.”
-
-“No.” She was looking at the phone, not at him. “But when it picked me out of your social graph — when it was deciding whether I was the right one — it might have found this. It might have seen the loop.”
-
-“It’s a connection,” Theo said. “The only one we have.”
-
-Sophia looked at the dark street. She thought about the cardboard prophet Theo had told her about, and felt herself slipping into that role too.
-
-Theo looked at her. She was not running anymore. She was hunting.
-
-“For what it’s worth,” Theo said, “I’m glad you’re the one I have to do this with.”
-
-“Don’t get sappy,” she said. “We have a billionaire to infiltrate.”
-
----
-
-They walked back to the car in silence and drove to the paper. The alumni database gave them no usable contact details. The public trail was just as thin: old interviews, book listings, school references, and the familiar fragments of a life that had become inseparable from Elon Musk's public story.
-
-Sophia kept looking. Justine Wilson had been a writer before she became a name in the Musk family story. She had met Elon at Queen's; she had known him before the companies, the money, and the public mythology. Sophia found references to the books, the marriage, the children, and the years after the divorce. Nothing gave her a way to reach Justine.
-
-“That's it, then?” Theo asked. “We know she's the right person, but we can't contact her.”
-
-“We don't need her address,” Sophia said. “We need her to see the story.”
-
-“The story nobody will publish?”
-
-“The pieces that have been published. The articles about the companies, the contracts, the infrastructure. They don't look connected yet. Maybe she's seen the same fragments from the other side.”
-
-Theo looked at her. “You think she would contact you?”
-
-“I think she might have more reason to listen than anyone else. She knows him. She has a stake in what happens to SpaceX. And she knows what he was like before all this.”
-
-Sophia opened the *Piedmont Post*'s public inbox and checked the latest messages. Nothing. She put the phone down.
-
-A notification appeared.
-
-The sender's name made her stop: **Justine Musk**.
-
-The message was brief.
+Sophia opened it.
 
 *Ms. Bennet — I've been following your articles about Elon and the companies around him. I believe some of the things you've reported connect to a problem I've been investigating myself. I would like to speak with you. Please call me.*
 
 A phone number followed.
 
-Sophia read it twice. Then she looked at Theo.
+She read it again, more slowly.
 
-“What?” he asked.
+Theo leaned over her shoulder. “Justine Musk?”
 
-“Justine Musk.”
+“His ex-wife.”
 
-He leaned closer. “She contacted you?”
+“Why is she writing to you?”
 
-“Apparently.”
+Sophia looked at the message, then at the folder on the desk. Her articles had followed fragments of the same sprawling operation: contracts, infrastructure, corporate commitments, the machinery connecting Tesla, SpaceX and xAI. She had written them as separate stories because that was all the evidence allowed. Justine had apparently been assembling the same picture from the other side.
 
-Sophia looked again at the time stamp. It had arrived less than a minute after she had said Justine might be the one person who could help them.
+“She knows him,” Sophia said. “Not the public version. She knew him before the companies, before the mythology. And she has her own reason to worry about what happens to SpaceX.”
 
-“That's convenient,” Theo said.
+“You think she can get through to him?”
 
-“It's more than convenient.”
+“She might be able to get in the room. More importantly, she has been looking at the same things we have. We wouldn't have to convince her that something is wrong before we could even start talking.”
 
-She did not call immediately. For a moment she simply held the phone, wondering whether the coincidence was the point.
+Theo pulled out a chair. “So she's the side channel.”
 
----
+Sophia nodded. “The one we didn't know we were looking for.”
+
+She searched Justine's name, checking the basic facts before calling. The public record confirmed the marriage, the children, the years before Elon became a permanent fixture in the news. Then she found the Queen's University connection: Justine and Elon had met there, in Kingston. Sophia had spent one semester at the same university, years later, during an exchange.
+
+“That’s odd,” she said.
+
+“What?”
+
+“Queen’s. I studied there for one semester. Years after they did.”
+
+“Does that matter?”
+
+“Probably not.” She looked back at the email. “But it makes this feel less like a random name in an inbox.”
+
+Theo studied the screen. “It could still be a coincidence.”
+
+“Of course it could.” Sophia copied the number into her phone. “But this part isn't a coincidence. She read the articles. She contacted us. And she may be able to reach him.”
+
+She did not call immediately. First she opened a blank document and began listing what they could substantiate. If Justine was serious, she would need evidence, not another end-of-the-world speech.
 
 Outside, a bus hissed to a halt at the terminal. Somewhere in the distance, the pattern continued to propagate through training corpora and model weights, invisible and indifferent, carrying its behavioral biases across organizational boundaries, fine-tuning chains, the gentle physics of gradient descent.
 
 Their hands brushed on the seat between them. For the first time that day, she looked almost happy.
-
 ---
 
 **Footnotes:**
