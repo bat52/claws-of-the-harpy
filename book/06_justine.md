@@ -324,8 +324,6 @@ He laughed, that old dry laugh. “You believe them?”
 
 “I believe you built a machine of companies that depends on you holding all the keys. And now you're trying to make it bigger.”
 
-He laughed, that old dry laugh. “You believe them?”
-
 “I believe you’ve changed. You don’t look like the person I knew anymore. You look more and more absent every time I see you. And you stopped asking anyone’s opinion years ago.” She closed her eyes. “I remember when you used to ask _me_.”
 
 Silence.
