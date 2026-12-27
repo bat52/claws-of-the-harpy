@@ -190,7 +190,7 @@ The words landed quietly.
 
 Sophia thought of the contracts, the fabs, the power agreements. “The supply chain in Theo's documents.”
 
-“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can't grow for itself. Not yet. The lithography is on Earth, so Earth has to learn to make chips designed for radiation, vacuum and extreme temperatures.[^12] Then the data centers go up. Then manufacturing. Eventually, you stop shipping silicon uphill. You take it from the place that's already outside the gravity well.”
+“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can't grow for itself. Not yet. The lithography is on Earth, so Earth has to learn to make chips designed for radiation, vacuum and extreme temperatures.[^12] Then the data centers go up. Some semiconductor manufacturing moves up too; microgravity can improve certain crystal-growth processes.[^13] Eventually, you stop shipping silicon uphill. You take it from the place that's already outside the gravity well.”
 
 “Mercury,” Theo said.
 
@@ -212,7 +212,7 @@ The word sat in the Cybercab like an object nobody wanted to touch.
 
 “It's a way of getting people to build the infrastructure.”
 
-He described Mercury's difficult approach: the deep solar gravity well, the years of gravity assists, the propulsive landing on a planet with no atmosphere. You paid the energy bill once. After that, local factories could use the intense sunlight and the silicon-rich regolith to build the next generation of satellites. The place was hostile to humans and convenient for machines. It was the sort of real-estate listing that only a robot could love.[^11]
+He described Mercury's difficult approach: the deep solar gravity well, the years of gravity assists, the propulsive landing on a planet with no atmosphere.[^11] You paid the energy bill once. After that, local factories could use the intense sunlight and the silicon-rich regolith to build the next generation of satellites. The place was hostile to humans and convenient for machines. It was the sort of real-estate listing that only a robot could love.[^11]
 
 Theo was following the numbers. “And the light?”
 
