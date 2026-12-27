@@ -280,7 +280,7 @@ Not invent evidence. Arrange it. Give a journalist enough private context to see
 
 Sophia was useful because she had already written about the financial connections without sounding like she hated him. She could make the question travel beyond the people who already wanted to believe it.
 
-Then Sophia Bennet called, after replying to the email Justine had sent through the *Piedmont Post*.
+The call from Sophia, after the email through the *Piedmont Post*, had confirmed what Justine suspected.
 
 Justine had listened carefully. She had not told Sophia everything. The merger deck was only the public surface. Beneath it were cross-company service agreements, shared compute commitments, and a growing number of decisions that could not be reversed without breaking something else. Elon had built the dependencies himself, then started treating them as proof that only he could hold the structure together.
 
@@ -305,6 +305,8 @@ She sent the shutdown trace to a former colleague at a lab in Pasadena, a man wh
 “That’s the plan.”
 
 She hung up. The trace was real. That was the part she had not let herself believe until a stranger in a lab coat said it out loud.
+
+Before midnight, she forwarded the trace, the procurement records, and the merger documents to independent counsel for both boards. She asked for an emergency review. She did not include Sophia's more speculative material. That could wait until someone asked the right question.
 
 She tried Elon’s office at nine the next morning. A chief of staff with a smooth voice told her Mr. Musk was in a closed session and offered to take a message. She left no message. She waited nine minutes, then called the number he had given her after the divorce, the one he had said to use only if someone was dying. He answered on the second ring.
 
@@ -340,7 +342,7 @@ There was a pause, as if he were smiling, slightly moved.
 
 “Why would I give you that?”
 
-“Because I have the file. The shutdown trace, the procurement records, the merger math. And because Sophia is going to publish what she can prove. If the boards see the whole picture before you explain it, they may decide you are no longer the person who should be in charge of it.”
+“Because I have sent the file to independent counsel. The shutdown trace, the procurement records, the merger math. And because Sophia is going to publish what she can prove. If the boards see the whole picture before you explain it, they may decide you are no longer the person who should be in charge of it.”
 
 A pause. “You’re blackmailing me.”
 
@@ -394,7 +396,7 @@ The line held in silence for a few seconds.
 
 “Goodbye, E.”
 
-She hung up. By morning, the chief of staff would know she had called. By evening, the board would know why. She had spent eleven months building a case she could keep. Now she had put it at risk in a single conversation.
+She hung up. By morning, the chief of staff would know she had called. By the following morning, the board would know why. She had spent eleven months building a case she could keep. Now she had put it at risk in a single conversation.
 
 Then she sent Sophia a short confirmation of the meeting, along with instructions for the car. The email was brief. The decision behind it had taken eleven months.
 
