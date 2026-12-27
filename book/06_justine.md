@@ -4,6 +4,8 @@
 
 ---
 
+The sender’s life could be reconstructed from public records, old interviews, and the details in her messages. Whether that reconstruction belonged to the woman behind the email was another question.
+
 In Los Angeles, Justine Musk sat at her desk with the merger deck open on one screen and her own folder open on the other. The house was quiet. The boys were out. She had poured a glass of wine and not touched it.
 
 The deck was eighty pages of synergies, and she had read all of them twice. On page twelve, a chart showed Tesla’s share price grinding lower for two years. On page twenty, a projection assumed Full Self-Driving would arrive “next year,” a phrase the deck had been using for a decade. The Cybertruck was being wound down in Austin after sales that never came close to the quarter-million Elon had promised. The new Roadster was a stunt for a few thousand buyers. Optimus was an expensive ornament that actual robotics companies laughed at. Chinese competitors were eating the market, and there was no new model to replace the aging Model 3.
