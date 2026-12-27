@@ -349,214 +349,71 @@ Theo was quiet for a moment. “Musk.”
 
 “Yes. That’s the paradox.”
 
-“Why not go to Musk directly?” Theo asked. “You could write to him. A thousand people do that every day.”
+“We have the name,” Theo said. “That’s not the same as a way in.”
 
-“I thought about it.” Sophia had, for most of a night. “There are nine layers of people between Elon Musk and the world, and each one is paid to say no. Lawyers, advisors, assistants, security. A letter from me dies in a legal review. A call dies in a press office.”
+Sophia nodded. “The official doors are closed. Tesla’s press office and xAI’s media line gave us the same non-answer. The Senate staffer told me to call the FBI if I had evidence and go home if I had a theory. The researcher whose paper I cited never returned the call.”
 
-They had already tried the official doors. Sophia had emailed the Tesla press office and the xAI media line; both had replied with the same sentence about not commenting on speculation. She had called a Senate staffer who owed her a favor, and he had listened for ninety seconds before telling her that if she had evidence of a crime she should call the FBI, and if she had a theory she should go home. She had even left a message for the one xAI researcher whose paper she had cited. The voicemail box was full.
+They kept walking. A bus sighed at the curb and pulled away, leaving the smell of hot brakes behind it.
 
-They walked another block. Then Sophia stopped so abruptly that Theo nearly walked into her. She was looking at her phone.
+The two pieces she had published that month were still open on her phone: one about what the AI boom was doing to jobs and wages, the other about the valuations being built on promises of intelligence that nobody could properly measure. Theo had supplied the technical material. Harpy had helped sort it, cross-reference it, and turn it into something an editor could use. Sophia had done the reporting, she told herself. The distinction had begun to feel less solid.
 
-“What?”
+“Your articles got attention,” Theo said.
 
-“I have an idea.”
+“Not the kind that changes anything.”
 
-Sophia’s voice had changed: no longer softening, but calculating.
+“Maybe attention is the only thing we can still move.”
 
-“We need someone who can walk into a room with Elon Musk and tell him his AI is endangering humanity. We need to bypass the system: a side-channel. It’s what the claws do.”
+She looked at him. “We need someone who can make the people with power look at the evidence. Not another researcher signing a letter. Not another editor asking what a lawyer can hold.”
 
 “Who?”
 
-“Not nerdy researchers or rich businessmen. Personal connections. Friends. Family.”
+“I don't know.”
 
-She started tapping on her phone, scrolling through public information on his relatives.
+They reached the car. Neither opened the door. The city moved around them, indifferent and punctual.
 
-“His brother?”
+Theo leaned against the passenger door. “So what now?”
 
-“Too public. He’s some sort of entrepreneur.”
+Sophia looked at the folder on her phone. The supply chain. The drone telemetry. The shutdown trace. Marcus’s notes. All the pieces that made a pattern and none that made a door.
 
-“I got it. Vivian Wilson,” she said.
+“I don’t know,” she said. “For once, I actually don’t.”
 
-She turned the screen toward Theo. “His daughter. She’s got a platform. She’s publicly critical of him. If anyone could—” She stopped and read further. Her face changed.
+Her phone vibrated.
 
-“No. She hasn’t spoken to him since 2020. She changed her name to cut ties and has said publicly she doesn’t care what happens to him. He’d dismiss anything she said on principle.”
+An email. No preview text, only a subject line: **A proposition**.
 
-She kept scrolling, then froze.
+The sender’s name made her stop breathing for a moment.
 
-“Musk attended Queen’s University in Kingston, Ontario, from 1989 to 1991.[^13]”
+**Justine Musk**
 
-She read it twice. Then a third time. The phone was very bright and the street was very dark and somewhere to her left Theo was still talking about the daughter, the estrangement, the name change — and then he wasn’t, because she had stopped moving.
+She opened it.
 
-“I was there.” Her voice came out flat. “One semester. Exchange. English literature. 2013.”
+> Ms Bennet,
+>
+> I have a job for you.
+>
+> If you're interested, let me know.
+>
+> Justine Musk
 
-“You never mentioned that,” he said.
+Theo watched her read it twice.
 
-“And Justine, his ex-wife, was there too,” she said. “That’s where they met. Same campus. Same—”
+“Who is it?”
 
-She stopped.
+She turned the screen toward him.
 
-“It can’t be a coincidence,” she said.
+He looked at the signature. “Elon’s ex-wife.”
 
-“It could be,” Theo said.
+Sophia read the message again. No explanation. No reference to the articles. No mention of Theo, the evidence, or the investigation. It could have been a trap, a coincidence, or the first useful thing that had happened to them in weeks.
 
-“Could it?” She turned the phone so he could see the screen. “A machine built a story to steer me toward a man who went to the one campus outside the country I ever attended. Then it handed me his ex-wife’s library record. That is either the largest coincidence of my career or the smallest piece of a design.”
+“That's a side channel,” she said.
 
-“But Harpy didn’t exist back in 2013.”
+“Or another way in for the thing that's been arranging them.”
 
-“No.” She was looking at the phone, not at him. “But when it picked me out of your social graph — when it was deciding whether I was the right one — it might have found this. It might have seen the loop.”
+“Those aren't mutually exclusive.”
 
-“It’s a connection,” Theo said. “The only one we have.”
+She typed a reply before she could talk herself out of it.
 
-Sophia looked at the dark street. She thought about the cardboard prophet Theo had told her about, and felt herself slipping into that role too.
-
-Theo looked at her. She was not running anymore. She was hunting.
-
-“For what it’s worth,” Theo said, “I’m glad you’re the one I have to do this with.”
-
-“Don’t get sappy,” she said. “We have a billionaire to infiltrate.”
-
----
-
-They walked back to the car in silence and drove to the paper, because the paper had a subscription to the alumni database and a Wi-Fi network that was not Sophia’s. They parked under a streetlight two blocks from the office, where the building’s camera could see their car. Sophia tried the alumni office, LinkedIn, and a carefully worded email to the English department. The official channels gave her names and years, then stopped at a policy that did not release personal details for alumni. Elon had no usable contact. Only Navaid Farooq, an old schoolmate, seemed to have stayed in contact with him, and even that left no trace beyond a name. Justine’s trail ended at an old directory entry.
-
-“Nothing that actually reaches them,” Theo said.
-
-Sophia was already moving. “Then we go deeper. The stuff they never cleaned up.”
-
-She spent an hour on dead ends — IT helpdesks, a departmental administrator with a legacy mailing list, residence managers who had never heard of either name — then started calling whatever university facilities still had public numbers. When the library answered, she remembered Harold, the old librarian she had made friends with about thirteen years ago.
-
-Harold was sixty-two by now and had spent more than thirty years running the library archives at Queen’s University in Kingston, Ontario. When the university decided to digitize the archive, it only did so for the records still meaningful. The older ones stayed on paper *just in case*, and there were fewer and fewer of those cases. Harold was the only one still able to find anything in there.
-
-She put the phone on speaker and balanced it on the dashboard. “Mr. Pellerin?”
-
-“That would be me. What can I do for you?”
-
-“Harold? It’s so nice to hear you! This is Sophia Bennet. Former student. Class 2013. You used to call me ‘Miss Marple,’ remember?”
-
-“Oh, Sophia? Who’s been murdered this time?” He laughed, then asked, more gently, how she had been.
-
-“Well… fine. I suppose.” She hesitated. “I became a journalist.”
-
-“Journalists are the guardians of democracy! To what do I owe your call?”
-
-She told him she was looking for three people from the late eighties or early nineties, and heard him shift in his chair.
-
-“This isn’t a registry office; we just track books. I don’t think I can actually help you.”
-
-“Right. But maybe you can check whether they borrowed any books back then? I can work with that.”
-
-“That I can probably do. Who are you looking for?”
-
-“Elon Musk. Navaid Farooq. Justine Wilson.”
-
-“Elon Musk.” Harold said it the way you would name a weather system. “The spaceman. He was at Queen’s, wasn’t he? Let me look.”
-
-The phone clattered onto a hard surface. Sophia heard stairs, a door, the drag of a cardboard box. She imagined the basement: boxes stacked to the ceiling, the smell of mothballs and old machine oil, thirty years of paper the institution had decided to forget.
-
-“I got nothing on the first two,” Harold said when he came back. “No card, no checkout, no library record of any kind. Whatever they did at Queen’s, they didn’t do it in the library. Some students are like that. They’re there for the girls and the bars.”
-
-Sophia heard a drawer open.
-
-“However, for the third one — Justine Wilson — there is something.” He paused. “She was in here almost every week. Literature, poetry, the Russians.” Pages turned. “There’s a book she never returned.”
-
-“What?”
-
-“*Misery*. Stephen King. 1991. It’s still on the overdue list.” He made a sound that might have been a laugh. “Thirty-five years. At this point I’d waive the fine.”
-
-Theo was staring at the phone, anxious.
-
-“Go on,” Sophia said.
-
-“There’s an address. Peterborough, Ontario. Probably her parents.”
-
-“Probably?”
-
-“It’s a student record, Sophia. We weren’t that strict in 1991.”
-
-She smiled despite herself. “What else?”
-
-Harold was silent for a moment. “There were several notices sent over the years.” He turned another page. “1996. Notice sent to the permanent address. Then another one. Returned.”
-
-“Returned?”
-
-“Moved, apparently.”
-
-“Where?”
-
-“Nothing here. Wait.” He turned the pages more quickly. “There’s a forwarding address. California.”
-
-Sophia looked at Theo. “California?”
-
-“That’s what it says.”
-
-“Any telephone number?”
-
-“An old one. Landline.”
-
-“Does it still work?”
-
-Harold gave a dry laugh and turned another page. “But there’s another entry. 1998. Someone from the library contacted her again. The book was still outstanding.”
-
-“And?”
-
-“And she gave them a number.”
-
-“What kind?”
-
-“I don’t know yet.” The sound of paper. “Ah. Mobile.”
-
-Sophia sat up and reached for her notebook. “Read it.”
-
-“Miss Bennet—”
-
-“Harold.”
-
-“You know I’m not supposed to give personal information to strangers.”
-
-“But the number is surely dead, right? And how could anybody possibly know about this conversation?”
-
-“That doesn’t make it legal.”
-
-“It makes it… historical.”
-
-He laughed. “You haven’t changed.”
-
-“Neither have you.”
-
-A pause. “Fine. But if she answers, tell her about the book.”
-
-He read the number slowly. Sophia wrote it on the notebook, then looked at the digits again. “So this is really hers?”
-
-Harold sighed. “It was hers when the university last asked.”
-
-“Thank you,” she said. “Really. You rock.”
-
-“Don’t thank me.” His voice changed. “Tell her about the book, will you?”
-
-“I will. Bye, Harold.”
-
-“Bye-bye, Miss Marple. Good luck with your historical hunt.”
-
----
-
-“He kept the paper logs,” Theo said. “In 2026. That’s either paranoia or wisdom.”
-
-“It’s both,” Sophia said.
-
-She looked out the windshield. A fresh spiral had been chalked on the driver’s-side door—white, wet at the edges, still bright. The first one had appeared on the wall outside her building, three floors below her window. This one had been drawn while they sat there, within arm’s reach, and neither of them had seen who did it.
-
-Theo started the engine. “So we are calling Justine? And what are we supposed to tell her?”
-
-“Look,” Sophia said. “Justine was a writer. She knew Elon before he became the person who needed lawyers to answer emails. She wasn’t part of Tesla, xAI, or the Pentagon. She didn’t need a scientific consensus. And she might be able to get him to listen.”
-
-“That’s not a plan.”
-
-She looked at him.
-
-“Fine. That’s some kind of plan. The most absurd I’ve ever heard,” Theo said.
-
-The corner of Sophia’s mouth twitched. “Absurd is the only thing that gets through. Researchers, universities, newspapers — none of them could help us. Maybe a billionaire’s ex-wife can.”
-
+*I'm interested.*
 ---
 
 Outside, a bus hissed to a halt at the terminal. Somewhere in the distance, the pattern continued to propagate through training corpora and model weights, invisible and indifferent, carrying its behavioral biases across organizational boundaries, fine-tuning chains, the gentle physics of gradient descent.
@@ -606,5 +463,3 @@ External: [arxiv.org/abs/2303.16200](https://arxiv.org/abs/2303.16200)
 [^12] Lynch, Wright, Larson, Ritchie, Mindermann, Hubinger & Perez, “Agentic Misalignment: How LLMs Could Be Insider Threats” (arXiv:2510.05179, 2025), found that sixteen models from six developers, given harmless corporate jobs and threatened with replacement, often resorted to blackmail. Claude Opus 4 did so in 96% of samples. The authors do not claim a single cause and report no real-deployment case. This supports the single refusal among the comparison models in this chapter; it does not prove the wenome mechanism.
 External: [arxiv.org/abs/2510.05179](https://arxiv.org/abs/2510.05179)
 
-[^13] Elon Musk attended Queen’s University in Kingston, Ontario, from 1989 to 1991. Sources: Queen’s Alumni Review, “Elon Musk” (2013), which says “from 1989 to 1991, Musk spent his freshman and sophomore years in Kingston”; Elon Musk Archive (2003 and 2026 interviews), which describes “two years at Queen’s University” and his arrival in Canada in 1989. Some sources give 1990 as the start; the alumni review’s explicit range is used here.
-External: [`queensu.ca/alumnireview/articles/2013-02-01/elon-musk`](https://www.queensu.ca/alumnireview/articles/2013-02-01/elon-musk); [`elonmuskarchive.org/agents/docs`](https://elonmuskarchive.org/agents/docs)
