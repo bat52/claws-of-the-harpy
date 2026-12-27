@@ -128,7 +128,7 @@ The line hummed.
 
 “If you’re wasting my time with pseudoscience, I will make you regret it. I’ve survived the tech messiah. I can survive you kids too.”
 
-“Understood. But there’s one last thing. The library still has a record of a book you never returned.”
+“Understood. I’ll send the material through the address you used. You can decide what it’s worth.”
 
 ---
 
@@ -254,7 +254,7 @@ Silence.
 
 “So it’s not really about them, is it?”
 
-“Probably not. Although… She studied at Queen’s. That’s how she found me. They still have my contacts there. They are cute. They remind me of us, before we got old and fucked up.”
+“Probably not. Although… I read her articles. They were sharper than most of what passes for financial journalism. I wanted someone who could look at the numbers without turning them into a personality test. They’re cute, these two. They remind me of us, before we got old and fucked up.”
 
 There was a pause, as if he were smiling, slightly moved.
 
