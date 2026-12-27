@@ -356,7 +356,7 @@ He laughed, but it was not the old laugh. “Okay. But you know I can’t do shi
 
 “I know. Let’s do it anyway.”
 
-“You’re giving me less than a day.”
+“You’re giving me until tomorrow night.”
 
 “You can use it to answer her questions.”
 
