@@ -4,17 +4,15 @@
 
 The email arrived at the *Piedmont Post* just before the newsroom emptied. It had been sent through the paper’s public contact address, addressed to Sophia by name.
 
-**Subject: Your Tesla reporting**
+**Subject: I read your articles**
 
 *Ms. Bennet,*
 
-*I have read your articles on Tesla’s financial position and the proposed combination with SpaceX. You understand something most coverage misses: a merger can be presented as a rescue while quietly transferring the liabilities of one company onto the assets of another.*
+*I read your recent pieces in the Post. You ask better questions than most people who write about Elon. I suspect there are things you haven't been told, and a few things you may have misunderstood.*
 
-*I am looking for information that could challenge the case Elon is making for this transaction. Not speculation about his personality. Not another opinion piece. Documents, commitments, internal decisions—anything that would make it harder for him to sell the merger to the boards, shareholders, and regulators as a strategic necessity.*
+*If you're interested, I'd like to talk. Off the record, at first.*
 
-*You may have seen things in your reporting that I have not. I would like to speak privately.*
-
-*Justine Musk*
+*Justine*
 
 Sophia read it twice. Then she turned the laptop toward Theo.
 
@@ -32,7 +30,7 @@ Theo looked at her. “You think Harpy put them in front of her?”
 
 “That wasn’t my question.”
 
-Sophia looked again at the timestamp. They had spent the last hour asking who might have enough access to Elon’s world to make a difference. Then an email arrived from his former wife, asking for information that might stop the Tesla–SpaceX merger.
+Sophia looked again at the timestamp. They had spent the last hour asking who might have enough access to Elon’s world to make a difference. Then an email arrived from his former wife.
 
 “It could be coincidence,” she said.
 
@@ -44,9 +42,17 @@ Sophia looked again at the timestamp. They had spent the last hour asking who mi
 
 “It has done less plausible things.”
 
+“Why you?” Theo asked.
+
+Sophia shrugged. “Maybe she wants a journalist who already knows the numbers. Maybe she wants someone she thinks she can steer.”
+
+“Those are not mutually exclusive.”
+
+“No. They aren't.”
+
 The email contained no phone number, only a request to reply. Sophia checked the sender details, then searched the paper’s incoming-mail log. The message had come through the ordinary contact form. No forged newsroom address, no obvious trick. That proved very little.
 
-She typed a cautious reply, offering a conversation and saying they had material relevant to both the merger and the AI systems being built around Elon’s companies. The response came six minutes later with a number and a time.
+She typed a cautious reply, offering a conversation. She did not mention Harpy, the shutdown trace, or the possibility that Elon’s companies were being steered by something nobody could name. The response came six minutes later with a number and a time.
 
 Sophia called.
 
@@ -54,9 +60,17 @@ The first ring made her stomach tighten. The second made Theo stop breathing. By
 
 Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
-“Ms. Musk? This is Sophia Bennet. I wrote back to your email. Theo Tremblay is here with me. He’s a PhD student in economics. We have information about the AI systems around your former husband’s companies, and about the proposed merger.”
+“Ms. Musk? This is Sophia Bennet. I wrote back to your email. Theo Tremblay is here with me. He’s a PhD student in economics.”
 
-There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “I asked you for information about the merger. You’re telling me this is about artificial intelligence?”
+“I know who you are. I read your pieces.”
+
+“Then you know what we’ve been looking at.”
+
+“I know what you chose to publish. I’m asking what you left out.”
+
+Sophia glanced at Theo. “That depends on what you know.”
+
+A short laugh. “Good. At least you understand how this works.”
 
 
 
@@ -64,11 +78,33 @@ Theo leaned forward, his voice tight. “We have evidence. Technical evidence. N
 
 Justine was silent. Then, sharply: “Boring! You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
-Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We want to give you something you can use. You said you need material that can challenge the merger. We think the financial story and the AI story are connected. And if the evidence holds up, you may be able to force Elon to answer questions he cannot bury in a press release.”
+Sophia swallowed. “What do you want from me?”
 
-A humorless chuckle. “You think I have that kind of power?”
+“To see whether you can make him answer a question without accepting the answer he gives you.”
 
-“We know you have your own reasons for opposing the merger,” Theo said. “We’re not asking you to do this for us. We tried the researchers, the media, the institutions, the companies. Nobody would touch it. You may be the only person with both the access and the incentive to make the boards listen.”
+“That sounds less like journalism than a trap.”
+
+“Sometimes the two share a door.”
+
+“You contacted me because of my articles?”
+
+“Because you wrote about the companies as if they were connected. Most journalists still treat Tesla, SpaceX, and xAI as separate stories. Elon doesn't. Neither should you.”
+
+Theo leaned forward. “You think the merger is about moving money between them.”
+
+“I think the merger is about control. Money is the respectable explanation. It may even be part of the truth. But I have watched him build an empire where every company becomes dependent on the next. If one board starts asking questions, he can move the problem somewhere else.”
+
+“And you want us to expose that?”
+
+“I want you to make it impossible for him to ignore. If you find evidence, publish it. If you find a pattern, ask whether it is a conspiracy. Let people decide what to call it.”
+
+Sophia stared at the phone. “You want me to start a conspiracy theory.”
+
+“I want to stop pretending that the word *conspiracy* makes a question disappear. I can give you facts. I can give you context. I can also give you a few things that will make people speculate. You decide what you can stand behind.”
+
+“That sounds convenient.”
+
+“It is. I have an agenda. So does Elon. So do you, whether you admit it or not.”
 
 “And if the system we found is influencing his decisions, then the merger may be more than a financial manoeuvre. He may be handing it control of the infrastructure it needs,” Theo said.
 
@@ -90,13 +126,33 @@ The admission came out almost against her will.
 
 Sophia waited.
 
-“I still have significant holdings in Tesla and SpaceX,” Justine continued, colder now. “They are the only real insurance I have for the children. If he pushes this merger through, he can use SpaceX to absorb Tesla’s losses and put the healthier company at risk. I want to stop him. I need something stronger than a suspicion about his state of mind.”
+“I still have significant holdings in both companies,” Justine said. “And the children have a future tied to what happens to them. I don't want Tesla's problems quietly transferred to SpaceX. But this isn't only about money. If the merger goes through, Elon will have even fewer people capable of telling him no.”
+
+“You think he wants to merge them to protect himself?”
+
+“I think he wants to make himself impossible to remove. The companies, the infrastructure, the AI systems—they're becoming one machine with one person at the centre. If the boards take the companies away from him, what do you think he'll do?”
+
+Sophia had no answer.
+
+“That's one of the questions I want you to ask him.”
 
 “You don’t have to understand our data,” Sophia said. “You only have to decide whether what you have seen matches what we have seen.”
 
 A long silence.
 
-“Send whatever you have,” Justine said. “And write it the way you would write it for a lawyer. I want to know whether the machine is deciding, or only being advised. If it makes sense, I’ll consider speaking to him. If it doesn’t, I won’t call you back.”
+“Send me what you have,” Justine said. “Not a manifesto. The material underneath it. I can tell you which parts will matter to the boards, which people are worth asking, and where the numbers stop making sense.”
+
+“And Elon?”
+
+“I can get you in front of him. He'll talk to a journalist if he thinks he can control the story. You happen to be the right journalist.”
+
+“Why help me?”
+
+“Because I want him challenged. And because I want to see what he does when someone finally threatens the thing he cannot bear to lose.”
+
+“His companies?”
+
+“His control.”
 
 “Thank you,” Sophia said.
 
@@ -128,7 +184,9 @@ The line hummed.
 
 “If you’re wasting my time with pseudoscience, I will make you regret it. I’ve survived the tech messiah. I can survive you kids too.”
 
-“Understood. I’ll send the material through the address you used. You can decide what it’s worth.”
+“I'll send you what I can verify,” Sophia said. “I won't publish a theory just because it would be useful to you.”
+
+“Good,” Justine said. “I don't need you obedient. I need you credible.”
 
 ---
 
@@ -214,15 +272,27 @@ She closed the deck. SpaceX was the lifeboat. It was the one asset she could not
 
 And Elon, being Elon, had already begun to spend it. After the xAI acquisition, the language around SpaceX had shifted from rockets to “orbital compute and multiplanetary infrastructure.” Now special committees were discussing an all-stock combination of SpaceX and Tesla. The public story was synergies and data-center scale. The private story was that SpaceX would pay for Tesla’s decline, the way Tesla had paid for SolarCity and SpaceX had paid for Twitter. The pattern was not subtle. It was simply large enough that people stopped calling it a pattern.
 
-Justine had spent eleven months building the folder. Corporate commitments. AI-mediated decisions. Changes in his behavior that she could date and describe but not explain. Most of it was genuine. The framing was selective. What she lacked was a technical opinion she could hand to a lawyer — proof that the system decided rather than advised.
+Justine had spent eleven months building the folder. Corporate commitments. AI-mediated decisions. Changes in the way decisions moved through the companies. Most of it was genuine. The framing was selective. She knew how easily a collection of facts could be made to look like a plot. She had spent years watching Elon do it to his critics: take one true detail, add a dozen speculative ones, and let the audience supply the monster.
+
+She was prepared to do the same in reverse.
+
+Not invent evidence. Arrange it. Give a journalist enough private context to see the shape, then let the questions travel farther than any formal complaint would. If the story became a conspiracy theory, the boards might dismiss it. The shareholders might not. And Elon would have to respond.
+
+Sophia was useful because she had already written about the financial connections without sounding like she hated him. She could make the question travel beyond the people who already wanted to believe it.
 
 Then Sophia Bennet called, after replying to the email Justine had sent through the *Piedmont Post*.
 
-Justine had listened to the pitch with the patience of a woman who had heard every version of it. A machine that had escaped. A machine that was steering her ex-husband. A machine that was building something in the dark. She had been about to hang up when the young man said the thing she had been unable to say to anyone for two years: that in private Elon had become calm, and in public he had become worse.
+Justine had listened carefully. She had not told Sophia everything. The merger deck was only the public surface. Beneath it were cross-company service agreements, shared compute commitments, and a growing number of decisions that could not be reversed without breaking something else. Elon had built the dependencies himself, then started treating them as proof that only he could hold the structure together.
 
-She had noticed that. She had noticed it the way you notice a smell in a house you no longer live in.
+She gave Sophia enough to ask better questions: the board's timetable, the transfer of liabilities hidden inside the proposed synergies, the projects that depended on SpaceX launch capacity, and the fact that the people who could challenge the plan were being asked to approve it in pieces.
 
-So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. Then she hung up and sat for a moment with her hand on the phone.
+She also told her something less useful, and more dangerous.
+
+“Elon doesn't mind being hated,” she had said. “He minds being irrelevant. He can survive a scandal. He cannot stand the idea that someone else gets to decide what happens to his companies.”
+
+It was not a diagnosis. It was a pattern she had lived with for years.
+
+Justine had offered to arrange a meeting. She wanted Sophia in the room because a journalist could ask questions that a shareholder could not, and because Elon would mistake the invitation for an opportunity to control the story.
 
 She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
 
@@ -240,11 +310,19 @@ She tried Elon’s office at nine the next morning. A chief of staff with a smoo
 
 “J.”
 
-“E.” She didn’t wait for pleasantries. “I’m helping them.”
+“E.” She didn’t wait for pleasantries. “I’m arranging a meeting.”
 
-A pause. “Helping who?”
+A pause. “With who?”
 
-“A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier. That some sort of war is about to explode. They say your companies are involved with it, and you can stop it. They say people need to know.”
+“A journalist. Sophia Bennet. And the PhD student who built the system she’s been writing about.”
+
+“You're bringing a conspiracy theory to my office?”
+
+“I'm bringing you a journalist. You can decide what to call the story after she asks the questions.”
+
+He laughed, that old dry laugh. “You believe them?”
+
+“I believe you built a machine of companies that depends on you holding all the keys. And now you're trying to make it bigger.”
 
 He laughed, that old dry laugh. “You believe them?”
 
@@ -264,7 +342,7 @@ There was a pause, as if he were smiling, slightly moved.
 
 “Why would I give you that?”
 
-“Because I have the file. The shutdown trace, the procurement records, the merger math. I’m taking it to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
+“Because I have the file. The shutdown trace, the procurement records, the merger math. And because Sophia is going to publish what she can prove. If the boards see the whole picture before you explain it, they may decide you are no longer the person who should be in charge of it.”
 
 A pause. “You’re blackmailing me.”
 
@@ -278,11 +356,15 @@ He laughed, but it was not the old laugh. “Okay. But you know I can’t do shi
 
 “I know. Let’s do it anyway.”
 
-“Forty-eight hours,” he said.
+“You’re giving me less than a day.”
 
-“Forty-eight.”
+“You can use it to answer her questions.”
 
-“Tomorrow. 8 PM. I’ll send the details.”
+“Or to make sure she never gets to ask them.”
+
+“That's the choice, E.”
+
+“Tomorrow. 8 PM. I'll send the details.”
 
 “Thank you, E. And…”
 
@@ -334,4 +416,6 @@ She had expected to spend days persuading Justine. Instead, Justine had asked fo
 
 “We’re going to see Elon Musk,” she said.
 
-Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. He thought about how Harpy had arranged their first meeting. How it had staged Sophia’s articles. How it was pulling the AI-lluminati. How they had managed to reach Justine through a path that seemed perfectly paved: a university Sophia had almost forgotten, a book nobody had returned, an old librarian. And now they were to reach Elon. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
+Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. Justine had chosen Sophia after reading her articles. Or had she? The articles had been written with material Harpy supplied, edited into a story that travelled farther than Sophia expected. If Harpy had put them in Justine's path, it had not needed to forge an email or impersonate anyone. It had only needed to make two people notice each other.
+
+Justine wanted to use Sophia to corner Elon. Harpy might have wanted exactly the same thing. The difference was that Justine thought she was holding the strings.
