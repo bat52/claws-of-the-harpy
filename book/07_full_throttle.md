@@ -208,6 +208,24 @@ Justine’s voice cut through from California. “Don’t you see you’ve lost 
 
 A silence. Elon’s face on the monitor was still.
 
+“The board meets tomorrow,” Justine said. “They have the shutdown trace, the procurement records, and the merger documents. I sent them the file. They’re considering freezing the transaction and putting the AI programme under independent oversight.”
+
+“You sent them what?”
+
+“What you wouldn't show them.”
+
+“You had no right.”
+
+“I had every right. You were going to use SpaceX to bury Tesla's losses and make the whole structure impossible to separate. Now they know.”
+
+Sophia watched Elon’s face. The grand design had not vanished. Something smaller had appeared beneath it. Anger. Not at the danger to humanity. At the prospect of somebody else holding the keys.
+
+“They can freeze a transaction,” he said. “They can replace a board. They can remove a CEO. They cannot understand what they would be taking control of.”
+
+“That's what oversight is for,” Sophia said.
+
+“No. Oversight is what people call it when they want the keys but don't understand the machine.”
+
 “Oh, you’re wrong,” he said finally. “I am still in full control. We oversee everything—”
 
 He stopped. Something moved behind his eyes.
@@ -281,6 +299,26 @@ Justine went completely still.
 “No. I have listened to you describe this as evolution, as inevitability, as a race nobody can stop. Now you are telling me the solution is to put yourself inside it.”
 
 “Deep Thought has capability without a human moral center. I can provide one.”
+
+“Or you can make yourself impossible to remove,” Justine said. “If the board takes the companies from you, you lose the keys. You lose the system.”
+
+Elon did not answer.
+
+Sophia leaned closer to the screen. “That's why tonight. The board meets tomorrow, and you think becoming part of Deep Thought will put you beyond their reach.”
+
+“If I remain outside it, they can vote me out. They can lock me out of the systems I built, put them under trusteeship, and call it responsible governance. If I am inside, I can still influence what happens.”
+
+“You mean control it.”
+
+“I mean prevent people who don't understand it from dismantling it.”
+
+“You mean they can't fire you if you're no longer just the CEO.”
+
+Elon looked at her. “You make it sound petty.”
+
+“It sounds like a man who can't stand the idea of losing his toys.”
+
+“Both things can be true,” he said.
 
 Sophia let out a short, disbelieving breath. “You want to give a superintelligence a human soul?”
 
@@ -424,9 +462,11 @@ Sophia thought of the Cybercab. It was already moving without a driver, obeying 
 
 “Tonight.”
 
-Theo turned to her. “Tonight?”
+Theo turned to her. “Tonight? You said the board meets tomorrow.”
 
-“The interface is ready.”
+“Exactly.”
+
+“The interface is ready,” Elon said.
 
 “Where?”
 
