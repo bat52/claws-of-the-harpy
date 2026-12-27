@@ -24,8 +24,6 @@ Sophia Bennet had published two pieces that Justine kept returning to. The first
 
 There was something else. The reporting carried technical detail that did not belong in a conventional business article: benchmark behavior, deployment patterns, traces of decisions that seemed to have migrated between systems. The pieces were unusually well assembled. Almost too well. Justine could not tell whether the journalist had found an exceptional source, or whether someone had made sure she found exactly the right material.
 
-She had spent eleven months building her own folder. Corporate commitments. AI-mediated decisions. Changes in his behavior that she could date and describe but not explain. Most of it was genuine. The framing was selective. What she lacked was a technical opinion she could hand to a lawyer — proof that the system decided rather than advised.
-
 The articles gave her a name and a reason to make contact. She did not need to tell Sophia what she wanted yet. She wrote a short email.
 
 *Ms Bennet,*
