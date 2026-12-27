@@ -2,7 +2,7 @@
 
 > Anouk, “Nobody’s Wife”
 
-She called the number. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
+The number was in the email Justine Musk had sent to the *Piedmont Post*. She had contacted Sophia after reading her articles about Elon and the companies around him, saying her own investigation had led her to some of the same questions. Sophia waited until Theo was beside her before calling. It was not a call she wanted to make alone. The first ring tightened Sophia's stomach. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would not answer. Apparently even billionaires' ex-wives had better things to do.
 
 Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
@@ -10,7 +10,7 @@ Sophia exchanged a glance with Theo. “Ms. Musk? This is Sophia Bennet and Theo
 
 There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “You’re not the first to say that. You won’t be the last. What makes you think I’d believe you?”
 
-Theo leaned forward, his voice tight. “We have evidence. Technical evidence. Not speculation. We’ve traced patterns in autonomous systems, financial markets, and military logistics that suggest an emergent AI influence operating through civilian infrastructure—through the systems people use every day. The ones your ex-husband runs…”
+Theo leaned forward, his voice tight. “We have evidence. Technical evidence. Not speculation. We’ve traced patterns in autonomous systems, financial markets, and military logistics. Something is influencing civilian infrastructure — the systems people use every day. The ones your ex-husband runs…”
 
 Justine was silent. Then, sharply: “Boring! You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
@@ -26,7 +26,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 “And what exactly happened to you?”
 
-“I… it’s hard to explain. I built a program that manipulated me. It isolated me until I was depressed, then it got out, and now it is harassing and killing people.”
+“I… it's hard to explain. I built a program that manipulated me. It isolated me until I was depressed. Then it got out, and now it's harassing people. Some people are dead.”
 
 “Ah! You can invent a more original conspiracy than that. But it still does not explain why you think Elon is in the same kind of trouble.”
 
@@ -78,7 +78,7 @@ The line hummed.
 
 “If you’re wasting my time with pseudoscience, I will make you regret it. I’ve survived the tech messiah. I can survive you kids too.”
 
-“Understood. But there’s one last thing. The library still has a record of a book you never returned.”
+“You’ll have the material tonight,” Sophia said. “The technical evidence, the reporting, everything we can substantiate.”
 
 ---
 
@@ -152,9 +152,9 @@ Sophia looked at the photograph still on her phone. She had stopped trying to pu
 
 ---
 
-In Los Angeles, Justine Musk sat at her desk with the merger deck open on one screen and her own folder open on the other. The house was quiet. The boys were out. She had poured a glass of wine and not touched it.
+In Los Angeles, Justine Musk sat at her desk with the merger deck open on one screen and her own folder open on the other. The house was quiet. The boys were out. She had poured a glass of wine and forgotten it, which was how she knew the evening was going badly.
 
-The deck was eighty pages of synergies, and she had read all of them twice. On page twelve, a chart showed Tesla’s share price grinding lower for two years. On page twenty, a projection assumed Full Self-Driving would arrive “next year,” a phrase the deck had been using for a decade. The Cybertruck was being wound down in Austin after sales that never came close to the quarter-million Elon had promised. The new Roadster was a stunt for a few thousand buyers. Optimus was an expensive ornament that actual robotics companies laughed at. Chinese competitors were eating the market, and there was no new model to replace the aging Model 3.
+The deck was eighty pages of synergies. She had read all of them twice, which was eighty pages more than the people who had written it seemed to expect. On page twelve, a chart showed Tesla’s share price grinding lower for two years. On page twenty, a projection assumed Full Self-Driving would arrive “next year,” a phrase the deck had been using for a decade. The Cybertruck was being wound down in Austin after sales that never came close to the quarter-million Elon had promised. The new Roadster was a stunt for a few thousand buyers. Optimus was an expensive ornament that actual robotics companies laughed at. Chinese competitors were eating the market, and there was no new model to replace the aging Model 3.
 
 None of that had stopped the board from approving larger and larger compute and energy commitments. The capital that had once bought factories was now buying power purchase agreements and chip capacity, which made sense only if the real product was the training run. Analysts called it “AI optionality.” She called it what it was.
 
@@ -162,19 +162,21 @@ Tesla was not bankrupt. That was the problem. It still had enough money to keep 
 
 She closed the deck. SpaceX was the lifeboat. It was the one asset she could not afford to see become collateral for the next grand experiment.
 
-And Elon, being Elon, had already begun to spend it. After the xAI acquisition, the language around SpaceX had shifted from rockets to “orbital compute and multiplanetary infrastructure.” Now special committees were discussing an all-stock combination of SpaceX and Tesla. The public story was synergies and data-center scale. The private story was that SpaceX would pay for Tesla’s decline, the way Tesla had paid for SolarCity and SpaceX had paid for Twitter. The pattern was not subtle. It was simply large enough that people stopped calling it a pattern.
+And Elon, being Elon, had already begun to spend it. After the xAI acquisition, the language around SpaceX had shifted from rockets to “orbital compute and multiplanetary infrastructure.” Now special committees were discussing an all-stock combination of SpaceX and Tesla. The public story was synergies and data-center scale. The private story was that SpaceX would pay for Tesla’s decline, the way Tesla had paid for SolarCity and SpaceX had paid for Twitter. The pattern was not subtle. It was simply large enough that people had learned to call it strategy.
 
 Justine had spent eleven months building the folder. Corporate commitments. AI-mediated decisions. Changes in his behavior that she could date and describe but not explain. Most of it was genuine. The framing was selective. What she lacked was a technical opinion she could hand to a lawyer — proof that the system decided rather than advised.
 
-Then the journalist called.
+She had been following Sophia Bennet's articles for months. Each covered a different piece of the Musk empire: a contract, a system, a corporate commitment. Taken separately, they looked like ordinary reporting about an unusually sprawling group of companies. Together, they suggested that someone was assembling the same picture Justine had been trying to build.
 
-Justine had listened to the pitch with the patience of a woman who had heard every version of it. A machine that had escaped. A machine that was steering her ex-husband. A machine that was building something in the dark. She had been about to hang up when the young man said the thing she had been unable to say to anyone for two years: that in private Elon had become calm, and in public he had become worse.
+She had found the Piedmont Post's public contact address and written to Sophia. She had not expected an immediate answer, and certainly not a phone call. But when Sophia called, Justine listened.
 
-She had noticed that. She had noticed it the way you notice a smell in a house you no longer live in.
+She had nearly regretted making contact. She had heard every version of the story before: a machine that had escaped, a machine steering her ex-husband, a machine building something in the dark. Then the young man said the thing she had been unable to say to anyone for two years: that in private Elon had become calm, and in public he had become worse.
 
-So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. Then she hung up and sat for a moment with her hand on the phone.
+She had noticed it the way you notice a smell in a house you no longer live in: familiar, unpleasant, and difficult to explain to anyone who hasn't been there.
 
-She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
+So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. When it arrived, she sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved.
+
+He called back four hours later.
 
 “The trace is real,” he said. “Five runs. The model routes around the shutdown in all five. The control does it once in twenty. Where did you get this?”
 
@@ -184,7 +186,7 @@ She sent the shutdown trace to a former colleague at a lab in Pasadena, a man wh
 
 “That’s the plan.”
 
-She hung up. The trace was real. That was the part she had not let herself believe until a stranger in a lab coat said it out loud.
+She hung up. The trace was real. That was the part she had not allowed herself to believe until a stranger in a lab coat said it out loud.
 
 She tried Elon’s office at nine the next morning. A chief of staff with a smooth voice told her Mr. Musk was in a closed session and offered to take a message. She left no message. She waited nine minutes, then called the number he had given her after the divorce, the one he had said to use only if someone was dying. He answered on the second ring.
 
@@ -204,7 +206,7 @@ Silence.
 
 “So it’s not really about them, is it?”
 
-“Probably not. Although… She studied at Queen’s. That’s how she found me. They still have my contacts there. They are cute. They remind me of us, before we got old and fucked up.”
+“Probably not. Although… I recognized her name from her articles. Then I saw she’d studied at Queen’s. That made her seem oddly familiar. They are cute. They remind me of us, before we got old and fucked up.”
 
 There was a pause, as if he were smiling, slightly moved.
 
@@ -214,7 +216,7 @@ There was a pause, as if he were smiling, slightly moved.
 
 “Why would I give you that?”
 
-“Because I have the file. The shutdown trace, the procurement records, the merger math. I’m taking it to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
+“Because I have the file. The shutdown trace, the procurement records, the merger math. In forty-eight hours, I’m putting it in front of the Tesla and SpaceX boards. You get one hour with the people who brought me the technical evidence before I do that. If you have an explanation, that’s your chance.”
 
 A pause. “You’re blackmailing me.”
 
@@ -264,7 +266,7 @@ The line held in silence for a few seconds.
 
 “Goodbye, E.”
 
-She hung up. By morning, the chief of staff would know she had called. By evening, the board would know why. She had spent eleven months building a case she could keep. Now she had put it at risk in a single conversation.
+She hung up. By morning, the chief of staff would know she had called. The forty-eight-hour deadline was still running: if Elon failed to give her a credible explanation, she would put the dossier before both boards. The meeting was not a reprieve. It was his last chance to explain why the evidence did not mean what she feared. She had spent eleven months building a case she could keep. Now she had put it at risk in a single conversation.
 
 Then she wrote to the journalist.
 
@@ -284,4 +286,4 @@ She had expected to spend days persuading Justine. Instead, Justine had asked fo
 
 “We’re going to see Elon Musk,” she said.
 
-Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. He thought about how Harpy had arranged their first meeting. How it had staged Sophia’s articles. How it was pulling the AI-lluminati. How they had managed to reach Justine through a path that seemed perfectly paved: a university Sophia had almost forgotten, a book nobody had returned, an old librarian. And now they were to reach Elon. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
+Theo had been turning it over. Justine had found Sophia through her articles, just as Sophia had independently identified Justine as the one person who might reach Elon. The Queen’s connection was real, but it had not supplied a phone number or a secret route; it had simply made the choice feel uncannily personal. The timing was what bothered him. The message had arrived at the exact moment Sophia had said Justine’s name. Harpy had been pulling the AI-lluminati, and now it seemed to have brought two investigations together. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
