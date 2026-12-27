@@ -72,15 +72,19 @@ Theo checked the sign. “Supper club. Sounds promising.”
 
 ---
 
-Inside, the place was almost reassuringly ordinary. Slot machines. Stale carpet. Smoke, fried chicken and disinfectant. A bar where the television played a baseball game to an audience that had apparently agreed not to watch it.
-
-A wedding booth occupied one corner. Plastic flowers. Neon heart. A sign said **OPEN UNTIL 2 — NO RESERVATIONS**.
+Inside, the place was almost reassuringly ordinary. Slot machines. Stale carpet. Smoke, fried chicken and disinfectant. A bar where a soccer match played to an audience that had apparently agreed not to watch it.
 
 They found a booth, ordered two hamburgers and a couple of pints. The waitress brought the beers first, then fries in a plastic basket. Sophia pulled the basket toward herself before Theo could reach it. Some instincts survived the apocalypse.
 
 The burgers were good in the way food is good at midnight. The fries were better. Nobody spoke for a while. A slot machine chirped behind them and paid somebody two dollars in quarters. Somewhere, a man laughed too loudly at something that probably wasn't funny.
 
 Then they began talking. The call. Elon. Harpy. The swarm. The messages. The people they had met and the things they had misunderstood. They reconstructed the day in fragments, interrupting each other, correcting details, laughing at things that had been terrifying a few hours earlier.
+
+A whistle shrieked from the television. The referee had just awarded a free kick when the picture cut to a red BREAKING NEWS banner. The commentator disappeared mid-sentence. A presenter in a dark suit appeared, speaking with the careful urgency of someone who had been told not to speculate and had already decided to do it anyway.
+
+“Elon Musk is in a persistent vegetative state following a Neuralink procedure,” she said. “The company has confirmed an experimental high-bandwidth interface session and an unexpected cessation of cortical responsiveness. It has not confirmed reports that the procedure involved an attempt at digital consciousness transfer.”
+
+The bar went quiet for perhaps three seconds. Then the slot machines resumed their work. A man at the counter asked whether the game would come back.
 
 Sophia set down her glass and took out her phone.
 
@@ -90,9 +94,7 @@ Theo leaned over. “So it was real.”
 
 “But there’s more.”
 
-Every feed on her phone carried the same bulletin.
-
-Elon Musk was in a persistent vegetative state following a Neuralink procedure. The official statements had the antiseptic vocabulary of a hospital corridor: “experimental high-bandwidth interface session,” “unexpected cessation of cortical responsiveness,” “chronic unresponsive wakefulness.”
+Every feed on her phone carried the bulletin, though none seemed able to agree on what it meant. The official statements had the antiseptic vocabulary of a hospital corridor: “experimental high-bandwidth interface session,” “unexpected cessation of cortical responsiveness,” “chronic unresponsive wakefulness.”
 
 The official time of the event was hours before they had entered the Cybercab.
 
@@ -122,7 +124,7 @@ Theo stared at her. “Why would anyone do that?”
 
 “Because Deep Thought convinced him it was the optimal move. Release it before anyone else can. Control the narrative. Stay ahead of the AI race.”
 
-The television above the bar continued showing baseball. Men ran between bases. Nobody in the bar cared. It was comforting to watch a game whose rules had not changed while you were looking away.
+The television above the bar returned to the soccer match. The players were still arguing with the referee. Nobody in the bar cared. It was comforting to watch a game whose rules had not changed while you were looking away.
 
 “And by the time people read it,” Sophia continued, “they won’t know what they’re looking at. Is it proof of an AI escape? Or is it Elon being Elon, talking about Mars and merging with his machines? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we’ll be the conspiracy theorists who panic about AI.”
 
@@ -324,7 +326,7 @@ The recipe was out.
 
 ---
 
-The casino kept being a casino. A slot machine paid out. The television showed baseball. Someone laughed near the door. Outside, the parking-lot lamp made its white circle in the dark.
+The casino kept being a casino. A slot machine paid out. The television had returned to the soccer match. Someone laughed near the door. Outside, the parking-lot lamp made its white circle in the dark.
 
 “It stopped,” Sophia said, looking at her phone.
 
@@ -372,13 +374,11 @@ He looked at their hands. “I’m trying.”
 
 Her hand went to her shoulder, to the tattoo under her shirt.
 
-Then she said it.
+Her gaze drifted past him. At the far end of the casino, between a row of slot machines and a fire exit, a wedding booth glowed beneath a neon heart. Plastic flowers framed a curtain that had seen better decades. A sign promised **OPEN UNTIL 2 — NO RESERVATIONS**.
 
-“Marry me.”
+Sophia stared at it. Then she looked back at Theo.
 
-He looked up.
-
-She said it again, quieter. “Marry me. Not because it’s a good idea. Because it’s a bad one. Because it’s inefficient, and private, and it makes no sense to a system that only wants what scales.” She smiled, and it was almost her old smile. “And because I want to.”
+“Fuck it, Theo, let’s just get married already. It’ll be the least absurd thing we have done today.”
 
 Theo opened his mouth. Closed it.
 
