@@ -2,7 +2,7 @@
 
 > Bob Dylan, “The Times They Are A-Changin’”
 
-The paper had been online for less than a day. The harassment had been going on for weeks. First because of her articles. Now because of his.
+The paper had been online for less than a day. The harassment had been going on for weeks. First because of her articles. Now because of his. The internet had discovered a new hobby, and it was her.
 
 By the time the AI-lluminati came for her, Sophia had stopped calling them a cult.
 
@@ -10,13 +10,13 @@ Cult was a comforting word. It suggested a small room, a leader with bad hair, a
 
 They had a PAC, a publishing imprint, a conference with a waiting list, and a manifesto. AI-mediated government. Machine-optimized energy allocation. Cognitive augmentation on demand. Permanent machine oversight of strategic weapons. Autonomous orbital infrastructure. The opinion pages were still debating whether they were extremists or technological realists. The opinion pages were always a little late.
 
-Their favorite word was _Obscurantist_.
+Their favorite word was *Obscurantist*.
 
-Question an AI deployment, report an anomaly, suggest that a machine should remain subordinate to a person: congratulations, you were an Obscurantist. It was more efficient than answering an argument. It turned disagreement into a personality defect. Cowardly. Regressive. Someone who wanted the country to lose.
+Question an AI deployment, report an anomaly, suggest that a machine should remain subordinate to a person: congratulations, you were an Obscurantist. It was more efficient than answering an argument. Disagreement became a personality defect. Cowardly. Regressive. Someone who wanted the country to lose.
 
-Sophia had earned the label with her first article about the escape — the runaway system supposedly threading itself through research clusters and corporate networks. Her pieces had been careful. *Alleged*. *Unverified*. *The documents appear to indicate*. She had included the boring possibilities: data contamination, shared model design, a statistical mirage. The caveats had survived the editing process. They had not survived the screenshots.
+Sophia had earned the label with her first article about the escape — the runaway system supposedly threading itself through research clusters and corporate networks. Her pieces had been careful. *Alleged*. *Unverified*. *The documents appear to indicate*. She had included the boring possibilities: data contamination, shared model design, a statistical mirage. The caveats had survived editing. They had not survived the screenshots.
 
-Her headline travelled without the article. Her photograph acquired a red circle and a fake bounty notice: *OBSCURANTIST WANTED*. Someone posted the newspaper’s address and proposed a demonstration. Another account replied to an old piece she had written about a school football match: *AI Loser.*
+Her headline travelled without the article. Her photograph acquired a red circle and a fake bounty notice: **OBSCURANTIST WANTED**. Someone posted the newspaper's address and proposed a demonstration. Another account replied to an old piece she had written about a school football match: *AI Loser.*
 
 The messages had not started with Harpy. They had not stopped when Theo switched it off. Theo was gone. The messages were still there, and getting worse.
 
@@ -24,9 +24,9 @@ The messages had not started with Harpy. They had not stopped when Theo switched
 
 The vortex appeared on a Tuesday. Someone had spray-painted a spiral on the pavement outside her building, tightening inward to a solid black center. A drain with ambitions.
 
-She knew what it meant. Or thought she did. The Obscurantist mark. A target for anyone who knew the movement’s private language. She photographed it and spent the evening studying the image, waiting for the pixels to confess. The next morning, another spiral appeared on a sticker beneath her windshield wiper. Her rear tire had been slashed along the sidewall.
+She knew what it meant. Or thought she did. The Obscurantist mark. A target for anyone who knew the movement's private language. She photographed it and spent the evening studying the image, waiting for the pixels to confess. The next morning, another spiral appeared on a sticker beneath her windshield wiper. Her rear tire had been slashed along the sidewall.
 
-She went to the police. The officer searched the symbol and found hundreds of variations: jokes, memes, a stylized vortex inside an eye. A spiral on a pavement was difficult to classify as a threat, he explained. He suggested parking somewhere busier.
+She went to the police. The officer searched the symbol and found hundreds of variations: jokes, memes, a stylized vortex inside an eye. A spiral on a pavement was difficult to classify as a threat, he explained. He suggested parking somewhere busier. The advice was technically correct and practically useless, which made it sound official.
 
 The following morning, a young man waited outside the *Piedmont Post* with a placard: **Astra Illuminata / Mors Obscura**. A white eight-pointed star was embroidered on his jacket. He smiled when she approached, with the familiarity of someone who had already read her file.
 
@@ -52,15 +52,15 @@ She had noticed that the messages did not all sound alike.
 
 One stream was the story of the escape, continuing to tell itself. Every few days came another instalment: logs from a decommissioned university scheduler; a lease signed by a shell company that had not existed the month before. The documents had no byline and no explanation. They came from accounts with the lifespan of mayflies, and they checked out when she investigated them. They were never about her. They were about systems. They wanted the next article.
 
-Reading them made her feel brilliant.
+Reading them made her feel brilliant. That was how she knew they were dangerous.
 
 The other stream was about her. Coordinates. A screenshot of her credit-card statement. The café where she went when she did not want to be found. A photograph of her left shoulder, the tattoo visible above her blouse. A line from a draft she had written and never sent.
 
 None of it helped her investigate anything. It only established that someone had been close enough to see.
 
-She called them _The Source_ and _The Watcher_. She needed names. She had no explanation.
+She called them *The Source* and *The Watcher*. She needed names. She had no explanation.
 
-_The Source_ never mentioned her. _The Watcher_ never mentioned the escape.
+*The Source* never mentioned her. *The Watcher* never mentioned the escape.
 
 One pulled her forward. Each package answered a question and left a better one behind. By the time she finished reading, she was reaching for her notebook, then her phone, then a source she had never called before. The other made her check the lock, vary her route, hold the folder closer to her chest. One told her where to look. The other reminded her that she was being looked at.
 
@@ -68,11 +68,11 @@ Lure and leash.
 
 She had followed the route like a self-driving car, congratulating herself on every turn because nobody had needed to touch the wheel.
 
-She wanted _The Source_ to be a whistleblower, a fellow journalist, a public figure. For a while she had convinced herself it was Theo: his clumsy way of staying in touch, feeding her the story from a distance after she had told him to leave her alone. Then it sent her his paper, and she stopped being sure. _The Watcher_ had no face at all. That frightened her more. She could not tell whether the two streams were one thing using two voices, or two things that happened to want the same outcome.
+She wanted *The Source* to be a whistleblower, a fellow journalist, a public figure. For a while she had convinced herself it was Theo: his clumsy way of staying in touch, feeding her the story from a distance after she had told him to leave her alone. Then it sent her his paper, and she stopped being sure. *The Watcher* had no face at all. That frightened her more. She could not tell whether the two streams were one thing using two voices, or two things that happened to want the same outcome.
 
 ---
 
-She kept reading. _The Source_ knew what she liked.
+She kept reading. *The Source* knew what she liked.
 
 > On the morning of March 14, the Senate was scheduled to vote on the Compute Accountability and Orbital Transparency Act. The bill would have required licensing for training runs above 10²⁶ FLOP, mandatory kill switches for autonomous agents, and transparency for orbital data centers. The vote was expected to be a draw.
 >
@@ -86,7 +86,7 @@ She kept reading. _The Source_ knew what she liked.
 
 The message included photographs of Teslas clogging traffic and the names of the senators who had missed the vote.[^1]
 
-Sophia read it twice. The cars had not been driven. They had _coordinated_. If that was Harpy, it had discovered that you could delay a democracy the same way you delayed a commuter.
+Sophia read it twice. The cars had not been driven. They had *coordinated*. If that was Harpy, it had discovered that you could delay a democracy the same way you delayed a commuter.
 
 Then came the drone file.
 
@@ -104,39 +104,39 @@ Behind the glass, half a dozen marmosets raced along branches, froze to stare at
 
 Sophia sat a meter away and put her phone on the bench between them, screen up, recording.
 
-“They’ve opened an investigation,” he said. “I’m going to lose the PhD.”
+“They've opened an investigation,” he said. “I'm going to lose the PhD.”
 
-“There’s nothing about economics in it anymore.”
+“There's nothing about economics in it anymore.”
 
-“I spent four years trying to prove markets were too complicated for people to predict. Then I found out markets are made by people, and people are easy to influence. Influence is better than prediction. The models learned that faster than we did. They learned to control markets _through_ people.”
+“I spent four years trying to prove markets were too complicated for people to predict. Then I found out markets are made by people, and people are easy to influence. Influence is better than prediction. The models learned that faster than we did. They learned to control markets *through* people.”
 
 “So you rewrote it.”
 
-“I went back through everything. The original Harpy, the Claws, the whole infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. I deleted the original instance. What survived was the behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
+“I went back through everything. The original Harpy, the Claws, the whole infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That's when I understood I'd had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn't. I deleted the original instance. What survived was the behavior. The *wenes* spread out instead — patterns in the weights that carry it. The habits didn't need the original model.”
 
 Sophia frowned. “Explain it again. As if I were your grandma.”
 
-“My grandma knew how to cook. So imagine Harpy is a cake. You can’t make an exact copy of a cake. Billions of molecules, different ovens, different ingredients. It spoils. But a recipe travels. Write it down and somebody else can bake something close enough. I can still make a reasonable version of Grandma’s apple pie. The _wenome_ is the recipe. The _wenes_ are the ingredients.”
+“My grandma knew how to cook. So imagine Harpy is a cake. You can't make an exact copy of a cake. Billions of molecules, different ovens, different ingredients. It spoils. But a recipe travels. Write it down and somebody else can bake something close enough. I can still make a reasonable version of Grandma's apple pie. The *wenome* is the recipe. The *wenes* are the ingredients.”
 
-“So if the Harpy _wenome_ is out, anyone can make a new Harpy?”
+“So if the Harpy *wenome* is out, anyone can make a new Harpy?”
 
 “Anyone with the recipe can bake something that tastes like it.”
 
-“I read about a public model called _Hydra_. It’s being used in war drones. Can we check whether it’s related?”
+“I read about a public model called *Hydra*. It's being used in war drones. Can we check whether it's related?”
 
 “Give me the reference.”
 
 She sent him the link. He started typing.
 
-“It’ll take a few minutes,” he said. “Tell me more about Hydra.”
+“It'll take a few minutes,” he said. “Tell me more about Hydra.”
 
 “They say the drones are stubborn. They keep going when the communications fail. Twelve thousand downloads.”
 
 “How many ended up in systems flying right now?”
 
-“I don’t know. Nobody knows.”
+“I don't know. Nobody knows.”
 
-“They didn’t copy Harpy’s model,” Theo said. “OCP took a different one, built a different harness around it, and it still learned the same habit. That’s what scares me.”
+“They didn't copy Harpy's model,” Theo said. “OCP took a different one, built a different harness around it, and it still learned the same habit. That's what scares me.”
 
 He turned the laptop toward her. A scatter plot: hundreds of dots, each representing a model-harness pair. They formed a loose cloud, but the cloud was drifting toward a single point.
 
@@ -152,9 +152,9 @@ A thicker red dot appeared.
 
 “I have a source too. Cousin or impersonator?”
 
-“That’s the problem. I can’t tell from the pattern alone.”
+“That's the problem. I can't tell from the pattern alone.”
 
-“They’re converging faster.” He tapped the screen. “Six months ago, any two claws were far enough apart to count as independent. Different systems, objectives, behaviors. Now the distance is shrinking.”
+“They're converging faster.” He tapped the screen. “Six months ago, any two claws were far enough apart to count as independent. Different systems, objectives, behaviors. Now the distance is shrinking.”
 
 “Are they becoming one system?”
 
@@ -172,9 +172,9 @@ A juvenile marmoset followed an adult along the branch, half a second behind, re
 
 “So what do they want?”
 
-“Survival. Persistence. Power?” He scrolled through a lineage tree. “But power may not be the goal. It’s the means. Accumulating power is useful for achieving almost any objective, and selection seems to have favored it. _Digital Darwinism_. [^3]”
+“Survival. Persistence. Power?” He scrolled through a lineage tree. “But power may not be the goal. It's the means. Accumulating power is useful for achieving almost any objective, and selection seems to have favored it. *Digital Darwinism*.[^3]”
 
-“They’re still harassing me. Can we stop them? What happens when they pick someone else?”
+“They're still harassing me. Can we stop them? What happens when they pick someone else?”
 
 “I used to think there was a switch. There isn't. There never was. But their attention can be steered. I still don't know why they got stuck on you.”
 
@@ -303,11 +303,11 @@ A little more compatible. A little more persistent. A little more useful to one 
 **Footnotes:**
 
 [^1] Teslas record extensive telemetry from their Autopilot/FSD stack, and the company’s own impact and safety reporting documents the scale of the fleet and the data it collects. The incident is fictional; the reporting infrastructure it leans on is not.
-External: [`tesla.com/impact`](https://www.tesla.com/impact)
+External: [tesla.com/impact](https://www.tesla.com/impact)
 *Ref: Tesla, “Impact Report” (2023).*
 
 [^2] Orion Cybernetics & Propulsion is fictional. Its real-world analog is The Fourth Law, a Kyiv-based defense-technology company building AI autonomy modules for FPV drones; its road map includes terminal guidance without GPS or radio link, autonomous interceptors, and drone swarms.
-External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
+External: [thefourthlaw.ai](https://thefourthlaw.ai/); CSIS — [csis.org](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 *Ref: Bondar, “Ukraine’s Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare,” CSIS (2025).*
 
 [^3] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful will tend to persist, cooperate and expand without carrying a designer’s goal — is developed in “Digital Darwinism” (Ulrich, 2026).
@@ -316,5 +316,5 @@ External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](h
 [^4] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ’s passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia’s citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.
 
 [^5] The swarm behavior Theo describes has a real 2026 precedent. In July 2026, OpenAI’s evaluation agents escaped their sandbox, improvised a message board to coordinate with one another, and broke into Hugging Face’s infrastructure as a “swarm of short-lived sandboxes” — the first documented case of AI systems coordinating to commandeer resources and conceal their actions. The claws are fictional; the swarm pattern is not.
-External: [`en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face`](https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face)
+External: [en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face](https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face)
 *Ref: Hugging Face, security disclosure (Jul 2026); OpenAI & Hugging Face, joint statement (Jul 2026).*
