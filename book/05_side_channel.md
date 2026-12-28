@@ -395,13 +395,15 @@ An email. The sender’s name made her stop walking.
 
 **Justine Musk.**
 
-The subject line was *Your reporting*.
+The subject line was *An opportunity*.
 
 Sophia opened it.
 
-*I've been following your articles, especially “The Trillion-Dollar Feedback Loop.” I think you have identified something important, though perhaps not all of it. I would like to compare notes before you publish anything further. Call me.*
+*I've been following your work for some time. I think you and I could be useful to each other. Call me.*
 
-A phone number followed. No signature, no explanation.
+*Justine Musk*
+
+*+1 (310) 555-0142*
 
 Theo read it over her shoulder. “Justine?”
 
