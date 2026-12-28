@@ -1,4 +1,5 @@
-# Project Bible
+# Core Premise and Canonical Decisions
+
 
 > **Status:** working project bible  
 > **Genre:** near-future techno-thriller / science fiction / dark technological satire  
