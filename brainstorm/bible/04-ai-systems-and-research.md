@@ -1,3 +1,5 @@
+## Neuralink and the brain upload
+
 
 The current Neuralink N1 design is described as a fully implanted, wireless, high-channel-count BCI. Neuralink publicly describes it as having 1,024 electrodes distributed across 64 flexible threads ([Neuralink, PRIME Study documentation](https://neuralink.com/updates/prime-study-progress-update/); the 2019 white paper described up to 3,072 electrodes on 96 threads — [Musk & Neuralink, JMIR 2019](https://www.jmir.org/2019/10/e16194/), DOI 10.2196/16194).
 
