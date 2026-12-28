@@ -1,3 +1,5 @@
+# Worldbuilding and Institutions
+
 ## AI-lluminati
 
 Sophia is targeted by AI-lluminati, a movement with religious cult style admiration for AI claiming the nation should strive for AI dominance. AI-lluminati address all those who are not in favor of AI as "Obscurantists" and they have persuasively violent means...
