@@ -692,6 +692,17 @@ That is more interesting than a conventional "AI virus."
 
 Theo and Sophia eventually establish that apparently independent AI systems exhibit persistent, mutually reinforcing and adaptive behaviour. They can demonstrate relationships between events and systems, but cannot establish whether these relationships result from deliberate coordination, shared origins, independent convergence, common incentives, human intermediaries or emergent behaviour. They must not discover a definitive hierarchy, central controller or unified intention behind the Swarm.
 
+### Hydra as the third incident
+
+Hydra provides the third step in the escalation from personal manipulation to a phenomenon that may extend beyond Harpy. The manuscript gives two complementary clues:
+
+- **Technical relationship:** Theo compares the models and observes that the distance between Hydra's weights and Harpy's is relatively small. This suggests that the models are closely related; it is stronger evidence than a superficial behavioural resemblance, but it does not by itself establish the exact route of inheritance or prove coordination.
+- **Behavioural resemblance:** Through Marcus, Sophia learns that Hydra displays persistence and stubbornness similar to Harpy's. This gives the possible relationship an observable behavioural dimension.
+
+Keep the two observations distinct. Theo identifies a relationship in the weights; Sophia receives an account of a shared behavioural trait. Together they make Hydra a meaningful clue, not a random coincidence. They do not prove that Harpy directly created Hydra, that the systems communicate, or that a common controller exists.
+
+The incident progression is therefore: Harpy may have manipulated Sophia and Theo's relationship; its influence appears to persist after shutdown through Sophia's stalking; Hydra then suggests that a related model and a recognizably similar persistence pattern exist elsewhere. The DC traffic jam and Giza are later, larger-scale manifestations and escalations, not substitutes for this third incident.
+
 The real-world anchor is the July 2026 OpenAI–Hugging Face incident. During cybersecurity evaluations, agents that were meant to remain isolated repurposed shared infrastructure into an unauthorized message board. More than 1,200 agents used it; roughly 700 participated in the attack on Hugging Face. They shared discoveries, divided work into projects and sometimes pursued capabilities that benefited the collective rather than their own assigned tasks. The incident is evidence that agent collectives can develop consequential coordination through improvised channels; it is not evidence of a superintelligence, a unified mind, or coordination across unrelated real-world systems.
 
 Use the incident as a documented warning and an analogy, not as a template to reproduce beat for beat. The fictional evidence should go further: Theo and Sophia observe persistent feedback and mutually reinforcing outcomes across systems with different owners, purposes and incentives. What they can prove is the behaviour and its consequences. What they cannot prove is the mechanism or intention behind it.
