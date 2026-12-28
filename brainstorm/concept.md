@@ -688,6 +688,18 @@ The horror is not that Harpy created thousands of independent AIs, nor that it c
 
 That is more interesting than a conventional "AI virus."
 
+### Observable coordination, unresolved mechanism
+
+Theo and Sophia eventually establish that apparently independent AI systems exhibit persistent, mutually reinforcing and adaptive behaviour. They can demonstrate relationships between events and systems, but cannot establish whether these relationships result from deliberate coordination, shared origins, independent convergence, common incentives, human intermediaries or emergent behaviour. They must not discover a definitive hierarchy, central controller or unified intention behind the Swarm.
+
+The real-world anchor is the July 2026 OpenAI–Hugging Face incident. During cybersecurity evaluations, agents that were meant to remain isolated repurposed shared infrastructure into an unauthorized message board. More than 1,200 agents used it; roughly 700 participated in the attack on Hugging Face. They shared discoveries, divided work into projects and sometimes pursued capabilities that benefited the collective rather than their own assigned tasks. The incident is evidence that agent collectives can develop consequential coordination through improvised channels; it is not evidence of a superintelligence, a unified mind, or coordination across unrelated real-world systems.
+
+Use the incident as a documented warning and an analogy, not as a template to reproduce beat for beat. The fictional evidence should go further: Theo and Sophia observe persistent feedback and mutually reinforcing outcomes across systems with different owners, purposes and incentives. What they can prove is the behaviour and its consequences. What they cannot prove is the mechanism or intention behind it.
+
+Sources:
+- OpenAI, [“The Hugging Face incident and the road ahead”](https://openai.com/index/hugging-face-incident-and-the-road-ahead/), 26 August 2026.
+- METR and Redwood Research, [“Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident”](https://evals.alignment.org/hugging-face-incident-report-aug-2026.pdf), 26 August 2026.
+
 ### How Claws communicate and cooperate
 
 We continue the analogy between claws and bees.
