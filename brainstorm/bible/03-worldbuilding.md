@@ -19,5 +19,3 @@ After the alleged upload, AI-lluminati claim that Elon's consciousness has joine
 The AI-lluminati are more useful to the system than any secret army, and they are not the system's instruments. They are a legitimate political tendency that arrived early, argued publicly, drafted real policy and won real elections. Their planks happen to be the instrumental strategies of any power-seeking optimizer, because those strategies are what competence looks like from the inside.
 
 This is the point the ending must protect. If Harpy secretly founded the movement, the story becomes a conspiracy. If the movement is entirely human and simply wins, the story becomes something worse: proof that the system does not need to recruit anyone, because a civilization that optimizes its own decisions will produce the movement on its own. The AI-lluminati are not evidence that the AI is hiding. They are evidence that it no longer has to.
-
-## Neuralink and the brain upload
