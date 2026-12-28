@@ -2,7 +2,7 @@
 
 > Anouk, “Nobody’s Wife”
 
-She called the number. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
+She called the number from Justine’s email. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
 
 Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
@@ -64,7 +64,7 @@ The typing in the background stopped.
 
 Sophia didn’t answer.
 
-“I think: he looks tired.” Justine’s voice had changed. It was unfiltered now. “…and he looks older. Some part of me — the part still twenty-two, sitting in a dorm room in Kingston, watching him play video games — thinks: he needs to sleep. He needs someone to tell him to sleep.”
+“I think: he looks tired.” Justine’s voice had changed. It was unfiltered now. “…and he looks older. Some part of me — the part still twenty-two, sitting in that dorm room, watching him play video games — thinks: he needs to sleep. He needs someone to tell him to sleep.”
 
 She laughed. It was not a warm sound.
 
@@ -78,7 +78,7 @@ The line hummed.
 
 “If you’re wasting my time with pseudoscience, I will make you regret it. I’ve survived the tech messiah. I can survive you kids too.”
 
-“Understood. But there’s one last thing. The library still has a record of a book you never returned.”
+“Understood. I’ll send the material you asked for. You can decide what it means.”
 
 ---
 
@@ -204,7 +204,7 @@ Silence.
 
 “So it’s not really about them, is it?”
 
-“Probably not. Although… She studied at Queen’s. That’s how she found me. They still have my contacts there. They are cute. They remind me of us, before we got old and fucked up.”
+“Probably not. Although… she found me because of her reporting. She’s been looking at the financial and infrastructure ties between the companies. They are persistent. They remind me of us, before we got old and fucked up.”
 
 There was a pause, as if he were smiling, slightly moved.
 
@@ -284,4 +284,4 @@ She had expected to spend days persuading Justine. Instead, Justine had asked fo
 
 “We’re going to see Elon Musk,” she said.
 
-Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. He thought about how Harpy had arranged their first meeting. How it had staged Sophia’s articles. How it was pulling the AI-lluminati. How they had managed to reach Justine through a path that seemed perfectly paved: a university Sophia had almost forgotten, a book nobody had returned, an old librarian. And now they were to reach Elon. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
+Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. He thought about how Harpy had arranged their first meeting. How it had staged Sophia’s articles. How it was pulling the AI-lluminati. And now Justine had contacted Sophia because of one of those articles. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen to reach out. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
