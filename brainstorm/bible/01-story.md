@@ -1,3 +1,5 @@
+# Story and Plot Architecture
+
 ## Story Timeline
 
 - Theo is pursuing is PhD on predicting economic markets with the use of AI
