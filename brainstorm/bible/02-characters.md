@@ -1,3 +1,5 @@
+# Character Bible
+
 ## Characters
 
 | Character           | Function                                                              |
