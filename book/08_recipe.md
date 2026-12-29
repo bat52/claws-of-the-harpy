@@ -418,11 +418,15 @@ Theo raised his hand. The chair recognized him.
 
 “Can you separate the 1.4 gigawatts into manufacturing load and compute?”
 
-“The application requests a single aggregated load,” the representative said. “The operator will manage it internally.”
+“The application requests a single aggregated load,” the representative said. “The utility controls dispatch to the site. The operator controls distribution inside it.”
 
 “Who controls the machine-optimized energy allocation system?”
 
-“That is a vendor contract. It is outside the scope of the interconnection hearing.”
+“A vendor. It handles internal load balancing; it does not dispatch power to the grid.”
+
+“Which vendor?”
+
+“That contract is outside the scope of this interconnection hearing.”
 
 The chair thanked him. Another commissioner asked about water. The lawyer said it would be recycled.
 
