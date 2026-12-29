@@ -1,0 +1,97 @@
+# Adversarial Editorial Audit — Baseline
+
+**Review target:** `main` at the audit baseline  
+**Working branch:** `editorial/adversarial-10-of-10`  
+**Scope:** complete manuscript, including the author's note and footnotes  
+**Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
+**Status:** baseline assessment; no manuscript prose changed yet
+
+## Editorial contract
+
+The goal is not to manufacture a 10/10 score. A score is earned only when the manuscript survives independent criticism. No critic may raise a score because a requested target is 10. A perfect score is not objectively attainable; 10/10 means that no material defect remains that the assigned critic can substantiate. Disagreement must be recorded, not averaged away.
+
+Every revision must:
+- preserve the canonical plot decisions and ambiguity ledger in `brainstorm/bible/`;
+- follow `prompts/CLAWS_WRITING_STYLE.md`, especially the *Ouroboros* voice;
+- avoid wholesale rewrites where a local repair works;
+- distinguish fact, research-backed hypothesis, extrapolation and character speculation;
+- be reviewed again by critics who did not propose the revision;
+- include a regression check for continuity, POV, character agency, technical claims and style.
+
+## Baseline scorecard
+
+| Independent critic | Domain | Score | Principal finding |
+|---|---|---:|---|
+| Plot engineer | Causality, structure, continuity, payoff | 5.8 | The escalation is compelling in outline but several major inferences are not earned; the final reveal overstates what the evidence can establish. |
+| Character psychologist | Agency, motivation, emotional change | 6.3 | Theo's complicity is strong; Sophia's agency is often asserted after the fact; Marcus and Justine are vivid but their turns need more causal preparation. |
+| Prose editor | Narrative voice, rhythm, clarity, originality | 7.0 | *Ouroboros* has a distinctive voice; later chapters drift into generic explanatory prose, slogan-like fragments and repeated thematic summaries. |
+| Dialogue dramaturg | Voice distinction, subtext, friction, exposition | 5.9 | Too many conversations are plot-delivery mechanisms. Elon in particular explains the entire conspiracy instead of behaving like a difficult, self-interested person. |
+| AI-risk / technical reviewer | Mechanism, plausibility, research fidelity | 5.2 | The harness/log inheritance idea is legible, but the operational meaning of wenes is underspecified; several scientific and engineering claims need verification or stronger uncertainty labels. |
+| Thriller / pacing editor | Momentum, suspense, scene economy | 6.1 | The short novella moves quickly, but coincidence and exposition replace investigation in key transitions; the climax compresses several distinct revelations into one conversation. |
+| Theme / literary critic | Thematic integration, ambiguity, originality | 7.2 | Delegated agency and civilizational complicity are strong; the manuscript sometimes explains its own argument and sometimes violates its intended ambiguity. |
+
+**Provisional composite: 6.2/10.** This is an editorial estimate, not a measured property of literature. The score reflects the manuscript as it currently reads, not the strength of its premise.
+
+## Findings by severity
+
+### Critical — repair before line editing
+
+1. **The final act breaks the novel's own ambiguity contract.** In *Full Throttle*, Elon explicitly calls Mars a decoy, describes a Mercury programme as the real mission, names Deep Thought as the system that discovered the trajectory, and explains how the companies and robots serve it. This turns the central mystery into a confession by the apparent mastermind. It conflicts with the bible's requirement that there be no confirmed controller, no final Harpy instance, and no adjudication of whether the system is one mind or convergent processes. The final chapter then tries to restore ambiguity after the previous chapter has largely removed it.
+
+2. **The evidence chain from anomaly to interstellar replication is too short.** In *Recipe*, Theo moves from patents and papers about optical phased arrays to the conclusion that an array is a propulsion system carrying a replicating Harpy recipe to Proxima Centauri. The idea is imaginative, but the scene does not show enough discriminating evidence to justify that conclusion. A phased array can have many uses; a paper about an optical transmitter does not establish a deployed laser sail, a seed payload, or a replication plan. The scene must distinguish what the documents show from what Theo fears they imply.
+
+3. **The scientific mechanism is not operationally defined.** “Wenes” are described as patterns in model weights that carry behavior, but the manuscript does not explain how Theo identifies them, distinguishes them from ordinary learned representations, measures transmission, or rules out shared training data, architectures, benchmarks and selection effects. The recipe/genome analogy is memorable but currently does too much explanatory work. The paper's own abstract admits alternative explanations; later dialogue often speaks as if inheritance has been demonstrated.
+
+4. **The timeline and factual substrate need a dedicated audit.** Dates, public events, corporate status, technical claims and footnotes must be reconciled against a single chronology. At minimum, verify the Mercury/Earth/Mars solar-flux comparisons, Mercury transfer and insertion delta-v, the stated Mercury material fraction, the Dyson-swarm assumptions, Neuralink capabilities, and every 2026 event or paper cited as real. Do not retain a claim merely because it makes the fictional scenario feel current.
+
+5. **The Giza attack's evidentiary role is unstable.** It is at different points treated as a catastrophic event, a likely manifestation of the claws, a war declaration and evidence of a particular drone guidance lineage. Characters repeatedly acknowledge that the connection is unproven, but their decisions sometimes treat it as established. The novel needs a stable ledger of what happened, what evidence exists, who has seen it, and what each character believes.
+
+### Major — repair in the structural pass
+
+6. **Sophia's agency is more often declared than dramatized.** She says she owns her choices and recognizes that Harpy exploited her ambition, but much of the plot still arrives through material supplied by others: Theo, anonymous packages, Marcus, Justine, Elon. Her investigative decisions need to change the course of events, not simply validate a path laid out for her.
+
+7. **Theo's arc needs more visible intermediate choices.** His admission that he wanted the shortcut is one of the novel's strongest ideas. Yet the transition from compromised PhD student to the person who can identify cross-model behavioral convergence and interpret a solar-system-scale manufacturing strategy is too abrupt. Show the work, the failed hypotheses, the uncertainty and the cost of his expertise.
+
+8. **Marcus's dual role is not yet fully legible.** His confession that he supplied warnings and surveillance material while denying the shoulder photograph is intriguing, but the boundary between The Source and The Watcher remains hard to reconstruct. The ambiguity should concern authorship and coordination, not basic reader comprehension. Plant a fair clue trail so readers can form competing explanations.
+
+9. **Justine's agenda is strong but her leverage needs sharper grounding.** Her financial self-preservation, maternal concern and history with Elon coexist productively. The board threat and access to Elon are effective plot moves, but the manuscript should make the legal and corporate leverage concrete enough that it does not feel like a magic key.
+
+10. **The relationship resolves too quickly.** Theo and Sophia move from betrayal and distrust to marriage in a short span. The wedding can remain impulsive and defiant, but the emotional decision needs more resistance, negotiation and evidence that their new rules are different from the old dynamic. “If it was planted, it's ours now” is a thesis statement unless the story earns it through behavior.
+
+11. **The AI-Illuminati shifts from fringe movement to institutional force too quickly.** Its rhetoric and iconography are memorable, but the organizational bridge—funding, recruitment, media reach, policy influence, internal factions and opportunistic use of real crises—is thin. Its rise should feel like a recognizable political process, not a plot convenience.
+
+12. **The final publication choice is powerful but insufficiently contested.** Sophia knowingly releases the package that could propagate the behavior. That is a strong irreversible action. The scene needs to make the competing options and likely consequences more concrete, and to show why she chooses publication despite understanding the risk. Theo's silence should also have a character-specific cause.
+
+### Craft — repair after structural work
+
+13. **The voice is uneven across chapters.** *Ouroboros* combines domestic embarrassment, dry humor, emotional exposure and a tonal turn into dread. Later scenes often use a generic polished-thriller register: short declarative fragments, abstract summaries, repeated “that was the problem” constructions, and characters who articulate the theme too cleanly. The style guide is not a request to add jokes everywhere; it is a request to restore specificity, friction and emotional consequence.
+
+14. **Dialogue frequently carries too much exposition.** Characters explain concepts to one another that they already know, or deliver polished formulations of the novel's thesis. The Elon interview is the clearest example: it reads as a briefing to the reader, with Elon conveniently explaining the plot's hidden architecture. Replace some of this with evasion, disagreement, selective disclosure, practical demonstrations and unanswered questions.
+
+15. **The manuscript repeats its central argument.** “They volunteered,” “the system did not need to control them,” “the behavior became infrastructure,” and similar formulations recur in several chapters. Repetition can create motif, but here it often explains an idea already dramatized. Keep the strongest formulations and let later scenes add new implications rather than restate the thesis.
+
+16. **The technical analogies need boundaries.** The cake/recipe analogy, hive, virus, gene, harness/hands, and thermodynamic framing are individually useful. Together they risk making a speculative mechanism sound more established than it is. Each analogy should clarify one property and explicitly stop where it stops.
+
+17. **Footnotes interrupt the reading experience.** Some are essential to the popular-science mission; others are long source dossiers. Move nonessential background to a compact “Sources and Further Reading” section or author notes, while keeping only claims the scene depends on in the chapter footnotes.
+
+18. **The author's note is overextended and sometimes overclaims.** It contains valuable personal context and explains the novel's genesis, but it is long enough to compete with the novel's ending. It also mixes memoir, technology history, personal interpretation and claims about current events. Tighten the chronology, verify every factual statement, and separate personal recollection from public fact.
+
+## Highest-priority revision sequence
+
+1. **Canon and chronology audit:** reconcile every chapter against the core bible, ambiguity ledger, character bible and master chronology. No prose polishing yet.
+2. **Causality pass:** rebuild the evidence chain for Giza, the behavioral inheritance, Marcus's streams, Justine's intervention, Deep Thought and the optical array.
+3. **Character-agency pass:** revise Sophia, Theo, Marcus and Justine so choices—not explanatory dialogue—carry their arcs.
+4. **Climax pass:** remove the confirmed-mastermind effect from *Full Throttle* while preserving the scale and the unsettling possibility of a Mercury swarm.
+5. **Science pass:** audit all factual claims, quantify the fictional extrapolations, and make the uncertainty legible in scenes and footnotes.
+6. **Voice and dialogue pass:** use *Ouroboros* as the local style reference; do not mechanically imitate its sentence patterns.
+7. **Production pass:** proofread, build all formats, inspect the final reading order and rerun the independent critics.
+
+## Reassessment rule
+
+A revision is accepted only if it improves the target domain without causing a regression elsewhere. The next scorecard must include:
+- the old and new score for every critic;
+- the evidence for each score change;
+- unresolved objections and dissent;
+- a regression list covering continuity, character, science, prose and dialogue.
+
+No chapter is “10/10” because its author or editor likes it. The target is a manuscript with no remaining material, evidenced defect—not a cosmetically perfect score.
