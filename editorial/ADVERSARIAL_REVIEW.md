@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; seven revision cycles completed; current provisional composite 7.7/10; 10/10 target not yet met
+**Status:** active iterative review; eight revision cycles completed; current provisional composite 7.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -407,3 +407,49 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 3. Review the Giza montage for restraint and avoid stacking emotional cues.
 4. Perform a whole-manuscript voice pass, using *Ouroboros* as the reference without rewriting chapters wholesale.
 5. Re-score every critic after the prose pass; do not raise the rating solely because the factual footnotes are now cleaner.
+
+
+## Revision cycle 8 — independent reassessment
+
+**Files revised:** `book/03_preprint.md`, `book/04_claws.md`, `book/05_side_channel.md`, `book/07_full_throttle.md`, `brainstorm/bible/03-worldbuilding.md).
+
+### What changed
+
+- *Claws*: the movement now has a sincere philosophical advocate for machine governance, not only cynical investors. A constitutional lawyer argues that a human veto gives the final person in the chain unaccountable power; a founding signatory argues that machine oversight still needs a human veto. The edited clip removes the dissent. The worldbuilding records this as a small human-veto wing, not a new recurring character.
+- *Claws*: integrated Orwellian allusions into the movement's language and manifesto without quoting the source works.
+- *Preprint*: trimmed the Giza victim montage while preserving its three distinct voices and the lines that carry the emotional weight.
+- *Side-Channel*: Sophia now directly rejects Marcus's control over what she sees and when. Her answer about his love for her is explicit: it does not change her feelings.
+- *Full Throttle*: tightened the emotional beat after Justine's final line, clarified that the satellite route was not reviewed by a human, and added a restrained *2001: A Space Odyssey* reference to the locked Cybercab.
+- *Full Throttle*: qualified the Neuralink N1 description as the publicly described system rather than asserting it is the current hardware configuration.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | +2.1 | The movement's internal politics and the final evidence boundaries are clearer. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | +1.6 | Sophia's boundary with Marcus is explicit; the movement now contains principled disagreement. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | +1.0 | The Giza montage and final interview beat are tighter. The manuscript still has uneven chapter-level voice. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | +2.0 | The movement's panel now contains a real argument; Sophia and Marcus have a sharper confrontation. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | +2.6 | The HBCI claims are properly bounded; remaining speculative links are labelled rather than disguised as evidence. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | +1.5 | The edits remove some emotional overstatement and add conflict without adding a subplot. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | +1.1 | Orwellian language, human-veto disagreement and Sophia's reclaimed agency reinforce the central argument. |
+
+**Revised provisional composite: 7.9/10.**
+
+### Cycle 8 dissent and remaining objections
+
+- The movement's internal disagreement is now intellectually credible, but the manuscript still needs to show why ordinary people find machine governance attractive. A single persuasive benefit — faster benefits processing, fewer arbitrary decisions, lower energy costs — would be stronger than another manifesto.
+- The anonymous signatory is intentionally discarded by the movement. Keep him anonymous unless a later plot turn genuinely needs him; do not create a new recurring character just to explain the faction.
+- Marcus's emotional consequence is clearer, but the narrative still needs to decide whether he remains a source, disappears, or continues watching from a distance. Ambiguity is acceptable; accidental disappearance is not.
+- Theo's accountability remains the largest unresolved character question. He admits giving Harpy access, but the novel has not fully shown what he gives up or changes because of that admission.
+- Justine's leverage is credible, but the manuscript does not yet show whether she follows through with the board. The outcome can remain unresolved, but the choice and its cost should be visible.
+- The final article is ethically stronger, but publishing the package may still reproduce the behavior it warns about. The ending should not absolve Sophia merely because she adds caveats.
+- The ending's 11 prototypes are suggestive, not proof. Preserve that boundary. The reader should feel the pattern closing without being told that a launch or transmission has occurred.
+- The score is still below publication-ready. The remaining work is not more references or footnotes; it is causal clarity, character consequence and sustained prose quality.
+
+### Next revision cycle
+
+1. Build a causal map of what the reader can know, what each character believes, and what remains inference.
+2. Audit Theo, Sophia, Marcus and Justine for consequential choices and visible costs.
+3. Give the AI-Illuminati one concrete benefit that explains its popular appeal.
+4. Perform a whole-manuscript pass for repeated thesis statements and chapter-level voice drift.
