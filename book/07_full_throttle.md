@@ -174,7 +174,7 @@ He turned from the window.
 
 “And the silicon?” Theo asked.
 
-“About fifteen times the mean solar flux at Mars. Launch windows every four months. The planet's surface crust is almost thirty percent silicon by weight.”
+“The planet's surface crust is almost thirty percent silicon by weight. It gets about fifteen times Mars's mean solar flux. Launch windows every four months.”
 
 “The solar arrays,” Theo said. “What’s all that power for?”
 
