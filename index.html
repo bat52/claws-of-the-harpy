@@ -78,7 +78,7 @@
       const params = new URLSearchParams(location.search);
       const initialBranch = params.get("branch");
       const initialChapter = params.get("chapter");
-      const initialCommit = params.get("commit");
+      let requestedCommit = params.get("commit");
       const setStatus = (message, error=false) => {els.status.textContent=message;els.status.classList.toggle("error",error)};
       const titleFor = path => knownTitles[path.split("/").pop()] || path.split("/").pop().replace(/\.md$/,"").replace(/[_-]/g," ");
       const safeBranch = value => branches.includes(value) ? value : "main";
@@ -110,13 +110,14 @@
         if(!response.ok) throw new Error("Could not load commits for branch "+currentBranch+".");
         commits=await response.json();
         if(!commits.length) throw new Error("No commits were found for this branch.");
-        const requested=commits.find(c=>c.sha===initialCommit);
+        const requested=commits.find(c=>c.sha===requestedCommit);
         currentRef=requested?requested.sha:commits[0].sha;
+        requestedCommit=null;
         els.commitSelect.innerHTML="";
         commits.forEach(commit=>{
           const option=document.createElement("option");
           const date=new Date(commit.commit.author?.date||commit.commit.committer?.date||Date.now());
-          const message=(commit.commit.message||"").split("\\n")[0];
+          const message=(commit.commit.message||"").split("\n")[0];
           option.value=commit.sha;
           option.textContent=commit.sha.slice(0,7)+" · "+date.toLocaleDateString()+" · "+message;
           option.title=commit.commit.message||commit.sha;
