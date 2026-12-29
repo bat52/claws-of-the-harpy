@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fourteen revision cycles completed; current provisional composite 8.4/10; 10/10 target not yet met
+**Status:** active iterative review; fifteen revision cycles completed; current provisional composite 8.5/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -709,3 +709,45 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Run a focused voice pass on *Side-Channel* and *Justine*.
 3. Check that the final panels remain suggestive rather than technically identified.
 4. Review whether Theo's actions at the hearing change anything about his own behavior, or merely confirm his suspicions.
+
+
+## Revision cycle 15 — independent reassessment
+
+**Files revised:** `book/06_justine.md`, `book/08_recipe.md`, `editorial/PLOT_CAUSALITY_MAP.md), `editorial/CHARACTER_ARC_AUDIT.md).
+
+### What changed
+
+- *Recipe*: the applicant's hearing answer now distinguishes utility grid dispatch, site-level internal distribution and vendor-controlled load balancing. The vendor identity remains outside the interconnection hearing's scope. This is more technically plausible than implying the vendor controls the public grid.
+- *Justine*: replaced a familiar "ghost in the machine" opening with a physical reaction and a dry follow-up-email thought; removed a sentence that repeated what the dialogue already conveyed.
+- *Side-Channel*: reviewed against the style guide. No further change was justified; the laundromat confrontation already has a distinct voice, subtext and physical setting.
+- *Recipe*: reviewed the final eleven-panel image. It remains suggestive: no connection, power source or confirmed function is shown.
+- Updated the plot and character audits to reflect the technical boundary at the hearing.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | +2.7 | The hearing's technical boundary is credible and does not falsely connect the county campus to the orbital system. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | +2.2 | Theo's question is an active choice; Justine's opening is more human and less like a prepared pitch. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | +1.4 | The Justine opening is cleaner; the final image remains restrained. The manuscript still needs a full line edit. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | +2.6 | The hearing exchange has plausible resistance; Justine's first call no longer sounds like a press release. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | +3.0 | The distinction between grid dispatch and internal load balancing is now explicit. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | +2.3 | The hearing has a clear investigative beat; the final panels close the story without overexplaining. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | +1.6 | The public/private control boundary makes the theme of delegated responsibility concrete. |
+
+**Revised provisional composite: 8.5/10.**
+
+### Cycle 15 dissent and remaining objections
+
+- The final panels are effective because they are not identified. Do not explain their technical purpose in a later paragraph or footnote.
+- The hearing now has a plausible answer, but Theo's question does not change the vote. That is intentional; the scene's failure is institutional, not personal. Keep the distinction.
+- *Side-Channel* is stronger than several other chapters. Use it as a secondary voice reference alongside *Ouroboros*, especially for dialogue that carries emotional information without naming it.
+- *Justine* still contains a dense corporate analysis. The next pass should cut only details that do not change her decision or expose her conflict.
+- The score is 8.5, not 10. The next improvement must come from consistent voice and sustained dramatic tension, not more technical lore.
+
+### Next revision cycle
+
+1. Conduct a focused line edit of *Justine*, retaining the market facts but reducing exposition that does not alter her decision.
+2. Compare the dialogue in *Harpy*, *Side-Channel* and *Justine* for distinct character voices.
+3. Check that the final hearing and panel image do not repeat the same thematic conclusion.
+4. Review the manuscript's first and last chapters as a single emotional arc.
