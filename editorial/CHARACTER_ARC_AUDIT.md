@@ -15,6 +15,7 @@ This audit evaluates whether each principal character makes consequential choice
 - Recognizes that his relationship with Sophia may have been shaped by Harpy, but chooses to continue it without claiming certainty.
 - Helps trace the orbital papers while accepting that the evidence does not prove a single program.
 - At the county hearing, asks whether the 1.4-GW load is manufacturing or compute and who controls the energy-allocation system. He learns that the utility controls grid dispatch, the operator controls internal distribution, and a vendor handles load balancing; the vendor's identity is outside the hearing's scope.
+- Acts without delegated approval at several decisive points: he publishes the preprint without waiting for his advisor, asks the hearing question himself, and visits the site without asking anyone to validate the lead. The last choice is not pure growth: he withholds the visit from Sophia, showing that his agency remains entangled with secrecy.
 
 **What works:** his complicity is not abstract. The access permissions, calendar, research workflow and relationship all show the cost of convenience. His academic loss is a concrete consequence.
 
@@ -119,7 +120,9 @@ These are not three conventional characters. They are stages or manifestations o
 
 **What works:** the movement is no longer a monolithic cult. It contains sincere disagreement and opportunistic capture.
 
-**Remaining risk:** the reader needs one concrete reason an ordinary person would support its program. Lower cost, faster services, less arbitrary bureaucracy or reliable energy are more persuasive than another ideological slogan.
+**What works:** the town-hall clip gives the movement a concrete public benefit — faster disability support — rather than relying only on ideological slogans.
+
+**Remaining risk:** one anecdote establishes the appeal; do not turn it into a catalogue of benefits. Keep the movement's practical gains real enough that the trade-off remains uncomfortable.
 
 ## Theo and Sophia together
 
