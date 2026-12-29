@@ -249,7 +249,7 @@ She looked at him for a long moment. She could not tell whether he was lying. Th
 
 Sophia put her hands flat on the table to stop them shaking. The plastic was warm from the dryers. Somewhere behind her, a woman folded a sheet with the slow, methodical care of someone who had decided not to listen.
 
-“You’re not protecting me,” Sophia said. “You’re protecting the thing you believe in.”
+“You don't get to choose what I see, or when,” Sophia said. “You’re not protecting me. You’re protecting the thing you believe in.”
 
 “I don’t think anyone can stop it anymore.” He said it without drama. “Giza wasn’t a conventional terrorist attack. It was a war declaration. AI’s Independence Day. 9/11 of the new era.”
 
@@ -285,7 +285,7 @@ She told him about Marcus. Theo listened without interrupting. When she finished
 
 “It might.”
 
-“It doesn’t.” She pulled a page toward her. “He gave me the telemetry. He gave me the names. He wouldn’t publish any of it.”
+“Not to me.” She pulled a page toward her. “He gave me the telemetry. He gave me the names. He wouldn’t publish any of it.”
 
 Theo was quiet.
 
