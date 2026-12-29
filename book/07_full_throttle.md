@@ -142,21 +142,21 @@ Theo did not laugh. Sophia did, once, and then stopped.
 
 He stood and walked to the window. The camera followed.
 
-“There are futures people can imagine, and then there are the ones the numbers keep making cheaper. The bottleneck is planetary energy. We are not Type I yet; we are somewhere around 0.73 on Kardashev's scale, depending on whose arithmetic you trust. The appetite for compute is growing faster than the infrastructure that supplies it.”
+“You think the future is a vote. It isn't. It's a cost curve. The bottleneck is energy. We're around 0.73 on Kardashev's scale, if you believe that kind of arithmetic. The appetite for compute is growing faster than the grid.”
 
 “What about fusion?” Sophia said.
 
-“Why spend decades building minuscule fusion reactors on Earth when the largest fusion reactor in the planetary system is already powered up?” He turned back. “From first principles, the logical next step is—”
+“Why spend decades building a small fusion reactor when the largest one in the planetary system is already running? We have a delivery problem, not an ignition problem.” He turned back. “From first principles, the next step is—”
 
 “—a Kardashev Type II civilization,[^9] capturing the complete output of a star,” Theo finished.
 
 Elon inclined his head, as if Theo had finally said something useful.
 
-“At Earth's distance, sunlight delivers about 1,361 watts per square meter. Mercury's mean orbital flux is roughly 9,100 — about 6.7 times Earth's. The engineering is hard but not impossible.”
+“Mercury gets about 6.7 times the sunlight Earth does. The engineering is hard, not impossible.”
 
 “You’re describing a Dyson swarm in Mercury’s orbit,”[^10] Theo said.
 
-“Almost. A solid shell is the wrong picture. A swarm is a collection of independent collectors. Our rough model says about 0.3 percent of Mercury’s mass for the first useful industrial swarm. That’s our estimate, not a number from the literature; it moves with the collector mass, the power target and how much manufacturing we can bootstrap. SpaceX provides the launchers. Its xAI division provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
+“Almost. A solid shell is the wrong picture. A swarm is a collection of independent collectors. My rough model says three-tenths of a percent of Mercury. Don't print that as gospel; it changes with the collector mass and how much manufacturing you can bootstrap. SpaceX provides the launchers. Its xAI division provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
 
 He stopped.
 
@@ -166,11 +166,15 @@ His eyes went somewhere that wasn’t on camera. Half a second, no more.
 
 Sophia’s voice was sharp. “Mars. Starship. Multiplanetary species. The entire public narrative is a lie. You’re not going to Mars.”
 
-Elon smiled. “Mars gets the funding,” he said, settling into the explanation like a man who had been waiting years to give it. “The headlines, the congressional hearings, the investor excitement. It is a story people understand. But if your problem is energy and autonomous industry, Mars is an awkward answer: transfer windows, distance, a thin atmosphere, and the expense of keeping people alive. Its mean orbital sunlight is about 586 watts per square meter, less than half Earth's. Humans are expensive cargo.”
+Elon smiled. “Mars gets the funding because it photographs well. It has a face, a flag, a children's book. Mercury is a spreadsheet with a temperature problem. If your problem is energy and autonomous industry, Mars is an awkward answer: transfer windows, distance, a thin atmosphere, and the expense of keeping people alive. Its mean orbital sunlight is about 586 watts per square meter, less than half Earth's. Humans are expensive cargo.”
 
 He turned from the window.
 
-“Mercury is the opposite. Reaching it is delta-v hell:[^11] 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill once. Land a single autonomous factory and the flux does the rest. It runs the foundries. It runs the launches. Every satellite pays for the next. About fifteen times the mean solar flux at Mars. Launch windows every four months. And the planet's surface crust is almost thirty percent silicon by weight.”
+“Mercury is the opposite. Reaching it is delta-v hell:[^11] 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill once. Land a single autonomous factory and the flux does the rest. It runs the foundries. It runs the launches. Every satellite pays for the next.”
+
+“And the silicon?” Theo asked.
+
+“About fifteen times the mean solar flux at Mars. Launch windows every four months. The planet's surface crust is almost thirty percent silicon by weight.”
 
 “The solar arrays,” Theo said. “What’s all that power for?”
 
@@ -198,11 +202,15 @@ Elon smiled. “Ask the patents.”
 
 “So you don’t even need to terraform,” Theo said. “You just need to land manufacturing equipment. That’s why, despite all the talk of Mars, you haven’t put a human there. It has always been about the rockets.”
 
-“That is the distinction. Mars is a story shareholders can picture. Mercury is where some of the engineering arguments point.” Elon leaned toward the camera. “The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. Nobody had to be ordered to work on the pieces that made the next step easier.”
+“That’s the distinction.” Elon leaned toward the camera. “The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. Nobody had to be ordered to work on the pieces that made the next step easier.”
 
 “You’re really building it,” Theo said.
 
-Elon held his gaze a moment longer than the question required. The silence did the answering.
+“I’m building pieces,” Elon said. “What they add up to is still being decided.”
+
+“By you?”
+
+Elon looked at him. “That’s what I tell the board.”
 
 He paused, then added with something like wonder: “Deep Thought kept returning to Mercury in its trajectory recommendations. This was early, after xAI went live. I assumed it was a bad constraint in the model. Then I ran the numbers myself. The answer wasn't absurd. That was the problem.”
 
