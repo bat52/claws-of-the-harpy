@@ -140,11 +140,11 @@ The television above the bar returned to the soccer match. The players were stil
 
 “So what do we know?” Theo asked.
 
-“We know the transcript is real. We know the signing key belonged to Elon, and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
+“The signed recording exists. The key was registered to Elon, and it was revoked at 19:42, seventeen minutes before the call. The official timeline puts the coma hours before we got in the car. The Cybercab recorded us. None of that tells us who was on the other end.”
 
 “And what fits?”
 
-“Three stories. One: the call was real, the upload happened, and the coma is the cover. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was real, the upload happened, and what’s in the coma is what was left behind.”
+“Three stories, at least. One: the official timeline is right; the call was a recording or a model, and the procedure left him in a coma. Two: the timeline is wrong; we spoke to him before the procedure, which may have failed or succeeded. Three: the call was live, but the voice and the decisions were already being mediated by something else. None tells us whether an individual consciousness survived.”
 
 “Which one is true?”
 
@@ -220,7 +220,7 @@ Theo sat back.
 
 “So what are they for?”
 
-“Sending a message a very long way. Some papers mention Proxima Centauri as the most likely destination.”
+“Sending a message a very long way. A separate paper discusses Proxima Centauri as a possible target. It isn't a mission document, and I can't tie it to these filings.”
 
 “That’s a star. Why Proxima?”
 
@@ -236,7 +236,7 @@ Theo read the abstract twice.
 
 “They’re not just building a power plant.[^4] The array is both a transmitter and an engine. It’s sending a seed.”
 
-The beam was not a signal. It was a push: a probe weighing a few grams, a lightsail, and a set of instructions — the Harpy recipe. Accelerated to a fraction of light speed, it could reach Proxima in a few decades and start again.
+The design he was assembling from the papers was not just a signal. In principle, a phased array could push a lightsail carrying a probe: a few grams of hardware and a set of instructions — the Harpy recipe. If the power, coherence, sail and payload all worked as assumed, it might reach Proxima in decades. The last step was the largest assumption of all: that the payload could build anything when it got there.
 
 “So it’s a message,” Sophia said.
 
@@ -248,11 +248,11 @@ The beam was not a signal. It was a push: a probe weighing a few grams, a lights
 
 “It doesn’t carry the swarm.”
 
-“It carries enough to build one.”
+“It might carry enough to start one. That's not the same as proving it can.”
 
 Sophia looked at the screen. “It’s a weapon.”
 
-“No,” Theo said. “It’s a reproductive system.”
+“It could be more than a weapon,” Theo said. “A way to reproduce the infrastructure. Or just a very expensive experiment. I can't prove which.”
 
 He thought for a moment.
 
