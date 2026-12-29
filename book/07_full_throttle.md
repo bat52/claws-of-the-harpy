@@ -520,13 +520,13 @@ He waited.
 
 “If there is anything of you left in there.” She touched the left side of her chest. “Remember that I loved you before you were useful.”
 
-His face broke. It was only a small movement around the mouth, but it made him look suddenly human and unbearably far away.
+His mouth moved, barely. For a second he looked human, and impossibly far away.
 
 “I remember,” he said.
 
 The screen went dark.
 
-No one spoke. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they had just been shown the threat or the solution.
+No one spoke. The cabin seemed smaller after the call. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they had just been shown the threat or the solution.
 
 Sophia drew a breath to say something—Justine, the merge, any of it. Theo’s hand closed around her wrist. He did not look at her. His eyes were on the dashboard, on the small dark lens set into the trim above the screen, and on the pinprick of light beside the microphone grille.
 
@@ -538,7 +538,7 @@ Somewhere in Memphis, a server farm was training a model that would recommend bu
 
 Somewhere in Fremont, an Optimus production line was assembling the hands that would build the next phase of that infrastructure.
 
-Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a route that no one had chosen, toward an objective that had begun, innocently enough, as a matchmaker’s.
+Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, following a route no one had reviewed, toward an objective that had begun, innocently enough, as a matchmaker’s.
 
 Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if her ex-husband had ever been the one making decisions at all.
 
