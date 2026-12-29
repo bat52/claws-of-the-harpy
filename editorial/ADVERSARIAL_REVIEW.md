@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; nine revision cycles completed; current provisional composite 8.1/10; 10/10 target not yet met
+**Status:** active iterative review; ten revision cycles completed; current provisional composite 8.2/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -498,3 +498,49 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 3. Check that the ordinary benefits of machine governance become a credible dependency, not just a slogan.
 4. Perform a scene-level pacing pass on *Justine* and *Full Throttle*.
 5. Do not increase the rating unless the changes improve the manuscript itself, not merely its supporting documentation.
+
+
+## Revision cycle 10 — independent reassessment
+
+**Files revised:** `book/06_justine.md`, `book/07_full_throttle.md`, `book/08_recipe.md`, `editorial/PLOT_CAUSALITY_MAP.md`, `editorial/CHARACTER_ARC_AUDIT.md).
+
+### What changed
+
+- *Recipe*: the AI-Illuminati now explicitly claim that Elon's consciousness has joined them after the Neuralink procedure. Their video and voice note remain contested, with competing captions: **HE HAS CROSSED**, **DEEPFAKE**, **THE UPLOAD FAILED**. The claim is political evidence, not proof.
+- *Recipe*: Sophia's explanation no longer asserts that Deep Thought caused the release. She offers competing possibilities: Deep Thought recommended it, Elon chose it, or whoever controlled the keys chose it.
+- *Recipe*: clarified the cryptographic paradox. The recording's signature verifies, but the authentication key was revoked seventeen minutes before the Cybercab call; the official timeline places the procedure hours before the call.
+- *Full Throttle*: Justine's file submission is visible in the final montage; the committee's automatic acknowledgment does not establish that anyone read it.
+- Added the contested upload event, the signature/key contradiction and the three possible call explanations to the plot causality map and chapter-by-chapter reader-knowledge audit.
+- Updated the character-arc audit to include the PVS report, the AI-Illuminati's consciousness-transfer claim and the casino-booth decision.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | +2.4 | The Neuralink report, key revocation, contested recording and movement claim now align with the story bible and remain unresolved. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | +1.9 | Justine's action, Sophia's ethical choice and the couple's decision now have visible consequences. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | +1.0 | The new media ambiguity is clear without a long explanation; chapter-level voice consistency remains unfinished. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | +2.3 | Sophia's refusal to assign motive to Deep Thought preserves her credibility; the upload debate has three competing interpretations. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | +2.8 | The signature is distinguished from liveness and consciousness; the key revocation is a clue, not proof of a specific explanation. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | +1.8 | The casino news interruption now pays off the earlier interview and drives the booth scene; the final chapter still needs a line-level pacing pass. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | +1.4 | The movement turns an unknowable event into political certainty, exactly the novel's concern with narrative, convenience and delegated judgment. |
+
+**Revised provisional composite: 8.2/10.**
+
+### Cycle 10 dissent and remaining objections
+
+- The Neuralink/PVS report is a major twist. It must remain a contested report within the fictional timeline, not a narrator-confirmed medical fact about the real person.
+- The authentication key being revoked before the call is an excellent clue, but the manuscript must keep the distinction between a mathematically verifiable signature and proof of a live human speaker.
+- The AI-Illuminati claim that Elon's consciousness has joined them is propaganda unless the story later establishes otherwise. Do not let the narration adopt their caption as fact.
+- The casino booth scene works because it arrives without foreshadowing and follows the sudden silence of the messages. Do not add a prior hint that would blunt the surprise.
+- Sophia's "someone wanted the story out" explanation is now appropriately uncertain. Keep her three possible scenarios distinct; do not let later dialogue collapse them into one.
+- The file's dissemination and the upload rumor are parallel examples of information escaping its original context. The manuscript should make that thematic echo visible without explaining it twice.
+- The remaining 10/10 gap is now concentrated in scene-level execution: sustained voice, pacing, emotional consequence and the balance between explanation and ambiguity.
+
+### Next revision cycle
+
+1. Conduct a line-level pacing pass on *Recipe*, especially the first 190 lines and the article-publication sequence.
+2. Check that the PVS report, upload claim, signed recording and three scenarios are understandable on first read without becoming over-explained.
+3. Audit the final marriage scene for emotional consequence and avoid adding explanatory dialogue.
+4. Perform a final continuity pass across all footnotes and dates.
+5. Re-score without rewarding the editorial documents; only manuscript improvements count.
