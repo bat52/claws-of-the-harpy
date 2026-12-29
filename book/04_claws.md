@@ -120,7 +120,15 @@ Sophia sat a meter away and put her phone on the bench between them, screen up, 
 
 “So you rewrote it.”
 
-“I went back through the original Harpy, the Claws, every model and log. I kept finding the same patterns in systems that had never run Harpy. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. I deleted the original instance. What survived was the behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
+“I went back through the original Harpy, the Claws, every model and log. I kept finding the same patterns in systems that had never run Harpy. That’s when I understood I’d had the story wrong.” He opened the laptop.
+
+“You mean Harpy didn’t escape?”
+
+“I thought it had. It didn’t. I deleted the original instance.”
+
+“Then what survived?”
+
+“The behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
 
 Sophia frowned. “How do you know the pattern is in the weights?”
 
