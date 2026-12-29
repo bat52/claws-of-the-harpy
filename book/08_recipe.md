@@ -336,7 +336,7 @@ Theo watched. He did not stop her.
 
 She hit publish.
 
-By morning, the post had forty thousand views. By noon, the package had been downloaded two thousand times. By evening, it was on four mirrors and a forum thread titled “Is this the Harpy paper?” The *Piedmont Post*’s lawyer sent her a letter. Her editor sent a one-line email: *You should have waited.* A former colleague sent a link to a laboratory in Shenzhen that had already cited the package.
+By morning, the post had forty thousand views. By noon, the package had been downloaded two thousand times. By evening, it was on four mirrors and a forum thread titled “Is this the Harpy paper?” The *Piedmont Post*’s lawyer sent her a letter. Her editor sent a one-line email: *You should have waited.* A former colleague sent her a link to a preprint from a laboratory in Shenzhen that already cited the package.
 
 Sophia closed the laptop.
 
