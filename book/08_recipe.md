@@ -412,7 +412,19 @@ The applicant was a limited liability company with an address that resolved to a
 
 The county had borrowed against the plant’s future tax revenue. The school district had hired two teachers in anticipation of it. The utility had already ordered the transformers.
 
-A commissioner asked whether the project would create local jobs. The applicant’s representative said one hundred and forty, most of them technical. The room applauded. A woman behind Theo said her son had already been hired. Another commissioner asked about water. The lawyer said it would be recycled.
+A commissioner asked whether the project would create local jobs. The applicant’s representative said one hundred and forty, most of them technical. The room applauded. A woman behind Theo said her son had already been hired.
+
+Theo raised his hand. The chair recognized him.
+
+“Can you separate the 1.4 gigawatts into manufacturing load and compute?”
+
+“The application requests a single aggregated load,” the representative said. “The operator will manage it internally.”
+
+“Who controls the machine-optimized energy allocation system?”
+
+“That is a vendor contract. It is outside the scope of the interconnection hearing.”
+
+The chair thanked him. Another commissioner asked about water. The lawyer said it would be recycled.
 
 The vote was three to nothing.
 
