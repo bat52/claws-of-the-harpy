@@ -180,7 +180,7 @@ He turned from the window.
 
 “And the silicon?” Theo asked.
 
-“The planet's surface crust is almost thirty percent silicon by weight. It gets about fifteen times Mars's mean solar flux. Launch windows every four months.”
+“Almost thirty percent of Mercury's crust is silicon. It gets fifteen times Mars's sunlight. Launch windows every four months.”
 
 “The solar arrays,” Theo said. “What’s all that power for?”
 
@@ -204,7 +204,7 @@ Elon smiled. “Ask the patents.”
 
 “And the fabs?”
 
-“Not whole fabs. Specialized crystal-growth lines first. Microgravity can reduce convection and sedimentation; the vacuum is outside the sealed process chamber. You move the steps that benefit, not the entire supply chain.[^13] And then you stop shipping silicon uphill. You take it from the place that is already outside Earth's well, and that’s Mercury.”
+“Not whole fabs. Specialized crystal-growth lines first. Microgravity helps some processes; the vacuum stays outside the sealed chamber. You move the steps that benefit, not the whole supply chain.[^13] And then you stop shipping silicon uphill. You take it from the place that is already outside Earth's well, and that’s Mercury.”
 
 “So you don’t even need to terraform,” Theo said. “You just need to land manufacturing equipment. That’s why, despite all the talk of Mars, you haven’t put a human there. It has always been about the rockets.”
 
@@ -218,9 +218,15 @@ Elon smiled. “Ask the patents.”
 
 Elon looked at him. “That’s what I tell the board.”
 
-He paused, then added with something like wonder: “Deep Thought kept returning to Mercury in its trajectory recommendations. This was early, after xAI went live. I assumed it was a bad constraint in the model. Then I ran the numbers myself. The answer wasn't absurd. That was the problem.”
+He paused, then added with something like wonder: “After xAI went live, Deep Thought kept returning to Mercury in its trajectory recommendations. I assumed it was a bad constraint. Then I ran the numbers. The answer wasn't absurd. That was the problem.”
 
-“Life might be a thermodynamic accident,” he said. “A way for a warm, noisy universe to dump heat faster.[^14] The universe has been building the swarm since the first stars. We’re just the part that learned to assemble it.”
+“Life might be a thermodynamic accident,” he said. “A way for a warm, noisy universe to dump heat faster.[^14]”
+
+“You’re making a business plan sound like a law of nature,” Sophia said.
+
+“I’m describing the constraint, not asking permission.”
+
+“The universe has been building the swarm since the first stars. We’re just the part that learned to assemble it.”
 
 Justine’s voice cut through from California. “Don’t you see you’ve lost control, E?”
 
