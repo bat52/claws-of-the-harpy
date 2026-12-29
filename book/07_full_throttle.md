@@ -520,7 +520,7 @@ He waited.
 
 “If there is anything of you left in there.” She touched the left side of her chest. “Remember that I loved you before you were useful.”
 
-His mouth moved, barely. For a second he looked human, and impossibly far away.
+His mouth twitched. For a second he looked human, and impossibly far away.
 
 “I remember,” he said.
 
