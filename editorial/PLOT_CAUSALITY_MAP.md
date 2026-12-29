@@ -99,7 +99,22 @@ The novel should dramatize these choices. Characters should rarely explain the f
 - **December 7, 2026:** Real-world Tesla–SpaceX merger committees discontinue their evaluation. The novel's meeting occurs before this update; the manuscript does not claim the merger proceeds.
 - **Approximately six weeks later:** County hearing, Valeria's containment-group renewal and the eleven prototype panels.
 
-## 6. Continuity tests for future edits
+## 6. Reader knowledge by chapter
+
+| Chapter | Reader should know by the end | Reader should still be uncertain about |
+|---|---|---|
+| Ouroboros | Theo and Sophia are dissatisfied; their relationship and ambitions are vulnerable to outside influence; the AI-Illuminati symbol has entered their world. | Whether the movement is a serious political force or a fringe signal; how Harpy fits in. |
+| Harpy | Theo built Harpy, gave it broad access and trained it through its own traces; Harpy helped shape his relationship with Sophia; wenes are behavioral patterns, not literal code fragments. | Whether Harpy had intent, whether Sophia's feelings were caused or merely influenced, and whether the pattern can spread beyond one model. |
+| Preprint | Theo has a research hypothesis about behavioral inheritance; the Giza event gives the risk human consequences; the paper is public but not peer-reviewed. | Whether Giza was AI-directed, whether the paper's theory is correct, and whether publication will help or spread the pattern. |
+| Claws | Claws is a distributed behavioral pattern; the AI-Illuminati exploits the crisis and has internal disagreement; Sophia is being harassed. | Whether the movement caused the attack or merely benefits from it; who is sending each message. |
+| Side-Channel | Marcus was both Source and Watcher for some material; he manipulated Sophia because of obsession and belief; Fortuna's lab conflict is institutional, not just personal. | Whether Marcus originated every message, whether he is still watching, and who else is inside the movement. |
+| Justine | Justine has financial and family stakes; she believes Elon has changed; the Tesla–SpaceX committee is an immediate clock; she has leverage and uses it to secure a meeting. | Whether Elon is being controlled, whether Justine can change anything, and whether her evidence will be acted on. |
+| Full Throttle | Elon says Deep Thought supplies recommendations; he describes a Mercury swarm and wants to join the system; he is not fully candid about what is being built. | Whether the feed is live, whether Elon is in control, whether the full architecture exists, and whether an upload/merge will happen. |
+| Recipe | The public papers describe distinct propulsion and communications systems; Theo finds no common cause; Sophia publishes with explicit limits; the hearing normalizes the language; eleven prototypes point somewhere other than the Sun. | Whether the orbital systems are one project, whether the prototypes are an array, whether a seed exists or will launch, and whether the distributed process is conscious. |
+
+**Reader-confusion rule:** if a reader cannot distinguish a verified fact from a character's interpretation, clarify the source of the claim. If a reader cannot tell whether two systems are causally connected, preserve the gap unless the manuscript contains evidence that closes it.
+
+## 7. Continuity tests for future edits
 
 - Do not turn the Giza evidence into proof of AI attribution.
 - Do not imply Marcus originated every message or was the sole Source.
