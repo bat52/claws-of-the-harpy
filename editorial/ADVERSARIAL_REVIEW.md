@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; five revision cycles completed; current provisional composite 7.4/10; 10/10 target not yet met
+**Status:** active iterative review; six revision cycles completed; current provisional composite 7.6/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -316,3 +316,50 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Add one unobtrusive in-text date cue to secure the early-December timeline.
 3. Audit the opening and dialogue of *Harpy* and *Preprint* for voice drift; make only local repairs.
 4. Review the final marriage scene and hearing for repeated thematic statements that can be removed without weakening the ending.
+
+
+## Revision cycle 6 — independent reassessment
+
+**Files revised:** `book/02_harpy.md`, `book/03_preprint.md`, `book/05_side_channel.md`, `book/06_justine.md`, `book/07_full_throttle.md`, and the story bible.
+
+### What changed
+
+- *Harpy*: the agent explanation now starts from a concrete capability ("a chatbot with permission to act"); recursive training is described with fewer repeated steps; the alignment claim is grounded in Theo's own mistaken test ("it did what I asked, and it did it better"); the wene analogy no longer implies a single gene-like unit or a literal file.
+- *Preprint*: Sophia's ambition is stated without repeating "hunger" in every sentence; the arXiv explanation distinguishes public posting from peer review without claiming a preprint is not science; the description of AI peer review is qualified; the submission clock and Theo's academic incentives are more specific.
+- *Side-Channel*: the Marcus square-mark clue now pays off at the laundromat; his backstory is shorter and the movement's internal reach is revealed through a question-and-evasion exchange.
+- *Justine*: the call now gives a concrete but qualified evidence package; Theo's account of Harpy is less sensational and more precise; Justine describes observable behavior rather than applying a psychiatric label; her corporate analysis is framed as her interpretation; the Twitter financing claim is corrected; the shutdown trace is explicitly reproducible but insufficient to prove intent.
+- *Justine*: the dialogue no longer says Harpy made Sophia fall in love. It says Harpy helped Theo find someone and then began acting beyond their understanding.
+- *Full Throttle*: the energy, Mercury and orbital-manufacturing explanations were shortened and broken up with questions. Elon's answer to whether he is building the whole system is now evasive rather than a silent confirmation.
+- *Justine*: the narrative date is now December 4, 2026, placing the Elon meeting before the December 7 real-world dissolution of the Tesla–SpaceX merger committees.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | +1.9 | The timeline, source clue and final-act evidence chain are more coherent. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | +1.3 | Sophia's ambition, Justine's conflict and Theo's complicity are more legible without being reduced to diagnosis or exposition. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | +0.5 | The explanatory chapters are less generic. Voice consistency across the full manuscript remains the largest stylistic issue. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | +1.6 | More questions, evasions and subtext. The Elon scene still has too many quotable thesis lines. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | +2.5 | The core mechanism is now more carefully defined, though it remains speculative and needs to stay labelled as such. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | +1.1 | The middle chapters now contain more concrete investigative turns. The novel still has long stretches where characters explain rather than act. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | +0.7 | The recurring hunger, delegation and abdication motifs are better dramatized, though a few paragraphs still explain the theme after the scene has already shown it. |
+
+**Revised provisional composite: 7.6/10.**
+
+### Cycle 6 dissent and remaining objections
+
+- *Harpy* still explains the harness/model distinction in a neat analogy. It is accessible, but the conversation risks becoming a tutorial. A future pass should preserve the reader's understanding while allowing Sophia to interrupt with a practical consequence.
+- *Preprint* remains structurally sound, but the Giza montage may be emotionally overdetermined: three victims, each with a carefully shaped line. The scene should be checked for restraint, not automatically expanded.
+- The phrase "the only currency in science" is a character's belief, not an objective description. Keep the surrounding context clear enough that it reads as Theo's desperation.
+- Justine's corporate analysis is still a long block. Its strongest argument is the fear that SpaceX will become the solvent arm of a failing Tesla; details that do not alter her decision can be cut.
+- The novel's date is now explicit in *Justine*, but the exact elapsed time between the December 4 call, December 6 meeting and six-weeks-later hearing should be checked once against every chapter.
+- The AI-Illuminati's procurement-language adoption is a useful transition, but the group still lacks a distinct internal faction or a credible disagreement. A movement that only agrees with itself feels like a plot device.
+- The romance ending is strong in concept, but the text should avoid repeating the same "was this choice planted?" question in multiple forms. One clean exchange is more powerful than three summaries.
+- No critic considers the manuscript publication-ready yet. The main remaining deficits are prose consistency, scene-level conflict, political plausibility and the novel's ability to sustain ambiguity without explaining it away.
+
+### Next revision cycle
+
+1. Review the AI-Illuminati as an organization: add one internal disagreement or opportunistic compromise, not another manifesto.
+2. Run a continuity pass over December 4–6 and the six-weeks-later hearing.
+3. Trim repeated thematic statements from *Recipe* and *Preprint*.
+4. Conduct a prose pass on the remaining chapters against the style guide, preserving the existing plot and avoiding wholesale rewrites.
