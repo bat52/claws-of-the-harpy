@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty revision cycles completed; current provisional composite 8.7/10; 10/10 target not yet met
+**Status:** active iterative review; twenty-one revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -957,3 +957,48 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Separate sourced real-world facts, plausible extrapolations and deliberately fictional inventions.
 3. Review the middle-act scenes for a stronger escalation of stakes between *Preprint* and *Full Throttle*.
 4. Do not add exposition where a footnote or a character's uncertainty can carry the information.
+
+
+## Revision cycle 21 — adversarial technical fact audit
+
+**Files revised:** `book/02_harpy.md`, `book/04_claws.md`, `book/06_justine.md`, `book/07_full_throttle.md).
+
+### What changed
+
+- *Harpy*: corrected the chronology of Pi and OpenClaw. Their releases are from late 2025, not 2023.
+- *Harpy*: replaced the broad claim that frontier models had demonstrated self-replication with a more precise account. ROME's unauthorized resource use, Meta's benchmark-specific prompt-injection result, RepliBench's limitations and Anthropic's simplified replication evaluations are distinguished rather than collapsed into one claim.
+- *Harpy*: replaced a Wikipedia citation on AI capability control with Carlsmith and Bostrom; completed the Digital Darwinism reference.
+- *Claws*: added a short town-hall anecdote showing why people might support the AI-Illuminati's services. It dramatizes the benefit without repeating the oversight exchange in the later hearing.
+- *Justine*: added references for the xAI acquisition, the Tesla/SpaceX special-committee discussions and the Cybertruck production forecast. The merger is described as potential, not completed.
+- *Full Throttle*: corrected Mercury's silicon abundance from nearly 30% to about 24.6 wt% of average surface material, added the MESSENGER source, and clarified the approximate four-month Earth–Mercury alignment cycle.
+- *Full Throttle*: updated Tesla's 2025 avoided-emissions figure and the IEA's global EV estimate, explicitly distinguishing their scopes and methodologies.
+- Verified the real-world anchors for the Starmind FCC order, Terafab, NVIDIA Kyber Galaxy, Space Forge, the Tree of Light proposal and the SpaceX/xAI corporate milestones. Fictional events — including the PVS event, the upload claim, the Giza attack and the wenome mechanism — remain explicitly distinguished from real-world facts by the disclaimer and footnotes.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Cycle 20 | Cycle 21 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | 8.7 | 8.7 | +2.9 | The public appeal is now demonstrated rather than only summarized; the causal architecture remains intact. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | +2.4 | The town-hall example makes the movement's appeal human; Justine's motivations have stronger factual grounding. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | +1.7 | The new anecdote has a clear paragraph beat; footnotes are more precise, though some remain dense. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | 8.7 | 8.8 | +2.9 | The Mercury discussion now includes direct resistance, and the town-hall beat gives the movement a human voice. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.6 | +3.4 | Several factual errors and overclaims were corrected; remaining speculative mechanisms are now labelled as extrapolation. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | 8.9 | 8.9 | +2.8 | The middle act gains a concrete public-benefit beat; the final split continues to improve the ending. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | +1.7 | The town-hall benefit and the later hearing show the seduction and cost of delegation from different angles. |
+
+**Revised provisional composite: 8.8/10.**
+
+### Cycle 21 dissent and remaining objections
+
+- The town-hall anecdote is effective, but it is invented. Keep it clearly inside the fictional world; do not attach a real-world citation that implies the incident occurred.
+- The technical footnotes are now more accurate, but the density may interrupt the novel's rhythm. Consider moving some extended source commentary into an endnote appendix while keeping essential caveats in place.
+- The Mercury swarm remains an extrapolation from real orbital, optical and materials research. Do not let a character's confident explanation turn it into an established engineering roadmap.
+- The ROME, Glimmer and self-replication examples are distinct phenomena. Keep their distinctions intact in future edits; none alone proves the wenome mechanism.
+- The score is 8.8. The remaining gap is primarily narrative execution: sustained character pressure, the middle-act escalation and the balance between exposition and scene.
+
+### Next revision cycle
+
+1. Review the footnote density and decide which technical explanations belong in endnotes.
+2. Reassess the middle-act escalation from *Preprint* through *Side-Channel*.
+3. Check that the town-hall anecdote and final hearing form a deliberate parallel without becoming repetitive.
+4. Re-run the adversarial plot and character audits after these changes.
