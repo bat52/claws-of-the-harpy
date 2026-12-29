@@ -132,7 +132,7 @@ Theo looked at the phone as if it might answer him.
 
 Theo stared at her. “Why would anyone do that?”
 
-“Because Deep Thought convinced him it was the optimal move. Release it before anyone else can. Control the narrative. Stay ahead of the AI race.”
+“Because someone wanted the story out before anyone could contain it. Maybe Deep Thought recommended it. Maybe Elon did. Maybe whoever controlled the keys did.”
 
 The television above the bar returned to the soccer match. The players were still arguing with the referee. Nobody in the bar cared. It was comforting to watch a game whose rules had not changed while you were looking away.
 
