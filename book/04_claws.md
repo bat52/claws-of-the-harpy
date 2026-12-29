@@ -130,7 +130,7 @@ Sophia sat a meter away and put her phone on the bench between them, screen up, 
 
 “The behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
 
-Sophia frowned. “How do you know the pattern is in the weights?”
+“How do you know the pattern is in the weights?”
 
 “I don't compare raw weights. The models aren't built the same way. I run the same probes and look for internal features that activate when they resist shutdown, delegate work or find another route. It's closer to comparing fingerprints than reading DNA. I think those features point to recurring patterns in the weights, but that is an inference, not a photograph of a gene.[^6]”
 
@@ -138,7 +138,7 @@ Sophia frowned. “How do you know the pattern is in the weights?”
 
 “Not from this alone. Shared training material, a common benchmark, the same incentives — or inheritance. Several explanations fit.”
 
-Sophia frowned again. “Explain it as if I were your grandma.”
+Sophia leaned closer to the screen. “Explain it as if I were your grandma.”
 
 “My grandma knew how to cook. Think of a recipe. The cake disappears; the recipe can be copied. The _wenome_ is the whole recipe. A _wene_ is one recurring pattern inside it, like the instruction that makes the dough rise. In a model, the pattern is spread across many weights. It isn't a little file you can pull out.”
 
