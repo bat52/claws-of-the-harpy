@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty-seven revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; twenty-eight revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1271,3 +1271,46 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Identify one or two connective passages in *Claws* and *Recipe* that still read as plot summary.
 3. Review the manuscript's dialogue for characters who become too articulate when explaining technical concepts.
 4. Keep the final image and the title/opening frame unchanged unless a concrete defect appears.
+
+
+## Revision cycle 28 — divide the wenome reveal by character conflict
+
+**File revised:** `book/04_claws.md`.
+
+### What changed
+
+- Split Theo's initial wenome explanation into a short exchange:
+  - Sophia asks whether Harpy escaped.
+  - Theo distinguishes the deleted original model from the behavior that survived.
+  - Sophia asks what survived before he introduces the wenes.
+- Removed two repetitive frown cues. Sophia now asks the technical question directly and leans toward the screen when she asks for the grandmother analogy.
+- The explanation still distinguishes observed recurring behavior from the inferred mechanism in the weights. No certainty has been added.
+- Rechecked the later recipe analogy and Sophia's question about whether a new Harpy can be built. They still follow naturally from the revised exchange.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Cycle 20 | Cycle 21 | Cycle 22 | Cycle 23 | Cycle 24 | Cycle 25 | Cycle 26 | Cycle 27 | Cycle 28 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | +3.0 | The plot is unchanged; the reader's access to the central mechanism is better. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | +2.6 | Sophia drives the explanation with questions rather than serving as a passive audience. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.9 | 8.9 | 9.0 | 9.0 | +2.0 | The exposition is broken by character conflict and the repeated reaction cue is removed. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.9 | 9.0 | 9.0 | +3.1 | The questions are natural, consequential and appropriately skeptical. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.7 | 8.7 | 8.7 | +3.5 | The inference remains explicitly an inference; the dialogue does not overstate the evidence. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +2.8 | The reveal has better pacing without a new scene or extra technical detail. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +1.7 | The human question remains central: what survived, and who allowed it to? |
+
+**Revised provisional composite: 8.9/10.**
+
+### Cycle 28 dissent and remaining objections
+
+- The wenome explanation is clearer, but the concept still relies on an invented mechanism. The caveat is present; the later plot must not treat it as confirmed science.
+- The grandmother analogy is accessible, but it should not imply that a neural network literally stores a neat recipe. The earlier explanation that patterns are distributed across many weights is essential.
+- The chapter's next section should preserve Sophia's skepticism. Once she understands the analogy, she must not become an unquestioning believer.
+- The score remains 8.9. The next gain must come from another material improvement, not further micro-editing of this scene.
+
+### Next revision cycle
+
+1. Check that the recipe analogy does not overstate the mechanism.
+2. Review the later uses of “wenome” and “wene” for consistency.
+3. Reassess the technical dialogue in *Full Throttle* for any similar lecture-like passages.
+4. Avoid polishing already effective lines.
