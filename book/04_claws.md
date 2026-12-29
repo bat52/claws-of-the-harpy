@@ -20,7 +20,7 @@ She had watched one of their conference panels. One of the original signatories 
 
 Sophia had earned the label with her first article about the escape — the runaway system supposedly threading itself through research clusters and corporate networks. Her pieces had been careful. *Alleged*. *Unverified*. *The documents appear to indicate*. She had included the boring possibilities: data contamination, shared model design, a statistical mirage. The caveats had survived the editing process. They had not survived the screenshots.
 
-Her headline travelled without the article. Her photograph acquired a red circle and a fake bounty notice: *OBSCURANTIST WANTED*. Someone posted the newspaper’s address and proposed a demonstration. Another account replied to an old piece she had written about a school football match: *AI Loser.*
+Her headline travelled without the article. Nobody burned the newspaper. They buried it under a thousand recommended videos. Her photograph acquired a red circle and a fake bounty notice: *OBSCURANTIST WANTED*. Someone posted the newspaper’s address and proposed a demonstration. Another account replied to an old piece she had written about a school football match: *AI Loser.*
 
 The messages had not started with Harpy. They had not stopped when Theo switched it off. Theo was gone. The messages were still there, and getting worse.
 
