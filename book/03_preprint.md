@@ -2,7 +2,7 @@
 
 > - Muse, “We Are Fucking Fucked”
 
-The fantasy arrived while she was waiting to fall asleep. They always arrived in this thin gap while reality slowly faded into unconsciousness. _Lucid Dreaming_.
+The fantasy came in the thin gap between waking and sleep. Lucid dreaming, she thought.
 
 > It started with the call. Her editor’s voice, wrong in a way she could never describe — faster, younger, a man who had been bored with her for two years suddenly not bored at all. Sophia. We need to talk. Not on the phone. Come in.
 
@@ -28,11 +28,11 @@ Then she finally allowed herself to sleep on it.
 
 ---
 
-A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, whether correct or not, whether published or not. No editor has accepted it; no reviewer has read it. The claims have not yet been tested through peer review[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
+A _preprint_ is a research paper posted publicly before peer review. Nobody has agreed that it is true. The archive gives it an identifier and a version number; anyone can cite it, whether or not a journal ever accepts it. Moderators check that it belongs there, not that it is correct. The abstract carries a warning that nobody remembers.[^1]
 
 In AI research, peer review was no longer the only event that mattered. The state of the art moved too fast; the compute required to reproduce a result was often out of reach. The theory behind an empirical result sometimes came later. Reviews still happened, conferences still handed out acceptance notifications, and journals still printed their carefully typeset conclusions. But by the time a journal version appeared, the field might already have moved on. The preprint was where a result first became visible. Peer review was where some of the work was eventually tested and certified, sometimes long after others had started using it.
 
-For Theo, the timestamp and the name on the paper were the only things no committee could quietly reclaim. The only currency in science.
+For Theo, the timestamp and the name on the paper were the only things no committee could quietly reclaim. The only currency he still trusted in science.
 
 ---
 
