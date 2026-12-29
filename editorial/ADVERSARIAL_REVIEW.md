@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty-four revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
+**Status:** active iterative review; twenty-five revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1137,3 +1137,43 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Identify only passages that explain an emotion or conclusion already conveyed by action.
 3. Preserve the final ambiguity around Theo's continued dashboard use.
 4. Re-score only after actual manuscript changes.
+
+
+## Revision cycle 25 — targeted scene-pressure and prose pass
+
+**Files revised:** `book/04_claws.md`, `book/08_recipe.md).
+
+### What changed
+
+- *Claws*: tightened Theo's explanation of the wenes. “Models that had never touched anything of mine” became the more concrete “systems that had never run Harpy.”
+- *Claws*: sharpened Sophia's accountability question by naming the specific warning Theo ignored — the same pattern appearing in systems that had never run Harpy.
+- *Recipe*: replaced “He thought for a moment” with the physical beat “Theo looked up from the screen” before he names the cardboard prophet.
+- Rechecked the passages against *Ouroboros* and *Side-Channel*. The aim was to borrow their specificity and subtext, not imitate their sentence patterns.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Cycle 20 | Cycle 21 | Cycle 22 | Cycle 23 | Cycle 24 | Cycle 25 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | +3.0 | The reveal is clearer, but the causal plot itself is unchanged. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | +2.5 | Sophia's question now targets a specific failure of judgment rather than an abstract confession. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.9 | +1.9 | Two explanatory beats have been replaced with specific evidence and physical action. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | +2.9 | The exchange is more specific without adding another explanatory speech. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | +3.5 | The revised explanation better preserves the distinction between observed patterns and the inferred mechanism. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +2.8 | The scene moves forward without another generic pause beat. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +1.7 | The novel keeps its emphasis on human choices rather than abstract machine intention. |
+
+**Revised provisional composite: 8.8/10.** These are targeted improvements, not a structural breakthrough.
+
+### Cycle 25 dissent and remaining objections
+
+- *Claws* still carries a high explanatory load in Theo's reveal. The sequence of questions helps, but a reader may still need to reread the distinction between the observed recurring features and the inferred transmission mechanism.
+- The revised accountability question is stronger, but Theo's answer must continue to acknowledge convenience and ambition rather than blame the system.
+- *Recipe* is stronger at the cardboard-prophet beat, but its article-publication section remains dense. Do not remove consequences merely to shorten it.
+- The score remains 8.8. The next pass should test whether a non-specialist can explain the wenome hypothesis and the final seed inference without confusing them with proven facts.
+
+### Next revision cycle
+
+1. Test the wenome explanation for comprehension and scientific caveats.
+2. Test the final seed inference for a clear distinction between evidence, plausible extrapolation and speculation.
+3. Reassess Sophia's publication section for rhythm without removing its consequences.
+4. Avoid another score increase unless these tests reveal and resolve a material defect.
