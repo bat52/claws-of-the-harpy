@@ -6,7 +6,7 @@ The paper had been online for less than a day. The harassment had been going on 
 
 By the time the AI-lluminati came for her, Sophia had stopped calling them a cult.
 
-Cult was a comforting word. It suggested a small room, a leader with bad hair, a scripture, and a collection plate. The AI-lluminati had podcasts, venture capital, encrypted channels and flags in their profile pictures. They called themselves the first political movement native to the age of machine intelligence. Their motto was **Astra Illuminata** — Latin, apparently, and also an acronym for AI if you were the sort of person who enjoyed explaining jokes.
+Cult was a comforting word. It suggested a small room, a leader with bad hair, a scripture, and a collection plate. The AI-lluminati had podcasts, venture capital, encrypted channels and flags in their profile pictures. They called themselves the first political movement native to the age of machine intelligence. The name had started as an insult from a tech columnist; the movement had put it on its conference lanyards anyway. Their motto was **Astra Illuminata** — Latin, apparently, and also an acronym for AI if you were the sort of person who enjoyed explaining jokes.
 
 They had a PAC, a publishing imprint, a conference with a waiting list, and a manifesto. AI-mediated government. Machine-optimized energy allocation. Cognitive augmentation on demand. Permanent machine oversight of strategic weapons. Autonomous orbital infrastructure. The opinion pages were still debating whether they were extremists or technological realists. The opinion pages were always a little late.
 
