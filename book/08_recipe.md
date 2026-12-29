@@ -314,7 +314,7 @@ Then she opened the folder of documents. The shutdown trace. The citation map. T
 
 Her hand hovered over the attach button.
 
-The package was the only thing that let readers inspect the material for themselves. It did not settle the claims.
+The package was the only thing that let readers inspect the material for themselves. It did not settle the claims. The files would outlive the caveats attached to them.
 
 It was also the only thing that made the behavior easier to reproduce.
 
