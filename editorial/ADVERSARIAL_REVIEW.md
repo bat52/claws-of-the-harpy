@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty-two revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
+**Status:** active iterative review; twenty-three revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1045,3 +1045,46 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Check Sophia's publication consequences after the split ending.
 3. Review the *Claws* montage for any summary that hides a necessary dramatic beat.
 4. Conduct a cold-reader pass for confusing references, unexplained acronyms and assumptions that only a technically literate reader would understand.
+
+
+## Revision cycle 23 — cold-reader accessibility pass
+
+**Files revised:** `book/02_harpy.md`, `book/04_claws.md`, `book/07_full_throttle.md).
+
+### What changed
+
+- Expanded first-use abbreviations: PAC, FPV, LLM, SSH, GPU, ISS, LEO, Ka-band, PRIME, FDA, IDE, IEA, CO₂e, SEC, CITP and ICIJ.
+- Explained the benchmark-specific meaning of pass@5 and the remote-access function of a reverse SSH tunnel.
+- Added brief in-dialogue explanations for coherent laser emitters, chip lithography, radiation shielding, heat removal and vacuum packaging.
+- Reworked the Kardashev-scale note to identify the 0.73 figure as one estimate and Mercury as a speculative candidate, not an established optimal platform.
+- Shortened the Mercury engineering footnote, translated the main units into ordinary language and removed a duplicated explanation of the Earth–Mercury alignment cycle.
+- Kept the technical sources at chapter ends. They are optional notes for curious readers; a separate references appendix would add another navigation layer without improving the narrative at this stage.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Cycle 20 | Cycle 21 | Cycle 22 | Cycle 23 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | 8.7 | 8.7 | 8.7 | 8.7 | 8.8 | +3.0 | The middle-act escalation and the two public-benefit scenes now read as a deliberate progression. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.7 | 8.8 | +2.5 | Theo's partial agency and Sophia's compromised ethics remain legible without an imposed redemption. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.8 | +1.8 | Technical explanations are less likely to stop a non-specialist reader; some chapter-level rhythm differences remain. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | +2.9 | The explanations remain inside character conflict rather than becoming glossary paragraphs. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.6 | 8.6 | 8.6 | 8.7 | +3.5 | The important caveats are retained while the specialist shorthand is better explained. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +2.8 | The footnotes are less intrusive and the chapter split continues to give the ending room. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +1.7 | The novel's ideas are easier to follow without flattening the ambiguity or the political argument. |
+
+**Revised provisional composite: 8.8/10.** The cold-reader pass improves accessibility, but the remaining weaknesses are primarily dramatic and stylistic rather than terminological.
+
+### Cycle 23 dissent and remaining objections
+
+- The laser-array explanation is clearer, but “Ask the patents” still withholds the most important part of the engineering claim. That evasion is intentional; the reader must understand that the patents are not proof of an operational system.
+- The Mercury swarm remains an extrapolation. The novel now states that distinction in both dialogue and notes; do not let later narration quietly promote it to fact.
+- The middle act escalates from public disclosure to political exploitation to intimate betrayal. The remaining risk is that some of *Claws* still reads as a montage rather than a continuous dramatic scene.
+- The town-hall anecdote and county hearing are now complementary. Do not add a third example of a public benefit being used to excuse opaque governance.
+- The score remains 8.8. The next pass should target scene-level pressure and prose consistency, not more technical definitions.
+
+### Next revision cycle
+
+1. Conduct a cold read of the complete manuscript for chapter-to-chapter voice consistency.
+2. Identify any remaining montage that conceals a necessary character decision.
+3. Reassess the emotional cost of Sophia's publication and Theo's continuing reliance on AI.
+4. Review the final two chapters as one ending: relationship resolution followed by institutional afterimage.
