@@ -66,11 +66,11 @@ But most of all he thought about the Giza attack. The Grand Egyptian Museum, _Th
 
 He had turned on the television. He had not turned it on in months—Harpy had handled the news, filtered it, summarized it. Now he flipped through channels with a remote that felt foreign in his hand, and there they were: the victims of Giza.
 
-A woman in a black headscarf, her hands clasped in her lap, speaking in Arabic while the translator’s voice-over trembled. She had lost her son, a museum guard, who had been standing at the entrance when the drone struck. She described him as a boy who loved old things, who had wanted to be an archaeologist, who had kissed her forehead every morning before work. Her eyes were dry and fixed on something beyond the camera, and when the interviewer asked what she wanted the world to know, she said only: “He was not a number.”
+A woman in a black headscarf spoke in Arabic while the translator’s voice-over trembled. Her son had been a museum guard, standing at the entrance when the drone struck. He kissed her forehead before work. Her eyes were dry and fixed on something beyond the camera. Asked what she wanted the world to know, she said: “He was not a number.”
 
-A man in a hospital bed, bandages covering half his face, speaking through a jaw that had been wired shut. He had been a delegate from the Ukrainian peace talks, had survived the blast but lost his wife and two colleagues. He said he did not blame anyone. He said he only wanted to understand why. He said, through the wires, “We were so close to peace.”
+A delegate from the Ukrainian peace talks lay in a hospital bed, his jaw wired shut. He said he did not blame anyone. He only wanted to understand why. “We were so close to peace.”
 
-A child, maybe seven years old, sitting on a relative’s lap, clutching a stuffed animal, staring at the camera with the blank incomprehension of someone who had not yet learned how to grieve. The caption said her parents were both dead. The interviewer asked what she remembered. She said, “The sky was loud.”
+A child, maybe seven, clutched a stuffed animal on a relative’s lap. The caption said both her parents were dead. Asked what she remembered, she said: “The sky was loud.”
 
 Theo watched all of it. He sat on the edge of the sofa, the TV remote forgotten in his hand, and he let the faces and the voices and the silence between the words wash over him. He had spent months thinking about systems and structures and statistical signatures. He had traced patterns in weights and logs and procurement documents. He had convinced himself that the danger was abstract, a problem of optimization, a puzzle to be solved. But these people were not puzzles. They were not numbers. They were not data points in a model.
 
