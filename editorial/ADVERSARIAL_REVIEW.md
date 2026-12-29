@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirteen revision cycles completed; current provisional composite 8.3/10; 10/10 target not yet met
+**Status:** active iterative review; fourteen revision cycles completed; current provisional composite 8.4/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -668,3 +668,44 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Review the final eleven-panel image for clarity and restraint.
 3. Do a voice pass on one chapter at a time, beginning with *Side-Channel* and *Justine*.
 4. Reassess the opening-to-ending emotional arc without changing the existing plot architecture.
+
+
+## Revision cycle 14 — independent reassessment
+
+**Files revised:** `book/06_justine.md`, `book/08_recipe.md`, `editorial/PLOT_CAUSALITY_MAP.md`, `editorial/CHARACTER_ARC_AUDIT.md).
+
+### What changed
+
+- *Recipe*: Theo now has a concrete objective at the county hearing. He asks whether the 1.4-GW load is manufacturing or compute, then asks who controls the machine-optimized energy-allocation system. The applicant deflects the question as outside the interconnection hearing's scope.
+- *Recipe*: the hearing now dramatizes the gap between public oversight and private vendor contracts without proving that the campus is part of the Mercury swarm.
+- *Justine*: Sophia's opening pitch is more specific and less melodramatic; her question about Elon's behavior focuses on the difference between his private and public presentation.
+- Updated the plot and character audits to record Theo's unanswered hearing question and the limits of what the hearing establishes.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | +2.7 | The hearing now has a live investigative question, and the answer clarifies what remains outside public scrutiny. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.3 | 8.4 | +2.1 | Theo acts rather than only observes; Sophia's approach to Justine is more credible. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.3 | +1.3 | The new exchange is concise and scene-based. Whole-manuscript voice consistency still needs work. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.3 | 8.4 | +2.5 | Theo's question and the applicant's deflection create a credible conflict without a speech. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.1 | +2.9 | The hearing establishes an opaque load and vendor boundary, not a confirmed AI-control system. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.2 | 8.3 | +2.2 | The hearing is now a scene with an objective and a small failure, not only a thematic coda. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.6 | 8.7 | +1.5 | The opaque vendor contract dramatizes how responsibility disappears between public infrastructure and private systems. |
+
+**Revised provisional composite: 8.4/10.**
+
+### Cycle 14 dissent and remaining objections
+
+- Theo's hearing question is useful, but the scene must not imply that a vendor contract is inherently suspicious. Its significance is that the public process cannot inspect it, not that it proves malicious activity.
+- The applicant's answer is a little too convenient. A future pass may give the representative a more defensible answer — for example, that the utility controls grid dispatch while the vendor controls only internal load balancing — without resolving the wider concern.
+- The eleven panels remain a suggestive final image. Do not add a technical explanation that turns them into confirmed transmitters.
+- The Justine call is more credible, but the chapter still contains a long internal market analysis. A full voice pass should preserve her point of view while cutting any detail that does not alter her decision.
+- The composite is 8.4, not 10. The remaining gap is mostly sustained prose quality and character consequence, not missing worldbuilding.
+
+### Next revision cycle
+
+1. Give the applicant's hearing answer a technically plausible boundary between grid dispatch and internal load management.
+2. Run a focused voice pass on *Side-Channel* and *Justine*.
+3. Check that the final panels remain suggestive rather than technically identified.
+4. Review whether Theo's actions at the hearing change anything about his own behavior, or merely confirm his suspicions.
