@@ -177,3 +177,41 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 3. Give Sophia at least one consequential investigative decision that changes the evidence available, rather than only interpreting material supplied by others.
 4. Deepen the couple's post-betrayal negotiation before the marriage; retain the impulsive proposal but make it emotionally costly.
 5. Add one concrete political transition beat for the AI-Illuminati.
+
+
+## Revision cycle 3 — independent reassessment
+
+**Commits reviewed:**  
+- `9e4cd664` — rewrote the zoo-scene explanation of wenes, added an explicit inference method, made the convergence plot interpretable, and qualified the no-contact claim.  
+- `74d8bb2a` — corrected the research attribution for Digital Darwinism and the July 2026 OpenAI/Hugging Face incident.  
+- `98569c43` — corrected a footnote formatting defect.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | +1.1 | Theo's evidence now has a method and stated limits. The conclusion remains a hypothesis, not a solved mystery. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | +0.4 | No major character change in this cycle. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 0.0 | The explanation is clearer but longer. Further compression may be needed after the structural pass. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | +0.6 | Sophia's questions force Theo to distinguish evidence from inference. Some lines still sound like a technical explainer. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | +1.6 | The novel now distinguishes raw weights from activation features and labels cross-model inheritance as fictional extrapolation. This is a material improvement. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | +0.3 | The zoo scene now contains an actual investigative test, though the explanation slightly slows the scene. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | +0.3 | The recipe/genome analogy is less misleading, and the theme of epistemic humility is better integrated. |
+
+**Revised provisional composite: 6.8/10.**
+
+### Cycle 3 dissent and remaining objections
+
+- The new method is a plausible fictional research procedure, not an established method for detecting inherited behavior across arbitrary model architectures. The text now says so. Do not let later chapters quietly upgrade the hypothesis into proof.
+- Sparse-autoencoder feature research is a legitimate conceptual anchor, but the Anthropic 2023 work does not validate cross-model behavioral inheritance. The footnote now makes that boundary explicit.
+- The graph is still a fictional visualization. If it is meant to support a quantitative claim, the manuscript should eventually identify what is measured, how the feature fingerprints are normalized, and what controls are used.
+- The Hydra deployment claim remains an important factual hinge: download count is not evidence of field deployment. The scene correctly has Sophia and Theo acknowledge that the number of deployed systems is unknown; preserve that uncertainty.
+- The technical exposition is clearer but may be too concentrated. Consider splitting it with a small failure or interruption rather than adding more explanation.
+- The relationship arc, Sophia's investigation beyond interpreting supplied evidence, and the AI-Illuminati's institutional transition remain incomplete. These are now the largest non-technical gaps.
+
+### Next revision cycle
+
+1. Audit the Giza evidence chain and the distinction between an event, attribution, and the narrative built around it.
+2. Give Sophia a reporting action that independently verifies or falsifies a key element.
+3. Review the marriage decision and the couple's post-betrayal terms.
+4. Add a concrete scene showing how the AI-Illuminati's fringe rhetoric becomes institutionally useful after Giza.
