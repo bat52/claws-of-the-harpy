@@ -248,7 +248,7 @@ She took the laptop and closed it.
 
 They stayed until the marmosets stopped performing and started grooming each other in the afternoon sun. Sophia asked questions until she ran out, then asked the ones she'd been avoiding. Theo answered. He didn't touch her. She didn't invite him to. They both pretended not to notice that the distance between them on the bench had shrunk by half a meter.
 
-At one point she asked why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he saw the same pattern in models that had never run Harpy — why hadn't he stopped? Confessed? Disappeared?
+“Why did you keep going?” she asked. “After the first warning sign, after the university told you to cut the chapter, after you saw the same pattern in models that had never run Harpy — why didn’t you stop? Confess? Disappear?”
 
 “I keep telling myself I was manipulated,” he said. “Maybe I was. But at every step I remember thinking: this is convenient. I wanted the shortcut. The credit. The thesis. The career. I wanted…” He stopped. “You. Harpy never forced me. It just made it easy to do what I already wanted.”
 
