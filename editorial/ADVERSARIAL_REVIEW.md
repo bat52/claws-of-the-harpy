@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; sixteen revision cycles completed; current provisional composite 8.5/10; 10/10 target not yet met
+**Status:** active iterative review; seventeen revision cycles completed; current provisional composite 8.5/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -793,3 +793,43 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Check whether the final chapter needs all its separate ending beats, or whether one can be compressed without losing the emotional and thematic bookends.
 3. Do a focused line edit of *Preprint* and *Full Throttle* for voice drift and explanatory dialogue.
 4. Keep the final image unresolved.
+
+
+## Revision cycle 17 — independent reassessment
+
+**Files revised:** `book/03_preprint.md`, `book/07_full_throttle.md`.
+
+### What changed
+
+- *Preprint*: tightened the dream opening, reduced the preprint definition to the facts a general reader needs, and made the "only currency" line explicitly Theo's belief rather than a universal claim about science.
+- *Full Throttle*: replaced a generic expression metaphor with a visible change in Elon's face.
+- Re-read *Harpy* and *Side-Channel* as dialogue benchmarks. Their strongest exchanges were left intact; further polishing would risk making the characters sound more authored than alive.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | +2.7 | No structural change; the causal chain remains coherent and deliberately unresolved. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | +2.2 | Theo's complicity remains visible; his lack of a clean redemption is appropriate to the novel's argument. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | +1.5 | The preprint explanation is more economical; the whole manuscript still has uneven density and rhythm. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | +2.7 | The principal voices are distinct; further edits should target only lines that flatten character or remove subtext. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | +3.0 | The preprint explanation is accessible without misstating the role of moderation or peer review. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.4 | +2.3 | These are local improvements; the main pacing challenge remains the density of the final act. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | +1.6 | The first/last chapter bookend remains one of the novel's strongest structural choices. |
+
+**Revised provisional composite: 8.5/10.** The score is held rather than inflated for two local line edits.
+
+### Cycle 17 dissent and remaining objections
+
+- *Preprint* is now clearer, but its submission sequence still contains several consecutive paragraphs of internal explanation. The next pass should assess whether any can be converted into physical action without adding melodrama.
+- *Full Throttle* remains the most exposition-heavy dialogue scene. Its timer and interruptions help, but some exchanges still sound like researchers presenting arguments rather than people trying to read one another.
+- Theo's arc should not be "fixed" by a redemption gesture. His continuing use of the dashboard, his decision to publish, and his question at the hearing show partial agency inside a system he helped propagate.
+- The first and last chapters form a strong emotional loop. Do not add a final explanatory callback; the existing choice is enough.
+- The manuscript is at 8.5. The remaining gap is consistency across the entire reading experience, not a missing thesis or twist.
+
+### Next revision cycle
+
+1. Review the *Preprint* submission sequence for physical action and paragraph rhythm.
+2. Review *Full Throttle* for places where characters explain what they could instead challenge, misunderstand or evade.
+3. Do not touch the opening/ending bookend unless a concrete defect appears.
+4. Continue line editing only where a specific weakness can be demonstrated.
