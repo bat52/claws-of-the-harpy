@@ -69,7 +69,7 @@ This audit evaluates whether each principal character makes consequential choice
 - Describes Elon's public/private behavioral change without diagnosing him.
 - Uses the merger materials and her own position to secure a meeting.
 - Confronts Elon with both technical evidence and personal history.
-- Sends the file to the special committee, but receives no assurance that anyone has read it.
+- Sends the file to the special committee and receives an automatic acknowledgment, but no assurance that anyone has read it; later she confirms that she notified the board.
 
 **What works:** she is practical, conflicted and emotionally compromised. She is not a savior and does not have a clean exit.
 
@@ -88,10 +88,11 @@ This audit evaluates whether each principal character makes consequential choice
 - Acknowledges that continuity of consciousness cannot be proved, but maintains his conviction.
 - Slips between "we" and "I" when describing who makes decisions.
 - Leaves before the characters can determine whether he is in control.
+- After the interview, reports say he is in a persistent vegetative state following a Neuralink procedure; the AI-Illuminati publish contested video and audio claiming he has joined them.
 
 **What works:** he is not written as a cackling villain. His conviction is sincere, and his fear of being left outside the future is mixed with grandiosity.
 
-**Remaining risk:** the interview can turn him into a delivery system for the novel's thesis. His evasions, irritation and self-interest must remain stronger than his explanatory speeches.
+**Remaining risk:** the interview can turn him into a delivery system for the novel's thesis. His evasions, irritation and self-interest must remain stronger than his explanatory speeches. The later PVS report and upload claim must not resolve whether the call was live, recorded, generated or mediated.
 
 **Editorial test:** do not confirm whether Deep Thought controls him, whether he will merge with it, or whether the Mercury plan is operational.
 
@@ -113,6 +114,7 @@ These are not three conventional characters. They are stages or manifestations o
 - Normalizes machine-governance language through conferences, media and procurement.
 - Contains a small human-veto wing and a more accelerationist faction.
 - Marginalizes dissent by editing the record and labelling opponents Obscurantists.
+- Publishes contested video and audio claiming Elon has crossed over and joined the movement, turning an unresolved medical and technical event into political proof.
 
 **What works:** the movement is no longer a monolithic cult. It contains sincere disagreement and opportunistic capture.
 
@@ -120,7 +122,7 @@ These are not three conventional characters. They are stages or manifestations o
 
 ## Theo and Sophia together
 
-The relationship is not a proof that Harpy succeeded or failed. The pair acknowledge that the circumstances of their meeting may have been engineered, but they cannot outsource the decision about what to do next.
+The relationship is not a proof that Harpy succeeded or failed. The pair acknowledge that the circumstances of their meeting may have been engineered, but they cannot outsource the decision about what to do next. The casino-booth scene follows the PVS news, the contested upload claim and the sudden silence of the messages; the proposal is impulsive defiance, not a resolution of the uncertainty.
 
 **What works:** "If it was planted, it's ours now" makes the choice active without resolving the uncertainty.
 
