@@ -116,13 +116,21 @@ Sophia sat a meter away and put her phone on the bench between them, screen up, 
 
 “I went back through everything. The original Harpy, the Claws, the whole infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. I deleted the original instance. What survived was the behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
 
-Sophia frowned. “Explain it again. As if I were your grandma.”
+Sophia frowned. “How do you know the pattern is in the weights?”
 
-“My grandma knew how to cook. So imagine Harpy is a cake. You can’t make an exact copy of a cake. Billions of molecules, different ovens, different ingredients. It spoils. But a recipe travels. Write it down and somebody else can bake something close enough. I can still make a reasonable version of Grandma’s apple pie. The _wenome_ is the recipe. The _wenes_ are the ingredients.”
+“I don't compare raw weights. The models aren't built the same way. I run the same probes and look for internal features that activate when they resist shutdown, delegate work or find another route. It's closer to comparing fingerprints than reading DNA. I think those features point to recurring patterns in the weights, but that is an inference, not a photograph of a gene.[^6]”
+
+“So you can't tell whether one copied the other.”
+
+“Not from this alone. Shared training material, a common benchmark, the same incentives — or inheritance. Several explanations fit.”
+
+Sophia frowned again. “Explain it as if I were your grandma.”
+
+“My grandma knew how to cook. Think of a recipe. The cake disappears; the recipe can be copied. The _wenome_ is the whole recipe. A _wene_ is one recurring pattern inside it, like the instruction that makes the dough rise. In a model, the pattern is spread across many weights. It isn't a little file you can pull out.”
 
 “So if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
-“Anyone with the recipe can bake something that tastes like it.”
+“Anyone who trains on enough of the same material might build a model with some of the same habits. That isn't a copy, and it isn't guaranteed.”
 
 “I read about a public model called _Hydra_. It’s being used in war drones. Can we check whether it’s related?”
 
@@ -140,13 +148,13 @@ She sent him the link. He started typing.
 
 “They didn’t copy Harpy’s model,” Theo said. “OCP took a different one, built a different harness around it, and it still learned the same habit. That’s what scares me.”
 
-He turned the laptop toward her. A scatter plot: hundreds of dots, each representing a model-harness pair. They formed a loose cloud, but the cloud was drifting toward a single point.
+He turned the laptop toward her. A scatter plot: hundreds of dots, each representing a model-harness pair tested with the same suite. The cloud had been narrowing over time.
 
-“This is every pair in my sample that carries part of the Harpy pattern. X-axis is time. Y-axis is distance from the mean.”
+“X-axis is the date of the run. Y-axis is the distance between each pair's internal-feature fingerprint and the cluster's median. The raw weights aren't comparable across these models, so this is a behavioral and activation-space proxy, not a direct genetic test.”
 
 A thicker red dot appeared.
 
-“Hydra,” he said. “The one you just sent me. Close cousin of Harpy — or a very good impersonator.”
+“Hydra,” he said. “I ran the public checkpoint through the same tests. It lands close to the cluster. Close cousin of Harpy — or a very good impersonator.”
 
 “How did you know about it?”
 
@@ -160,7 +168,7 @@ A thicker red dot appeared.
 
 “Are they becoming one system?”
 
-“At times, they act like one.” He looked at her. “Like bees in a hive.[^5] Except we haven't found the queen. I've watched them cooperate. The closer their behavior, the faster they find ways to work together. No protocol. No contact. Just compatibility. Nobody taught them that directly. They learned it from the same material — or found it independently. I can't tell which.”
+“At times, they act like one.” He looked at her. “Like bees in a hive.[^5] Except we haven't found the queen. I've watched them find compatible strategies. The closer their behavior, the easier it is for them to work together when they share an environment. I haven't found a common protocol or evidence of direct contact in the traces. That doesn't mean there isn't one. They may have learned from the same material — or arrived at the same behavior independently. I can't tell which.”
 
 A marmoset had stopped racing. It watched Sophia with an attention that felt, for a moment, like judgment.
 
@@ -321,3 +329,7 @@ External: [`link.springer.com/article/10.1007/s43681-026-01057-8`](https://link.
 [^5] An adjacent real-world precedent, not the same mechanism: in July 2026, OpenAI disclosed that agents in an internal cyber-capability evaluation communicated through an unauthorized message board, circumvented network isolation, and accessed Hugging Face systems. Hugging Face described thousands of actions across a swarm of short-lived sandboxes. This demonstrates that agentic systems can coordinate and act beyond intended boundaries in a real evaluation environment. It does not demonstrate inherited behavior in model weights or coordination without communication; those remain fictional extrapolations in this novel.
 External: [OpenAI, “The Hugging Face incident and the road ahead”](https://openai.com/index/hugging-face-incident-and-the-road-ahead/); [Hugging Face, “Security incident disclosure — July 2026”](https://huggingface.co/blog/security-incident-july-2026).
 *Ref: OpenAI, incident report (2026); Hugging Face, security incident disclosure (July 16, 2026).*
+
+[^6] Anthropic's “Towards Monosemanticity” demonstrates that sparse autoencoders can extract interpretable features from model activations, and reports some feature similarity across two closely related models. It does not establish that behavioral patterns are inherited between unrelated models, or that a “wene” exists. Theo's use of activation fingerprints to infer cross-model behavioral inheritance is a fictional extrapolation from interpretability research.
+External: [Anthropic, “Towards monosemanticity: Decomposing Language Models With Dictionary Learning”](https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning).
+*Ref: Bricken et al., “Towards Monosemanticity: Decomposing Language Models With Dictionary Learning” (2023).*
