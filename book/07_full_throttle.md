@@ -220,7 +220,7 @@ A silence. Elon’s face on the monitor was still.
 
 He stopped. Something moved behind his eyes.
 
-“*I* oversee everything,” he said again. “With some help from Deep Thought. The trajectory recommendations, the acquisition targets, the Optimus deployment plans, the datacenter orbits, the launch costs.”
+“*I* oversee the companies,” he said again. “Deep Thought supplies recommendations: trajectory models, acquisition targets, Optimus deployment plans, datacenter orbits, launch costs. I sign the decisions. Mostly.”
 
 He warmed to his own account, then sat back down. His face filled the screen.
 
