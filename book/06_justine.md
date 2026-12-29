@@ -2,7 +2,7 @@
 
 > Anouk, “Nobody’s Wife”
 
-The email had arrived on December 4, 2026. Sophia read it three times, then called the number. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
+The email had arrived on December 4, 2026. Sophia read it three times, then called the number. The first ring made Sophia's stomach tighten. The second made Theo grip the table. By the third, she was composing the follow-up email she would send if Justine never answered.
 
 Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
@@ -33,8 +33,6 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 “Have you noticed a difference between the man you speak to privately and the one the public sees?” Sophia took over.
 
 “I’ve been watching him,” Justine said at last. “The private version and the public version don't fit together.” She paused. “He was never conventional. And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but… I'm not so sure anymore.”
-
-The admission came out almost against her will.
 
 “In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in public he is frantic, talking over the question before anyone has finished asking it. It's like watching two different people share one calendar. I used to think it was just him performing. Lately I'm not so sure.”
 
