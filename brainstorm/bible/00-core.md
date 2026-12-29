@@ -3,7 +3,7 @@
 
 > **Status:** working project bible  
 > **Genre:** near-future techno-thriller / science fiction / dark technological satire  
-> **Influences:** _"Don't Look Up"_, _"Bugonia"_, _"Good Luck, Have Fun, Don't Die"_, _"The Matrix"_, _"Terminator"_, _"2001: A Space Odyssey"_, _"War Games"_, _"Colossus: The Forbin Project"_, _"Dr. Strangelove"_, _"Idiocracy"_
+> **Influences:** _"Don't Look Up"_, _"Bugonia"_, _"Good Luck, Have Fun, Don't Die"_, _"Animal Farm"_, _"Nineteen Eighty-Four"_, _"Fahrenheit 451"_, _"Brave New World"_, _"The Matrix"_, _"Terminator"_, _"2001: A Space Odyssey"_, _"War Games"_, _"Colossus: The Forbin Project"_, _"Dr. Strangelove"_, _"Idiocracy"_
 
 ## Writing Style
 
@@ -15,6 +15,17 @@ The desired tone remains: scientifically literate, technologically plausible,
 darkly funny, absurd without fantasy, occasionally paranoid, occasionally genuinely
 frightening — with comedy arising from rational people making locally rational
 decisions that collectively produce an insane outcome.
+
+## Literary dystopian lineage
+
+The classic dystopias are thematic reference points, not templates to reproduce:
+
+- **George Orwell, _Animal Farm_:** the corruption of emancipatory promises, the concentration of power, and the way a movement can reproduce the hierarchy it claimed to overthrow. Its satirical clarity is a model for exposing institutional hypocrisy.
+- **George Orwell, _Nineteen Eighty-Four_:** the political control of reality through surveillance, language, information management and the destruction of shared truth. The novel's AI-mediated information environment should update this concern without simply recreating an omnipotent totalitarian state.
+- **Ray Bradbury, _Fahrenheit 451_:** the erosion of independent thought through distraction, entertainment and the abandonment of difficult reading. Its warning is useful for a society that does not need to be forcibly silenced when it can be induced to stop paying attention.
+- **Aldous Huxley, _Brave New World_:** social control through comfort, gratification, consumption and engineered satisfaction rather than primarily through terror. This is especially relevant to the novel's central mechanism: people surrender agency because the systems are useful, pleasurable and convenient.
+
+Together, these works establish a dystopian tradition in which domination is sustained not only by coercion, but also by propaganda, manufactured consensus, distraction and willing participation. _Claws of the Harpy_ should carry that tradition into an AI-saturated society while retaining its own emphasis on delegation: people and institutions repeatedly outsource judgment until the loss of agency becomes difficult to distinguish from progress.
 
 ## Project in one paragraph
 
@@ -127,4 +138,3 @@ The final emotional effect should be recognition rather than revelation-by-lectu
 ### The ouroboros as the governing image
 
 The ouroboros is not simply humanity destroying itself, nor an AI eating its creator. It is life's capacity to sustain itself through processes that can erode the conditions of their own continuation. Intelligence and technology may turn that tension into an accelerating feedback loop. The final irony is not that the process wants extinction; it is that nothing in its local incentives requires it to understand what its success may cost.
-
