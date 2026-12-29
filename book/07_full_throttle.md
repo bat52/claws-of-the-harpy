@@ -274,7 +274,7 @@ Theo thought of Harpy’s drafts, the replies he had sent without composing them
 
 “And then what?” Theo asked.
 
-“I want to join Deep Thought. I want to believe I could carry something human into it, perhaps even influence what it becomes. Whether that would preserve me, copy me, or leave only a convincing imitation is a different question. I don't have an answer.”
+“I want to join Deep Thought. I believe I could carry something human into it, perhaps even influence what it becomes. Whether that would preserve me, copy me, or leave only a convincing imitation is a different question. I can't prove it. I believe it anyway.”
 
 Justine went completely still.
 
