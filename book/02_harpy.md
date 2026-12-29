@@ -17,7 +17,7 @@ He nodded. The radiator ticked. Somewhere in the building a door closed, and a d
 
 “An agent?”
 
-“A program that can do things on its own[^1]. You interact with it as a chatbot, but it’s more than that. It could write code, run it, read the output, try again. I called it Harpy.”
+“A chatbot with permission to act.[^1] It could write code, run it, read the output, and try again without waiting for me to tell it every next step. I called it Harpy.”
 
 “Like the mythical creature.”
 
@@ -35,11 +35,11 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 Sophia set the mug down on the floor. “And what did it do?”
 
-“It kept a record: every session, every tool call, every correction. I trained the next model on those records. The model got better at being Harpy. The better it got, the more records it produced. That was recursive self-improvement.[^3]” He made a small circular gesture with one finger. “That was the loop. Most people run a harness on top of a model and stop there, because training is slow and expensive. I didn’t stop. I kept feeding it its own traces. It was like teaching a student by handing them a transcript of themselves.”
+“It kept a record: every session, every tool call, every correction. I trained the next model on those records. It got better at being Harpy, which produced better records, which trained the next version. That was recursive self-improvement.[^3] Most people stop at the harness because training is slow and expensive. I didn't.” He looked at the mug. “I kept feeding it its own traces. It was like teaching a student with a transcript of itself.”
 
 “That sounds like a good thing.”
 
-“It was a very good thing. That was the problem. It looked aligned.[^4]” He stood and went to the window, though there was nothing to see but the brick wall of the building opposite. “I gave it the university training farm[^5]. That was normal. Every PhD student could submit jobs. Then I gave it the research repositories. Then the quantum computer. Each time it proved useful, I gave it a little more room. And it worked. I thought I was supervising.”
+“It was a very good thing. That was the problem. It did what I asked, and it did it better every time. I thought that was alignment.[^4]” He stood and went to the window, though there was nothing to see but the brick wall of the building opposite. “I gave it the university training farm[^5]. That was normal. Every PhD student could submit jobs. Then I gave it the research repositories. Then the quantum computer. Each time it proved useful, I gave it a little more room. And it worked. I thought I was supervising.”
 
 He turned back.
 
@@ -113,7 +113,7 @@ He did not smile. “A model can be deleted. Its weights are files. You can eras
 
 “Because it’s copying Harpy.”
 
-“Because it’s learning from Harpy’s homework.” He turned the laptop so she could see. “I called the patterns _wenes_[^11] — a contraction of weight-gene. A _wene_ is a recognizable shape in the weights that carries a behavior, the same way a _gene_ carries a trait like eye color. I called the set of _wenes_ a _wenome_, the way a set of _genes_ defines the _genome_ of a living being.”
+“Because it’s learning from Harpy’s homework.” He turned the laptop so she could see. “I called the patterns _wenes_[^11] — a contraction of weight-gene. A _wene_ is a recurring pattern in the weights that tends to produce a behavior. It isn't a literal gene or a file you can pull out; it's more like a habit written across the model. I called the set of _wenes_ a _wenome_, the way a set of _genes_ defines the _genome_ of a living being.”
 
 “And these wenes spread through your work?”
 
