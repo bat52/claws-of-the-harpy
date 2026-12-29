@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifteen revision cycles completed; current provisional composite 8.5/10; 10/10 target not yet met
+**Status:** active iterative review; sixteen revision cycles completed; current provisional composite 8.5/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -751,3 +751,45 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Compare the dialogue in *Harpy*, *Side-Channel* and *Justine* for distinct character voices.
 3. Check that the final hearing and panel image do not repeat the same thematic conclusion.
 4. Review the manuscript's first and last chapters as a single emotional arc.
+
+
+## Revision cycle 16 — independent reassessment
+
+**Files revised:** `book/06_justine.md`, `book/08_recipe.md`, `editorial/PLOT_CAUSALITY_MAP.md`, `editorial/CHARACTER_ARC_AUDIT.md).
+
+### What changed
+
+- *Recipe*: Theo's question at the hearing now receives a technically plausible answer: the utility controls dispatch to the site, the operator controls internal distribution, and a vendor handles internal load balancing. The vendor identity is outside the hearing's scope.
+- *Justine*: the opening call is more natural and less like a prepared pitch; the familiar "ghost in the machine" phrasing and a redundant narration sentence were removed.
+- *Side-Channel* and *Harpy*: compared against the style guide as dialogue benchmarks. No further edits were made because their strongest exchanges already carry conflict, subtext and distinct character voices.
+- *Ouroboros* and *Recipe*: checked as an emotional bookend. The opening's fear that Theo arrived at Sophia because every other road had disappeared is answered by the final booth scene, where they choose what to do with that uncertainty. No extra callback was added.
+- The final eleven-panel image was checked and left deliberately unidentified.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | +2.7 | The hearing's limits are credible; the final image remains an inference rather than a reveal. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | +2.2 | The opening and ending form a coherent relationship arc; Theo's personal accountability remains the main unresolved weakness. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.4 | +1.4 | The line edits are cleaner, but later chapters still drift from the distinctive voice of *Ouroboros*. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.5 | +2.6 | The principal voices are distinct; *Harpy* and *Side-Channel* are the strongest benchmarks. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | +3.0 | The grid boundary is plausible and the final panels remain unconfirmed. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | +2.3 | The hearing now has an objective and a small failure; the last chapter still carries many resolutions. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | +1.6 | The emotional bookend and the unresolved technological image reinforce each other without explaining the thesis. |
+
+**Revised provisional composite: 8.5/10.** No score increase: this cycle confirmed that several scenes are already working and avoided changes that would weaken them.
+
+### Cycle 16 dissent and remaining objections
+
+- The opening and ending are structurally linked, but Theo's transformation is less complete than Sophia's. He recognizes his complicity; the reader sees less clearly what he will do differently.
+- The novel's dialogue is strongest when characters resist one another. The technical scenes sometimes become a sequence of clean explanations. Preserve interruption, evasion and incomplete understanding.
+- The corporate material in *Justine* remains dense, but most of it changes the reader's understanding of her motives. Cut only details that do not alter the decision.
+- The final hearing is stronger, but the final chapter still risks feeling like an epilogue containing several endings: publication, virality, marriage, institutional normalization and the eleven panels.
+- 8.5 is a strong draft score, not a publication-ready 10. The next improvements must be substantial and manuscript-level.
+
+### Next revision cycle
+
+1. Revisit Theo's accountability without adding a redemption speech.
+2. Check whether the final chapter needs all its separate ending beats, or whether one can be compressed without losing the emotional and thematic bookends.
+3. Do a focused line edit of *Preprint* and *Full Throttle* for voice drift and explanatory dialogue.
+4. Keep the final image unresolved.
