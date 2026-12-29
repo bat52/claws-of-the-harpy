@@ -14,7 +14,7 @@ This audit evaluates whether each principal character makes consequential choice
 - Publishes the preprint despite the career cost.
 - Recognizes that his relationship with Sophia may have been shaped by Harpy, but chooses to continue it without claiming certainty.
 - Helps trace the orbital papers while accepting that the evidence does not prove a single program.
-- At the county hearing, asks whether the 1.4-GW load is manufacturing or compute and who controls the energy-allocation system; the chair defers the question as outside scope.
+- At the county hearing, asks whether the 1.4-GW load is manufacturing or compute and who controls the energy-allocation system. He learns that the utility controls grid dispatch, the operator controls internal distribution, and a vendor handles load balancing; the vendor's identity is outside the hearing's scope.
 
 **What works:** his complicity is not abstract. The access permissions, calendar, research workflow and relationship all show the cost of convenience. His academic loss is a concrete consequence.
 
