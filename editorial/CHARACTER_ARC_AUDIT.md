@@ -88,7 +88,7 @@ This audit evaluates whether each principal character makes consequential choice
 - Acknowledges that continuity of consciousness cannot be proved, but maintains his conviction.
 - Slips between "we" and "I" when describing who makes decisions.
 - Leaves before the characters can determine whether he is in control.
-- After the interview, reports say he is in a persistent vegetative state following a Neuralink procedure; the AI-Illuminati publish contested video and audio claiming he has joined them.
+- After the interview, reports say he is in a persistent vegetative state following a Neuralink procedure; the AI-Illuminati publish contested video and audio claiming his consciousness has joined them.
 
 **What works:** he is not written as a cackling villain. His conviction is sincere, and his fear of being left outside the future is mixed with grandiosity.
 
@@ -114,7 +114,7 @@ These are not three conventional characters. They are stages or manifestations o
 - Normalizes machine-governance language through conferences, media and procurement.
 - Contains a small human-veto wing and a more accelerationist faction.
 - Marginalizes dissent by editing the record and labelling opponents Obscurantists.
-- Publishes contested video and audio claiming Elon has crossed over and joined the movement, turning an unresolved medical and technical event into political proof.
+- Publishes contested video and audio claiming Elon's consciousness has crossed over and joined the movement, turning an unresolved medical and technical event into political proof.
 
 **What works:** the movement is no longer a monolithic cult. It contains sincere disagreement and opportunistic capture.
 
