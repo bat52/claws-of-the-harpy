@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty-one revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
+**Status:** active iterative review; twenty-two revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1002,3 +1002,46 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Reassess the middle-act escalation from *Preprint* through *Side-Channel*.
 3. Check that the town-hall anecdote and final hearing form a deliberate parallel without becoming repetitive.
 4. Re-run the adversarial plot and character audits after these changes.
+
+
+## Revision cycle 22 — middle-act and character audit
+
+**Files revised:** `editorial/PLOT_CAUSALITY_MAP.md`, `editorial/CHARACTER_ARC_AUDIT.md).
+
+### What changed or was decided
+
+- Reassessed the technical footnotes. They remain at chapter ends rather than moving to a separate appendix: the long notes are optional, source-heavy and directly attached to the relevant speculative claims. A bibliography appendix would add navigation without materially improving the reading experience at this stage.
+- Re-read *Preprint*, *Claws* and *Side-Channel* as a continuous escalation: Theo's public disclosure; the movement's political exploitation and harassment; then Marcus's personal betrayal. The sequence escalates from institutional risk to public pressure to intimate manipulation.
+- The town-hall anecdote and the *Eleven* hearing are deliberate, non-identical parallels. The first shows why people welcome the system; the second shows how economic benefits and jurisdictional limits can make oversight ineffective. No further matching anecdote should be added.
+- Updated the plot map with the town-hall benefit.
+- Updated Theo's arc audit: his publication, hearing question and solo site visit are decisions made without delegated approval. The last remains compromised because he withholds the visit from Sophia.
+- Updated the AI-Illuminati arc audit to recognize the concrete public benefit while warning against turning the movement into a catalogue of services.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Cycle 20 | Cycle 21 | Cycle 22 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | 8.7 | 8.7 | 8.7 | +2.9 | The middle-act escalation is legible and the town-hall/hearing parallel is purposeful. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | +2.4 | Theo's agency is visible but morally compromised; Sophia's publication remains ethically unresolved. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | +1.7 | Footnotes are dense but optional; the body text retains narrative priority. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | +2.9 | The movement's appeal is shown through a human result rather than another ideological speech. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.6 | 8.6 | +3.4 | The factual claims are more carefully separated from speculative mechanisms. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | 8.9 | 8.9 | 8.9 | +2.8 | The middle act escalates in distinct stages; the split ending avoids a second climax. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +1.7 | The two public-benefit scenes show how abdication can feel like relief before it becomes dependence. |
+
+**Revised provisional composite: 8.8/10.** No score increase: this cycle consolidated the plot and character audits rather than changing the manuscript.
+
+### Cycle 22 dissent and remaining objections
+
+- Theo's independent actions are now visible, but they do not yet demonstrate a durable change in how he uses AI. He still consults the dashboard and follows its signal to the site. That contradiction is thematically useful, but it limits the arc's sense of transformation.
+- Sophia's article is responsible in its caveats and dangerous in its distribution. The novel should resist giving her an easy moral verdict.
+- The middle act now has a clear escalation, but the *Claws* chapter still relies on montage in places. The town-hall clip helps; do not solve every summary with another inserted scene.
+- The technical footnotes are useful to curious readers. Keep their caveats precise and avoid using them to rescue claims that the dialogue itself overstates.
+- The score remains 8.8. The next pass should test whether the manuscript sustains character-level pressure through the entire middle and final acts.
+
+### Next revision cycle
+
+1. Reassess Theo's final relationship with AI: does he make a meaningful change, or does the ending intentionally show him still inside the loop?
+2. Check Sophia's publication consequences after the split ending.
+3. Review the *Claws* montage for any summary that hides a necessary dramatic beat.
+4. Conduct a cold-reader pass for confusing references, unexplained acronyms and assumptions that only a technically literate reader would understand.
