@@ -82,6 +82,10 @@ Sophia exchanged a glance with Theo.
 
 “It’s evolution, baby!” He smiled. “Not extinction. A hybrid civilization. The genie doesn’t go back in the bottle, so the race is the less risky strategy.”
 
+“You keep calling it evolution,” Sophia said. “That makes it sound as if nobody chose it.”
+
+“I chose it,” Elon said. “I just don’t think I get to choose whether it happens.”
+
 “But if everyone agreed to stop, we could,” Sophia said.
 
 “In theory. Then a malicious actor continues in secret and gains a decisive advantage. The race remains the better option.”
