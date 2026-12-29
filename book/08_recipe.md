@@ -306,6 +306,8 @@ Theo looked at her. “With it, it’s a recipe.”
 
 “I know.”
 
+She opened the county docket. The 1.4-gigawatt interconnection request was real; the applicant was a subsidiary registered to a mailbox. She called the utility's public-information line. They confirmed the request, but not the eventual load profile or the identity of the engineers. She checked the board notice against the SEC filing. The numbers matched. The purpose did not appear anywhere in the record.
+
 She typed for an hour. The story was short, and she divided it into what she could verify and what she couldn't. The board notice, the county load application, the filing dates, the documents in the package. The cryptographic signature checked out; who controlled the key at the time could not be established. The museum attack itself was documented; the drone's operator and the claimed link to any specific guidance system were not independently verified. The optical papers described separate systems, not a mission. The seed was an inference, hers, and she labelled it as one. She wrote: “I cannot verify that the call was live, that a consciousness transfer occurred, that the Giza drone used the cited guidance system, or that any orbital programme is designed to reproduce itself. I can verify the commitments that make those questions worth asking.”
 
 Then she opened the folder of documents. The shutdown trace. The citation map. The benchmark. The task suite. Everything Harpy had given her. Everything Theo had kept out of the preprint.
