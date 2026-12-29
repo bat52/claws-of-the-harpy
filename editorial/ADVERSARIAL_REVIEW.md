@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twelve revision cycles completed; current provisional composite 8.3/10; 10/10 target not yet met
+**Status:** active iterative review; thirteen revision cycles completed; current provisional composite 8.3/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -626,3 +626,45 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Review the casino-to-marriage transition for pacing and emotional logic.
 3. Check the final hearing for repeated thematic statements.
 4. Begin the final chapter-by-chapter voice pass, using *Ouroboros* and the style guide as the standard.
+
+
+## Revision cycle 13 — independent reassessment
+
+**Files revised:** `book/08_recipe.md`.
+
+### What changed
+
+- The upload timeline now reads in one sequence: official procedure time, authentication-key revocation, contested media, then Sophia's interpretation. The later dialogue recaps the evidence without repeating every timestamp.
+- The casino conversation summary is shorter.
+- Sophia's explanation of the media cycle is less repetitive.
+- The article-verification sequence now gives her two visible columns — VERIFIED and NOT VERIFIED — with the second filling faster.
+- The transition into the marriage conversation now uses the cooling beer and face-down phone rather than a generic time jump.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | +2.6 | The upload sequence is easier to reconstruct; the underlying ambiguity remains intact. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.3 | +2.0 | Sophia's verification is now more active; the relationship scene has a more natural transition. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | +1.3 | The article scene is more physical and less like a summary. Whole-manuscript voice consistency remains unresolved. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.3 | +2.4 | The upload exchange is clearer; the marriage conversation remains concise and emotionally uncertain. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | +2.9 | The timeline's technical evidence is more legible without implying that a signature proves liveness. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.2 | +2.1 | The final chapter moves more cleanly, though it still carries many resolutions in one sequence. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.6 | +1.4 | The verified/unverified columns make the ethics of publishing concrete rather than merely stated. |
+
+**Revised provisional composite: 8.3/10.** The edits improve the final chapter's readability, but the overall score remains unchanged because the novel's larger structural and voice-consistency issues are still present.
+
+### Cycle 13 dissent and remaining objections
+
+- The casino scene now moves more cleanly, but it still contains the PVS report, upload claim, board action, technical investigation, publication, viral spread, relationship decision and marriage proposal. The sequence is coherent; it is also carrying a great deal of weight.
+- The VERIFIED / NOT VERIFIED device is useful, but do not turn it into a recurring gimmick. Its power comes from being a concrete editorial act at this point in Sophia's arc.
+- The article still risks reading as an essay inside the novel. The next pass should preserve the facts while tightening the surrounding scene, not remove the evidence.
+- The marriage proposal should remain impulsive. Do not add a speech explaining why the booth is meaningful.
+- The final hearing should be judged as a scene, not only as a thematic coda. The characters need to be doing something while the institutional machinery proceeds.
+
+### Next revision cycle
+
+1. Conduct a scene-level pass on the final hearing: give Theo and Sophia a live objective during the meeting.
+2. Review the final eleven-panel image for clarity and restraint.
+3. Do a voice pass on one chapter at a time, beginning with *Side-Channel* and *Justine*.
+4. Reassess the opening-to-ending emotional arc without changing the existing plot architecture.
