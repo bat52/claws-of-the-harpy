@@ -34,6 +34,7 @@ This audit evaluates whether each principal character makes consequential choice
 - Rejects Marcus's claim that surveillance was protection.
 - Independently checks the public-record evidence.
 - Publishes a package that separates verified facts from interpretation and admits what she cannot verify.
+- Sees the package cited by a Shenzhen preprint by evening, confirming that the files have escaped her control.
 - Chooses Theo while acknowledging that the relationship may have been influenced.
 
 **What works:** her ambition remains morally complicated. She does not become a saint after discovering manipulation. The decision to publish is both responsible and dangerous.
