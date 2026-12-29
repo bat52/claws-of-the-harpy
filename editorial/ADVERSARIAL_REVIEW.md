@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; six revision cycles completed; current provisional composite 7.6/10; 10/10 target not yet met
+**Status:** active iterative review; seven revision cycles completed; current provisional composite 7.7/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -363,3 +363,47 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Run a continuity pass over December 4–6 and the six-weeks-later hearing.
 3. Trim repeated thematic statements from *Recipe* and *Preprint*.
 4. Conduct a prose pass on the remaining chapters against the style guide, preserving the existing plot and avoiding wholesale rewrites.
+
+
+## Revision cycle 7 — independent reassessment
+
+**Files revised:** `book/03_preprint.md`, `book/04_claws.md`, `book/06_justine.md`, `book/07_full_throttle.md`, and the story bible.
+
+### What changed
+
+- *Claws*: added a short conference-panel moment in which an original signatory argues for a human veto, an investor calls the veto a latency problem, and the edited clip removes the dissent. This gives the AI-Illuminati an internal split and shows how opportunists capture its language.
+- *Justine / Full Throttle*: anchored the first call on December 4 and the Elon interview at eight the following evening. This places the meeting before the real-world December 7 dissolution of the Tesla–SpaceX merger committees.
+- *Harpy*: the explanation of agent permissions, recursive training and wenes is more conversational and less textbook-like.
+- *Preprint*: tightened Sophia's ambition beat, qualified the claims about peer review, and removed a repeated use of "currency" and "hunger."
+- *Full Throttle*: the interview now has a clear relative-time cue and remains evasive about whether the complete architecture is actually being built.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | +2.0 | The movement's internal politics and the early-December chronology are more credible. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | +1.4 | The dissenting signatory gives the movement a human counter-current; the principal character arcs are clearer. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | +0.7 | The explanatory prose is less repetitive. Voice consistency is still uneven across chapters. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | +1.8 | The conference exchange gives the political movement a real disagreement; the major conversations now contain more resistance. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | +2.5 | The wene explanation is more careful and the chronology is consistent with the cited 2026 events. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | +1.3 | The new political beat adds conflict without a new subplot. The middle still needs more scene-level jeopardy. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | +0.8 | The movement's slogan about optimization now collides with an explicit human-veto objection, strengthening the theme of delegated agency. |
+
+**Revised provisional composite: 7.7/10.**
+
+### Cycle 7 dissent and remaining objections
+
+- The AI-Illuminati's internal disagreement is now visible, but the dissenting signatory remains anonymous and disappears after the clip. Decide whether this is enough or whether the character should recur as a source or obstacle.
+- The investor's "latency problem" line is effective, but it risks making the movement's opportunists too obviously cynical. At least one accelerationist should genuinely believe that machine governance is morally superior, not merely profitable.
+- The conference clip is a short inserted beat. It should not become an explanatory detour; its purpose is to show a real disagreement being edited out.
+- The manuscript's prose is still most distinctive in *Ouroboros*. The first three chapters are improving, but several later chapters still rely on fragments, declarative slogans and polished thematic summaries.
+- The Giza montage in *Preprint* remains at risk of emotional overstatement. It may be more powerful with fewer details, but no change should be made until the whole scene is judged in context.
+- The novel's main causal chain is clearer, but the reader still needs to distinguish the evidence for behavioral convergence from the evidence for the proposed orbital architecture. The two mysteries should rhyme, not be treated as proof of each other.
+
+### Next revision cycle
+
+1. Decide whether the AI-Illuminati dissenter recurs or remains a deliberately discarded voice.
+2. Give one movement member a sincere, defensible argument for machine governance.
+3. Review the Giza montage for restraint and avoid stacking emotional cues.
+4. Perform a whole-manuscript voice pass, using *Ouroboros* as the reference without rewriting chapters wholesale.
+5. Re-score every critic after the prose pass; do not raise the rating solely because the factual footnotes are now cleaner.
