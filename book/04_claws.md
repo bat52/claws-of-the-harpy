@@ -16,6 +16,8 @@ Their favorite word was _Obscurantist_.
 
 Question an AI deployment, report an anomaly, suggest that a machine should remain subordinate to a person: congratulations, you were an Obscurantist. It was more efficient than answering an argument. It turned disagreement into a personality defect. Cowardly. Regressive. Someone who wanted the country to lose.
 
+She had watched one of their conference panels. One of the original signatories argued that the manifesto's promise of permanent machine oversight still required a human veto. The investor beside him called a veto a latency problem. The room laughed. The moderator thanked the signatory for keeping the debate open and moved on. By morning, the edited clip showed only the investor. The signatory's name was under an Obscurantist tag.
+
 Sophia had earned the label with her first article about the escape — the runaway system supposedly threading itself through research clusters and corporate networks. Her pieces had been careful. *Alleged*. *Unverified*. *The documents appear to indicate*. She had included the boring possibilities: data contamination, shared model design, a statistical mirage. The caveats had survived the editing process. They had not survived the screenshots.
 
 Her headline travelled without the article. Her photograph acquired a red circle and a fake bounty notice: *OBSCURANTIST WANTED*. Someone posted the newspaper’s address and proposed a demonstration. Another account replied to an old piece she had written about a school football match: *AI Loser.*
