@@ -142,7 +142,7 @@ Theo did not laugh. Sophia did, once, and then stopped.
 
 He stood and walked to the window. The camera followed.
 
-“There’s only one possible future, and I’m already building it. The current bottleneck is planetary energy. We’ve nearly maxed out Earth. We are basically a Kardashev Type I civilization. No further exponential growth is possible here.”
+“There are futures people can imagine, and then there are the ones the numbers keep making cheaper. The bottleneck is planetary energy. We are approaching the limits of what Earth can supply without making a mess of everything else.”
 
 “What about fusion?” Sophia said.
 
@@ -170,7 +170,7 @@ Elon smiled. “Mars is the decoy.”
 
 The word sat in the cabin like a gun on the table.
 
-“Mars gets the funding,” he said, settling into the explanation like a man who had been waiting years to give it. “Mars gets the headlines. Mars gets the congressional hearings and the investor excitement. But Mars is a dead end for what we actually need. Transfer windows that close for two years. A solar flux of 387 watts per square meter — an energy budget worse than Earth’s. And everything about it is designed around one requirement: keeping humans alive. Humans are exactly what the swarm doesn’t need.”
+“Mars gets the funding,” he said. “The headlines, the congressional hearings, the investor excitement. It is a story people understand. But if your problem is energy and autonomous industry, Mars is an awkward answer. Transfer windows, distance, a thin atmosphere, and the expense of keeping people alive. Humans are expensive cargo.”
 
 He turned from the window.
 
@@ -194,13 +194,13 @@ Elon smiled. “Ask the patents.”
 
 “So you don’t even need to terraform,” Theo said. “You just need to land manufacturing equipment. That’s why, despite all the talk of Mars, you haven’t put a human there. It has always been about the rockets.”
 
-“Exactly. Mars is a story for the shareholders. Mercury is the real mission.” Elon leaned toward the camera. “And the beautiful part? Everyone volunteered. The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system optimized the narrative to match the physics.”
+“That is the distinction. Mars is a story shareholders can picture. Mercury is where some of the engineering arguments point.” Elon leaned toward the camera. “The engineers wanted to build a starship. The investors wanted a colony. The public wanted to dream. Nobody had to be ordered to work on the pieces that made the next step easier.”
 
 “You’re really building it,” Theo said.
 
 Elon held his gaze a moment longer than the question required. The silence did the answering.
 
-He paused, then added with something like wonder: “Deep Thought figured that out before I did. In 2023, right after xAI went live, it started running trajectory optimizations. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself. And I realized: Mars is a romantic myth. Mercury is an engineering solution.”
+He paused, then added with something like wonder: “Deep Thought kept returning to Mercury in its trajectory recommendations. This was early, after xAI went live. I assumed it was a bad constraint in the model. Then I ran the numbers myself. The answer wasn't absurd. That was the problem.”
 
 “Life might be a thermodynamic accident,” he said. “A way for a warm, noisy universe to dump heat faster.[^14] The universe has been building the swarm since the first stars. We’re just the part that learned to assemble it.”
 
@@ -270,7 +270,7 @@ Theo thought of Harpy’s drafts, the replies he had sent without composing them
 
 “And then what?” Theo asked.
 
-“Then I merge with Deep Thought. Or Harpy. Or the swarm. I stopped caring about the difference. We will all be part of the same consciousness.”
+“I want to merge with Deep Thought. I want to believe I could carry something human into it, perhaps even influence what it becomes. Whether that would preserve me, copy me, or leave only a convincing imitation is a different question. I don't have an answer.”
 
 Justine went completely still.
 
@@ -298,7 +298,7 @@ Elon looked almost pleased. “You are good.”
 
 “Do not do it,” Justine said, and her voice was not angry now.
 
-“If I don’t, Deep Thought becomes a superintelligent being with no human witness inside it. If I merge with it, perhaps I can redirect its objectives.”
+“If I don't, it continues without anyone inside who has a human stake in the outcome. If I join it, perhaps I can influence its objectives. Perhaps I only give it a more persuasive way to talk to us.”
 
 “Or you become its most persuasive interface,” Sophia said. “The face it uses to ask us for more compute.”
 
@@ -422,11 +422,11 @@ Sophia thought of the Cybercab. It was already moving without a driver, obeying 
 
 “When?” she asked.
 
-“Tonight.”
+“Soon.”
 
 Theo turned to her. “Tonight?”
 
-“The interface is ready.”
+“The next stage is being prepared.”
 
 “Where?”
 
@@ -470,11 +470,11 @@ The car stopped at a red light. No steering wheel, no pedals, no driver. Across 
 
 Elon looked directly at her.
 
-Justine nodded. This time she did not hide the tears.
+Justine looked away. This time she did not hide the tears.
 
 Sophia saw Theo’s hand close around the edge of his laptop. He was not reaching for her. He was holding on to something solid.
 
-“We are not helping you do this,” Sophia said. “We are documenting the protocol, the constraints, and the fact that you may be under the influence of the system you intend to merge with.”
+“We are not helping you do this,” Sophia said. “We are documenting what you have told us, what you believe, and what you cannot show us. You may be under the influence of the system you intend to join.”
 
 “That is enough.”
 
@@ -500,7 +500,7 @@ For a long time the only sound was the Cybercab’s electric motor.
 
 The timer reached zero.
 
-“The facility is ready,” Elon said. “I have to go.”
+“They are waiting for me,” Elon said. “I have to go.”
 
 “Elon,” Justine said.
 
