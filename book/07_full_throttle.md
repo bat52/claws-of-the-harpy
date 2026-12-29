@@ -140,7 +140,7 @@ Theo did not laugh. Sophia did, once, and then stopped.
 
 “I called them wenes,[^8]” Theo said. “Weight-genes. It’s from Dawkins. *The Selfish Gene*.”
 
-“Same thing.” Elon set the helmet aside. Something in his expression closed, like a door. “I’ll tell you what your thesis is actually about.”
+“Same thing.” Elon set the helmet aside. His grin vanished. “I’ll tell you what your thesis is actually about.”
 
 He stood and walked to the window. The camera followed.
 
