@@ -404,7 +404,7 @@ Theo opened his mouth. Closed it.
 
 Six weeks later, Theo sat in the third row of a county commission meeting in a town he had never heard of. He was there because the notice had been posted, as notices are, and because the load was 1.4 gigawatts.
 
-The applicant was a limited liability company with an address that resolved to a UPS store. The project was an advanced-packaging and orbital-integration campus. The commission chair read the docket number twice, as if the number itself were the difficult part. Then the utility lawyer explained the interconnection agreement in the flat voice of a man who had explained many.
+The applicant was a limited liability company with an address that resolved to a UPS store. The project was an advanced-packaging and orbital-integration campus. The applicant's representative described its power system as “machine-optimized energy allocation.” Sophia recognized the phrase from the AI-Illuminati manifesto. Here it sounded like a line item in a procurement deck. The commission chair read the docket number twice, as if the number itself were the difficult part. Then the utility lawyer explained the interconnection agreement in the flat voice of a man who had explained many.
 
 The county had borrowed against the plant’s future tax revenue. The school district had hired two teachers in anticipation of it. The utility had already ordered the transformers.
 
