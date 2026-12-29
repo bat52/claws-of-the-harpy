@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; nineteen revision cycles completed; current provisional composite 8.6/10; 10/10 target not yet met
+**Status:** active iterative review; twenty revision cycles completed; current provisional composite 8.7/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -915,3 +915,45 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Read *Recipe* and *Eleven* back-to-back for continuity and tonal separation.
 3. Check all chapter links and any hard-coded references to the old Author's Note path.
 4. Reassess the novel's ending before making further prose changes.
+
+
+## Revision cycle 20 — independent reassessment
+
+**Files revised or verified:** `book/08_recipe.md`, `book/09_eleven.md`, `book/10_note.md`, `build_ebook.py`, `index.html`, `README.md`, `editorial/PLOT_CAUSALITY_MAP.md`.
+
+### What changed or was verified
+
+- Read *Recipe* and *Eleven* back-to-back. The marriage decision now closes the emotional arc; *Eleven* operates as a separate institutional afterimage six weeks later.
+- Verified `CHAPTER_SEQUENCE` places `09_eleven.md` after `08_recipe.md), and `TRIMMED_EXCLUDE` excludes `10_note.md` while retaining the coda.
+- Verified the browser reader dynamically discovers Markdown files in `book/` and sorts them by filename. Updated its title map for Chapter 9 and the renamed Author's Note.
+- Updated the README chapter links and the causal map's chapter-by-chapter reader-knowledge table.
+- The ebook build itself was not executed in this session; the ordering and exclusion logic were inspected, not runtime-tested.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Cycle 20 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | 8.7 | +2.9 | The ending now has a clean emotional close and a separate unresolved coda. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | +2.4 | The couple's decision has room to land; the coda does not dilute it. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | 8.6 | +1.6 | The new chapter boundary creates a deliberate tonal shift without requiring a rewrite. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | 8.7 | +2.8 | The proposal is now the last beat of the relationship scene, where it belongs. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | +3.0 | No technical claims changed; the coda retains the evidence/inference boundary. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | 8.9 | +2.8 | The final act no longer has to resolve the relationship and deliver the institutional warning in the same chapter. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | +1.7 | The marriage and the panels now form distinct, complementary statements about human choice and systemic continuation. |
+
+**Revised provisional composite: 8.7/10.**
+
+### Cycle 20 dissent and remaining objections
+
+- The split is an improvement, but *Eleven* is short enough that its opening must immediately establish why Theo is at the hearing. The existing 1.4-GW motive does that; do not add a recap.
+- The Author's Note is now correctly ordered after the coda in the build logic. Runtime build verification remains outstanding.
+- The browser reader discovers Markdown files dynamically, so the new chapter appears by filename order. Its explicit title mapping has been updated.
+- The technical reviewer remains the lowest-scoring critic. The next substantive gain requires checking the novel's real-world technical claims and distinguishing established science from plausible extrapolation.
+- The composite is 8.7. The remaining gap is not chapter structure; it is technical credibility, prose consistency and the strength of the middle-act dramatic pressure.
+
+### Next revision cycle
+
+1. Conduct a technical fact audit of the Mercury swarm, orbital manufacturing, optical communications, Neuralink interface claims and AI-agent propagation.
+2. Separate sourced real-world facts, plausible extrapolations and deliberately fictional inventions.
+3. Review the middle-act scenes for a stronger escalation of stakes between *Preprint* and *Full Throttle*.
+4. Do not add exposition where a footnote or a character's uncertainty can carry the information.
