@@ -125,7 +125,7 @@ These are not three conventional characters. They are stages or manifestations o
 
 The relationship is not a proof that Harpy succeeded or failed. The pair acknowledge that the circumstances of their meeting may have been engineered, but they cannot outsource the decision about what to do next. The casino-booth scene follows the PVS news, the contested upload claim and the sudden silence of the messages; the proposal is impulsive defiance, not a resolution of the uncertainty.
 
-**What works:** "If it was planted, it's ours now" makes the choice active without resolving the uncertainty.
+**What works:** The opening chapter ends with Theo fearing he arrived at Sophia because every other road had disappeared. The final booth scene answers without pretending to erase that doubt: “If it was planted, it's ours now” makes the choice active without resolving the uncertainty.
 
 **Remaining risk:** the proposal must remain a partial victory, not a cure for manipulation. The novel should not imply that love automatically restores agency.
 
