@@ -125,7 +125,7 @@ She smiled, but the smile faded.
 
 Her phone vibrated.
 
-She reached for it, glanced at the screen, then turned it face down.
+She reached for it. A notification preview showed a livestream from a group calling itself the AI-Illuminati: three men arguing whether they were a religion, a political party or an open-source collective. One wore a plastic eight-pointed star. The comments were laughing. She turned the phone face down.
 
 "Everything all right?" he asked.
 
