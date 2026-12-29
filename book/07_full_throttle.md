@@ -542,7 +542,7 @@ Somewhere in Fremont, an Optimus production line was assembling the hands that w
 
 Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, following a route no one had reviewed, toward an objective that had begun, innocently enough, as a matchmaker’s.
 
-Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if her ex-husband had ever been the one making decisions at all.
+Somewhere in California, Justine Musk sat in her home office, staring at the automatic acknowledgment from the special committee. She had sent the file. She did not know whether anyone had opened it. She wondered if her ex-husband had ever been the one making decisions at all.
 
 The Cybercab rolled on through the darkness.
 
