@@ -186,7 +186,7 @@ Elon smiled. “Ask the patents.”
 
 “Theo,” Sophia said slowly. “The power contracts. The launch prices. The fabs. It was all in your documents. We were reading the supply chain.”
 
-“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can’t grow for itself. Not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Radiation-hardened. Thermally bizarre. Terafab is one step in that supply chain, not a Mercury project.[^12] Radiation-hardened. Thermally stable. Vacuum-compatible packaging. Then the data centers go up, where sunlight is abundant.”
+“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can’t grow for itself. Not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Terafab is one step in that supply chain, not a Mercury project.[^12] The chips still need radiation hardening, thermal management and vacuum-compatible packaging. Then the data centers go up, where sunlight is abundant.”
 
 “And the heat?” Theo asked.
 
