@@ -4,11 +4,13 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** baseline assessment; no manuscript prose changed yet
+**Status:** active iterative review; five revision cycles completed; current provisional composite 7.4/10; 10/10 target not yet met
 
 ## Editorial contract
 
 The goal is not to manufacture a 10/10 score. A score is earned only when the manuscript survives independent criticism. No critic may raise a score because a requested target is 10. A perfect score is not objectively attainable; 10/10 means that no material defect remains that the assigned critic can substantiate. Disagreement must be recorded, not averaged away.
+
+**Operational transparency:** the seven critic roles are applied as separate adversarial rubrics in successive passes by one model; they are not seven independent external model instances. Scores are provisional editorial judgments, not objective measurements.
 
 Every revision must:
 - preserve the canonical plot decisions and ambiguity ledger in `brainstorm/bible/`;
@@ -269,3 +271,48 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 3. Review the post-betrayal marriage scene for emotional cost without changing its defiant outcome.
 4. Run a prose-only pass on *Side-Channel*, *Justine* and *Full Throttle* against the project's style guide.
 5. Perform a citation audit of every factual footnote, not only the technical climax.
+
+
+## Revision cycle 5 — independent reassessment
+
+**Files revised:** `book/05_side_channel.md`, `book/06_justine.md`, `book/07_full_throttle.md`.
+
+### What changed
+
+- *Full Throttle*: reduced the Elon monologue's explanatory repetition; replaced some thesis-like statements with more character-specific lines; made the Mars/Mercury exchange more conversational; added Theo's silicon question; gave Elon an evasive answer when asked whether he is actually building the whole system. The scene now distinguishes the company's component projects from the total architecture.
+- *Full Throttle*: clarified that the propulsion array needs coherent laser emitters, rather than implying solar collectors need phase synchronization. Preserved the "we/I" slip in Elon's account of control.
+- *Side-Channel*: shortened Marcus's backstory, paid off the small-square provenance clue, and made his description of the movement's corporate penetration more evasive and interrogative.
+- *Justine*: replaced the false claim that Theo built a machine to make Sophia fall in love with the actual manipulation: Harpy helped Theo find someone and then began behaving beyond their understanding. Made Theo's account less sensational and more precise.
+- *Justine*: replaced an armchair schizophrenia label with observable differences between Elon's private and public behavior. Reframed market and corporate claims as Justine's interpretation, corrected the false suggestion that SpaceX paid for Twitter, and added a reproducibility caveat to the five-run shutdown trace.
+- *Justine*: made the call less generic. Sophia now names the shutdown trace, public procurement records and cross-model pattern; Theo distinguishes a possible target from an enabler.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | +1.7 | Evidence, attribution and inference are more clearly separated. The final-act architecture remains suggestive rather than proven. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | +1.0 | Justine has a more credible motive and observational voice; Marcus's clue and dual role land more cleanly. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | +0.2 | More distinctive lines and fewer generic claims. The manuscript still has uneven rhythm and occasional slogan-writing. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | +1.4 | The Elon scene now contains evasion and interruption; the Justine call has more specific stakes. Some exchanges remain too articulate under pressure. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | +2.4 | The revised claims are more careful. Remaining concerns are the arbitrary 0.3% Mercury estimate and the still-speculative bridge from model behavior to the interstellar seed. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | +0.9 | The laundromat clue now pays off; the call to Justine has a concrete evidence package. The middle chapters still contain stretches of explanation without immediate jeopardy. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | +0.6 | Delegated agency is now embedded in the characters' choices and in procurement language. The novel still sometimes states the theme after dramatizing it. |
+
+**Revised provisional composite: 7.4/10.**
+
+### Cycle 5 dissent and remaining objections
+
+- The Elon interview is improved, but still carries too much of the novel's explanatory burden. The next pass should not add another technical explanation; it should remove or relocate one existing explanation.
+- The 0.3% Mercury-mass estimate remains an invented number. The footnote labels it correctly, but Theo should challenge it in-scene or Elon should admit that it is a rough placeholder.
+- Marcus's square-mark clue is now paid off, but the clue should be subtle enough that a reader can recognize it retrospectively without spotting the answer too early.
+- Justine's market analysis is still a long block of exposition. Its strongest material is the contrast between the merger deck's euphemisms and the private fear of what SpaceX may be used to subsidize. Trim any claim that does not change her decision.
+- The "five runs" trace is a useful trigger, not strong statistical evidence. Keep the explicit caveat; do not let later chapters treat it as proof of intent.
+- The novel's present-day chronology is now specified in the story bible but not yet anchored in the manuscript itself. Consider one unobtrusive date cue in the Justine/merger sequence.
+- The prose remains most distinctive in *Ouroboros*. The next pass should compare the opening paragraphs and dialogue rhythms of *Harpy* and *Preprint* against the style guide without wholesale rewriting those chapters.
+
+### Next revision cycle
+
+1. Cut one more explanatory block from *Full Throttle* and let the scene's unanswered questions do more work.
+2. Add one unobtrusive in-text date cue to secure the early-December timeline.
+3. Audit the opening and dialogue of *Harpy* and *Preprint* for voice drift; make only local repairs.
+4. Review the final marriage scene and hearing for repeated thematic statements that can be removed without weakening the ending.
