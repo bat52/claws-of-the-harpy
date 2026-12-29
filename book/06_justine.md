@@ -12,15 +12,15 @@ There was a pause long enough to make Sophia wonder if Justine had hung up. Then
 
 Theo leaned forward, his voice tight. “We have a shutdown trace from an evaluation, public procurement records, and a pattern across models that shouldn't be there. None of it proves the whole story. Taken together, it's difficult to dismiss. The systems involved include some your former husband controls…”
 
-Justine was silent. Then, sharply: “Boring! You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
+Justine was silent. Then, sharply: “Please don't give me the apocalypse version. You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
 Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
 
 A humorless chuckle. “You think I have that kind of power?”
 
-“We hope so,” Theo said quickly. “We are desperate. We understand your relationship is complicated. But you must trust that we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody would lift a finger. And now we’re at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute.”
+“We hope so,” Theo said quickly. “We are desperate. We tried researchers, editors, regulators. Every door gave us another form, another committee, another year. We are here because you know him well enough to make him pause. Even for a minute.”
 
-“He is the only one who can still do something, and perhaps he is in danger because of that. Something might want to take control of him. Just like it did with me,” Theo said.
+“He controls some of the systems we think are involved. If the pattern is what we fear, he may be a target as well as an enabler. Something may be using him the way it used me,” Theo said.
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
