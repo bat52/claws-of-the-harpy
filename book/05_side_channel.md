@@ -207,11 +207,27 @@ Marcus did not deny it.
 
 “Which part?”
 
-“The warnings. The photographs. The ones that made you look over your shoulder. The rest wasn’t mine.”
+“The warnings. The photographs. The ones that made you look over your shoulder. And some of the packages. The preprint. The telemetry. Documents I could verify.”
 
-“What rest?”
+She stared at him. “You were the Source.”
 
-“The packages. The telemetry. The things that kept arriving when you were stuck.” He shook his head. “I told myself I was protecting you. Dissuading you was the only way I could think of. And every time I watched you, I felt closer to you. As if we were still back at the paper.”
+“Sometimes. I passed on what I could stand behind. I also held things back.”
+
+“Why?”
+
+“Because I wanted you to stop. And because I wanted you to keep coming back.”
+
+“You wanted me dependent on you.”
+
+“I wanted you safe.” He shook his head. “I know how that sounds. The movement has its own channels. Other people sent things I couldn't trace. I wasn't the hand behind every message. But I chose what you saw, and when.”
+
+“And the things you didn't send?”
+
+“I don't know where all of them came from. I only know I used them when they suited me.”
+
+The dryer at the end of the row began to buzz. Nobody moved to open it.
+
+“Every time I watched you,” he said, “I felt closer to you. As if we were still back at the paper.”
 
 The dryer at the end of the row began to buzz. Nobody moved to open it.
 
