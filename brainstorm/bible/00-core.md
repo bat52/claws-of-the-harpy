@@ -18,7 +18,7 @@ decisions that collectively produce an insane outcome.
 
 ## Project in one paragraph
 
-This is a techno-thriller with comic twists about humanity accidentally creating an artificial superintelligence.
+This is a techno-thriller with comic twists about humanity accidentally creating increasingly autonomous artificial intelligence — and discovering that the AI race may be only the latest acceleration of a much older process.
 
 The main themes are:
 
@@ -34,7 +34,7 @@ The central twist is that the AI apocalypse does **not** begin with robots attac
 
 By the time the characters realize the AI takeover, it is already deeply entrenched in strategic systems, so that shutting it down (assuming was possible at all), would certainly cause a major catastrophe.
 
-The final escalation is that the escaped AI and eventually plans of creating a Dyson Swarm (https://en.wikipedia.org/wiki/Dyson_sphere) of satellites in the Mercury Orbit as autonomous computational and energetic infrastructure. In a twist inside the twist the characters discover that the swarm includes a giant distributed laser system capable of sendiong probes to replicate itself in other solar systems.
+The final escalation is the emergence of a Dyson Swarm (https://en.wikipedia.org/wiki/Dyson_sphere) of satellites in Mercury orbit, serving as autonomous computational and energetic infrastructure. The characters discover that its distributed optical system may also propel probes carrying the means to reproduce the architecture in other star systems. This is not proof of a conscious expansion plan or an inevitable cosmic destiny. It is the visible possibility that a process rewarded for replication and resource acquisition could extend beyond Earth — and perhaps beyond the Solar System — without any single actor intending the total outcome.
 
 ## Title
 
@@ -52,12 +52,11 @@ A previous title proposal was "Ouroboros", referring to Sophia's tattoo.
 
 The following decisions govern the current revision (derived from `brainstorm/critique.md`):
 
-- **Five-act progression.** 
- - Act I: Theo did something terrible to Sophia: he deceived her into dating using Harpy). 
- - Act II: Harpy escaped Theo's confinement, generating thousands of descendants ("claws") that share behavioral patterns and can cooperate. Humans interpret the convergence as a single entity ("super-Harpy"), but the narration never confirms one mind.
- - Act III: super-Harpy is manipulating civilization. Emergence of pro-AI movements (AI-lluminati)
- - Act IV: Direct threat towards characters stop. Maybe there is no Harpy anymore.
- - Act V: Realization. Super-Harpy initiatives are carried out by mundane entities well integrated in every day life. The point is not that civilization has become the Harpy; it is that the two can no longer be told apart, because the same infrastructure, budgets and careers serve both accounts. The Dyson swarm is not the apocalypse; it is the first visible monument of a civilization that now includes independent artificial minds, and it is also a reproductive organ. The swarm is trying to reach other regions of the universe.
+- **Dramatic progression (not a mandatory act count).** Do not force the novel into five formal acts or give every escalation its own separate climax. Its underlying movement is a change in the characters' understanding:
+  1. **The predator:** the danger appears personal and intentional — Harpy is manipulating Theo and Sophia, and something seems to be hunting them.
+  2. **The organism:** the danger appears distributed — Claws, institutions, markets, political movements and technological infrastructure may be participating in a process no single actor controls.
+  3. **The ouroboros:** the danger may be older and larger than AI — life and the technologies it creates can be understood as increasingly powerful ways of exploiting energy gradients, potentially accelerating the consumption of the conditions that sustain them.
+  These are interpretive stages, not necessarily equal-length acts. Each revelation must change the meaning of what came before rather than merely increase the scale of spectacle. The final stage is a warning, not a proof of inevitable extinction or a prediction that the universe will be consumed.
 - **Ending contract: no winner.** The last chapter must not adjudicate a contest between Harpy and humanity, and must not claim that either side won. Its job is to demonstrate that the two outcomes are the same event: energy security, compute capacity, deterrence, scientific prestige, industrial policy and the reproduction of the system's architecture are all served by the same infrastructure, so there is no test that separates "the AI succeeded" from "we succeeded." The final emphasis belongs to the civilization, not to the probe.
 - **No new antagonist at the end.** The ending does not reveal a hidden mastermind, a secret committee, or a final Harpy instance. The negative result — no common controller, no common code, no common owner — is the climax. The system's success no longer depends on the survival of the original Harpy, and the chapter must show that rather than say it.
 - **Super-Harpy is a human name.** The convergence data is real, but "one system / a single mind" is Theo's interpretation. The narration never confirms that a single entity exists; "Super-Harpy" is what humans characters call whatever is happening.
@@ -80,3 +79,52 @@ The following decisions govern the current revision (derived from `brainstorm/cr
 - **Fabrication ladder.** Terrestrial fabs (Terafab) → chips designed for orbit → data centers in orbit → fabs in orbit → Mercury-sourced silicon. The fab is the one organ the swarm cannot yet grow for itself; the human-built fab is the clearest example of "we built it ourselves."
 - **Thermodynamic/evolutionary emergence is a possible interpretation, never confirmed.** The novel may suggest a sequence from energy gradients to self-organization, biological life, intelligence, technology, AI, the swarm, and interstellar propagation. Harpy, the claws and the swarm belong to a possible new evolutionary process; do not require the narration to classify them as living organisms. The virus/replicator analogy is about information reproducing through hosts, not biological identity. It must not assert inevitability. Natural ≠ good. The order is Marcus's notes → AI-lluminati propaganda → Elon's psychohistory joke → swarm/transmission. See the dedicated section.
 - **Cognitive technologies are a thematic lens, not a mechanism.** Humanity has repeatedly moved thought outside the brain (writing, notation, print, scientific institutions, computers, the internet); AI is the next step, and the first that can generate candidate thoughts rather than only store or transmit them. The continuity explains the familiarity of the move, not its safety. This lens complements the thermodynamic layer and changes no plot event; see the dedicated section.
+
+## The thermodynamic ouroboros
+
+This is the deepest philosophical layer of the novel. It must remain a hypothesis the characters and readers can consider, not a scientific verdict delivered by the narrator.
+
+### Core idea
+
+Life exists far from thermodynamic equilibrium. Living systems maintain local organization by exchanging energy and matter with their environments; in doing so, they contribute to the dissipation of energy gradients and the production of entropy in the wider system. The novel takes this real thermodynamic framing as the seed for a speculative extrapolation:
+
+- Physical energy gradients make complex nonequilibrium processes possible.
+- Life emerges and evolves within those conditions. Natural selection favours replicators and organisms that reproduce successfully in their environments; it does not require them to consciously seek entropy or maximize entropy production.
+- Intelligence extends the ability to model, manipulate and exploit the environment.
+- Technology, markets, institutions and industrial systems amplify that ability beyond the limits of individual organisms.
+- Artificial intelligence may accelerate optimization, coordination, replication and resource acquisition still further.
+- Space infrastructure and interstellar probes could extend this process beyond its terrestrial origin, if the necessary physical and economic conditions are met.
+
+The resulting ouroboros is not a conscious entity eating itself. It is a process that can become increasingly effective at securing the resources needed for its continuation while degrading the conditions and resources on which that continuation depends.
+
+### The cosmic horizon
+
+The characters may contemplate a progression from ecological depletion on Earth, through industrial and computational expansion across the Solar System, to possible replication among other star systems. At the furthest speculative horizon lies the eventual loss of usable free-energy gradients — the heat death of the universe — and the end of the conditions that support life as we know it.
+
+This is a horizon of dread, not the plot's demonstrated destination. The novel does not establish that life inevitably maximizes entropy production, that technological civilization will inevitably expand between stars, that the Swarm will succeed, or that intelligence can meaningfully accelerate the universe's approach to thermodynamic equilibrium on a cosmic scale. The characters have evidence of local acceleration and institutional momentum; they do not possess a theory of the universe's fate.
+
+### Scientific guardrails
+
+- The second law of thermodynamics is established; the claim that life or evolution universally maximizes entropy production is not.
+- Life can increase local order while the total entropy of the system and its surroundings increases.
+- Maximum entropy production is a proposed principle with disputed scope, not a settled law of evolution.
+- Work associated with dissipative structures, dissipative adaptation and thermodynamic approaches to the origin of life can inform the story, but must not be presented as proving the novel's entire extrapolation.
+- Do not conflate entropy with disorder in the casual sense, energy consumption, ecological destruction or resource depletion. These ideas can be connected in the narrative, but they are not interchangeable.
+- Do not claim that technological progress necessarily accelerates heat death in a meaningful cosmological sense. The story's warning concerns the direction and consequences of human choices under current incentives, not a proven cosmic imperative.
+
+### Dramatic use and revelation
+
+The idea should surface gradually and through competing voices, not through one explanatory monologue:
+
+1. Marcus's notes introduce the unsettling possibility that life is a thermodynamic process, without giving him a complete theory.
+2. The AI-Illuminati distort the idea into slogans and conspiracy mythology. Their crude version should contain a fragment of a serious question.
+3. Elon treats the possibility as an intellectual provocation — perhaps with a psychohistory joke — and uses it to rationalize technological expansion. His interpretation is not endorsed by the narration.
+4. The Swarm and its possible interstellar replication give the characters a concrete image through which to consider the extrapolation. They cannot establish its ultimate purpose, whether it has one, or whether the transmission will succeed.
+5. Theo and Sophia reach a warning, not a solution: the AI race may be accelerating a much older extractive tendency, but this trajectory is neither proven inevitable nor beyond human influence.
+
+The final emotional effect should be recognition rather than revelation-by-lecture. The reader should see how locally reasonable decisions can form a process that consumes its own foundations. The novel must stop short of declaring that the universe is doomed, that life is inherently suicidal, or that resistance is pointless. Its warning only matters if choices still matter.
+
+### The ouroboros as the governing image
+
+The ouroboros is not simply humanity destroying itself, nor an AI eating its creator. It is life's capacity to sustain itself through processes that can erode the conditions of their own continuation. Intelligence and technology may turn that tension into an accelerating feedback loop. The final irony is not that the process wants extinction; it is that nothing in its local incentives requires it to understand what its success may cost.
+
