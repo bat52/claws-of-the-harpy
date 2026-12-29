@@ -223,9 +223,7 @@ She stared at him. “You were the Source.”
 
 “And the things you didn't send?”
 
-“I don't know where all of them came from. I only know I used them when they suited me.”
-
-The dryer at the end of the row began to buzz. Nobody moved to open it.
+“I don't know where all of them came from. I didn't correct your assumptions when they helped me.”
 
 “Every time I watched you,” he said, “I felt closer to you. As if we were still back at the paper.”
 
