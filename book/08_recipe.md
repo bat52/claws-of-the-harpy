@@ -382,12 +382,6 @@ Sophia stared at it. Then she looked back at Theo.
 
 Theo opened his mouth. Closed it.
 
-“You’re asking me to marry you in a casino.”
-
-“I’m asking you to marry me in a casino at one in the morning, after a conversation with a man who plans to merge with a Dyson swarm. I think the venue is appropriate.”
-
-He laughed then. Once. A real laugh.
-
 “What if it doesn’t work?”
 
 “It’ll be another scar.” She touched his forearm. “At least this one we choose.”
