@@ -304,7 +304,7 @@ Theo looked at her. “With it, it’s a recipe.”
 
 “I know.”
 
-She typed for an hour. The story was short, and she divided it into what she could verify and what she couldn't. The board notice, the county load application, the filing dates, the documents in the package. The signature on the recording could be checked; the identity of the speaker could not. The optical papers described separate systems, not a mission. The seed was an inference, hers, and she labelled it as one. She wrote: “I cannot verify that the call was live, that a consciousness transfer occurred, or that any orbital programme is designed to reproduce itself. I can verify the commitments that make those questions worth asking.”
+She typed for an hour. The story was short, and she divided it into what she could verify and what she couldn't. The board notice, the county load application, the filing dates, the documents in the package. The cryptographic signature checked out; who controlled the key at the time could not be established. The optical papers described separate systems, not a mission. The seed was an inference, hers, and she labelled it as one. She wrote: “I cannot verify that the call was live, that a consciousness transfer occurred, or that any orbital programme is designed to reproduce itself. I can verify the commitments that make those questions worth asking.”
 
 Then she opened the folder of documents. The shutdown trace. The citation map. The benchmark. The task suite. Everything Harpy had given her. Everything Theo had kept out of the preprint.
 
