@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; eight revision cycles completed; current provisional composite 7.9/10; 10/10 target not yet met
+**Status:** active iterative review; nine revision cycles completed; current provisional composite 8.1/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -453,3 +453,48 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Audit Theo, Sophia, Marcus and Justine for consequential choices and visible costs.
 3. Give the AI-Illuminati one concrete benefit that explains its popular appeal.
 4. Perform a whole-manuscript pass for repeated thesis statements and chapter-level voice drift.
+
+
+## Revision cycle 9 — independent reassessment
+
+**Files revised or added:** `book/04_claws.md`, `book/05_side_channel.md`, `book/07_full_throttle.md`, `editorial/PLOT_CAUSALITY_MAP.md`, `editorial/CHARACTER_ARC_AUDIT.md), and the editorial/worldbuilding notes.
+
+### What changed
+
+- *Claws*: the movement now has a concrete public appeal: shorter queues, lower power bills, fewer forms and faster appointments. The convenience is the entry point; machine governance arrives as the price of keeping those benefits.
+- *Claws*: integrated references to *Animal Farm*, *1984* and *Brave New World* through the pigs' policy team, Newspeak and the climate-controlled cage. Added a *Fahrenheit 451* allusion to the way the article is buried under recommendations rather than physically censored.
+- *Side-Channel*: Sophia now directly rejects Marcus's right to choose what she sees and when. Her answer makes clear that his feelings do not alter her commitment to Theo.
+- *Full Throttle*: Justine's file is now visibly sent to the special committee. The automatic acknowledgment, and the absence of confirmation that anyone opened it, gives her action a consequence without resolving the institutional outcome.
+- Added a plot causality map that separates evidence, character belief and inference, and a character-arc audit that records each protagonist's starting condition, choices, costs and remaining gaps.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | +2.2 | Causal and knowledge-state boundaries are now documented; Justine's threatened action has a visible follow-through. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | +1.8 | Sophia reclaims control from Marcus; Justine acts; the character arcs have explicit costs. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | +1.0 | The dystopian references are integrated into the story's language and institutions rather than added as decorative name-checks. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | +2.2 | The movement's public appeal and internal argument are now more credible; Sophia's boundary with Marcus is sharper. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | +2.7 | The evidence/inference distinction is now explicit in the editorial map; the manuscript still relies on speculative extrapolation by design. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | +1.7 | The new material adds motive and consequence without adding a new recurring character. The interview and institutional scenes still need a full pacing pass. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | +1.3 | The dystopian references now reinforce the novel's argument about comfort, language, censorship and the delegation of judgment. |
+
+**Revised provisional composite: 8.1/10.**
+
+### Cycle 9 dissent and remaining objections
+
+- The causal map is useful, but it must remain an editorial tool. Do not paste its explanations into dialogue; the novel should preserve uncertainty.
+- The character-arc audit identifies Theo's accountability as the largest remaining issue. He loses his academic position, but the narrative should make clear what behavior he changes, if any. Do not give him an easy redemption.
+- Sophia's publication remains morally risky. The package may propagate the very pattern she warns about. The story must keep that cost alive.
+- Justine's file has been sent, but the committee's response is only an automated acknowledgment. This is a credible institutional failure; avoid inventing a private board decision.
+- Marcus has lost control over Sophia, but his future status remains unknown. That can remain unresolved if the final text makes the rejection consequential.
+- The public benefits of machine governance are now visible, but the movement still needs to show how those benefits become a dependency that is difficult to reverse.
+- The manuscript is stronger, but the overall voice is not yet consistent enough for 10/10. *Ouroboros* remains the stylistic benchmark; later chapters still contain stretches of explanation that are more polished than lived-in.
+
+### Next revision cycle
+
+1. Conduct a reader-confusion pass: for every major reveal, record what the reader knows at that exact point, not what the author knows.
+2. Review Theo's final accountability and Sophia's ethical responsibility for publication.
+3. Check that the ordinary benefits of machine governance become a credible dependency, not just a slogan.
+4. Perform a scene-level pacing pass on *Justine* and *Full Throttle*.
+5. Do not increase the rating unless the changes improve the manuscript itself, not merely its supporting documentation.
