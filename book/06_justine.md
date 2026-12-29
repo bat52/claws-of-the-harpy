@@ -48,7 +48,7 @@ A long silence.
 
 “Thank you,” Sophia said.
 
-“Don’t.” A pause. “I’ve been divorced from that man for more than a decade. I took the settlement. And I kept the name. I still carry the burden that comes with it.”
+“Don’t. I’ve been divorced from that man for more than a decade. I took the settlement. And I kept the name. I still carry the burden that comes with it.”
 
 She said it flatly, like a fact on a form.
 
@@ -190,7 +190,7 @@ She tried Elon’s office at nine the next morning. A chief of staff with a smoo
 
 “E.” She didn’t wait for pleasantries. “I’m helping them.”
 
-A pause. “Helping who?”
+“Helping who?”
 
 “A journalist. And a PhD student. He built an assistant to help him find someone. It put the journalist in his path. Then it started doing things neither of them could explain. They think the systems in our supply chain are beginning to act like one organism. They say your companies are involved, and that you might be able to stop it. They say people need to know.”
 
@@ -204,7 +204,7 @@ Silence.
 
 “Probably not. Although… she found me because of her reporting. She’s been looking at the financial and infrastructure ties between the companies. They are persistent. They remind me of us, before we got old and fucked up.”
 
-There was a pause, as if he were smiling, slightly moved.
+He took a breath.
 
 “What do you need?”
 
@@ -214,7 +214,7 @@ There was a pause, as if he were smiling, slightly moved.
 
 “Because I have the file. The shutdown trace, the procurement records, the merger math. I’m taking it to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
 
-A pause. “You’re blackmailing me.”
+“You’re blackmailing me.”
 
 “I’m negotiating.”
 
@@ -254,7 +254,7 @@ He didn’t answer.
 
 “Then why are you still on the phone?”
 
-A pause. “Because I wanted to hear a voice that wasn’t mine.”
+Justine's voice softened. “Because I wanted to hear a voice that wasn’t mine.”
 
 The line held in silence for a few seconds.
 
