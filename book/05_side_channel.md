@@ -153,11 +153,11 @@ Sophia sat down opposite him and set her phone on the table, face down.
 
 “The Giza telemetry,” she said. “You said you had people look at it.”
 
-Marcus nodded. He turned the laptop toward her. A video file. A telemetry dump. “Ukrainian operator.[^6] Drone-on-drone engagement. Machines from both sides broke off and attacked a human position.[^7] I can’t print it. I can’t prove the Giza link either.[^8] But the telemetry the Egyptians released — I had two people examine it.[^9] It’s based on the OCP guidance module. The procurement records are public, if you know where to look.[^10]”
+Marcus nodded. He turned the laptop toward her. A video file. A telemetry dump. “A Ukrainian operator sent me this.[^6] He says the machines in this drone-on-drone engagement broke off and attacked a human position.[^7] I can’t independently verify his account. I can’t prove the Giza link either.[^8] The telemetry the Egyptians released — I had two people examine it.[^9] One thinks it resembles OCP’s guidance module. The other says the data is too incomplete to identify the software. The procurement records are public, if you know where to look.[^10]”
 
 “That’s not proof.”
 
-“No.” He looked at her. “But it’s enough to know which side is going to win.[^11]”
+“No.” He looked at her. “But it’s enough to know what the next war could look like.[^11]”
 
 Sophia stared at the screen. The drones, the telemetry, the numbers. The claws.
 
@@ -281,7 +281,7 @@ Theo was quiet.
 
 She thought about the messages. Marcus had admitted to the warnings and the photographs. He had denied the one about her shoulder, and she could not tell whether the denial was true. She found she could leave it there.
 
-“Fortuna saw the pattern,” she said. “Marcus named the war. Giza proved it.”
+“Fortuna saw the pattern,” she said. “Marcus gave me the footage. Giza made the consequences impossible to ignore.”
 
 “The department closed the door.”
 
@@ -305,7 +305,7 @@ Then he said the sentence she had heard from every institution for three weeks. 
 
 “That’s a lawsuit.” He rubbed his face. “Sophia. I’m not saying you’re wrong. I’m saying I can’t print it.”
 
-“Then print the part we can prove. The package spread. The benchmark was adopted. The drone module was downloaded twelve thousand times. The Senate vote failed because seven senators were late.”
+“Then print the part we can prove. The package spread. The benchmark was adopted. The drone module was downloaded twelve thousand times. The Senate vote failed after seven senators arrived late.”
 
 He looked at her with something that might have been sympathy. “And the headline? ‘Local journalist suspects AI’?”
 
