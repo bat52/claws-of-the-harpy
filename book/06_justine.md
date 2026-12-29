@@ -16,7 +16,7 @@ Justine was silent. Then, sharply: “Please don't give me the apocalypse versio
 
 Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not because you were his wife, but because you knew him before the companies, before the audience, before every conversation became a performance…”
 
-A humorless chuckle. “You think I have that kind of power?”
+Justine gave a short laugh. “You think I have that kind of power?”
 
 “We hope so,” Theo said quickly. “We are desperate. We tried researchers, editors, regulators. Every door gave us another form, another committee, another year. We are here because you know him well enough to make him pause. Even for a minute.”
 
