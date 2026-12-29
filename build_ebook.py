@@ -33,11 +33,12 @@ CHAPTER_SEQUENCE = [
     "06_justine.md",
     "07_full_throttle.md",
     "08_recipe.md",
+    "09_eleven.md",
 ]
 
 TRIMMED_EXCLUDE = {
     "00_intro.md",
-    "09_note.md",
+    "10_note.md",
 }
 
 FOOTNOTE_HEADING = re.compile(r"^\s*\*\*Footnotes?:?\*\*\s*$", re.IGNORECASE)
