@@ -409,11 +409,11 @@ An email. The sender’s name made her stop walking.
 
 **Justine Musk.**
 
-The subject line was *An opportunity*.
+The subject line was *Your article*.
 
 Sophia opened it.
 
-*I've been following your work for some time. I think you and I could be useful to each other. Call me.*
+*I read “The Trillion-Dollar Feedback Loop.” I have documents about the proposed Tesla–SpaceX merger that may be relevant to your reporting. If you want to examine them, call me.*
 
 *Justine Musk*
 
