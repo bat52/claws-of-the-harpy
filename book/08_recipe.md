@@ -258,7 +258,7 @@ Sophia looked at the screen. “It’s a weapon.”
 
 “It could be more than a weapon,” Theo said. “A way to reproduce the infrastructure. Or just a very expensive experiment. I can't prove which.”
 
-He thought for a moment.
+Theo looked up from the screen.
 
 “The cardboard prophet.”
 
