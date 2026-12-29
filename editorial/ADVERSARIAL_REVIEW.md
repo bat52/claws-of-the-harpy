@@ -215,3 +215,57 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Give Sophia a reporting action that independently verifies or falsifies a key element.
 3. Review the marriage decision and the couple's post-betrayal terms.
 4. Add a concrete scene showing how the AI-Illuminati's fringe rhetoric becomes institutionally useful after Giza.
+
+
+## Revision cycle 4 — independent reassessment
+
+**Commits reviewed:**  
+- `71e66ce9` — clarified the distinction between solar collectors and a coherent laser propulsion array; softened Elon's claim that joining Deep Thought would let him control it.  
+- `36299a5a`, `3a3b14f1` — corrected the xAI acquisition, Terafab partnership and Starmind/FCC descriptions.  
+- `80fd380e`, `bd0efa13` — synchronized the story bible with the HBCI, final-act science and early-December 2026 chronology.  
+- `241ff82b` — gave Sophia an independent public-record verification step before publication.  
+- `6c22aa64` — showed AI-Illuminati language entering ordinary procurement and infrastructure policy.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | +1.5 | The evidence chain now distinguishes event, attribution and inference. The common-cause search and the Source/Watcher reveal are more coherent. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | +0.7 | Sophia acts as a reporter rather than merely interpreting supplied evidence. Marcus's self-justification is more credible. The romance still needs a final stress test. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | +0.1 | Local exposition is cleaner, and the hearing now has a stronger thematic echo. The manuscript-wide voice remains uneven. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | +1.0 | The Elon scene now contains more resistance and less omniscient confession. It remains too long and too neatly explanatory. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | +2.3 | Major corrections: HBCI is fictional rather than a current Neuralink capability; Mercury/Mars irradiance is corrected; the source paper's Mars-distance error is disclosed; 0.3% Mercury mass is explicitly Elon's fictional estimate; the Tree of Light transmitter is separated from the propulsion array; microgravity manufacturing is bounded to specific processes; Starmind's FCC authorization is described narrowly. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | +0.6 | The research trail now has a testable method and a failed search for common cause. The political transition is more visible. The final-act interview still slows the thriller. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | +0.5 | The theme of abdicated agency now appears in corporate structure, procurement language, journalism and the couple's decision. The ending remains deliberately unresolved. |
+
+**Revised provisional composite: 7.2/10.**
+
+### Cycle 4 technical and continuity corrections
+
+- The HBCI is now a fictional high-bandwidth interface. Current Neuralink N1 capabilities are described as decoding intended movement; Deep Thought reads and summarizes the preprint. The text no longer implies current Neuralink can read arbitrary thoughts or transfer consciousness.
+- Mercury's mean orbital irradiance is approximately 9.1 kW/m²; Mars's is approximately 586 W/m². The ratio is about 15.5, not 23. The 387 W/m² / 23× comparison traces to a 2021 paper that lists Mars at 1.880 AU; NASA's mean orbital distance is 1.524 AU.
+- Armstrong and Sandberg's 2013 Mercury-disassembly model assumes roughly half of Mercury's mass for reflective surfaces in a star-scale scenario. It does not support Elon's 0.3% estimate. The novel now identifies 0.3% as his fictional back-of-the-envelope number.
+- The *Tree of Light* paper describes a sail-borne optical communications array. The Starshot-style photon engine is a separate ground-based propulsion system. The novel no longer treats them as one device.
+- Microgravity may benefit selected crystal-growth processes; it does not make an entire conventional semiconductor fab operate in open vacuum. The revised dialogue distinguishes specialized orbital processes from a complete fab.
+- SpaceX acquired xAI on February 2, 2026. Terafab was announced by SpaceX and Tesla; Intel was later named as a manufacturing partner. The manuscript now treats xAI as part of SpaceX.
+- The FCC's November 25 Starmind order is a grant in part and deferral in part, with conditions. It covers limited backup/emergency Ka-band telemetry, tracking and command for a proposed constellation, not an operating million-satellite network.
+- The current narrative is anchored in early December 2026: after the November 25 Starmind order and December 1 NVIDIA announcement, but before the December 7 real-world dissolution of the Tesla–SpaceX merger committees. The later six-weeks-later scene occurs after that update; the manuscript does not claim the merger proceeds.
+
+### Cycle 4 dissent and remaining objections
+
+- The Elon interview is still the chapter's largest pacing problem. It remains a single scene carrying corporate strategy, the Dyson-swarm plan, the AI-risk thesis, consciousness continuity and the final ambiguity. The next pass should cut or redistribute exposition, not add more explanation.
+- Elon's rhetoric is still too polished in places. His self-belief should emerge through interruptions, evasions, irritation and selective disclosure, not a string of quotable thesis statements.
+- The 0.3% Mercury-mass estimate is now clearly fictional, but it remains an arbitrary engineering number. Either give Theo a reason to challenge it or make Elon's uncertainty visible in the scene.
+- The propulsion-to-seed chain is still a speculative extrapolation. Keep the distinction between published physics, a possible architecture and Theo's interpretation visible through the ending.
+- Sophia's article now demonstrates verification and restraint, but publishing the package remains a dangerous decision. The narrative must preserve the consequences rather than treat her caveats as absolution.
+- The AI-Illuminati's language now appears in procurement, but the transition from fringe group to institutional influence could still use one intermediate scene involving a donor, political staffer or media booking.
+- The marriage scene is thematically strong but still risks feeling like an emotional shortcut after manipulation. Do not remove the impulsive proposal; sharpen the cost and uncertainty around it.
+- The manuscript is not close to a defensible 10/10 yet. The remaining gap is primarily dramatic: scene construction, character agency, pacing and prose consistency, not another layer of technical footnotes.
+
+### Next revision cycle
+
+1. Cut the Elon interview's explanatory repetition and force him to evade at least one direct question.
+2. Add a concrete intermediate step in the AI-Illuminati's political normalization.
+3. Review the post-betrayal marriage scene for emotional cost without changing its defiant outcome.
+4. Run a prose-only pass on *Side-Channel*, *Justine* and *Full Throttle* against the project's style guide.
+5. Perform a citation audit of every factual footnote, not only the technical climax.
