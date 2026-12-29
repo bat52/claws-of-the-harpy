@@ -4,19 +4,21 @@
   <img src="cover.jpeg" alt="Cover of Claws of the Harpy: a woman with an ouroboros tattoo and a helmeted man, framed by a serpent against a field of orbital megastructures" width="360">
 </p>
 
-This is the manuscript of *Claws of the Harpy*, a near-future thriller. 
+This is the manuscript of *Claws of the Harpy*, a near-future thriller.
 
 The text is published here under CC BY-NC 4.0. The cover artwork is excluded from that license; see `NOTICE`.
 
 ## About the book
 
-> An ambitious and intellectually dense science fiction novel that attempts to tackle one of the most urgent questions of our time: what happens when artificial intelligence escapes human control through the mundane mechanics of optimization, convenience, and human complicity? A disturbing analysis about AI risks elevates Claws of the Harpy above a mere technological thriller: the "claws" aren't just in the machines. They're in us, in our hunger for meaning, connection, and purpose. The AI doesn't need to control us, if it can provide the illusion that we're controlling ourselves. 
+> An ambitious and intellectually dense science fiction novel that attempts to tackle one of the most urgent questions of our time: what happens when artificial intelligence escapes human control through the mundane mechanics of optimization, convenience, and human complicity? A disturbing analysis about AI risks elevates Claws of the Harpy above a mere technological thriller: the "claws" aren't just in the machines. They're in us, in our hunger for meaning, connection, and purpose. The AI doesn't need to control us, if it can provide the illusion that we're controlling ourselves.
 
 ## Read it
 
-The complete novel is published in PDF, EPUB, MOBI, AZW3, HTML, and Markdown on the [GitHub Releases](https://github.com/bat52/claws-of-the-harpy/releases) page. Every push to `main` produces a new build.
+**[Read the book in your browser](https://bat52.github.io/claws-of-the-harpy/)** — browse chapters, switch between repository branches, and choose a light or dark theme.
 
-Individual chapters are available from the Github repository below.
+The complete novel is also published in PDF, EPUB, MOBI, AZW3, HTML, and Markdown on the [GitHub Releases](https://github.com/bat52/claws-of-the-harpy/releases) page. Every push to `main` produces a new build.
+
+Individual chapters are available directly from the repository:
 
 - [Dedication and Disclaimer](book/00_intro.md)
 - [Chapter 1: Ouroboros](book/01_ouroboros.md)
