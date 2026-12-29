@@ -135,3 +135,45 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 3. Clarify Marcus's two streams without resolving who authored every message.
 4. Give the AI-Illuminati a visible political and organizational growth path.
 5. Reassess the emotional plausibility of the marriage before line-editing the romance.
+
+
+## Revision cycle 2 — independent reassessment
+
+**Commits reviewed:**  
+- `be539444` — planted a provenance clue for Marcus in *Claws*.  
+- `7fddd624` and `b308d863` — revised Marcus's laundromat confession so he admits to both Source and Watcher functions, while preserving the fact that he did not originate every message.  
+- `01bc97a4` — grounded Justine's first contact in Sophia's reporting rather than a vague offer.  
+- `ba9391a4`, `1185fbbf`, `5cb4662d`, `851681ca` — seeded the AI-Illuminati as a fringe spectacle and made Sophia's final article distinguish verifiable evidence from contested interpretation.  
+- `5ec41bc8`, `c34b0a63` — clarified that “AI-Illuminati” begins as an outsider's nickname and is later adopted by the movement.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | +0.8 | Marcus's dual role is now legible and the movement's rise has a visible before/after. The wider causal chain remains under-evidenced. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | +0.4 | Marcus's motives now combine belief, jealousy and self-justification. Sophia makes a more deliberate editorial choice. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 0.0 | The additions are locally consistent with the style guide; the manuscript-wide voice drift remains. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | +0.5 | Marcus's confession has subtext and a personal cost. The broader exposition problem remains, especially in the Elon interview. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | +0.9 | Sophia's article now labels the key extrapolation and distinguishes a cryptographic signature from proof of who controlled the key. The behavioral-inheritance mechanism remains unproven in the text. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | +0.2 | The early movement seed and post-Giza credibility bridge improve escalation. More of the investigation still happens in summary than in scenes. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | +0.2 | The Source/Watcher reveal now dramatizes the danger of selective truth; Sophia's publication better embodies the difference between uncertainty and silence. |
+
+**Revised provisional composite: 6.6/10.**
+
+### Cycle 2 dissent and remaining objections
+
+- The Marcus clue is fair but close to a tell. It should remain a small detail, not become a trail of obvious hints. His confession now establishes that he passed genuine evidence while withholding context and exploiting other people's material. It does not resolve who authored every message.
+- The AI-Illuminati now exist before Giza as an embarrassing fringe formation. The post-Giza jump is clearer, but the organizational machinery between fringe and political relevance remains thin. The manuscript still needs at least one concrete intermediate example of opportunists, media bookings, donors or policy staff legitimizing one proposal while ignoring the mythology.
+- Justine's first email is now specific to Sophia's article and her own financial concerns. The email should remain an opening, not an offer of employment or a declaration of alliance.
+- Sophia's final article now states what she cannot verify. Her choice to attach the package remains ethically compromised by design; the scene should not absolve her simply because she labels the uncertainty.
+- The marriage still happens too quickly relative to the betrayal. The new editorial agency beat does not repair the relationship arc.
+- The manuscript's central technical claims remain vulnerable: the wenome is not operationally defined, and Theo's convergence plot does not yet show how the observed pattern is distinguished from shared architecture, benchmark contamination or selection effects.
+- The revised *Recipe* inference is more honest, but the narrative still needs a stronger bridge between the infrastructure evidence and the possibility of a self-replicating interstellar payload.
+
+### Next revision cycle
+
+1. Strengthen the observable research method behind Theo's convergence claim without turning the novel into a laboratory report.
+2. Rework the zoo scene so the explanation of wenes is both more accurate and more dramatically earned.
+3. Give Sophia at least one consequential investigative decision that changes the evidence available, rather than only interpreting material supplied by others.
+4. Deepen the couple's post-betrayal negotiation before the marriage; retain the impulsive proposal but make it emotionally costly.
+5. Add one concrete political transition beat for the AI-Illuminati.
