@@ -166,7 +166,7 @@ His eyes went somewhere that wasn’t on camera. Half a second, no more.
 
 Sophia’s voice was sharp. “Mars. Starship. Multiplanetary species. The entire public narrative is a lie. You’re not going to Mars.”
 
-Elon smiled. Elon smiled. “Mars gets the funding,” he said, settling into the explanation like a man who had been waiting years to give it. “The headlines, the congressional hearings, the investor excitement. It is a story people understand. But if your problem is energy and autonomous industry, Mars is an awkward answer: transfer windows, distance, a thin atmosphere, and the expense of keeping people alive. Its mean orbital sunlight is about 586 watts per square meter, less than half Earth's. Humans are expensive cargo.”
+Elon smiled. “Mars gets the funding,” he said, settling into the explanation like a man who had been waiting years to give it. “The headlines, the congressional hearings, the investor excitement. It is a story people understand. But if your problem is energy and autonomous industry, Mars is an awkward answer: transfer windows, distance, a thin atmosphere, and the expense of keeping people alive. Its mean orbital sunlight is about 586 watts per square meter, less than half Earth's. Humans are expensive cargo.”
 
 He turned from the window.
 
