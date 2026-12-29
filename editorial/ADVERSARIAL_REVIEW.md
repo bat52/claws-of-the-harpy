@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty-six revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
+**Status:** active iterative review; twenty-seven revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1227,3 +1227,47 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Preserve distinctive lines even when they are unconventional; do not normalize the prose into generic polish.
 3. Review the title, opening and final image as a unified literary frame.
 4. Re-score only after demonstrated improvements across multiple chapters.
+
+
+## Revision cycle 27 — final line-edit pass
+
+**Files revised:** `book/04_claws.md`, `book/08_recipe.md` (plus the earlier targeted edits in this pass).
+
+### What changed
+
+- Converted Sophia's summarized question to Theo in *Claws* into direct dialogue. The confrontation now names the exact warning he ignored and puts the question to him rather than reporting that she asked it.
+- Replaced generic reaction or thinking cues in *Justine* and *Recipe* with specific, restrained physical beats.
+- Clarified the Shenzhen citation as a preprint from a laboratory.
+- Rechecked the title, opening and final image:
+  - *Claws of the Harpy* names both the originating system and the human/institutional spread.
+  - “Theo was happy.” remains the right opening: blunt, intimate and quietly unstable.
+  - The eleven unconnected panels remain the right final image. No confirming explanation has been added.
+- Preserved distinctive lines and avoided a global sentence-pattern rewrite. The *Ouroboros* voice is a reference for specificity and tonal turns, not a template to impose on every scene.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Cycle 20 | Cycle 21 | Cycle 22 | Cycle 23 | Cycle 24 | Cycle 25 | Cycle 26 | Cycle 27 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | +3.0 | The final frame and causal ambiguity remain effective; no plot change was made. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.9 | +2.6 | Sophia's confrontation is more immediate; Theo's compromised agency remains intact. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | 9.0 | +2.0 | The prose is more specific in connective passages; the strongest chapters retain their own rhythm. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.9 | +3.0 | The direct confrontation gives Sophia more agency and puts Theo's answer under pressure. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.7 | 8.7 | 8.7 | +3.5 | No new technical claim was introduced; the established evidence/speculation distinctions remain clear. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +2.8 | The scene now moves from question to confession without a summary buffer. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +1.7 | The novel keeps the central argument in the characters' choices rather than an explanatory final statement. |
+
+**Revised provisional composite: 8.9/10.**
+
+### Cycle 27 dissent and remaining objections
+
+- *Claws* remains the most exposition-heavy chapter. The new direct question helps, but Theo's wenome explanation still asks the reader to absorb several layers of uncertainty in one scene.
+- The manuscript's strongest prose is not evenly distributed. *Ouroboros* and *Side-Channel* have more distinctive intimate texture; *Claws* and parts of *Recipe* are more functional.
+- The final image is strong precisely because it does not explain itself. Do not append a line telling the reader what the panels mean.
+- A 10/10 score is not yet justified. The remaining work is not another round of small adjective substitutions; it requires consistent literary distinction across the whole manuscript.
+
+### Next revision cycle
+
+1. Reassess the wenome scene for whether its explanation can be divided by character conflict rather than compressed further.
+2. Identify one or two connective passages in *Claws* and *Recipe* that still read as plot summary.
+3. Review the manuscript's dialogue for characters who become too articulate when explaining technical concepts.
+4. Keep the final image and the title/opening frame unchanged unless a concrete defect appears.
