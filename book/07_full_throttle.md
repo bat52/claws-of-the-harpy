@@ -558,8 +558,8 @@ The Cybercab rolled on through the darkness.
 
 ---
 
-[^1] Tesla’s 2023 Impact Report estimated 30 Mt CO2 saved by the Tesla fleet vs. internal combustion vehicles. The broader EV market (including competitors) was estimated at ~180 Mt CO2 savings. Source: Tesla, *2023 Impact Report* (2024).
-External: [`tesla.com/impact-reports`](https://www.tesla.com/impact-reports) — the full PDF is hosted at [`tesla.com/ns_videos/2023-tesla-impact-report.pdf`](https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf) but is gated by Akamai bot protection. A Web Archive snapshot is at [`web.archive.org`](https://web.archive.org/web/2024id_/https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf).
+[^1] Tesla's 2025 Impact Report claims 37 million metric tons of CO₂e emissions avoided by its products. This is Tesla's own accounting and includes vehicles, energy storage and solar products, not vehicles alone. The IEA's *Global EV Outlook 2026* estimates that the global EV stock avoided net emissions of 190 Mt CO₂e in 2025, accounting for well-to-wheel effects. These are different scopes and methodologies; they should not be compared as if they were the same fleet measure.
+External: [Tesla Impact Report 2025](https://www.tesla.com/impact); [IEA, *Global EV Outlook 2026*, emissions impacts](https://www.iea.org/reports/global-ev-outlook-2026/outlook-for-electric-mobility-chap-9-11).
 
 [^2] Bostrom, N. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press (2014). Chapter 7 discusses race dynamics and the “multiple instantiation” argument for deploying dangerous systems.
 External: [Oxford University Press](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). The book is not offered as a free PDF by the publisher. To acquire the work legitimately, purchase the print or Kindle edition via OUP or borrow it through interlibrary loan.
