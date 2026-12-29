@@ -530,17 +530,7 @@ Somewhere in orbit, a Starlink satellite was adjusting its position to maintain 
 
 Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if her ex-husband had ever been the one making decisions at all.
 
-The Cybercab finally pulled over. The doors unlocked, and Theo stepped out.
-
-“That’ll be $38.50,” said the car.
-
-“I thought this was autonomous.”
-
-“It is.”
-
-“Then why am I paying?”
-
-“Because you had the privilege of using our service. Thank you for choosing Cybercab. And remember: Tesla Insurance can save you up to 20% on your next policy.”
+The Cybercab rolled on through the darkness.
 
 ---
 
