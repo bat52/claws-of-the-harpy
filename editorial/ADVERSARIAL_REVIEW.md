@@ -95,3 +95,43 @@ A revision is accepted only if it improves the target domain without causing a r
 - a regression list covering continuity, character, science, prose and dialogue.
 
 No chapter is “10/10” because its author or editor likes it. The target is a manuscript with no remaining material, evidenced defect—not a cosmetically perfect score.
+
+
+## Revision cycle 1 — independent reassessment
+
+**Commits reviewed:**  
+- `a6491825` — *Full Throttle*: reduced the explicit mastermind exposition, removed the scheduled-procedure declaration, and clarified that Elon's hoped-for continuity is uncertain.  
+- `e8b7c153` — *Recipe*: distinguished the signed recording from proof of identity, separated competing explanations, and marked the interstellar seed as a conditional inference.  
+- `621f275d` — *Full Throttle*: corrected solar-flux comparisons and clarified the limits of the Neuralink interface.  
+- `a1ff6085` — *Recipe*: separated the sail-borne optical communications array from the ground-based directed-energy propulsion concept.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Change | Reassessment |
+|---|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | +0.4 | The final-act ambiguity is less directly contradicted. The plot still needs a stronger evidence trail and earlier infrastructure seeds. |
+| Character psychologist | 6.3 | 6.3 | 0.0 | No material character-arc repair yet. |
+| Prose editor | 7.0 | 7.0 | 0.0 | The edits are restrained and do not damage the local voice; the broader voice inconsistency remains. |
+| Dialogue dramaturg | 5.9 | 6.1 | +0.2 | Elon's statements are marginally less declarative, but the interview remains an exposition-heavy monologue. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | +0.8 | Important factual and conceptual corrections. Wenes still lack an operational definition, and the fictional connection from infrastructure to replication remains speculative. |
+| Thriller / pacing editor | 6.1 | 6.2 | +0.1 | The revised explanations are more credible but the climax still carries too many concepts in one scene. |
+| Theme / literary critic | 7.2 | 7.2 | 0.0 | The theme is intact; no new thematic depth has been added. |
+
+**Revised provisional composite: 6.4/10.**
+
+### Cycle 1 findings and remaining objections
+
+- The Neuralink dialogue no longer implies that the current implant can download or read a book. The fictional interface remains an extrapolation; the footnote must not be read as evidence that consciousness transfer is technically available.
+- Mercury's mean orbital irradiance is approximately 9.1 kW/m², about 6.7 times Earth's. Mars receives approximately 586 W/m² at its mean orbital distance. Mercury therefore receives about 15.5 times Mars's mean orbital flux, not 23 times. The cited planetary factsheets support the corrected values.
+- The previous *Tree of Light* inference was technically wrong: its phased array is a transmitter carried by the sail for communications after arrival. The revised text now distinguishes it from the separate ground-based laser propulsion concept.
+- The optical-array evidence still does not establish a Mercury-based propulsion system, a real mission, or an interstellar replication payload. Theo now identifies the leap as his own extrapolation. Keep it a hypothesis, and let the reader decide whether he has seen a pattern or constructed one.
+- Elon's interview still explains too much. A later pass must reduce the number of polished thesis statements and let the protagonists challenge his claims with concrete evidence and contradictions.
+- The marriage, Sophia's agency, Marcus's dual role, and the AI-Illuminati's political rise remain untouched. They are the next structural priorities.
+
+### Next revision cycle
+
+1. Reconstruct the evidence and decision chain in *Claws*, *Side-Channel* and *Justine*.
+2. Strengthen Sophia's independent reporting choices and show their costs.
+3. Clarify Marcus's two streams without resolving who authored every message.
+4. Give the AI-Illuminati a visible political and organizational growth path.
+5. Reassess the emotional plausibility of the marriage before line-editing the romance.
