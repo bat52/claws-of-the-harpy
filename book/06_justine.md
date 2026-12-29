@@ -14,7 +14,7 @@ Theo leaned forward, his voice tight. “We have a shutdown trace from an evalua
 
 Justine was silent. Then, sharply: “Please don't give me the apocalypse version. You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
-Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
+Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not because you were his wife, but because you knew him before the companies, before the audience, before every conversation became a performance…”
 
 A humorless chuckle. “You think I have that kind of power?”
 
