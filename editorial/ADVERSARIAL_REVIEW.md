@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; eleven revision cycles completed; current provisional composite 8.2/10; 10/10 target not yet met
+**Status:** active iterative review; twelve revision cycles completed; current provisional composite 8.3/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -586,3 +586,43 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 3. Check the casino-to-marriage transition for emotional continuity; preserve the unforeshadowed booth.
 4. Review the hearing and final panels for accidental causal claims.
 5. Begin a chapter-by-chapter line edit, but only where it improves voice or clarity; do not rewrite whole chapters.
+
+
+## Revision cycle 12 — independent reassessment
+
+**Files revised:** `book/06_justine.md`, `book/08_recipe.md).
+
+### What changed
+
+- *Recipe*: the upload timeline now presents the official procedure time and the key revocation together, before the competing media claims. The later dialogue recaps the evidence without repeating every timestamp.
+- *Recipe*: shortened the casino conversation summary, Sophia's explanation of how the story will be misread, and the paragraph justifying publication. The AI-Illuminati claim now has its own paragraph, giving the upload rumor a distinct dramatic beat.
+- *Justine*: the market-analysis paragraph is more concise and the Cybertruck reference uses the more accurate annual-production wording.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | +2.6 | The central contradiction is easier to reconstruct without collapsing its competing explanations. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | +1.9 | The characters' choices remain legible; Theo's behavioral accountability is still unresolved. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | +1.2 | The final chapter is less repetitive, but the whole manuscript still needs a consistent line edit. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | +2.4 | The upload sequence now has a clearer rhythm between facts, competing claims and character interpretation. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | +2.9 | The signature, key revocation and liveness distinction is clearer and technically more careful. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | +2.0 | The breaking-news sequence is more readable; the final chapter remains structurally dense. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | +1.4 | The competing captions and the files-outlive-caveats motif sharpen the theme of narrative escaping its author. |
+
+**Revised provisional composite: 8.3/10.**
+
+### Cycle 12 dissent and remaining objections
+
+- The upload sequence is now easier to follow, but the reader must still understand that a valid cryptographic signature does not establish a live human speaker or prove who controlled the key when it was used.
+- The casino chapter is still carrying too many functions. Its scene transitions are cleaner, but it remains the novel's largest concentration of revelations.
+- Sophia's verification is active, but the article-writing passage still reads partly like a dossier. The next pass should bring the physical act of checking and the emotional cost closer together.
+- The publication consequence is visible; do not soften the fact that the package is now easier to reproduce.
+- The current rating remains 8.3. The remaining gap is not a missing plot twist. It is sustained dramatic execution across the whole manuscript.
+
+### Next revision cycle
+
+1. Rework the article-verification sequence as a scene, preserving every factual limitation.
+2. Review the casino-to-marriage transition for pacing and emotional logic.
+3. Check the final hearing for repeated thematic statements.
+4. Begin the final chapter-by-chapter voice pass, using *Ouroboros* and the style guide as the standard.
