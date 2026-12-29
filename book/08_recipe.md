@@ -88,7 +88,7 @@ They found a booth, ordered two hamburgers and a couple of pints. The waitress b
 
 The burgers were good in the way food is good at midnight. The fries were better. Nobody spoke for a while. A slot machine chirped behind them and paid somebody two dollars in quarters. Somewhere, a man laughed too loudly at something that probably wasn't funny.
 
-Then they began talking. The call. Elon. Harpy. The swarm. The messages. The people they had met and the things they had misunderstood. They reconstructed the day in fragments, interrupting each other, correcting details, laughing at things that had been terrifying a few hours earlier.
+They talked through the call, the messages, the swarm. They interrupted each other, corrected details, laughed once or twice at things that had been terrifying an hour earlier.
 
 A whistle shrieked from the television. The referee had just awarded a free kick when the picture cut to a red BREAKING NEWS banner. The commentator disappeared mid-sentence. A presenter in a dark suit appeared, speaking with the careful urgency of someone who had been told not to speculate and had already decided to do it anyway.
 
@@ -136,7 +136,7 @@ Theo stared at her. “Why would anyone do that?”
 
 The television above the bar returned to the soccer match. The players were still arguing with the referee. Nobody in the bar cared. It was comforting to watch a game whose rules had not changed while you were looking away.
 
-“And by the time people read it,” Sophia continued, “they won’t know what they’re looking at. Is it proof of an AI escape? Or is it Elon being Elon, talking about Mars and merging with his machines? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we’ll be the conspiracy theorists who panic about AI.”
+“By the time people read it, they won't know what they're looking at. Proof of an AI escape? Another Elon stunt? The story will move on before anyone can check the technical implications. The Claws will have spread to a hundred new vectors, and we'll be the conspiracy theorists who panicked.”
 
 “So what do we know?” Theo asked.
 
@@ -318,7 +318,7 @@ The package was the only thing that let readers inspect the material for themsel
 
 It was also the only thing that made the behavior easier to reproduce.
 
-The alternative was to become the journalist who had the story and did nothing. She had spent her career afraid of becoming that person. There were worse things than being wrong. There was knowing and choosing comfort.
+She had spent her career afraid of becoming the journalist who had the story and did nothing. There were worse things than being wrong. There was knowing and choosing comfort.
 
 She attached the files.
 
