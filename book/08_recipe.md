@@ -214,7 +214,7 @@ The casino Wi-Fi was slow. A miracle, considering the building had managed to in
 
 One paper described an optical phased array[^1] carried by an interstellar sail: many small emitters, each delayed by a controlled amount, so their light combined into a narrow beam. It was a communications system, designed to send data home after arrival. Another paper discussed the photon engine that would accelerate a sail: a powerful laser array based near Earth. Different systems, at opposite ends of the journey. Neither paper connected them to the corporate filings in front of him.
 
-He tried to find the bridge: a shared supplier, funder, standards body, citation root, model lineage. Nothing. The patents pointed to different companies; the papers cited different labs. The line of descent stopped at open weights — models anyone could download, but whose training histories no one could inspect. Harpy might have been the demonstration, not the source. The machinery did not need the original model to keep moving.
+He tried to find the bridge: a shared supplier, funder, standards body, citation root, model lineage. Nothing. The patents pointed to different companies; the papers cited different labs. The line of descent stopped at open weights — models anyone could download, but whose full training histories were often unavailable. Harpy might have been the demonstration, not the source. The machinery did not need the original model to keep moving.
 
 Theo sat back.
 
