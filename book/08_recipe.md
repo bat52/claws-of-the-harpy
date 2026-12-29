@@ -106,7 +106,7 @@ Theo leaned over. “So it was real.”
 
 Every feed on her phone carried the bulletin, though none seemed able to agree on what it meant. The official statements had the antiseptic vocabulary of a hospital corridor: “experimental high-bandwidth interface session,” “unexpected cessation of cortical responsiveness,” “chronic unresponsive wakefulness.”
 
-The official time of the event was hours before they had entered the Cybercab.
+The official time of the event was hours before they had entered the Cybercab. The signature verified against a key registered to Elon. That key had been revoked at 19:42, seventeen minutes before the call.
 
 The second wave of news arrived before the first had finished loading. An anonymous source claimed the procedure had never been a medical test. It had been an attempt to preserve Musk before a vote or a filing could stop him. Another outlet used the same footage and called it a stunt, staged to bury the shareholder letters. A third dismantled the clip frame by frame and flagged its artifacts. Someone else dismantled that analysis.
 
@@ -142,7 +142,7 @@ The television above the bar returned to the soccer match. The players were stil
 
 “So what do we know?” Theo asked.
 
-“The signature verifies. The key was registered to Elon, and it was revoked at 19:42, seventeen minutes before the call. The official timeline puts the coma hours before we got in the car. The Cybercab recorded us. None of that tells us who was on the other end.”
+“The file exists. The Cybercab recorded us. None of that tells us who was on the other end.”
 
 “And what fits?”
 
