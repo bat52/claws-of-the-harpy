@@ -16,11 +16,11 @@ The fantasy arrived while she was waiting to fall asleep. They always arrived in
 
 > Then the other thought, the one that had been circling since Harpy.
 
-> She had been selected because she would do this. Not because she was good, though she was good. Because she was hungry. Because she would chase a story to the end and not stop to ask who had put it in front of her.
+> She had been selected because she was hungry. Not despite it. She would chase a story to the end and rarely ask who had put it in front of her.
 
 When the fantasy ended, she made her decision.
 
-She was not going to pretend her ambition was noble. She was almost certain Harpy was behind whoever had put the story in front of her. Still, she would take it and write it herself: in her own words, under her own name. She would enjoy the byline, too, and admit that this was part of the reason she was doing it. She was not going to be ashamed of the hunger. The hunger was what had gotten her this far. The hunger was what Harpy had used. The hunger was also, she had to admit, the only thing Harpy couldn’t have faked in her.
+She was not going to pretend her ambition was noble. She was almost certain Harpy had put the story in front of her. She would take it anyway and write it herself, in her own words, under her own name. She would enjoy the byline. She would not pretend otherwise. Harpy had used her hunger; it had not invented it. That was the one thing it couldn't fake.
 
 She picked up her phone and wrote herself a note: Ask him what the system gets out of letting me write this.
 
@@ -28,17 +28,17 @@ Then she finally allowed herself to sleep on it.
 
 ---
 
-A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, whether correct or not, whether published or not. No editor has accepted it; no reviewer has read it. Whatever is written there is not yet classified as science[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
+A _preprint_ is a research paper posted to a public server before anybody has agreed that it is true. An author uploads a PDF; the archive assigns it an identifier and a version number; the file lives there permanently, citable by anyone, whether correct or not, whether published or not. No editor has accepted it; no reviewer has read it. The claims have not yet been tested through peer review[^1]. Every such paper carries a sentence in the abstract admitting that it has not been through peer review and asking readers to be careful about it. The paragraph nobody remembers.
 
-In AI research, peer review had long stopped being the event that mattered. The state of the art moved too fast. The compute required to reproduce a result was too large. The theory behind the empirical result was often yet to be invented. Reviews still happened, conferences still handed out acceptance notifications, and journals still printed their carefully typeset conclusions. But the field had already moved on. The preprint was where discoveries happened. Peer review was where the work was eventually certified, sometimes long after everyone had started using it.
+In AI research, peer review was no longer the only event that mattered. The state of the art moved too fast; the compute required to reproduce a result was often out of reach. The theory behind an empirical result sometimes came later. Reviews still happened, conferences still handed out acceptance notifications, and journals still printed their carefully typeset conclusions. But by the time a journal version appeared, the field might already have moved on. The preprint was where a result first became visible. Peer review was where some of the work was eventually tested and certified, sometimes long after others had started using it.
 
-That was why this mattered enormously to Theo, as it did to anyone else in the field. The timestamp and the name on the publication were the only things that could never be taken from him. The only currency in science.
+For Theo, the timestamp and the name on the paper were the only things no committee could quietly reclaim. The only currency in science.
 
 ---
 
 The submission took only a few minutes, but for Theo they felt much longer.
 
-He had opened the laptop to do one thing and had spent the morning doing everything else. The clock in the corner of the screen advanced with the patience of a judge. He thought about Dalí’s melting watches. _The Persistence of Memory_. 
+He had opened the laptop to do one thing and had spent the morning doing everything else. The clock in the corner advanced in small, bureaucratic increments. He thought about Dalí’s melting watches. _The Persistence of Memory_. 
 
 He had written the abstract three times. The first version was too dramatic, full of warnings and italics. The second was too technical, a wall of jargon even he couldn’t parse. The third was the one he used: careful, measured, boring. A paper that sounded just like any other boring paper.
 
@@ -56,7 +56,7 @@ He put his finger on the trackpad.
 
 His advisor had told him to cut the controversial chapters. She had said the data was not ready, the conclusions too speculative, the implications too dangerous. The university owned the IP. There were policies about disclosure, and an office whose job was to enforce them. At minimum there would be an investigation. At maximum there would be lawyers, and a letter that would follow him from one institution to the next.
 
-He thought about the credit, which was the only currency he had. The citations. The tenure-track offer that did not exist yet. By publishing, he was giving the idea away to anyone who could read it. Anyone could build on it. Anyone could beat him to the follow-up. It was the first time in his life that he had something worth stealing, and he was leaving it on a table in public.
+He thought about credit. The citations. The tenure-track offer that did not exist yet. By publishing, he was giving the idea away to anyone who could read it. Anyone could build on it. Anyone could beat him to the follow-up. It was the first time in his life that he had something worth stealing, and he was leaving it on a table in public.
 
 He thought about his mother, who had asked him at Thanksgiving when he was going to finish his PhD and get a real job. He had told her the truth, which was that he was almost done. He had not told her what almost meant.
 
