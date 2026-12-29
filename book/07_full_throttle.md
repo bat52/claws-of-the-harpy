@@ -54,7 +54,7 @@ Sophia leaned forward. Her voice was steady.
 
 “You got into Tesla to solve climate change. How’s that going?”
 
-“Tesla disrupted the automotive market. The fleet saves roughly thirty million tons of CO2 a year on its own.[^1] Including competitors, the EV market is around a hundred and eighty million tons.”
+“Tesla disrupted the automotive market. Our 2025 impact report puts the emissions avoided by Tesla products at thirty-seven million metric tons. The IEA estimates the global EV fleet avoided one hundred and ninety million in 2025.[^1]”
 
 “And SpaceX launches add emissions. Data centers consume electricity and water. xAI is building one of the largest computing campuses in the world. How do you justify planet-scale AI infrastructure while claiming the mission is to save the planet?”
 
