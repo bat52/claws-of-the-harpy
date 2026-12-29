@@ -33,8 +33,10 @@
   <header class="topbar">
     <div class="brand"><span class="mark">C</span><span>CLAWS OF THE HARPY</span></div>
     <div class="top-actions">
-      <label for="branchSelect">Manuscript</label>
+      <label for="branchSelect">Branch</label>
       <select id="branchSelect" aria-label="Select manuscript branch"><option>Loading branches…</option></select>
+      <label for="commitSelect">Commit</label>
+      <select id="commitSelect" aria-label="Select manuscript commit"><option>Loading commits…</option></select>
       <button id="themeToggle" type="button" aria-label="Switch reading theme">☼ Light</button>
     </div>
   </header>
@@ -71,11 +73,12 @@
         "08_recipe.md":"Chapter 8: Recipe",
         "09_note.md":"Author’s Note"
       };
-      const els = Object.fromEntries(["branchSelect","themeToggle","chapterList","chapterCount","chapterKicker","chapterTitle","article","status","pager","cover"].map(id=>[id,document.getElementById(id)]));
-      let branches=[], chapters=[], currentIndex=0, currentBranch="main";
+      const els = Object.fromEntries(["branchSelect","commitSelect","themeToggle","chapterList","chapterCount","chapterKicker","chapterTitle","article","status","pager","cover"].map(id=>[id,document.getElementById(id)]));
+      let branches=[], commits=[], chapters=[], currentIndex=0, currentBranch="main", currentRef="main";
       const params = new URLSearchParams(location.search);
       const initialBranch = params.get("branch");
       const initialChapter = params.get("chapter");
+      const initialCommit = params.get("commit");
       const setStatus = (message, error=false) => {els.status.textContent=message;els.status.classList.toggle("error",error)};
       const titleFor = path => knownTitles[path.split("/").pop()] || path.split("/").pop().replace(/\.md$/,"").replace(/[_-]/g," ");
       const safeBranch = value => branches.includes(value) ? value : "main";
@@ -88,7 +91,7 @@
       els.themeToggle.addEventListener("click",()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
       setTheme(localStorage.getItem("harpy-reader-theme") || (matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
       function updateUrl() {
-        const p=new URLSearchParams();p.set("branch",currentBranch);p.set("chapter",chapters[currentIndex]?.name||"");
+        const p=new URLSearchParams();p.set("branch",currentBranch);p.set("commit",currentRef);p.set("chapter",chapters[currentIndex]?.name||"");
         history.replaceState(null,"",location.pathname+"?"+p.toString());
       }
       async function loadBranches() {
@@ -101,9 +104,29 @@
         branches.forEach(name=>{const option=document.createElement("option");option.value=name;option.textContent=name;els.branchSelect.append(option)});
         els.branchSelect.value=currentBranch;
       }
+      async function loadCommits() {
+        setStatus("Loading commits from "+currentBranch+"…");
+        const response=await fetch(API+"/commits?sha="+encodeURIComponent(currentBranch)+"&per_page=100");
+        if(!response.ok) throw new Error("Could not load commits for branch "+currentBranch+".");
+        commits=await response.json();
+        if(!commits.length) throw new Error("No commits were found for this branch.");
+        const requested=commits.find(c=>c.sha===initialCommit);
+        currentRef=requested?requested.sha:commits[0].sha;
+        els.commitSelect.innerHTML="";
+        commits.forEach(commit=>{
+          const option=document.createElement("option");
+          const date=new Date(commit.commit.author?.date||commit.commit.committer?.date||Date.now());
+          const message=(commit.commit.message||"").split("\\n")[0];
+          option.value=commit.sha;
+          option.textContent=commit.sha.slice(0,7)+" · "+date.toLocaleDateString()+" · "+message;
+          option.title=commit.commit.message||commit.sha;
+          els.commitSelect.append(option);
+        });
+        els.commitSelect.value=currentRef;
+      }
       async function loadChapterList() {
         setStatus("Loading chapter list from "+currentBranch+"…");
-        const response=await fetch(API+"/contents/book?ref="+encodeURIComponent(currentBranch));
+        const response=await fetch(API+"/contents/book?ref="+encodeURIComponent(currentRef));
         if(!response.ok) throw new Error("Could not load the book directory for branch "+currentBranch+".");
         const files=await response.json();
         chapters=files.filter(f=>f.type==="file"&&f.name.endsWith(".md")).sort((a,b)=>a.name.localeCompare(b.name));
@@ -113,7 +136,7 @@
         currentIndex=wanted>=0?wanted:0;
         renderChapterList();
         await loadChapter(currentIndex);
-        els.cover.src="https://raw.githubusercontent.com/"+owner+"/"+repo+"/"+encodeURIComponent(currentBranch)+"/cover.jpeg";
+        els.cover.src="https://raw.githubusercontent.com/"+owner+"/"+repo+"/"+encodeURIComponent(currentRef)+"/cover.jpeg";
       }
       function renderChapterList() {
         els.chapterList.innerHTML="";
@@ -131,9 +154,9 @@
         els.chapterTitle.textContent=titleFor(chapter.name);
         els.chapterKicker.textContent="CHAPTER "+String(index+1).padStart(2,"0")+" / "+String(chapters.length).padStart(2,"0");
         els.article.innerHTML='<div class="loading">LOADING CHAPTER</div>';
-        renderChapterList();renderPager();updateUrl();setStatus("Reading "+currentBranch+" · "+chapter.name);
+        renderChapterList();renderPager();updateUrl();setStatus("Reading "+currentBranch+" @ "+currentRef.slice(0,7)+" · "+chapter.name);
         try {
-          const response=await fetch(API+"/contents/book/"+encodeURIComponent(chapter.name)+"?ref="+encodeURIComponent(currentBranch),{headers:{Accept:"application/vnd.github.raw+json"}});
+          const response=await fetch(API+"/contents/book/"+encodeURIComponent(chapter.name)+"?ref="+encodeURIComponent(currentRef),{headers:{Accept:"application/vnd.github.raw+json"}});
           if(!response.ok) throw new Error("GitHub returned "+response.status);
           const markdown=await response.text();
           const rendered=marked.parse(markdown,{gfm:true,breaks:false});
@@ -153,11 +176,23 @@
           button.addEventListener("click",()=>loadChapter(index));els.pager.append(button);
         });
       }
-      els.branchSelect.addEventListener("change",async()=>{
+      async function switchRevision() {
+        try {
+          await loadCommits();
+          await loadChapterList();
+        } catch(error) {
+          setStatus(error.message,true);els.article.textContent=error.message;
+        }
+      }
+      els.branchSelect.addEventListener("change",()=>{
         currentBranch=els.branchSelect.value;
-        try {await loadChapterList()} catch(error) {setStatus(error.message,true);els.article.textContent=error.message}
+        switchRevision();
       });
-      loadBranches().then(loadChapterList).catch(error=>{els.chapterTitle.textContent="Unable to load manuscript";els.article.textContent=error.message;setStatus(error.message,true)});
+      els.commitSelect.addEventListener("change",async()=>{
+        currentRef=els.commitSelect.value;
+        await loadChapterList();
+      });
+      loadBranches().then(switchRevision).catch(error=>{els.chapterTitle.textContent="Unable to load manuscript";els.article.textContent=error.message;setStatus(error.message,true)});
     })();
   </script>
 </body>
