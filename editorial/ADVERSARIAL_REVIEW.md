@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty-three revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
+**Status:** active iterative review; twenty-four revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1088,3 +1088,52 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Identify any remaining montage that conceals a necessary character decision.
 3. Reassess the emotional cost of Sophia's publication and Theo's continuing reliance on AI.
 4. Review the final two chapters as one ending: relationship resolution followed by institutional afterimage.
+
+
+## Revision cycle 24 — complete-manuscript cold read
+
+**Files revised:** `book/06_justine.md`; all nine chapters re-read for transitions and ending continuity.
+
+### What changed or was verified
+
+- Replaced a generic “humorless chuckle” reaction cue in *Justine* with a simpler, more character-specific beat.
+- Read chapter openings and endings in sequence. The transitions form a coherent escalation:
+  - *Harpy* ends on two message streams; *Preprint* turns that discovery into public disclosure.
+  - *Preprint* ends with Sophia's invitation; *Claws* opens on the public backlash.
+  - *Claws* ends on behavioral convergence; *Side-Channel* turns the threat into personal betrayal.
+  - *Side-Channel* ends with an uneasy personal connection; *Justine* widens the story to corporate power.
+  - *Justine* leads directly into the Cybercab interview; *Full Throttle* hands the same journey to *Recipe*.
+  - *Recipe* resolves the relationship; *Eleven* returns six weeks later to show institutional continuation.
+- Confirmed that Sophia's publication consequences are already present in *Recipe*: the article spreads, her professional position is damaged, and the work is reused beyond her control. The coda shows her continuing to report independently.
+- Confirmed that Theo's final reliance on the dashboard is intentional. He has begun acting without delegated approval, but has not escaped the habit of consulting the system. That is a compromised arc, not a clean conversion.
+- The remaining montage in *Claws* is acceptable after the town-hall anecdote; another illustrative public-benefit scene would be repetitive.
+- The final two chapters work as one ending with two distinct functions: human commitment, then systemic afterimage.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Cycle 20 | Cycle 21 | Cycle 22 | Cycle 23 | Cycle 24 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | +3.0 | The chapter transitions now read as a continuous chain rather than isolated set pieces. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | +2.5 | Theo's partial agency and continued dependence form a coherent unresolved arc. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | +1.8 | The line-level work is cleaner; the remaining issue is uneven sentence rhythm between chapters. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | +2.9 | The characters' voices are distinct enough; no wholesale dialogue pass is justified. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.6 | 8.6 | 8.7 | 8.7 | +3.5 | Technical caveats and first-use definitions are now adequate for a general reader. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +2.8 | The chapter handoffs are purposeful; the final split is retained. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +1.7 | The two-part ending preserves the tension between private choice and collective abdication. |
+
+**Revised provisional composite: 8.8/10.** The cold read confirms the architecture but does not justify a numerical increase.
+
+### Cycle 24 dissent and remaining objections
+
+- Theo's continued dashboard use is thematically coherent, but it risks making his development feel like recognition without behavioral change. The final site visit must remain a choice he makes, not merely a command he follows.
+- Sophia's professional consequences are visible, but her relationship with Theo still carries much of the emotional weight. The novel should preserve her independent journalistic purpose.
+- *Claws* is the most montage-heavy chapter. It now contains one concrete public-benefit moment, but its movement from harassment to conference to behavioral convergence still needs a final rhythm check.
+- The novel's strongest lines are not evenly distributed. *Ouroboros*, *Side-Channel* and *Full Throttle* have more distinctive verbal texture than some connective passages in *Claws* and *Recipe*.
+- The score remains 8.8. The next cycle should focus on a targeted prose and scene-pressure pass in those connective passages, not a global rewrite.
+
+### Next revision cycle
+
+1. Compare sentence rhythm and dialogue texture in *Claws* and *Recipe* against the strongest passages in *Ouroboros* and *Side-Channel*.
+2. Identify only passages that explain an emotion or conclusion already conveyed by action.
+3. Preserve the final ambiguity around Theo's continued dashboard use.
+4. Re-score only after actual manuscript changes.
