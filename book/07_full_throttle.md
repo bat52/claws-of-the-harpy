@@ -180,7 +180,7 @@ He turned from the window.
 
 “And the silicon?” Theo asked.
 
-“Almost thirty percent of Mercury's crust is silicon. It gets fifteen times Mars's sunlight. Launch windows every four months.”
+“About a quarter of Mercury’s surface material is silicon by weight. It gets fifteen times Mars’s sunlight. Launch windows every four months.”
 
 “The solar arrays,” Theo said. “What’s all that power for?”
 
