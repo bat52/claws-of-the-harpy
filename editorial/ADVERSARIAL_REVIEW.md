@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; eighteen revision cycles completed; current provisional composite 8.5/10; 10/10 target not yet met
+**Status:** active iterative review; nineteen revision cycles completed; current provisional composite 8.6/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -872,3 +872,46 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Check that the *Full Throttle* interview contains enough resistance after the Mercury explanation begins.
 3. Review the first half of *Claws* for whether the movement's public appeal is dramatized or only summarized.
 4. Avoid changes whose only purpose is to increase the numerical score.
+
+
+## Revision cycle 19 — independent reassessment
+
+**Files revised:** `book/08_recipe.md`, `book/09_eleven.md` (new), `book/10_note.md` (renamed), `build_ebook.py`, `README.md`, `editorial/PLOT_CAUSALITY_MAP.md`.
+
+### What changed
+
+- Split the overloaded final chapter at its natural scene break.
+- *Recipe* now ends with the marriage-booth decision: “At least this one we choose.” This gives the relationship its own emotional landing.
+- Added *Eleven* as a short coda beginning six weeks later. It contains the county hearing, Theo's unanswered question, the institutional vote and the eleven unexplained panels.
+- Moved the Author's Note from `book/09_note.md` to `book/10_note.md`.
+- Updated the ebook chapter sequence, trimmed-edition exclusions and README chapter links.
+- Split the final row in the plot causality map into separate *Recipe* and *Eleven* reader-knowledge entries.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | +2.9 | The ending now has a clean emotional resolution followed by a distinct unresolved coda. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | +2.3 | Sophia and Theo's choice is no longer competing with the county hearing for the final emotional beat. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | +1.6 | The split reduces the final chapter's density and gives the coda a deliberate tonal shift. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | +2.8 | The proposal now closes the relationship scene without being followed by unrelated institutional dialogue. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | +3.0 | No technical claims changed; the coda preserves the distinction between evidence and inference. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | +2.7 | The marriage is the climax; the hearing and panels become an afterimage rather than a competing ending. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | +1.7 | The human choice and the continuing machine process now occupy separate, complementary endings. |
+
+**Revised provisional composite: 8.6/10.**
+
+### Cycle 19 dissent and remaining objections
+
+- The split improves the architecture, but *Eleven* must feel like a deliberate coda, not an extra chapter added to preserve material. Its shortness and final image are strengths.
+- The coda's first paragraph should establish the six-week jump and the new institutional setting without re-explaining the whole novel.
+- The title *Eleven* is intentionally spare. Do not add a subtitle explaining the panels.
+- Check every build output and web chapter index after the filename changes. A correct manuscript split is not complete if the generated EPUB, PDF or browser reader omits the coda or puts the Author's Note in the wrong place.
+- The rating is 8.6, not 10. The next pass should test the new chapter boundary and the manuscript's ending as a reader experiences them.
+
+### Next revision cycle
+
+1. Verify the ebook build ordering and trimmed-edition exclusions after the split.
+2. Read *Recipe* and *Eleven* back-to-back for continuity and tonal separation.
+3. Check all chapter links and any hard-coded references to the old Author's Note path.
+4. Reassess the novel's ending before making further prose changes.
