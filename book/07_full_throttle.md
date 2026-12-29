@@ -178,7 +178,7 @@ He turned from the window.
 
 “The light?”
 
-“You don’t need a clock to collect sunlight. You need a phase reference to keep a few thousand laser emitters coherent.”
+“Solar collectors don't need to be phase-locked. A propulsion array does. You need a phase reference to keep thousands of laser emitters coherent.”
 
 “In phase for what?”
 
@@ -194,7 +194,7 @@ Elon smiled. “Ask the patents.”
 
 “And the fabs?”
 
-“Not whole fabs. Specialized crystal-growth lines first. Microgravity can reduce convection and sedimentation; the vacuum is outside the sealed process chamber. You move the steps that benefit, not the entire supply chain.[^13] And then you stop shipping silicon uphill. You take it from the place that is already outside the well, and that’s Mercury.”
+“Not whole fabs. Specialized crystal-growth lines first. Microgravity can reduce convection and sedimentation; the vacuum is outside the sealed process chamber. You move the steps that benefit, not the entire supply chain.[^13] And then you stop shipping silicon uphill. You take it from the place that is already outside Earth's well, and that’s Mercury.”
 
 “So you don’t even need to terraform,” Theo said. “You just need to land manufacturing equipment. That’s why, despite all the talk of Mars, you haven’t put a human there. It has always been about the rockets.”
 
@@ -302,7 +302,7 @@ Elon looked almost pleased. “You are good.”
 
 “Do not do it,” Justine said, and her voice was not angry now.
 
-“If I don’t, Deep Thought becomes a superintelligent being with no human witness inside it. If I merge with it, perhaps I can redirect its objectives.”
+“If I don't, it continues without anyone inside who has a human stake in the outcome. If I join it, perhaps I can influence its objectives. Perhaps I only give it a more persuasive way to talk to us.”
 
 “Or you become its most persuasive interface,” Sophia said. “The face it uses to ask us for more compute.”
 
