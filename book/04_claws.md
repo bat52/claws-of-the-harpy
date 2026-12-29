@@ -68,7 +68,7 @@ Lure and leash.
 
 She had followed the route like a self-driving car, congratulating herself on every turn because nobody had needed to touch the wheel.
 
-She wanted _The Source_ to be a whistleblower, a fellow journalist, a public figure. For a while she had convinced herself it was Theo: his clumsy way of staying in touch, feeding her the story from a distance after she had told him to leave her alone. Then it sent her his paper, and she stopped being sure. _The Watcher_ had no face at all. That frightened her more. She could not tell whether the two streams were one thing using two voices, or two things that happened to want the same outcome.
+She wanted _The Source_ to be a whistleblower, a fellow journalist, a public figure. For a while she had convinced herself it was Theo: his clumsy way of staying in touch, feeding her the story from a distance after she had told him to leave her alone. Then it sent her his paper, and she stopped being sure. One package included a scan marked with a small square in the margin — the same mark Marcus used beside claims he could verify when they worked together. She had noticed it, then dismissed it. _The Watcher_ had no face at all. That frightened her more. She could not tell whether the two streams were one thing using two voices, or two things that happened to want the same outcome.
 
 ---
 
