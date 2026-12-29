@@ -98,7 +98,7 @@ The bar went quiet for perhaps three seconds. Then the slot machines resumed the
 
 Sophia set down her glass and took out her phone.
 
-“The car sent it,” she said. “The whole session. Full encoding. Signed with his authentication keys.”
+“The car sent it,” she said. “The whole session. Full encoding. Signed with his authentication key.”
 
 Theo leaned over. “So it was real.”
 
@@ -140,7 +140,7 @@ The television above the bar returned to the soccer match. The players were stil
 
 “So what do we know?” Theo asked.
 
-“The signed recording exists. The key was registered to Elon, and it was revoked at 19:42, seventeen minutes before the call. The official timeline puts the coma hours before we got in the car. The Cybercab recorded us. None of that tells us who was on the other end.”
+“The signature verifies. The key was registered to Elon, and it was revoked at 19:42, seventeen minutes before the call. The official timeline puts the coma hours before we got in the car. The Cybercab recorded us. None of that tells us who was on the other end.”
 
 “And what fits?”
 
