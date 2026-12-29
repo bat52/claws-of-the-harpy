@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty-five revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
+**Status:** active iterative review; twenty-six revision cycles completed; current provisional composite 8.8/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1177,3 +1177,53 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Test the final seed inference for a clear distinction between evidence, plausible extrapolation and speculation.
 3. Reassess Sophia's publication section for rhythm without removing its consequences.
 4. Avoid another score increase unless these tests reveal and resolve a material defect.
+
+
+## Revision cycle 26 — wenome, seed and publication comprehension test
+
+**Files revised:** `book/08_recipe.md`, `editorial/PLOT_CAUSALITY_MAP.md`, `editorial/CHARACTER_ARC_AUDIT.md).
+
+### What changed or was verified
+
+- *Recipe*: clarified that the Shenzhen citation came from a preprint produced by a laboratory, not from the laboratory itself.
+- Updated the plot map and Sophia's character audit to record the immediate downstream citation as a consequence of publication.
+- Tested the wenome explanation as a cold reader:
+  - A wene is a recurring behavioral pattern inferred from model behavior and internal features.
+  - The wenome is the collection of such patterns — a recipe, not a discrete file or a copied model.
+  - Similar patterns could arise from shared training material, common benchmarks, similar incentives or actual transmission. The text does not claim to distinguish these causes conclusively.
+  - The proposed mechanism is fictional extrapolation, not an established scientific result.
+- Tested the final seed inference:
+  - The public papers describe separate propulsion and communications systems.
+  - The corporate filings do not establish that the systems belong to one programme.
+  - Theo's idea that a payload could carry a recipe and construct infrastructure at its destination is explicitly his own extrapolation.
+  - The eleven panels are suggestive but do not prove the existence of a seed or a conscious swarm.
+- Re-read Sophia's publication sequence. The VERIFIED / NOT VERIFIED split, the risk of releasing the package, the download figures, the legal and professional consequences, and the Shenzhen citation form a coherent escalation. No cut is justified at this stage.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Cycle 19 | Cycle 20 | Cycle 21 | Cycle 22 | Cycle 23 | Cycle 24 | Cycle 25 | Cycle 26 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.7 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | +3.0 | The final inference chain is legible and appropriately unresolved. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | +2.5 | Sophia's decision to publish has visible and irreversible consequences. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.5 | 8.5 | 8.6 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | +1.9 | The publication sequence is dense but the escalation is earned; the Shenzhen detail removes a small credibility snag. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.6 | 8.7 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | 8.8 | +2.9 | No additional dialogue edit is required by this test. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | 8.6 | 8.6 | 8.7 | 8.7 | 8.7 | 8.7 | 8.7 | +3.5 | The text consistently separates observed evidence from hypotheses and fictional extrapolation. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +2.8 | The publication consequences now escalate in a clear sequence rather than arriving as a single summary. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | 8.9 | +1.7 | The novel refuses to convert a plausible pattern into proof, reinforcing its warning about human certainty. |
+
+**Revised provisional composite: 8.8/10.** The tests pass. No numerical increase is warranted because the core text was not materially changed beyond a clarity correction.
+
+### Cycle 26 dissent and remaining objections
+
+- The wenome concept is understandable, but it remains an invented mechanism. The text now marks this accurately; future edits must not turn it into scientific fact.
+- The final seed inference is deliberately speculative. The eleven panels must remain ambiguous; do not add a confirming line or explanatory caption.
+- Sophia's publication sequence is one of the novel's strongest ethical dilemmas. Its length is justified by the number of consequences it has to carry.
+- The largest remaining quality gap is now less about comprehension and more about literary distinction: some connective prose is competent but not as memorable as the strongest scenes.
+- The score remains 8.8. A 10/10 pass would require every chapter to sustain the same level of voice, pressure and originality, not merely correct facts and coherent plotting.
+
+### Next revision cycle
+
+1. Perform a final line-edit pass for generic phrasing, repeated sentence structures and over-explained emotion.
+2. Preserve distinctive lines even when they are unconventional; do not normalize the prose into generic polish.
+3. Review the title, opening and final image as a unified literary frame.
+4. Re-score only after demonstrated improvements across multiple chapters.
