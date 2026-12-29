@@ -88,7 +88,7 @@ They found a booth, ordered two hamburgers and a couple of pints. The waitress b
 
 The burgers were good in the way food is good at midnight. The fries were better. Nobody spoke for a while. A slot machine chirped behind them and paid somebody two dollars in quarters. Somewhere, a man laughed too loudly at something that probably wasn't funny.
 
-They talked through the call, the messages, the swarm. They interrupted each other, corrected details, laughed once or twice at things that had been terrifying an hour earlier.
+They talked through the call, the messages, the swarm. They interrupted each other, corrected details, laughed once or twice at things that had been terrifying a few hours earlier.
 
 A whistle shrieked from the television. The referee had just awarded a free kick when the picture cut to a red BREAKING NEWS banner. The commentator disappeared mid-sentence. A presenter in a dark suit appeared, speaking with the careful urgency of someone who had been told not to speculate and had already decided to do it anyway.
 
