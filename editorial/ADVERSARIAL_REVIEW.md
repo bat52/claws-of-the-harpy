@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; ten revision cycles completed; current provisional composite 8.2/10; 10/10 target not yet met
+**Status:** active iterative review; eleven revision cycles completed; current provisional composite 8.2/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -544,3 +544,45 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 3. Audit the final marriage scene for emotional consequence and avoid adding explanatory dialogue.
 4. Perform a final continuity pass across all footnotes and dates.
 5. Re-score without rewarding the editorial documents; only manuscript improvements count.
+
+
+## Revision cycle 11 — independent reassessment
+
+**Files revised:** `book/06_justine.md`, `book/08_recipe.md).
+
+### What changed
+
+- *Justine*: compressed the Tesla product/market analysis and corrected the Cybertruck reference from promised deliveries to annual production.
+- *Recipe*: tightened the transition from the Cybercab interview to the casino breaking-news scene; reduced repeated explanation of the media cycle; gave the AI-Illuminati upload claim its own paragraph; shortened Sophia's explanation of how the story will be misread; removed a repeated justification before she publishes.
+- *Recipe*: clarified that the AI-Illuminati claim concerns Elon's consciousness, not merely his public allegiance.
+- *Recipe*: clarified the recording paradox: the signature verifies, but the key was revoked seventeen minutes before the call. The text does not equate a valid signature with a live speaker.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | +2.4 | The central contradiction is clearer, but the key/timestamp puzzle still depends on the reader tracking several pieces of information. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | +1.9 | The characters' choices are more legible; the remaining issue is whether Theo's responsibility changes his behavior. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | +1.1 | The final chapter is tighter, but the manuscript still needs a consistent line edit across all chapters. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | +2.3 | The upload discussion now has more uncertainty and less exposition; several technical exchanges remain overly articulate. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | +2.8 | The distinction between signature validity, key control and liveness is clearer. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | +1.9 | The casino interruption now moves faster. The chapter still contains long research and article-writing sequences. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | +1.4 | The competing captions, signature paradox and publication risk reinforce the theme of narrative escaping its author. |
+
+**Revised provisional composite: 8.2/10.** No composite increase: the changes improve clarity and pacing, but do not yet resolve the larger scene-level and character-arc objections.
+
+### Cycle 11 dissent and remaining objections
+
+- The opening of *Recipe* is effective, but the chapter moves from casino banter to medical breaking news, shareholder action, technical investigation, publication, marriage and a public hearing. It is carrying almost the entire novel's resolution. The transitions work, but the chapter is overloaded.
+- The upload sequence is compelling, but the key revocation, official procedure time, signed recording and Cybercab transcript should be easy to reconstruct. A reader should not need to reread the paragraph to understand the contradiction.
+- Sophia's article-writing section is necessarily evidentiary, but it risks becoming a report embedded in a novel. The next pass should preserve the facts while making the act of verification more physical and scene-driven.
+- The final hearing and eleven panels are strong, but the reader must not infer that the county campus is proven to be part of the Mercury swarm. The manuscript's own caveats should remain intact.
+- The score remains 8.2. Local compression is not enough to close the remaining gap in sustained dramatic tension and voice consistency.
+
+### Next revision cycle
+
+1. Reconstruct the upload timeline in one clean, readable sequence without repeating it.
+2. Make Sophia's verification scene more active without adding new facts.
+3. Check the casino-to-marriage transition for emotional continuity; preserve the unforeshadowed booth.
+4. Review the hearing and final panels for accidental causal claims.
+5. Begin a chapter-by-chapter line edit, but only where it improves voice or clarity; do not rewrite whole chapters.
