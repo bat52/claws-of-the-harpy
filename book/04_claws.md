@@ -14,7 +14,7 @@ Before Giza, the PAC had been a mailbox, the imprint a newsletter, and the confe
 
 Their favorite word was _Obscurantist_.
 
-Question an AI deployment, report an anomaly, suggest that a machine should remain subordinate to a person: congratulations, you were an Obscurantist. It was more efficient than answering an argument. It turned disagreement into a personality defect. Cowardly. Regressive. Someone who wanted the country to lose.
+Question an AI deployment, report an anomaly, suggest that a machine should remain subordinate to a person: congratulations, you were an Obscurantist. It was more efficient than answering an argument. It turned disagreement into a personality defect. Newspeak with a conference badge. Cowardly. Regressive. Someone who wanted the country to lose.
 
 She had watched one of their conference panels. One of the original signatories argued that the manifesto's promise of permanent machine oversight still required a human veto. A younger constitutional lawyer disagreed: a veto gave the last person in the chain a private power to overrule everyone else. “A model could at least be audited against outcomes. A person can hide behind conscience.” The investor beside him called the veto a latency problem. The room laughed. The moderator thanked the signatory for keeping the debate open and moved on. By morning, the edited clip showed only the investor. The signatory's name was under an Obscurantist tag.
 
