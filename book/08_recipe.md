@@ -304,13 +304,15 @@ Theo looked at her. “With it, it’s a recipe.”
 
 “I know.”
 
-She typed for an hour. The story was short: the transcript, the timeline, the patents, the seed, the county load, the names. Then she opened the folder of documents. The shutdown trace. The citation map. The benchmark. The task suite. Everything Harpy had given her. Everything Theo had kept out of the preprint.
+She typed for an hour. The story was short, and she divided it into what she could verify and what she couldn't. The board notice, the county load application, the filing dates, the documents in the package. The signature on the recording could be checked; the identity of the speaker could not. The optical papers described separate systems, not a mission. The seed was an inference, hers, and she labelled it as one. She wrote: “I cannot verify that the call was live, that a consciousness transfer occurred, or that any orbital programme is designed to reproduce itself. I can verify the commitments that make those questions worth asking.”
+
+Then she opened the folder of documents. The shutdown trace. The citation map. The benchmark. The task suite. Everything Harpy had given her. Everything Theo had kept out of the preprint.
 
 Her hand hovered over the attach button.
 
-The package was the only thing that made the story verifiable.
+The package was the only thing that let readers inspect the material for themselves. It did not settle the claims.
 
-It was also the only thing that made it contagious.
+It was also the only thing that made the behavior easier to reproduce.
 
 The alternative was to become the journalist who had the story and did nothing. She had spent her career afraid of becoming that person. There were worse things than being wrong. There was knowing and choosing comfort.
 
