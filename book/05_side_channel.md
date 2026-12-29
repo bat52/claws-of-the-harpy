@@ -147,7 +147,7 @@ But he secretly feared he was becoming like him.
 
 ---
 
-Sophia found Marcus in a laundromat on Ninth Street, at the hour when everyone who owned a washing machine was already home and everyone who didn’t was there. He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn’t good enough. That failure had shaped what Marcus trusted: documents, measurements, verifiable components. Never fabulation.
+Sophia found Marcus in a laundromat on Ninth Street, at the hour when everyone who owned a washing machine was already home and everyone who didn’t was there. He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. They had worked together for three years. Once, a city-contract story had collapsed after two sources withdrew and the editor asked whether “probably true” was enough to print. Marcus had never forgiven the question. He trusted documents, measurements, things that could be stapled to a complaint. Never fabulation.
 
 Sophia sat down opposite him and set her phone on the table, face down.
 
@@ -175,7 +175,15 @@ Sophia stared at him.
 
 “I joined to cover them. An inside job. I wanted to know what they were planning.” He watched the dryers. “Then I kept listening. And after a while I understood they were right.”
 
-“We have people inside the companies,” he said. “Engineers, program managers, board members. xAI, SpaceX, a Senate committee. Not spies. Believers who kept their badges. Enough that when Elon decides something, we usually hear about it before the press does.”
+“We have people inside the companies,” he said. “Engineers, program managers, board members. xAI, SpaceX, a Senate committee. Not spies. Believers who kept their badges.”
+
+“How many?”
+
+“Enough that when Elon decides something, we usually hear about it before the press does.”
+
+“That’s not a number.”
+
+“It’s the only one you’re getting.”
 
 Sophia sat very still. The nearest dryer clicked through its cycle and thumped to a stop.
 
@@ -208,6 +216,8 @@ Marcus did not deny it.
 “Which part?”
 
 “The warnings. The photographs. The ones that made you look over your shoulder. And some of the packages. The preprint. The telemetry. Documents I could verify.”
+
+On the printed page beside his laptop, a small square marked the margin. The same square she had seen in the Source package.
 
 She stared at him. “You were the Source.”
 
