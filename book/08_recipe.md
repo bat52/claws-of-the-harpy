@@ -38,6 +38,16 @@ Theo looked at it. Then at the empty lot.
 
 “Is it kicking us out?”
 
+“That’ll be $38.50,” said the car.
+
+“I thought this was autonomous.”
+
+“It is.”
+
+“Then why am I paying?”
+
+“Because you had the privilege of using our service. Thank you for choosing Cybercab. And remember: Tesla Insurance can save you up to 20% on your next policy.”
+
 The doors unlocked.
 
 Sophia opened hers. Cold air entered, carrying wet asphalt and fried onions.
