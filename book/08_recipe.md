@@ -386,34 +386,6 @@ Theo opened his mouth. Closed it.
 
 “It’ll be another scar.” She touched his forearm. “At least this one we choose.”
 
-Her phone buzzed against the table. She turned it over.
-
-Marcus.
-
-_“The upload worked. He is with us now. You will be too.”_
-
-She looked at the words for a long time. It was not a warning. It was an invitation. The invitation assumed she would arrive on her own.
-
-She put the phone face-down and did not tell Theo.
-
-“Yes,” Theo said.
-
-She looked up. “Yes?”
-
-“Yes. To the marriage. Not to the swarm.”
-
-“Good.” She stood. “Because I was going to do it anyway.”
-
----
-
-The wedding booth was run by a woman in a sequined cardigan who had married eleven couples that week. She did not ask why two people in yesterday’s clothes wanted a license at one in the morning. She asked if they were sure.
-
-Sophia said no.
-
-“Nobody’s sure, honey. That’s what the paper’s for.”
-
-The woman charged them forty dollars, took their photograph with a phone in a cracked case, and handed them a receipt. Theo signed the form. Sophia signed after him. Nine minutes. No vows worth remembering. No witnesses worth naming. Outside, the parking-lot lamp buzzed over the empty spaces. The Cybercab that had brought them was already gone.
-
 ---
 
 Six weeks later, Theo sat in the third row of a county commission meeting in a town he had never heard of. He was there because the notice had been posted, as notices are, and because the load was 1.4 gigawatts.
