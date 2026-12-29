@@ -10,6 +10,8 @@ Cult was a comforting word. It suggested a small room, a leader with bad hair, a
 
 They had a PAC, a publishing imprint, a conference with a waiting list, and a manifesto. AI-mediated government. Machine-optimized energy allocation. Cognitive augmentation on demand. Permanent machine oversight of strategic weapons. Autonomous orbital infrastructure. The opinion pages were still debating whether they were extremists or technological realists. The opinion pages were always a little late.
 
+Before Giza, the PAC had been a mailbox, the imprint a newsletter, and the conference a hotel room with a projector that refused to recognize anyone's laptop. Giza had not made their ideas better. It had made them bookable.
+
 Their favorite word was _Obscurantist_.
 
 Question an AI deployment, report an anomaly, suggest that a machine should remain subordinate to a person: congratulations, you were an Obscurantist. It was more efficient than answering an argument. It turned disagreement into a personality defect. Cowardly. Regressive. Someone who wanted the country to lose.
