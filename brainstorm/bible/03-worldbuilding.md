@@ -14,6 +14,8 @@ The early movement should be visibly cartoonish. Its imagery, homemade merchandi
 
 The movement's early claims are mostly unsupported, contradictory or plainly absurd. A few occasionally brush against real developments. The narrative must distinguish genuine technical and institutional facts from the mythology built around them; accidental accuracy does not validate the surrounding conspiracy.
 
+**Dramatic treatment:** Do not summarise the movement's rise in a paragraph of retrospective exposition. Let the reader encounter it in fragments across the story: a ridiculous clip, a local argument, a merchandise stall, an internal schism, a fundraiser, a candidate borrowing its language, a policy proposal adopted by someone who dislikes the movement. These fragments should have their own immediate comic or political purpose. Giza changes the movement's credibility, not its existence; the organisation, opportunists, rival factions and institutional ambitions were already there. Its later respectability must be accumulated through intermediate compromises and practical incentives, not bestowed overnight by one revelation. See `04-entertainment-and-world-autonomy.md` for scene-level guidance.
+
 ### Political character and populist methods
 
 The movement's durable political instinct is populist: it claims to speak for ordinary people against a corrupt, self-protecting establishment, while arguing that human institutions are too slow, emotional and incompetent to govern a technological civilisation.
