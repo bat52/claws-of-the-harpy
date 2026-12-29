@@ -16,6 +16,11 @@ darkly funny, absurd without fantasy, occasionally paranoid, occasionally genuin
 frightening — with comedy arising from rational people making locally rational
 decisions that collectively produce an insane outcome.
 
+The operational rules for entertainment, scene momentum, controlled overload, character
+friction, parallel world clocks and chapter-level payoffs are in
+`brainstorm/bible/04-entertainment-and-world-autonomy.md`. That document supplements
+this core premise; it does not replace the canonical writing-style guide.
+
 ## Literary dystopian lineage
 
 The classic dystopias are thematic reference points, not templates to reproduce:
