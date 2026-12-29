@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; seventeen revision cycles completed; current provisional composite 8.5/10; 10/10 target not yet met
+**Status:** active iterative review; eighteen revision cycles completed; current provisional composite 8.5/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -833,3 +833,42 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Review *Full Throttle* for places where characters explain what they could instead challenge, misunderstand or evade.
 3. Do not touch the opening/ending bookend unless a concrete defect appears.
 4. Continue line editing only where a specific weakness can be demonstrated.
+
+
+## Revision cycle 18 — independent reassessment
+
+**Files revised:** `book/03_preprint.md`, `book/06_justine.md`, `book/07_full_throttle.md).
+
+### What changed
+
+- *Full Throttle*: Sophia now challenges Elon's use of "evolution" as if the transition had no author. His reply — that he chose the direction but not whether it would happen — exposes his central contradiction.
+- *Justine*: removed four repetitive pause cues, replacing them with direct dialogue or small physical/voice beats. The chapter now has only one explicit pause marker.
+- *Preprint*: the submission scene and preprint definition were tightened in the previous cycle; rechecked them against the style guide and retained the changes.
+
+### Updated scores
+
+| Independent critic | Baseline | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 | Cycle 6 | Cycle 7 | Cycle 8 | Cycle 9 | Cycle 10 | Cycle 11 | Cycle 12 | Cycle 13 | Cycle 14 | Cycle 15 | Cycle 16 | Cycle 17 | Cycle 18 | Change from baseline | Reassessment |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Plot engineer | 5.8 | 6.2 | 6.6 | 6.9 | 7.3 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.2 | 8.2 | 8.4 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.5 | +2.7 | Elon's contradiction is clearer; the causal architecture remains intact. |
+| Character psychologist | 6.3 | 6.3 | 6.7 | 6.7 | 7.0 | 7.3 | 7.6 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.2 | 8.4 | 8.5 | 8.5 | 8.5 | 8.5 | 8.6 | +2.3 | Elon's self-justification is more exposed; Justine's voice is less mechanically staged. |
+| Prose editor | 7.0 | 7.0 | 7.0 | 7.0 | 7.1 | 7.2 | 7.5 | 7.7 | 8.0 | 8.0 | 8.0 | 8.1 | 8.2 | 8.3 | 8.4 | 8.4 | 8.4 | 8.5 | 8.5 | +1.5 | Repeated dialogue beats have been reduced; chapter-level voice drift remains. |
+| Dialogue dramaturg | 5.9 | 6.1 | 6.4 | 6.5 | 6.9 | 7.3 | 7.5 | 7.7 | 7.9 | 8.1 | 8.2 | 8.2 | 8.3 | 8.4 | 8.5 | 8.5 | 8.5 | 8.6 | 8.7 | +2.8 | Sophia's challenge is more pointed and exposes the contradiction without turning the exchange into a lecture. |
+| AI-risk / technical reviewer | 5.2 | 6.0 | 6.1 | 6.8 | 7.5 | 7.6 | 7.7 | 7.7 | 7.8 | 7.9 | 8.0 | 8.0 | 8.1 | 8.1 | 8.2 | 8.2 | 8.2 | 8.2 | 8.2 | +3.0 | No new technical claims were introduced; the preprint explanation remains accurate and accessible. |
+| Thriller / pacing editor | 6.1 | 6.2 | 6.3 | 6.4 | 6.7 | 7.0 | 7.2 | 7.4 | 7.6 | 7.8 | 7.9 | 8.0 | 8.1 | 8.3 | 8.4 | 8.4 | 8.4 | 8.4 | 8.5 | +2.4 | The interview gains conflict without extending the scene significantly. |
+| Theme / literary critic | 7.2 | 7.2 | 7.4 | 7.5 | 7.7 | 7.8 | 7.9 | 8.0 | 8.3 | 8.5 | 8.6 | 8.6 | 8.6 | 8.7 | 8.8 | 8.8 | 8.8 | 8.8 | 8.9 | +1.7 | The distinction between choosing a direction and claiming inevitability strengthens the novel's argument about abdicated agency. |
+
+**Revised provisional composite: 8.5/10.** The dialogue and character scores improve, but the composite remains 8.5 because the technical and pacing critics still identify substantial room for improvement.
+
+### Cycle 18 dissent and remaining objections
+
+- Elon's new line is strong, but the scene must not let Sophia win the argument too neatly. His race-dynamics answer still has force; preserve that.
+- The reduction in pause markers helps *Justine*. Do not replace every pause with a gesture; silence is sometimes the correct action.
+- *Preprint* is clearer, but the chapter's submission sequence still relies heavily on internal narration. Its emotional pivot is effective; avoid adding artificial obstacles just to create action.
+- The novel's main remaining weakness is not a shortage of quotable lines. It is whether every chapter sustains its own dramatic pressure without borrowing momentum from the next reveal.
+
+### Next revision cycle
+
+1. Reassess the emotional consequences of Theo's publication and Sophia's publication separately.
+2. Check that the *Full Throttle* interview contains enough resistance after the Mercury explanation begins.
+3. Review the first half of *Claws* for whether the movement's public appeal is dramatized or only summarized.
+4. Avoid changes whose only purpose is to increase the numerical score.
