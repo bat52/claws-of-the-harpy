@@ -210,9 +210,11 @@ Theo opened the laptop.
 
 The casino Wi-Fi was slow. A miracle, considering the building had managed to install enough machines to extract money from people who had come here to lose it. Theo pulled recent patent filings and arXiv preprints from SpaceX and its employees. He wrote short names on a napkin: *clock. phase. grating. aperture.*
 
-“These are for communications.”
+“Some of these are for communications.”
 
 One paper described an optical phased array[^1] carried by an interstellar sail: many small emitters, each delayed by a controlled amount, so their light combined into a narrow beam. It was a communications system, designed to send data home after arrival. Another paper discussed the photon engine that would accelerate a sail: a powerful laser array based near Earth. Different systems, at opposite ends of the journey. Neither paper connected them to the corporate filings in front of him.
+
+He tried to find the bridge: a shared supplier, funder, standards body, citation root, model lineage. Nothing. The patents pointed to different companies; the papers cited different labs. The line of descent stopped at open weights. Harpy might have been the demonstration, not the source. The machinery did not need the original model to keep moving.
 
 Theo sat back.
 
