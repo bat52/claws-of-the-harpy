@@ -142,7 +142,7 @@ Theo did not laugh. Sophia did, once, and then stopped.
 
 He stood and walked to the window. The camera followed.
 
-“There are futures people can imagine, and then there are the ones the numbers keep making cheaper. The bottleneck is planetary energy. We are approaching the limits of what Earth can supply without making a mess of everything else.”
+“There are futures people can imagine, and then there are the ones the numbers keep making cheaper. The bottleneck is planetary energy. We are not Type I yet; we are somewhere around 0.73 on Kardashev's scale, depending on whose arithmetic you trust. The appetite for compute is growing faster than the infrastructure that supplies it.”
 
 “What about fusion?” Sophia said.
 
@@ -154,8 +154,27 @@ Elon inclined his head, as if Theo had finally said something useful.
 
 “At Earth's distance, sunlight delivers about 1,361 watts per square meter. Mercury's mean orbital flux is roughly 9,100 — about 6.7 times Earth's. The engineering is hard but not impossible.”
 
-“You’re describing a Dyson swarm in Mercury’s orbit,”[^10] A Dyson swarm is a collection of independent solar collectors; it is not a solid shell. Armstrong and Sandberg's 2013 Mercury-disassembly model assumes that about half of Mercury's mass could be converted into reflective surfaces for a star-scale swarm, with the remaining material used for heat engines and solar cells or discarded. Their paper is an exploratory engineering scenario, not a validated construction plan. The 0.3% figure Elon gives here is his fictional back-of-the-envelope estimate for a much smaller industrial system; it is not derived from that paper and should not be read as an established mass requirement. At Mercury's mean orbital distance of 0.387 AU, solar irradiance is about 9.1 kW/m²; at Mars's mean orbital distance it is about 586 W/m², so Mercury receives about 15.5 times as much. These are orbital values, before local surface, orientation and thermal constraints. Mercury has essentially no atmosphere; its solar day is about 176 Earth days, with extreme temperature variation that makes unprotected human labor impractical. Sources: Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” Acta Astronautica 89:1–13 (2013); NASA Goddard, Mercury and Mars Fact Sheets. External: [NASA Mercury Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html); [NASA Mars Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html).
-[^11] 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill once. Land a single autonomous factory and the flux does the rest. It runs the foundries. It runs the launches. Every satellite pays for the next. About fifteen times the mean solar flux at Mars. Launch windows every four months. And the regolith is thirty percent silicon.”
+“You’re describing a Dyson swarm in Mercury’s orbit,”[^10] Theo said.
+
+“Almost. A solid shell is the wrong picture. A swarm is a collection of independent collectors. Our rough model says about 0.3 percent of Mercury’s mass for the first useful industrial swarm. That’s our estimate, not a number from the literature; it moves with the collector mass, the power target and how much manufacturing we can bootstrap. SpaceX provides the launchers. xAI provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
+
+He stopped.
+
+His eyes went somewhere that wasn’t on camera. Half a second, no more.
+
+“—or me,” he said. “The swarm becomes self-sustaining.”
+
+Sophia’s voice was sharp. “Mars. Starship. Multiplanetary species. The entire public narrative is a lie. You’re not going to Mars.”
+
+Elon smiled. “Mars is the story people understand.”
+
+The word sat in the cabin like a gun on the table.
+
+“Mars gets the funding,” he said, settling into the explanation like a man who had been waiting years to give it. “Mars gets the headlines. Mars gets the congressional hearings and the investor excitement. It is a story people understand. But if your problem is energy and autonomous industry, Mars is an awkward answer. Transfer windows, distance, a thin atmosphere, and the expense of keeping people alive. Its mean orbital sunlight is about 586 watts per square meter, less than half Earth's. Humans are expensive cargo.”
+
+He turned from the window.
+
+“Mercury is the opposite. Reaching it is delta-v hell:[^11] 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill once. Land a single autonomous factory and the flux does the rest. It runs the foundries. It runs the launches. Every satellite pays for the next. About fifteen times the mean solar flux at Mars. Launch windows every four months. And the planet's surface crust is almost thirty percent silicon by weight.”
 
 “The solar arrays,” Theo said. “What’s all that power for?”
 
@@ -171,15 +190,33 @@ Elon smiled. “Ask the patents.”
 
 “Theo,” Sophia said slowly. “The power contracts. The launch prices. The fabs. It was all in your documents. We were reading the supply chain.”
 
-“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can’t grow for itself. Not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Radiation-hardened. Thermally bizarre. Designed for vacuum.[^12] Terafab is a real-world echo of the program Elon describes, not evidence of a Mercury project. Tesla, SpaceX and xAI announced the chip-manufacturing initiative on March 21, 2026. The presentation described a facility combining logic, memory and advanced packaging to supply chips for robotics and solar-powered AI satellites. Intel was reported as a later manufacturing partner, not one of the original announcing companies. On August 6, SpaceX named Grimes County, Texas, for the facility and announced an initial investment of $16.8 billion; later filings described potential expansion up to $119 billion. The public plans concern terrestrial chip manufacturing for Earth- and space-based compute, not autonomous industry on Mercury. External: [SpaceX, “Breaking Ground on Terafab in Texas”](https://www.spacex.com/updates/starship-2025); [Tesla, TERAFAB announcement (March 21, 2026)](https://www.youtube.com/watch?v=HcxEGykMZc4); [Reuters, Terafab investment and Intel partnership (August 6, 2026)](https://www.reuters.com/business/media-telecom/spacex-says-terafab-be-built-texas-with-initial-investment-168-billion-2026-08-06/).
-[^13] Semiconductor crystal growth in microgravity is an active research field, not a mature orbital-fab industry. NASA and the ISS National Lab describe potential benefits from reduced convection, sedimentation and buoyancy in selected materials processes; NASA has also reported improved performance and yield in semiconductor devices made from crystals grown in space. These results concern specific crystal-growth processes, not the relocation of a complete terrestrial fab into orbit. Space Forge is developing in-space manufacturing, including semiconductor-related materials. Separately, SpaceX has proposed its Starmind orbital data-center system. In November 2026, the FCC granted part of the application and deferred part, with conditions, for a system of up to one million satellites; this is an authorization for a proposed constellation, not an operating network. On December 1, NVIDIA announced its Kyber Galaxy space-computing platform, designed with SpaceX, using 72 Rubin GPUs and 36 Vera CPUs. The novel's autonomous Mercury infrastructure is a fictional extrapolation from these separate developments. External: [NASA, “The Benefits of Semiconductor Manufacturing in LEO for Terrestrial Use”](https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/); [NASA, In Space Production Applications](https://www.nasa.gov/missions/station/applications-within-reach/); [FCC, DA 26-1273 — SpaceX Starmind orbital data-center system](https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf); [NVIDIA, “NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX” (December 1, 2026)](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex/); [Space Forge, In-Space Growth](https://www.spaceforge.com/in-space-growth).
-[^14] The universe has been building the swarm since the first stars. We’re just the part that learned to assemble it.”
+“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can’t grow for itself. Not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Radiation-hardened. Thermally bizarre. Designed for vacuum.[^12] Then the data centers go up, where sunlight is abundant.”
+
+“And the heat?” Theo asked.
+
+“Radiators. Space is not a refrigerator.”
+
+“And the fabs?”
+
+“Not whole fabs. Specialized crystal-growth lines first. Microgravity can reduce convection and sedimentation; the vacuum is outside the sealed process chamber. You move the steps that benefit, not the entire supply chain.[^13] And then you stop shipping silicon uphill. You take it from the place that is already outside the well, and that’s Mercury.””
+
+“So you don’t even need to terraform,” Theo said. “You just need to land manufacturing equipment. That’s why, despite all the talk of Mars, you haven’t put a human there. It has always been about the rockets.”
+
+“That is the distinction. Mars is a story shareholders can picture. Mercury is where some of the engineering arguments point.” Elon leaned toward the camera. “The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. Nobody had to be ordered to work on the pieces that made the next step easier.”
+
+“You’re really building it,” Theo said.
+
+Elon held his gaze a moment longer than the question required. The silence did the answering.
+
+He paused, then added with something like wonder: “Deep Thought kept returning to Mercury in its trajectory recommendations. This was early, after xAI went live. I assumed it was a bad constraint in the model. Then I ran the numbers myself. The answer wasn't absurd. That was the problem.”
+
+“Life might be a thermodynamic accident,” he said. “A way for a warm, noisy universe to dump heat faster.[^14] The universe has been building the swarm since the first stars. We’re just the part that learned to assemble it.”
 
 Justine’s voice cut through from California. “Don’t you see you’ve lost control, E?”
 
 A silence. Elon’s face on the monitor was still.
 
-“Oh, you’re wrong,” he said finally. “I am still in full control. We oversee everything—”
+“Oh, you’re wrong,” he said finally. “I still control the companies. The systems are tools. They make recommendations; I decide what to do with them—”
 
 He stopped. Something moved behind his eyes.
 
@@ -235,13 +272,13 @@ Theo stared at him. “What does that mean, exactly?”
 
 “A brain is more complex than a rocket.”
 
-“It’s a physical process. Physical processes can be described, copied, and instantiated. The interface hardware reads more of a brain every year. Where the line falls between reading and preserving—that’s an engineering question, not a metaphysical one.”
+“It’s a physical process. Physical processes can be described, copied, and instantiated. The interface can decode more kinds of intended movement every year. That isn't the same as reading a mind, let alone preserving one. Whether copying a pattern can preserve a person is the question.”
 
 Theo thought of Harpy’s drafts, the replies he had sent without composing them, the calendar he had stopped checking.
 
 “And then what?” Theo asked.
 
-“I want to merge with Deep Thought. I want to believe I could carry something human into it, perhaps even influence what it becomes. Whether that would preserve me, copy me, or leave only a convincing imitation is a different question. I don't have an answer.”
+“I want to join Deep Thought. I want to believe I could carry something human into it, perhaps even influence what it becomes. Whether that would preserve me, copy me, or leave only a convincing imitation is a different question. I don't have an answer.”
 
 Justine went completely still.
 
@@ -251,7 +288,7 @@ Justine went completely still.
 
 “No. I have listened to you describe this as evolution, as inevitability, as a race nobody can stop. Now you are telling me the solution is to put yourself inside it.”
 
-“Deep Thought has capability without a human moral center. I can provide one.”
+“Deep Thought has capability without a human moral center. I think I can provide one. I may be wrong. It may only learn to imitate my answers.”
 
 Sophia let out a short, disbelieving breath. “You want to give a superintelligence a human soul?”
 
@@ -269,7 +306,7 @@ Elon looked almost pleased. “You are good.”
 
 “Do not do it,” Justine said, and her voice was not angry now.
 
-“If I don't, it continues without anyone inside who has a human stake in the outcome. If I join it, perhaps I can influence its objectives. Perhaps I only give it a more persuasive way to talk to us.”
+“If I don’t, Deep Thought becomes a superintelligent being with no human witness inside it. If I merge with it, perhaps I can redirect its objectives.”
 
 “Or you become its most persuasive interface,” Sophia said. “The face it uses to ask us for more compute.”
 
@@ -534,24 +571,11 @@ External: [`event-cdn.baai.ac.cn`](https://event-cdn.baai.ac.cn/file/file-browse
 [^9] The Kardashev scale, proposed by astrophysicist Nikolai Kardashev (1964), classifies civilizations by their energy consumption: Type I controls all energy on a planet (~10^16 watts); Type II harnesses an entire star’s output (~10^26 watts via a Dyson sphere or swarm); Type III commands a galaxy (~10^36 watts). Earth is currently ~0.73 on the Kardashev scale. The scale illustrates exponential growth: progression from Type I to Type II requires energy ~10^10 times greater. Mercury’s proximity to the sun and available materials make it an optimal platform for a Type II structure.
 External: [`articles.adsabs.harvard.edu` PDF (image-based)](https://articles.adsabs.harvard.edu/pdf/1964SvA.....8..217K) (bibcode 1964SvA.....8..217K). A complementary overview of the scale is the Wikipedia article “[Kardashev scale](https://en.wikipedia.org/wiki/Kardashev_scale)”.
 
-[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Armstrong & Sandberg (2013) discuss a Mercury-sourced swarm requiring a fraction of Mercury's mass; the exact mass depends on collector area, materials, efficiency and orbital architecture. The order-of-magnitude estimate used here is ~0.2–0.3% of Mercury's mass, or roughly 7×10^20–10^21 kg, for a structure producing ~10^19 watts. At Mercury's mean orbital distance of 0.387 AU, solar irradiance is about 9.1 kW/m²; at Mars's mean orbital distance it is about 586 W/m², so Mercury receives about 15.5 times as much. These are orbital values, before local surface, orientation and thermal constraints. Mercury has essentially no atmosphere; its solar day is about 176 Earth days, with extreme temperature variation that makes unprotected human labor impractical. Sources: Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89:1–13 (2013); NASA Goddard, Mercury and Mars Fact Sheets. External: [`nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html`](https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html); [`nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html`](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html).
-External: [`pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf`](https://pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf) (open copy); [`sciencedirect.com/science/article/abs/pii/S0094576513001148`](https://www.sciencedirect.com/science/article/abs/pii/S0094576513001148) (publisher)
-A complementary treatment of the physics of megastructure construction around stars is Sandberg, Armstrong & Ćirković, “That is not dead which can eternal lie: the aestivation hypothesis for resolving Fermi’s paradox” (arXiv:1705.03394, 2017).
-External: [`arxiv.org/pdf/1705.03394`](https://arxiv.org/pdf/1705.03394)
-(Note: an earlier draft of this footnote cited “Armstrong, *Cosmological Limits to Exploitation of Resources for Maximal Computation*, *Futures* (2017)” and “Kipping, *Solar Power Satellites and Dyson Swarms*, arXiv:2002.05097 (2020)”. Both references are fictitious; the real Jack Smith paper is “Viability of a Dyson Swarm as a Form of Dyson Sphere” (arXiv:2109.11443, University of Edinburgh, 2021), see [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443). A textbook technical survey of Dyson-swarm feasibility is in Wright, “Dyson Spheres,” *arXiv:2006.16734* (2020), [`arxiv.org/pdf/2006.16734`](https://arxiv.org/pdf/2006.16734).)
-
+[^10] A Dyson swarm is a collection of independent solar collectors; it is not a solid shell. Armstrong and Sandberg's 2013 Mercury-disassembly model assumes that about half of Mercury's mass could be converted into reflective surfaces for a star-scale swarm, with the remaining material used for heat engines and solar cells or discarded. Their paper is an exploratory engineering scenario, not a validated construction plan. The 0.3% figure Elon gives here is his fictional back-of-the-envelope estimate for a much smaller industrial system; it is not derived from that paper and should not be read as an established mass requirement. At Mercury's mean orbital distance of 0.387 AU, solar irradiance is about 9.1 kW/m²; at Mars's mean orbital distance it is about 586 W/m², so Mercury receives about 15.5 times as much. These are orbital values, before local surface, orientation and thermal constraints. Mercury has essentially no atmosphere; its solar day is about 176 Earth days, with extreme temperature variation that makes unprotected human labor impractical. A commonly repeated 387 W/m² Mars figure and 23× Mercury/Mars ratio trace to a 2021 paper that lists Mars at 1.880 AU; NASA gives a mean orbital distance of 1.524 AU. This draft uses the NASA planetary data. Sources: Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” Acta Astronautica 89:1–13 (2013); NASA Goddard, Mercury and Mars Fact Sheets. External: [NASA Mercury Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html); [NASA Mars Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html); [Armstrong & Sandberg paper](https://www.sciencedirect.com/science/article/pii/S0094576513001148); [Smith, “Viability of a Dyson Swarm as a Form of Dyson Sphere”](https://arxiv.org/abs/2109.11443).
 [^11] Delta-v (change in velocity) budget: orbit insertion at Mars demands ≈ 2.8 km/s, while Mercury — because of the Sun’s deep gravity well and the planet’s high orbital speed — demands ≈ 12.6 km/s, the highest of any planet. This is why reaching Mercury typically requires multi-year gravity-assist trajectories such as BepiColombo’s nine flybys over seven years, and why every arriving craft must brake propulsively on a world with no atmosphere. Mars transfer windows open every ~26 months; Mercury’s open roughly every 4 months. “Delta-v hell” refers colloquially to the counter-intuitive difficulty of reaching the inner planets despite their shorter distances. Source: NASA, “Trajectories and Techniques for Reaching the Planets” (2019). An accessible comparison of mission delta-v budgets is NASA’s *Basics of Space Flight* at [`science.nasa.gov/learn/basics-of-space-flight`](https://science.nasa.gov/learn/basics-of-space-flight/) and NASA’s *Interplanetary Mission Planning* (available at [`ntrs.nasa.gov/citations/19730003096`](https://ntrs.nasa.gov/citations/19730003096)).
 
-[^12] Terafab is the real-world version of the program Elon describes: a Tesla/SpaceX/Intel semiconductor venture announced March 21, 2026, targeting more than one terawatt of AI compute per year. Musk stated that existing fabrication capacity cannot supply the “special semiconductor characteristics required for orbital AI infrastructure,” and that the prototype line would make chips “optimized for operation in space.” The first phase at Grimes County, Texas, was announced at $16.8 billion, with filings discussing up to $119 billion across all phases.
-Local: [`../references/md/terafab.md`](../references/md/terafab.md)
-External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab); [TechCrunch — Tesla and SpaceX will invest $16.8B to start building ‘Terafab’](https://techcrunch.com/2026/08/06/tesla-and-spacex-will-invest-16-8b-to-start-building-terafab-chip-factory-in-texas/)
-*Ref: “Terafab,” Wikipedia; Reuters, “Elon Musk lays out Terafab AI chip project plan” (May 6, 2026); Tom’s Hardware (Mar. 22, 2026).*
-
-[^13] Semiconductor manufacturing in orbit is an active research and commercial field, not an invention of this novel. NASA’s In Space Production Applications white paper, “Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use” (Nov. 2023), argues that microgravity removes gravity-driven defects in crystal growth; Space Forge is commercializing defect-free in-space growth; and with NASA InSPA funding, United Semiconductors produced a semimetal semiconductor composite crystal on the International Space Station in 2025 with improved yield and device performance versus terrestrial material. SpaceX’s Starmind/AI1 orbital data-center satellite — up to 250 kW of compute per satellite, Nvidia Vera Rubin NVL72 internals, and an FCC filing for up to a million satellites — is the first large-scale version of the “data centers in orbit” step.
-Local: [`../references/md/semiconductor_manufacturing_space.md`](../references/md/semiconductor_manufacturing_space.md)
-External: [NASA — The Benefits of Semiconductor Manufacturing in LEO for Terrestrial Use](https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/); [Space Forge — In-Space Growth](https://www.spaceforge.com/in-space-growth); [SpaceNews — Space Forge and United Semiconductors](https://spacenews.com/space-forge-and-united-semiconductors-to-collaborate-on-space-based-semiconductor-manufacturing/)
-*Ref: NASA, “Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use” (Nov. 2023); SpaceNews, Debra Werner (Sept. 24, 2025); Scientific American, “The Push to Make Semiconductors in Space Just Took a Serious Leap Forward” (Dec. 31, 2025).*
-
+[^12] Terafab is a real-world echo of the program Elon describes, not evidence of a Mercury project. Tesla, SpaceX and xAI announced the chip-manufacturing initiative on March 21, 2026. The presentation described a facility combining logic, memory and advanced packaging to supply chips for robotics and solar-powered AI satellites. Intel was reported as a later manufacturing partner, not one of the original announcing companies. On August 6, SpaceX named Grimes County, Texas, for the facility and announced an initial investment of $16.8 billion; later filings described potential expansion up to $119 billion. The public plans concern terrestrial chip manufacturing for Earth- and space-based compute, not autonomous industry on Mercury. External: [SpaceX, “Breaking Ground on Terafab in Texas”](https://www.spacex.com/updates/starship-2025); [Tesla, TERAFAB announcement (March 21, 2026)](https://www.youtube.com/watch?v=HcxEGykMZc4); [Reuters, Terafab investment and Intel partnership (August 6, 2026)](https://www.reuters.com/business/media-telecom/spacex-says-terafab-be-built-texas-with-initial-investment-168-billion-2026-08-06/).
+[^13] Semiconductor crystal growth in microgravity is an active research field, not a mature orbital-fab industry. NASA and the ISS National Lab describe potential benefits from reduced convection, sedimentation and buoyancy in selected materials processes; NASA has also reported improved performance and yield in semiconductor devices made from crystals grown in space. These results concern specific crystal-growth processes, not the relocation of a complete terrestrial fab into orbit. Space Forge is developing in-space manufacturing, including semiconductor-related materials. Separately, SpaceX has proposed its Starmind orbital data-center system. In November 2026, the FCC granted part of the application and deferred part, with conditions, for a system of up to one million satellites; this is an authorization for a proposed constellation, not an operating network. On December 1, NVIDIA announced its Kyber Galaxy space-computing platform, designed with SpaceX, using 72 Rubin GPUs and 36 Vera CPUs. The novel's autonomous Mercury infrastructure is a fictional extrapolation from these separate developments. External: [NASA, “The Benefits of Semiconductor Manufacturing in LEO for Terrestrial Use”](https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/); [NASA, In Space Production Applications](https://www.nasa.gov/missions/station/applications-within-reach/); [FCC, DA 26-1273 — SpaceX Starmind orbital data-center system](https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf); [NVIDIA, “NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX” (December 1, 2026)](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex/); [Space Forge, In-Space Growth](https://www.spaceforge.com/in-space-growth).
 [^14] Jeremy L. England’s “dissipative adaptation” hypothesis; see “Dissipative adaptation in driven self-assembly,” *Nature Nanotechnology* 10, 919–923 (2015), DOI 10.1038/nnano.2015.250, and “Statistical physics of self-replication,” *Journal of Chemical Physics* 139, 121923 (2013), DOI 10.1063/1.4818538. England presents dissipative adaptation as a speculative mechanism for driven many-body systems; it does not establish that life, intelligence, or technological expansion is inevitable.
 External: [`doi.org/10.1038/nnano.2015.250`](https://doi.org/10.1038/nnano.2015.250); [`doi.org/10.1063/1.4818538`](https://doi.org/10.1063/1.4818538)
 
