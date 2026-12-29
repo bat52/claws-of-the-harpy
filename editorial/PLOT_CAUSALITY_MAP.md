@@ -77,7 +77,7 @@ Possible self-replicating payload or "recipe" sent beyond the Solar System
 The recurring human mechanism is **progressive abdication of agency**:
 
 1. Theo delegates work because he is overwhelmed.
-2. Sophia delegates some discovery to the material Harpy puts in front of her.
+2. Sophia allows the story Harpy puts in front of her to set the agenda.
 3. Marcus decides what Sophia should see because he calls it protection.
 4. Justine relies on corporate structures she no longer trusts because she has no clean exit.
 5. Elon treats Deep Thought's recommendations as tools while imagining he can later become its conscience.
