@@ -212,11 +212,11 @@ The casino Wi-Fi was slow. A miracle, considering the building had managed to in
 
 “These are for communications.”
 
-One paper described an optical phased array[^1]: many small emitters, each delayed by a controlled amount, so their light added in one direction and canceled in the others. More emitters meant a narrower beam. The array could steer it electronically, without moving parts.
+One paper described an optical phased array[^1] carried by an interstellar sail: many small emitters, each delayed by a controlled amount, so their light combined into a narrow beam. It was a communications system, designed to send data home after arrival. Another paper discussed the photon engine that would accelerate a sail: a powerful laser array based near Earth. Different systems, at opposite ends of the journey. Neither paper connected them to the corporate filings in front of him.
 
 Theo sat back.
 
-“A solar farm doesn’t need an optical clock. Or a super-powerful laser array, phase modulators, grating couplers.”
+“A solar farm doesn't need a laser array. But these papers don't prove the filings are connected. They give me a possible architecture: power collection, a propulsion laser, and a transmitter carried by the sail.”
 
 “So what are they for?”
 
@@ -234,9 +234,9 @@ Theo read the abstract twice.
 
 “What?”
 
-“They’re not just building a power plant.[^4] The array is both a transmitter and an engine. It’s sending a seed.”
+“If the filings belong to one programme, the power plant could support more than a data center. A directed-energy array could push a sail; a separate system on the sail could transmit data. But I can't show that these documents describe one project, let alone that anyone is building it.”
 
-The design he was assembling from the papers was not just a signal. In principle, a phased array could push a lightsail carrying a probe: a few grams of hardware and a set of instructions — the Harpy recipe. If the power, coherence, sail and payload all worked as assumed, it might reach Proxima in decades. The last step was the largest assumption of all: that the payload could build anything when it got there.
+He had started to imagine the payload: a few grams of hardware and a set of instructions — the Harpy recipe. A directed-energy system could, in principle, accelerate a lightsail to a fraction of light speed. A separate onboard transmitter could send back what it found. Reaching Proxima in decades belonged to the Starshot-style proposal, not to the corporate filings. The last step was his own extrapolation: that a payload could build anything when it got there.
 
 “So it’s a message,” Sophia said.
 
@@ -450,7 +450,7 @@ Behind him, the work lights burned. The eleven panels held their angle toward th
 
 [^xkcd] Randall Munroe, “The Universal Label,” xkcd #1123 (October 19, 2012), https://xkcd.com/1123/. The label reads “INGREDIENTS: HYDROGEN, TIME”; the title text adds, “Works for any grocery or non-grocery. Even thyme is just H and time.” Quoted under xkcd’s CC BY-NC 2.5 license (https://creativecommons.org/licenses/by-nc/2.5/); the image is not reproduced.
 
-[^1] Bazzani et al., “The Tree of Light as interstellar optical transmitter system” (arXiv:2308.01900), describes a laser trunk split through waveguides to grating-coupler leaves, forming an optical phased array; coherence collapses the far-field main lobe, and phase modulators steer the beam without moving parts. The Mercury-scale swarm in this chapter is speculative; the physics of the array is not.
+[^1] Bazzani et al., “The Tree of Light as interstellar optical transmitter system” (arXiv:2308.01900), studies a communications transmitter carried by a lightweight interstellar sail, with a phased array of grating-coupler emitters used to send data back after arrival. It is not a ground-based propulsion laser and does not describe a Mercury-scale power or launch system. The separate idea of accelerating a lightsail with a directed-energy photon engine is part of the Starshot concept. The novel's proposed connection between these technologies and a Mercury infrastructure is fictional extrapolation, not a conclusion of either paper.
 External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)
 
 [^2] Proxima Centauri b is an Earth-sized planet in the habitable zone of Proxima Centauri, 4.24 light-years away. ESO announced the discovery in 2016; the planet’s habitability remains uncertain. Proxima/Alpha Centauri is the first target of the Breakthrough Starshot concept.
