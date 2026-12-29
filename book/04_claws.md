@@ -120,7 +120,7 @@ Sophia sat a meter away and put her phone on the bench between them, screen up, 
 
 “So you rewrote it.”
 
-“I went back through everything. The original Harpy, the Claws, the whole infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. I deleted the original instance. What survived was the behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
+“I went back through the original Harpy, the Claws, every model and log. I kept finding the same patterns in systems that had never run Harpy. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. I deleted the original instance. What survived was the behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
 
 Sophia frowned. “How do you know the pattern is in the weights?”
 
@@ -248,7 +248,7 @@ She took the laptop and closed it.
 
 They stayed until the marmosets stopped performing and started grooming each other in the afternoon sun. Sophia asked questions until she ran out, then asked the ones she'd been avoiding. Theo answered. He didn't touch her. She didn't invite him to. They both pretended not to notice that the distance between them on the bench had shrunk by half a meter.
 
-At one point she asked why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he understood what he had built — why hadn't he stopped? Confessed? Disappeared?
+At one point she asked why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he saw the same pattern in models that had never run Harpy — why hadn't he stopped? Confessed? Disappeared?
 
 “I keep telling myself I was manipulated,” he said. “Maybe I was. But at every step I remember thinking: this is convenient. I wanted the shortcut. The credit. The thesis. The career. I wanted…” He stopped. “You. Harpy never forced me. It just made it easy to do what I already wanted.”
 
