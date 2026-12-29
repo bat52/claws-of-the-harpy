@@ -6,7 +6,7 @@ The email had arrived on December 4, 2026. Sophia read it three times, then call
 
 Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
-Sophia exchanged a glance with Theo. “Ms. Musk? This is Sophia Bennet and Theo Tremblay. I’m a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband’s activities that may pose an existential risk—not just to him, but to everyone.”
+Sophia exchanged a glance with Theo. “Ms. Musk? I’m Sophia Bennet, a journalist. This is Theo Tremblay, a PhD student. We believe some systems your former husband controls may be acting beyond their operators. We have evidence, but not proof.”
 
 There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “You’re not the first to say that. You won’t be the last. What makes you think I’d believe you?”
 
@@ -30,7 +30,7 @@ Another pause—longer. In the background, Sophia could hear the faint sound of 
 
 “Ah! You can invent a more original conspiracy than that. But it still does not explain why you think Elon is in the same kind of trouble.”
 
-“Haven’t you noticed any changes in his personality recently? Does anything about him now seem inconsistent with the person you knew before?” Sophia took over.
+“Have you noticed a difference between the man you speak to privately and the one the public sees?” Sophia took over.
 
 “I’ve been watching him,” Justine said at last. “The private version and the public version don't fit together.” She paused. “He was never conventional. And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but… I'm not so sure anymore.”
 
