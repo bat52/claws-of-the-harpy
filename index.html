@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171714">
+  <meta name="description" content="Read Claws of the Harpy in your browser. Choose a manuscript branch and reading theme.">
+  <title>Claws of the Harpy — Reader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#171714;--panel:#1f1f1a;--panel2:#282820;--text:#e9e5d9;--muted:#a19d90;--line:#39392f;--accent:#d4a65a;--link:#e4bd7a;--quote:#c7b99b;--shadow:0 12px 40px #0005}
+    [data-theme="light"]{color-scheme:light;--bg:#f4f0e7;--panel:#fffdf8;--panel2:#eee9dd;--text:#28271f;--muted:#777365;--line:#ddd6c7;--accent:#8d5b19;--link:#805016;--quote:#6d6250;--shadow:0 12px 40px #4b3b1b12}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;transition:background .2s,color .2s}
+    button,select,input{font:inherit}button,select{color:var(--text);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:9px 12px}button{cursor:pointer}button:hover{border-color:var(--accent)}a{color:var(--link)}
+    .topbar{height:64px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,4vw,56px);background:var(--bg);position:sticky;top:0;z-index:5}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.02em}.mark{width:28px;height:28px;border:1px solid var(--accent);border-radius:50%;display:grid;place-items:center;color:var(--accent);font-family:Literata,serif;font-size:19px}
+    .top-actions{display:flex;align-items:center;gap:10px}.top-actions label,.eyebrow,.meta,.chapter-kicker{font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+    .layout{display:grid;grid-template-columns:280px minmax(0,1fr);max-width:1440px;margin:auto;min-height:calc(100vh - 64px)}
+    aside{border-right:1px solid var(--line);padding:30px 20px;position:sticky;top:64px;height:calc(100vh - 64px);overflow:auto;background:var(--bg)}
+    .cover{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center;border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:24px;background:var(--panel)}
+    .book-title{font:600 23px/1.12 Literata,serif;margin:0 0 8px}.book-sub{font-size:12px;color:var(--muted);margin:0 0 25px}
+    .nav-heading{display:flex;justify-content:space-between;align-items:center;margin:24px 0 10px}.nav-heading span{font:11px "DM Mono",monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+    #chapterList{list-style:none;padding:0;margin:0;display:grid;gap:3px}#chapterList button{width:100%;text-align:left;border:0;background:transparent;padding:10px 11px;color:var(--muted);font-size:13px;border-radius:6px}#chapterList button:hover{background:var(--panel);color:var(--text)}#chapterList button.active{background:var(--panel2);color:var(--text);box-shadow:inset 2px 0 var(--accent)}
+    main{min-width:0;padding:64px clamp(22px,7vw,112px) 100px}.reading-head{max-width:760px;margin:0 auto 34px;border-bottom:1px solid var(--line);padding-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:15px}.chapter-kicker{color:var(--accent)}.reading-head h1{font:500 clamp(26px,4vw,40px)/1.12 Literata,serif;margin:9px 0 0}.article{max-width:760px;margin:auto;font:18px/1.86 Literata,serif;overflow-wrap:anywhere}.article h1,.article h2,.article h3,.article h4{font-family:Literata,serif;line-height:1.25;font-weight:500;scroll-margin-top:90px}.article h1{font-size:2.1em;margin:1.6em 0 .7em}.article h2{font-size:1.55em;margin:1.8em 0 .65em}.article h3{font-size:1.2em;margin:1.5em 0 .5em}.article p{margin:0 0 1.25em}.article blockquote{border-left:2px solid var(--accent);margin:1.8em 0;padding:.1em 0 .1em 1.3em;color:var(--quote)}.article img{max-width:100%;height:auto}.article hr{border:0;border-top:1px solid var(--line);margin:2.5em 0}.article ul,.article ol{padding-left:1.5em}.article li{margin:.35em 0}.article code{font: .8em "DM Mono",monospace;background:var(--panel2);padding:.15em .35em;border-radius:4px}.article pre{overflow:auto;background:var(--panel);padding:18px;border:1px solid var(--line);border-radius:8px;font-size:14px}.article pre code{padding:0;background:none}.article table{border-collapse:collapse;display:block;overflow:auto;font:14px "DM Sans",sans-serif}.article th,.article td{border:1px solid var(--line);padding:8px 12px;text-align:left}.article th{background:var(--panel)}
+    .pager{max-width:760px;margin:60px auto 0;border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:12px}.pager button{max-width:48%;text-align:left}.pager small{display:block;color:var(--muted);font:10px "DM Mono",monospace;text-transform:uppercase;margin-bottom:5px}.status{max-width:760px;margin:30px auto;color:var(--muted);font:12px "DM Mono",monospace}.error{color:#d77d6e}.mobile-menu{display:none}.loading{min-height:40vh;display:grid;place-items:center;color:var(--muted);font:12px "DM Mono",monospace}
+    @media(max-width:800px){.layout{grid-template-columns:1fr}aside{position:relative;top:auto;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:18px 20px}.cover{display:none}.book-title{font-size:19px}.book-sub{margin-bottom:14px}.nav-heading{margin-top:12px}#chapterList{display:flex;overflow-x:auto;padding-bottom:5px}#chapterList li{flex:0 0 auto}#chapterList button{white-space:nowrap}main{padding:35px 22px 70px}.topbar{padding:0 16px}.brand{font-size:13px}.top-actions label{display:none}.article{font-size:17px}.reading-head{margin-bottom:24px}}
+    @media(max-width:430px){.topbar{height:auto;min-height:60px;gap:8px}.top-actions{gap:6px}.top-actions select{max-width:145px}.top-actions button{padding:8px}.brand span:last-child{max-width:105px;line-height:1.1}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark">C</span><span>CLAWS OF THE HARPY</span></div>
+    <div class="top-actions">
+      <label for="branchSelect">Manuscript</label>
+      <select id="branchSelect" aria-label="Select manuscript branch"><option>Loading branches…</option></select>
+      <button id="themeToggle" type="button" aria-label="Switch reading theme">☼ Light</button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside>
+      <img class="cover" id="cover" src="cover.jpeg" alt="Claws of the Harpy cover">
+      <h2 class="book-title">Claws of the Harpy</h2>
+      <p class="book-sub">A near-future thriller · Living manuscript</p>
+      <div class="nav-heading"><span>Contents</span><span id="chapterCount"></span></div>
+      <ul id="chapterList" aria-label="Book chapters"></ul>
+    </aside>
+    <main>
+      <div class="reading-head"><div><div class="chapter-kicker" id="chapterKicker">MANUSCRIPT</div><h1 id="chapterTitle">Loading the book…</h1></div></div>
+      <article class="article" id="article"><div class="loading">FETCHING MANUSCRIPT</div></article>
+      <div class="status" id="status" role="status" aria-live="polite"></div>
+      <nav class="pager" id="pager" aria-label="Chapter navigation"></nav>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+  <script>
+    (() => {
+      const owner = "bat52", repo = "claws-of-the-harpy";
+      const API = `https://api.github.com/repos/${owner}/${repo}`;
+      const knownTitles = {
+        "00_intro.md":"Dedication and Disclaimer",
+        "01_ouroboros.md":"Chapter 1: Ouroboros",
+        "02_harpy.md":"Chapter 2: Harpy",
+        "03_preprint.md":"Chapter 3: Preprint",
+        "04_claws.md":"Chapter 4: Claws",
+        "05_side_channel.md":"Chapter 5: Side-Channel",
+        "06_justine.md":"Chapter 6: Justine",
+        "07_full_throttle.md":"Chapter 7: Full Throttle",
+        "08_recipe.md":"Chapter 8: Recipe",
+        "09_note.md":"Author’s Note"
+      };
+      const els = Object.fromEntries(["branchSelect","themeToggle","chapterList","chapterCount","chapterKicker","chapterTitle","article","status","pager","cover"].map(id=>[id,document.getElementById(id)]));
+      let branches=[], chapters=[], currentIndex=0, currentBranch="main";
+      const params = new URLSearchParams(location.search);
+      const initialBranch = params.get("branch");
+      const initialChapter = params.get("chapter");
+      const setStatus = (message, error=false) => {els.status.textContent=message;els.status.classList.toggle("error",error)};
+      const titleFor = path => knownTitles[path.split("/").pop()] || path.split("/").pop().replace(/\.md$/,"").replace(/[_-]/g," ");
+      const safeBranch = value => branches.includes(value) ? value : "main";
+      function setTheme(theme) {
+        document.documentElement.dataset.theme=theme;
+        localStorage.setItem("harpy-reader-theme",theme);
+        els.themeToggle.textContent=theme==="dark"?"☼ Light":"☾ Dark";
+        els.themeToggle.setAttribute("aria-label",theme==="dark"?"Switch to light theme":"Switch to dark theme");
+      }
+      els.themeToggle.addEventListener("click",()=>setTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
+      setTheme(localStorage.getItem("harpy-reader-theme") || (matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"));
+      function updateUrl() {
+        const p=new URLSearchParams();p.set("branch",currentBranch);p.set("chapter",chapters[currentIndex]?.name||"");
+        history.replaceState(null,"",location.pathname+"?"+p.toString());
+      }
+      async function loadBranches() {
+        const response=await fetch(API+"/branches?per_page=100");
+        if(!response.ok) throw new Error("Could not load repository branches ("+response.status+").");
+        branches=(await response.json()).map(b=>b.name).sort((a,b)=>a.localeCompare(b));
+        if(!branches.includes("main")) branches.unshift("main");
+        currentBranch=safeBranch(initialBranch||"main");
+        els.branchSelect.innerHTML="";
+        branches.forEach(name=>{const option=document.createElement("option");option.value=name;option.textContent=name;els.branchSelect.append(option)});
+        els.branchSelect.value=currentBranch;
+      }
+      async function loadChapterList() {
+        setStatus("Loading chapter list from "+currentBranch+"…");
+        const response=await fetch(API+"/contents/book?ref="+encodeURIComponent(currentBranch));
+        if(!response.ok) throw new Error("Could not load the book directory for branch "+currentBranch+".");
+        const files=await response.json();
+        chapters=files.filter(f=>f.type==="file"&&f.name.endsWith(".md")).sort((a,b)=>a.name.localeCompare(b.name));
+        if(!chapters.length) throw new Error("No Markdown chapters were found in this branch.");
+        els.chapterCount.textContent=String(chapters.length).padStart(2,"0");
+        const wanted=chapters.findIndex(c=>c.name===initialChapter);
+        currentIndex=wanted>=0?wanted:0;
+        renderChapterList();
+        await loadChapter(currentIndex);
+        els.cover.src="https://raw.githubusercontent.com/"+owner+"/"+repo+"/"+encodeURIComponent(currentBranch)+"/cover.jpeg";
+      }
+      function renderChapterList() {
+        els.chapterList.innerHTML="";
+        chapters.forEach((chapter,index)=>{
+          const li=document.createElement("li"),button=document.createElement("button");
+          button.textContent=titleFor(chapter.name);button.className=index===currentIndex?"active":"";
+          button.addEventListener("click",()=>loadChapter(index));
+          li.append(button);els.chapterList.append(li);
+        });
+      }
+      async function loadChapter(index) {
+        currentIndex=index;
+        const chapter=chapters[index];
+        if(!chapter)return;
+        els.chapterTitle.textContent=titleFor(chapter.name);
+        els.chapterKicker.textContent="CHAPTER "+String(index+1).padStart(2,"0")+" / "+String(chapters.length).padStart(2,"0");
+        els.article.innerHTML='<div class="loading">LOADING CHAPTER</div>';
+        renderChapterList();renderPager();updateUrl();setStatus("Reading "+currentBranch+" · "+chapter.name);
+        try {
+          const response=await fetch(API+"/contents/book/"+encodeURIComponent(chapter.name)+"?ref="+encodeURIComponent(currentBranch),{headers:{Accept:"application/vnd.github.raw+json"}});
+          if(!response.ok) throw new Error("GitHub returned "+response.status);
+          const markdown=await response.text();
+          const rendered=marked.parse(markdown,{gfm:true,breaks:false});
+          els.article.innerHTML=DOMPurify.sanitize(rendered);
+          window.scrollTo({top:0,behavior:"smooth"});
+        } catch(error) {
+          els.article.innerHTML='<p class="error">This chapter could not be loaded. Check your connection or try another branch.</p>';
+          setStatus(error.message,true);
+        }
+      }
+      function renderPager() {
+        els.pager.innerHTML="";
+        [[currentIndex-1,"Previous"],[currentIndex+1,"Next"]].forEach(([index,label])=>{
+          if(index<0||index>=chapters.length)return;
+          const button=document.createElement("button"),small=document.createElement("small");
+          small.textContent=label;button.append(small,document.createTextNode(titleFor(chapters[index].name)));
+          button.addEventListener("click",()=>loadChapter(index));els.pager.append(button);
+        });
+      }
+      els.branchSelect.addEventListener("change",async()=>{
+        currentBranch=els.branchSelect.value;
+        try {await loadChapterList()} catch(error) {setStatus(error.message,true);els.article.textContent=error.message}
+      });
+      loadBranches().then(loadChapterList).catch(error=>{els.chapterTitle.textContent="Unable to load manuscript";els.article.textContent=error.message;setStatus(error.message,true)});
+    })();
+  </script>
+</body>
+</html>
