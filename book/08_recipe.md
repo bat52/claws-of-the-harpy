@@ -142,7 +142,7 @@ The television above the bar returned to the soccer match. The players were stil
 
 “So what do we know?” Theo asked.
 
-“The file exists. The Cybercab recorded us. None of that tells us who was on the other end.”
+“We have the file. The Cybercab recorded us. None of that tells us who was on the other end.”
 
 “And what fits?”
 
