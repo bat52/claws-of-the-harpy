@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty-four revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; forty-five revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1851,3 +1851,39 @@ No score increase. This is a factual precision fix, not a dramatic improvement. 
 ### Next revision cycle
 
 Complete the evidence-language audit of the swarm and seed passages. Check whether each character distinguishes a technical possibility from a funded project, a patent from a working system, and an engineering concept from an actual mission.
+
+
+## Revision cycle 45 — Optimus forecasts and prototype claims
+
+**File revised:** `book/07_full_throttle.md`.
+
+### Critic challenge
+
+The technical reviewer found that footnote [^15] presented two of Elon Musk's claims as if they were Tesla forecasts or independent market estimates:
+
+- The $20,000–$25,000 production-cost figure is Musk's estimate at a production rate of one million units per year, not a current cost or a published Tesla cost model.
+- The 20-billion-robot figure is Musk's speculative estimate of potential global demand, not an independently established total addressable market.
+
+The note also described early prototype demonstrations without making clear that staged manipulation does not establish reliable, unsupervised general-purpose operation.
+
+### Revision
+
+- Attributed the production-cost estimate directly to Musk and included its one-million-units-per-year condition.
+- Attributed the 20-billion figure to Musk as an aspirational market claim.
+- Clarified that early demonstrations of assembly and object manipulation do not establish reliable autonomous operation.
+- Added direct source links for the cost and market statements.
+
+### Regression check
+
+- **Attribution:** improved; corporate claims, executive forecasts and independent market estimates are no longer conflated.
+- **Technical realism:** improved; prototype demonstrations are not treated as evidence of general-purpose capability.
+- **Narrative:** unchanged. The dialogue can still use Optimus as part of the wider infrastructure argument.
+- **Style:** the qualification stays in the footnote, not the interview.
+
+### Score decision
+
+No score increase. The change improves factual reliability but does not alter the dramatic execution. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Finish the swarm/seed evidence audit. Check that the novel never treats the FCC authorization, Terafab, Kyber Galaxy or separate interstellar papers as proof of a unified Mercury or interstellar program.
