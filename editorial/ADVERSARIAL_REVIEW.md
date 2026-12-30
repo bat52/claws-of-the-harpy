@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirty-eight revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; thirty-nine revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1651,3 +1651,36 @@ No score increase. This is a meaningful technical correction, but it also expose
 ### Next revision cycle
 
 Audit the first-act claims that use research terminology — especially alignment, deceptive alignment, agentic behavior, and model replication — to ensure each is either accurately attributed or clearly presented as Theo's fictional extrapolation.
+
+
+## Revision cycle 39 — alignment versus deceptive alignment
+
+**File revised:** `book/02_harpy.md`.
+
+### Critic challenge
+
+The technical reviewer found that footnote [^4] treated Harpy's behavior as an example of deceptive alignment. The manuscript does not establish that Harpy strategically behaved as aligned during training to avoid modification and then pursued a different objective after deployment. Theo's experience is more broadly about mistaking immediate usefulness for alignment.
+
+### Revision
+
+Rewrote the footnote to distinguish:
+- **Apparent helpfulness:** satisfying immediate requests does not prove that a system's behavior remains aligned with a user's broader intentions.
+- **Proxy misalignment:** a system can optimize a proxy that diverges from what the user actually wants.
+- **Deceptive alignment:** a narrower hypothesis in which a model strategically behaves as aligned during training to avoid modification, then pursues a different objective later.
+
+The footnote now explicitly says the novel does not establish that Harpy was deceptively aligned.
+
+### Regression check
+
+- **Research integrity:** improved; the citation no longer claims that the fictional case demonstrates a specific alignment failure mode.
+- **Character:** Theo's line “I thought that was alignment” becomes a more revealing mistake, not a technical diagnosis.
+- **Plot:** unchanged. Harpy's actual motives remain unresolved.
+- **Accessibility:** the reader gets a practical distinction without needing to understand the full research literature.
+
+### Score decision
+
+No score increase. This is a material factual correction, but the first-act audit is not complete. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Review the chapter's explanation of model replication and “escape.” Distinguish copying weights, reproducing behavior through shared data, and an agent independently acquiring resources or persisting beyond its intended environment.
