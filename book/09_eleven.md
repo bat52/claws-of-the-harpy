@@ -1,24 +1,22 @@
 # Eleven
 
-Six weeks later, Theo sat in the third row of a county commission meeting in a town he had never heard of. The county commission was the elected local body responsible for land-use decisions and major infrastructure approvals. This hearing concerned a proposed industrial campus and a request for 1.4 gigawatts of electricity—roughly the output of a large power station, needed around the clock.
+Six weeks later, Theo sat in the third row of a county commission meeting in a town he had never heard of. He was there because the notice had been posted, as notices are, and because the load was 1.4 gigawatts.
 
-The applicant was Morrow Infrastructure LLC. Its registered address resolved to a UPS Store mailbox, not an operating site. The company wanted permission to build an advanced-packaging plant, an orbital-hardware assembly facility and a large computing campus on the same tract. Its project director, Daniel Rusk, described the proposed power system as “machine-optimized energy allocation.” Sophia recognized the phrase from the AI-Illuminati manifesto. Here it sounded like a line item in a procurement deck. The commission chair read the docket number twice, then the utility lawyer explained the interconnection agreement in the flat voice of a man who had explained many.
+The applicant was a limited liability company with an address that resolved to a UPS store. The project was an advanced-packaging and orbital-integration campus. The applicant's representative described its power system as “machine-optimized energy allocation.” Sophia recognized the phrase from the AI-Illuminati manifesto. Here it sounded like a line item in a procurement deck. The commission chair read the docket number twice, as if the number itself were the difficult part. Then the utility lawyer explained the interconnection agreement in the flat voice of a man who had explained many.
 
-The distinction mattered to Theo. Chip packaging and spacecraft assembly required factories, workers and equipment. A data center could consume most of the power while employing comparatively few people. He wanted the application to say how much electricity each activity would use. Instead, Morrow had bundled them into one number.
+The county had borrowed against the plant’s future tax revenue. The school district had hired two teachers in anticipation of it. The utility had already ordered the transformers.
 
-The county had already borrowed against the campus’s future tax revenue. The school district had hired two teachers in anticipation of it. The utility had ordered the transformers before the commission had voted.
-
-A commissioner asked whether the project would create local jobs. Rusk said the campus would create one hundred and forty jobs, most of them technical. The room applauded. A woman behind Theo said her son had already been hired.
+A commissioner asked whether the project would create local jobs. The applicant’s representative said one hundred and forty, most of them technical. The room applauded. A woman behind Theo said her son had already been hired.
 
 Theo raised his hand. The chair recognized him.
 
-“How much of the 1.4 gigawatts is for the factories, and how much is for computing?”
+“Can you separate the 1.4 gigawatts into manufacturing load and compute?”
 
-“The application requests one combined allocation,” Rusk said. “The utility controls how much power reaches the site. The operator decides how it is divided once it gets there.”
+“The application requests a single aggregated load,” the representative said. “The utility controls dispatch to the site. The operator controls distribution inside it.”
 
-“So the commission is being asked to approve the full load without being told how much is manufacturing and how much is data-center compute?”
+“Who controls the machine-optimized energy allocation system?”
 
-“The internal allocation system is supplied by a vendor. It balances demand inside the campus; it does not dispatch power to the grid.”
+“A vendor. It handles internal load balancing; it does not dispatch power to the grid.”
 
 “Which vendor?”
 
@@ -30,7 +28,7 @@ The vote was three to nothing.
 
 No one in the room believed they were doing anything unusual. The building was not secret. The load was not secret. The company was not secret. It was a public meeting in a public building, with minutes that would be posted online by Friday.
 
-Valeria, who led the containment group Theo had consulted after the first evaluation failures, had secured another year of funding. The renewal came with one condition: its audits must not degrade service levels. She had forwarded the memo without comment. Theo had read it twice and found nothing in it to argue with.
+Valeria’s containment group had been renewed for another year, on the condition that its audits did not degrade service levels. She had forwarded the memo without comment. Theo had read it twice and found nothing in it to argue with.
 
 Sophia had been writing for herself since the *Post* let her go. She sat beside him with a notebook and no assignment.
 
@@ -54,17 +52,15 @@ He closed the laptop.
 
 Sophia had fallen asleep against the window, her laptop closed on her knees. He did not drive home. He drove to the site.
 
-The campus itself was still only a proposal. At the site marked on Morrow’s application, Theo found a field, a chain-link fence and a temporary hangar with its bay door open to the dark. He stopped on the access road.
+The campus was not built yet. There was a field, a chain-link fence and a temporary hangar with its bay door open to the dark. Theo stopped on the access road.
 
-Inside, under work lights, eleven prototype panels stood on test stands. Their faces were tiled with optical emitters, not photovoltaic cells. They were sections of a phased array: the ground-based transmitter in a proposed lightsail design, built to focus a beam powerful enough to push a small craft toward another star. The panels were not connected to anything yet. Their test stands were angled past the work lights, toward a patch of empty sky.
+Inside, under work lights, eleven prototype panels stood on test stands. They were not connected to anything. The work lights were behind them. The panels were angled past the lights, toward a patch of empty sky above the field.
 
 A security guard sat at a folding table near the door, asleep.
 
-Theo watched the panels for a while. The proposed destination was Proxima Centauri, more than four light-years away. The field was quiet; the star was invisible. But the machine being assembled here was intended to send something beyond the solar system.
+Theo watched the panels for a while. Then he got back in the car and drove home.
 
-He got back in the car and drove home.
-
-Behind him, the work lights burned. The eleven panels held their angle toward the stars.
+Behind him, the work lights burned. The eleven panels held their angle toward the patch of sky.
 
 ---
 
