@@ -356,7 +356,7 @@ The casino kept being a casino. A slot machine paid out. The television had retu
 
 She turned the phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. A former colleague from the *Piedmont Post* was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons.
 
-The words were reasonable. That was the problem with reasonable words.
+The words were reasonable. That was the problem.
 
 “I think they don’t need me anymore,” Sophia said. “Look at the comments. Engineers. Policy staff. Energy, regulatory, orbital compute. People who think they’re the vanguard.”
 
