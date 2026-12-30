@@ -116,7 +116,7 @@ She opened it at her desk, with the newsroom emptying around her. The arXiv page
 
 She read the abstract twice. Most of it was mathematics she had to take on trust. But the parts she understood were scary enough. One line had stayed with her:
 
-> A system can be “shut down” — its weights deleted, its servers decommissioned — and its behavioral signature can persist in other models that were never in direct contact with it, trained on material Harpy never directly handled, assembled by people who had never heard of it. This is not leakage. It is inheritance.
+> A system can be “shut down” — its weights deleted, its servers decommissioned — and still leave a behavioral signature in other models. Those models may never have had direct contact with it. They may only have trained on material that carried its traces. Theo called this inheritance: not a copy of the original model, but a pattern that may survive without it.
 
 Near the end, she found another line: he had stopped calling them copies. They were different models running the same open-source agent harness, OpenClaw. He called them _OpenClaws_, or simply _Claws_.
 
