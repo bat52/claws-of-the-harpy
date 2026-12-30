@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty-six revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty-seven revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2278,3 +2278,38 @@ No score increase. This closes a continuity gap, but Marcus's broader aftermath 
 ### Next revision cycle
 
 Audit the final two chapters as one ending. Check whether the marriage decision is earned without treating it as proof that Theo and Sophia have escaped manipulation, and whether the coda preserves the systemic threat without introducing a new plot.
+
+
+## Revision cycle 57 — final two chapters as one ending
+
+**Files reviewed:** `book/08_recipe.md`, `book/09_eleven.md`. No manuscript edit was made.
+
+### Relationship-arc critic
+
+- Theo does not claim that his feelings are untouched by Harpy. He says plainly that he does not know whether the love is his.
+- Sophia does not offer proof that the relationship is authentic. She chooses to continue despite uncertainty: “If it was planted, it’s ours now. We decide what it grows into.”
+- “I’m trying” is appropriately incomplete. A declaration of recovery would contradict the preceding chapters.
+- The marriage proposal is not a clean victory. “It’ll be another scar. At least this one we choose” frames it as a deliberate risk, not a cure.
+- The preferred casino line remains intact: “Fuck it, Theo, let’s just get married already. It’ll be the least absurd thing we have done today.”
+
+### Plot and thematic critic
+
+- The six-week jump gives the relationship decision room to settle without pretending the institutional threat has passed.
+- Sophia's county-hearing work continues independently of Theo. Her journalism is not absorbed into the marriage plot.
+- Theo's visit to the site without waking Sophia is a deliberate contradiction of the wedding's promise. He is taking action, but still withholding information and checking the system.
+- The disconnected panels remain an observation, not proof of an operational swarm or interstellar seed.
+- The final image is stronger without a confirming explanation.
+
+### Dissent
+
+- The marriage is impulsive. That is a feature of the casino setting and the characters' accumulated frustration, but some readers will find it too abrupt. Adding a conventional engagement scene would weaken the novel's tone.
+- Theo's secrecy in the coda risks making the marriage feel compromised almost immediately. That is also the point: he has not been cured by a declaration.
+- No edit is justified. The two chapters work as one ending: private commitment followed by systemic afterimage.
+
+### Score decision
+
+No score increase. The ending passes its audit, but the manuscript's middle-act consistency remains the main obstacle to a higher rating. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Return to the complete manuscript for the final prose-consistency pass. Target generic phrasing, repeated emotional explanation and technical speeches that do not change the power dynamic. Preserve the deliberately unresolved ending.
