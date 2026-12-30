@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty-three revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty-four revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2183,3 +2183,35 @@ No score increase. The interview is improving, but a full re-score must consider
 ### Next revision cycle
 
 Re-read the full interview after the two changes. Check for repeated formulations of “the numbers,” “the race,” and “inevitability.” Retain deliberate echoes that reveal character; cut or vary those that merely repeat the thesis.
+
+
+## Revision cycle 54 — remove the repeated race justification
+
+**File revised:** `book/07_full_throttle.md`.
+
+### Critic challenge
+
+The dialogue critic found that Elon gives essentially the same race argument twice: first, that refusing to build lets a competitor set the values; then, that a malicious actor would continue secretly if everyone else stopped. The repetition made him sound like he was reciting a prepared defense.
+
+### Revision
+
+Replaced the second explanation with:
+
+> “In theory. But I don’t believe everyone would stop. Do you?”
+
+The new line turns the exchange into a challenge. Elon asks Sophia to confront the same distrust he uses to justify continuing.
+
+### Regression check
+
+- **Dialogue:** less repetitive and more adversarial.
+- **Character:** Elon now pressures Sophia to concede the premise rather than merely restating his argument.
+- **Theme:** the race dynamic remains, but the self-justification is exposed through the question.
+- **Pacing:** the exchange moves forward more quickly.
+
+### Score decision
+
+No score increase. The interview is more natural, but the overall chapter still carries a high density of technical exposition. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Complete the interview's dialogue pass. Check that the HBCI demonstration, the wenome exchange and the Mercury explanation each reveal something about Elon, rather than merely illustrating a technical point.
