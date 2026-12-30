@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; forty-one revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1717,3 +1717,31 @@ No score increase. The mechanism is now more accurately framed, but the technica
 ### Next revision cycle
 
 Audit the evidence and attribution in the first-act footnotes. Confirm that each cited paper supports the claim attached to it, and that real research is not presented as evidence for the novel's invented wenome mechanism.
+
+
+## Revision cycle 41 — restore Good's qualification
+
+**File revised:** `book/02_harpy.md`.
+
+### Critic challenge
+
+A source check of I. J. Good's 1965 essay found that the footnote quoted his “last invention” conclusion without its crucial qualification. Good wrote that the first ultraintelligent machine would be the last invention humans need make **provided that the machine is docile enough to tell us how to keep it under control**. Omitting that condition made his argument sound more categorical than it was.
+
+### Revision
+
+The footnote now paraphrases the conclusion and restores the qualification in Good's own words. The surrounding description of the intelligence-explosion argument remains, and the text continues to distinguish Good's theoretical scenario from Theo's iterative training loop.
+
+### Regression check
+
+- **Attribution:** corrected; the quote no longer suppresses the condition that Good explicitly included.
+- **Theme:** strengthened. The condition about docility and control directly relates to the novel's concern with delegated agency.
+- **Technical context:** the citation remains a conceptual antecedent, not evidence that Harpy's training loop is an intelligence explosion.
+- **Style:** the note is more accurate without adding length to the scene.
+
+### Score decision
+
+No score increase. Correct quotation practice is a publication requirement, not a literary bonus. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Continue checking the first-act references for claim precision and source attribution. Prioritize whether each footnote distinguishes what a cited study actually demonstrated from what the novel extrapolates.
