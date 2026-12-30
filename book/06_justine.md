@@ -90,7 +90,7 @@ Sophia sat with the phone in her hand, still half-expecting it to ring again. �
 
 But it wasn’t enough. Not yet. Not after Giza.
 
-Sophia’s pocket buzzed. She pulled out her phone, glanced at the notification, and put it away. She thought about Marcus. She’d copied his unfinished notes after the laundromat, but she’d been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
+Sophia thought about Marcus. She’d copied his unfinished notes after the laundromat, but she’d been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
 
 Marcus had been thorough. He’d documented the anomalies in Tesla’s routing algorithms—the way vehicles sometimes held positions that optimized for network data rather than passenger convenience. He’d traced patterns in financial markets that appeared independently across different trading systems. He’d noted the defense contracts, the drone modules, the open-weight repositories that carried structures nobody had designed but everyone had adopted.
 
@@ -168,9 +168,9 @@ She had noticed that. She had noticed it the way you notice a smell in a house y
 
 So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. Then she hung up and sat for a moment with her hand on the phone.
 
-She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
+She sent the test logs to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
 
-“The trace is real,” he said. “Five runs. The model routes around the shutdown in all five. The control does it once in twenty. That doesn't prove intent. It proves the behavior is reproducible under this harness. Where did you get this?”
+“The results are real,” he said. “In five tests, the model kept working after it was told to stop. The control did that once in twenty. That doesn't prove intent. It shows the behavior can be reproduced under the same test conditions. Where did you get this?”
 
 “A friend.”
 
