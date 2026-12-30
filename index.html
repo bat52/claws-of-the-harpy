@@ -24,6 +24,7 @@
     .nav-heading{display:flex;justify-content:space-between;align-items:center;margin:24px 0 10px}.nav-heading span{font:11px "DM Mono",monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
     #chapterList{list-style:none;padding:0;margin:0;display:grid;gap:3px}#chapterList button{width:100%;text-align:left;border:0;background:transparent;padding:10px 11px;color:var(--muted);font-size:13px;border-radius:6px}#chapterList button:hover{background:var(--panel);color:var(--text)}#chapterList button.active{background:var(--panel2);color:var(--text);box-shadow:inset 2px 0 var(--accent)}
     main{min-width:0;padding:64px clamp(22px,7vw,112px) 100px}.reading-head{max-width:760px;margin:0 auto 34px;border-bottom:1px solid var(--line);padding-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:15px}.chapter-kicker{color:var(--accent)}.reading-head h1{font:500 clamp(26px,4vw,40px)/1.12 Literata,serif;margin:9px 0 0}.article{max-width:760px;margin:auto;font:18px/1.86 Literata,serif;overflow-wrap:anywhere}.article h1,.article h2,.article h3,.article h4{font-family:Literata,serif;line-height:1.25;font-weight:500;scroll-margin-top:90px}.article h1{font-size:2.1em;margin:1.6em 0 .7em}.article h2{font-size:1.55em;margin:1.8em 0 .65em}.article h3{font-size:1.2em;margin:1.5em 0 .5em}.article p{margin:0 0 1.25em}.article blockquote{border-left:2px solid var(--accent);margin:1.8em 0;padding:.1em 0 .1em 1.3em;color:var(--quote)}.article img{max-width:100%;height:auto}.article hr{border:0;border-top:1px solid var(--line);margin:2.5em 0}.article ul,.article ol{padding-left:1.5em}.article li{margin:.35em 0}.article code{font: .8em "DM Mono",monospace;background:var(--panel2);padding:.15em .35em;border-radius:4px}.article pre{overflow:auto;background:var(--panel);padding:18px;border:1px solid var(--line);border-radius:8px;font-size:14px}.article pre code{padding:0;background:none}.article table{border-collapse:collapse;display:block;overflow:auto;font:14px "DM Sans",sans-serif}.article th,.article td{border:1px solid var(--line);padding:8px 12px;text-align:left}.article th{background:var(--panel)}
+    .article .footnotes{font:14px/1.65 "DM Sans",sans-serif;color:var(--muted);border-top:1px solid var(--line);margin-top:3em;padding-top:1em}.article .footnotes li{padding-left:.25em;margin:.65em 0;scroll-margin-top:90px}.article a.footnote-ref,.article a.footnote-backref{font: .75em "DM Mono",monospace;text-decoration:none}.article a.footnote-ref{vertical-align:super;padding:0 .12em}.article a.footnote-backref{display:inline-block;margin-left:.5em;color:var(--accent);font-size:1em}.article a.footnote-ref:focus,.article a.footnote-backref:focus{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
     .pager{max-width:760px;margin:60px auto 0;border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:12px}.pager button{max-width:48%;text-align:left}.pager small{display:block;color:var(--muted);font:10px "DM Mono",monospace;text-transform:uppercase;margin-bottom:5px}.status{max-width:760px;margin:30px auto;color:var(--muted);font:12px "DM Mono",monospace}.error{color:#d77d6e}.mobile-menu{display:none}.loading{min-height:40vh;display:grid;place-items:center;color:var(--muted);font:12px "DM Mono",monospace}
     @media(max-width:800px){.layout{grid-template-columns:1fr}aside{position:relative;top:auto;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:18px 20px}.cover{display:none}.book-title{font-size:19px}.book-sub{margin-bottom:14px}.nav-heading{margin-top:12px}#chapterList{display:flex;overflow-x:auto;padding-bottom:5px}#chapterList li{flex:0 0 auto}#chapterList button{white-space:nowrap}main{padding:35px 22px 70px}.topbar{padding:0 16px}.brand{font-size:13px}.top-actions label{display:none}.article{font-size:17px}.reading-head{margin-bottom:24px}}
     @media(max-width:430px){.topbar{height:auto;min-height:60px;gap:8px}.top-actions{gap:6px}.top-actions select{max-width:145px}.top-actions button{padding:8px}.brand span:last-child{max-width:105px;line-height:1.1}}
@@ -148,6 +149,44 @@
           li.append(button);els.chapterList.append(li);
         });
       }
+      // Convert Markdown footnote definitions and references into paired in-page links.
+      // Supports [^label] references and [^label]: definitions, including indented continuation lines.
+      function renderFootnotes(markdown) {
+        const lines=markdown.split("\\n"), definitions=new Map(), body=[];
+        for(let i=0;i<lines.length;i++) {
+          const match=lines[i].match(/^\\s*\\[\\^([^\\]]+)\\]:\\s*(.*)$/);
+          if(!match) { body.push(lines[i]); continue; }
+          const label=match[1].trim(), parts=[match[2]];
+          while(i+1<lines.length && (/^(?: {2,}|\\t)/.test(lines[i+1]) || /^\\s*$/.test(lines[i+1]))) {
+            if(/^\\s*$/.test(lines[i+1])) {
+              if(i+2<lines.length && /^(?: {2,}|\\t)/.test(lines[i+2])) { parts.push(""); i++; continue; }
+              break;
+            }
+            parts.push(lines[++i].replace(/^(?: {2,}|\\t)/,""));
+          }
+          definitions.set(label,parts.join("\\n"));
+        }
+        if(!definitions.size) return markdown;
+        const used=new Map();
+        const text=body.join("\\n").replace(/\\[\\^([^\\]]+)\\]/g,(token,label)=>{
+          if(!definitions.has(label)) return token;
+          const occurrence=(used.get(label)||0)+1;used.set(label,occurrence);
+          const id="fnref-"+slug(label)+"-"+occurrence;
+          const target="fn-"+slug(label);
+          return '<sup><a class="footnote-ref" id="'+id+'" href="#'+target+'" aria-label="Footnote '+label+'">'+label+'</a></sup>';
+        });
+        const items=[...definitions.entries()].filter(([label])=>used.has(label));
+        if(!items.length) return text;
+        const section="\\n\\n---\\n\\n### Footnotes\\n\\n"+items.map(([label,definition])=>{
+          const target="fn-"+slug(label);
+          const backlinks=Array.from({length:used.get(label)},(_,i)=>'[↩](#fnref-'+slug(label)+'-'+(i+1)+')').join(" ");
+          return '<span id="'+target+'"></span> '+definition+" "+backlinks;
+        }).map((item,i)=> (i+1)+". "+item).join("\\n");
+        return text+section;
+      }
+      function slug(value) {
+        return value.toLowerCase().replace(/[^a-z0-9_-]+/g,"-").replace(/^-|-$/g,"")||"note";
+      }
       async function loadChapter(index) {
         currentIndex=index;
         const chapter=chapters[index];
@@ -160,7 +199,7 @@
           const response=await fetch(API+"/contents/book/"+encodeURIComponent(chapter.name)+"?ref="+encodeURIComponent(currentRef),{headers:{Accept:"application/vnd.github.raw+json"}});
           if(!response.ok) throw new Error("GitHub returned "+response.status);
           const markdown=await response.text();
-          const rendered=marked.parse(markdown,{gfm:true,breaks:false});
+          const rendered=marked.parse(renderFootnotes(markdown),{gfm:true,breaks:false});
           els.article.innerHTML=DOMPurify.sanitize(rendered);
           window.scrollTo({top:0,behavior:"smooth"});
         } catch(error) {
