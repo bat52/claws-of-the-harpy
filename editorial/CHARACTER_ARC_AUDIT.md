@@ -33,7 +33,7 @@ This audit evaluates whether each principal character makes consequential choice
 - Is manipulated by Marcus, who acted as both Source and Watcher.
 - Rejects Marcus's claim that surveillance was protection.
 - Independently checks the public-record evidence.
-- Publishes a package that separates verified facts from interpretation and admits what she cannot verify.
+- Publishes a package that separates verified facts from interpretation and admits what she cannot verify, including the Source's Senate traffic story, whose photographs do not establish the claimed coordination or vote delay.
 - Sees the package cited by a Shenzhen preprint by evening, confirming that the files have escaped her control.
 - Chooses Theo while acknowledging that the relationship may have been influenced.
 
