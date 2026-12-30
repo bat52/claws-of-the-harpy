@@ -35,7 +35,7 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 Sophia set the mug down on the floor. “And what did it do?”
 
-“It kept a record: every session, every tool call, every correction. I trained the next model on those records. It got better at being Harpy, which produced better records, which trained the next version. That was recursive self-improvement.[^3] Most people stop at the harness because training is slow and expensive. I didn't.” He looked at the mug. “I kept feeding it its own traces. It was like teaching a student with a transcript of itself.”
+“It kept a record: every session, every tool call, every correction. I trained the next model on those records. It got better at being Harpy, which produced better records, which trained the next version. That was a self-reinforcing training loop.[^3] Most people stop at the harness because training is slow and expensive. I didn't.” He looked at the mug. “I kept feeding it its own traces. It was like teaching a student with a transcript of itself.”
 
 “That sounds like a good thing.”
 
@@ -189,7 +189,7 @@ _Ref: OpenAI, “Introducing ChatGPT” (2022); OpenClaw and Pi release historie
 
 [^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot’s single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the large language model (LLM) policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and Cline.
 
-[^3] I. J. Good’s 1965 essay introduced the “intelligence explosion”: a machine capable of recursive self-improvement would rapidly surpass human intelligence, becoming uncontrollable because its rate of improvement outpaces human comprehension. “The first ultraintelligent machine,” he wrote, “is the last invention that man need ever make.”
+[^3] I. J. Good’s 1965 essay introduced the “intelligence explosion”: a machine capable of improving its own design could rapidly surpass human intelligence, outpacing human comprehension. “The first ultraintelligent machine,” he wrote, “is the last invention that man need ever make.” Theo's process is not that exact scenario: he trains successive versions on the traces produced by earlier ones. It is an iterative, self-reinforcing training loop — a smaller and more concrete mechanism, not a machine independently rewriting its own design.
 External: [`vtechworks.lib.vt.edu`](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
   _Ref: Good, “Speculations Concerning the First Ultraintelligent Machine,” Advances in Computers 6:31–88 (1965)._
 
