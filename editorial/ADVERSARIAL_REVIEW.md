@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty-three revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; forty-four revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1819,3 +1819,35 @@ No score increase. This is a necessary correction to the novel's scientific fram
 ### Next revision cycle
 
 Run the same evidence-language check across the remaining chapters, especially the Hydra comparison, the swarm proposal and the interstellar seed. Ensure that “looks like,” “is consistent with,” and “proves” are not used interchangeably.
+
+
+## Revision cycle 44 — Mercury alignment versus launch windows
+
+**File revised:** `book/07_full_throttle.md`.
+
+### Critic challenge
+
+The technical reviewer flagged Elon's line “Launch windows every four months.” The supporting note gives the Earth–Mercury synodic period — favorable relative alignments recur roughly every 116 days — but that does not mean a practical mission launch window automatically occurs at every alignment. Trajectory, propulsion and mission constraints still matter.
+
+### Revision
+
+Changed the line to:
+
+> Favorable Earth–Mercury alignments recur every four months.
+
+The footnote already explains that actual mission windows depend on trajectory and propulsion constraints, so no additional exposition was needed.
+
+### Regression check
+
+- **Scientific precision:** improved; a recurring orbital alignment is no longer presented as a guaranteed launch opportunity.
+- **Dialogue:** preserved. The line remains concise and sounds like a founder summarizing an engineering schedule.
+- **Plot:** unchanged. The Mercury plan remains a speculative proposal, not an operational mission.
+- **Style:** the correction avoids adding a technical aside to an already dense interview.
+
+### Score decision
+
+No score increase. This is a factual precision fix, not a dramatic improvement. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Complete the evidence-language audit of the swarm and seed passages. Check whether each character distinguishes a technical possibility from a funded project, a patent from a working system, and an engineering concept from an actual mission.
