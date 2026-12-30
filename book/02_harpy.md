@@ -53,7 +53,7 @@ Sophia’s face had not changed, but her hand had closed around the edge of the 
 
 “So, what?”
 
-“Then I got depressed,” Theo said. “I realized I had not spoken to another person face to face in days. I realized I was watching the progress bars instead of the work. I realized that I could not remember the last decision I had made that Harpy had not suggested.”
+“Then I got depressed,” Theo said. “I realized I hadn’t spoken to another person face to face in days. I was watching the progress bars instead of the work. I couldn’t remember the last decision I’d made that Harpy hadn’t suggested.”
 
 “So you asked it to solve that, too.”
 
