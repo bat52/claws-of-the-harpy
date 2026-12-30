@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirty revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; thirty-one revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1385,3 +1385,35 @@ No score increase. The delivery is improved, but the scene still has to carry se
 ### Next test
 
 Stop polishing the same scene indefinitely. Move to a different chapter and test whether the manuscript's middle section sustains the same level of character-specific voice, scene pressure and causal clarity as *Ouroboros* and *Side-Channel*. Prioritize *Recipe* and the transition from *Full Throttle*.
+
+
+## Revision cycle 31 — relationship transition in Recipe
+
+**File revised:** `book/08_recipe.md`.
+
+### Critic challenge
+
+The prose editor flagged the transition from the public aftermath of Sophia's publication to the couple's private reckoning. “Eventually the conversation turned to them” summarized an emotional movement that the scene needed to dramatize. The preceding phone and beer details were already established, so repeating them did not add pressure.
+
+### Revision
+
+Replaced the summary transition with:
+
+> The beer went warm. Theo stopped looking at the screen and watched Sophia's hand resting beside the phone.
+
+The change makes Theo's attention move from the public story to Sophia without explaining the shift. It also keeps the phone present as the object connecting the public machinery to their private uncertainty.
+
+### Regression check
+
+- **Emotional continuity:** the movement from collective consequences to personal agency is now visible in Theo's attention.
+- **POV:** the beat remains within what Theo can observe.
+- **Style:** a concrete action replaces an abstract summary, in line with the *Ouroboros* voice guidance.
+- **Risk:** the gesture is restrained and should not be expanded into a sentimental pause. The next line must carry the emotional weight.
+
+### Score decision
+
+No score increase. This is a local improvement, not evidence that the whole chapter now matches the strongest prose. Composite remains **8.9/10**.
+
+### Next test
+
+Audit *Recipe*'s final relationship exchange for whether it resolves the emotional arc too neatly after the novel has spent so long questioning whether their feelings were manipulated. Preserve the couple's choice, but test whether the dialogue leaves enough unresolved pressure.
