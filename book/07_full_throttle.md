@@ -42,7 +42,7 @@ The car pulled away from the curb and joined the traffic. On the monitor, Justin
 
 A pause. “Okay. Let’s do it.”
 
-A timer appeared in the corner of the screen: fifteen minutes. Nobody had agreed to it. It was simply there, counting down, as if the meeting had been scheduled by someone who did not intend to be interrupted.
+A timer appeared in the corner of the screen: twenty-five minutes. Nobody had agreed to it. It was simply there, counting down, as if the meeting had been scheduled by someone who did not intend to be interrupted.
 
 “Go on, Sophia.”
 
