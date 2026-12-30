@@ -21,7 +21,7 @@ Sophia scrolled through it. “Hinton. Bengio. Russell. Tegmark.[^2][^3] Thousan
 
 Theo rubbed his eyes. “So who do we call?”
 
-Sophia thought about it.
+Sophia scrolled back to the signatures.
 
 “Ghostbusters?” Theo said.
 
