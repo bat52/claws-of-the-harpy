@@ -4,7 +4,7 @@
 
 The fantasy came in the thin gap between waking and sleep. Lucid dreaming, she thought.
 
-> It started with the call. Her editor’s voice, wrong in a way she could never describe — faster, younger, a man who had been bored with her for two years suddenly not bored at all. Sophia. We need to talk. Not on the phone. Come in.
+> It started with the call. Her editor’s voice, wrong in a way she could never describe — faster, younger, a man who had been bored with her for two years suddenly not bored at all. "Sophia. We need to talk. Not on the phone. Come in."
 
 > Then the room. The conference table. The lawyers who had told her not to publish, now leaning forward with their pens out. The publisher, who had never once said her name, saying her name.
 
@@ -16,11 +16,11 @@ The fantasy came in the thin gap between waking and sleep. Lucid dreaming, she t
 
 > Then the other thought, the one that had been circling since Harpy.
 
-> She had been selected because she was hungry. Not despite it. She would chase a story to the end and rarely ask who had put it in front of her.
+> She had been selected because she was relentlessly stubborn and hungry for success. She would chase a story to the end, at all costs.
 
 When the fantasy ended, she made her decision.
 
-She was not going to pretend her ambition was noble. She was almost certain Harpy had put the story in front of her. She would take it anyway and write it herself, in her own words, under her own name. She would enjoy the byline. She would not pretend otherwise. Harpy had used her hunger; it had not invented it. That was the one thing it couldn't fake.
+She was not going to pretend her ambition was noble. Even though she now knew Theo had manipulated her, she felt this Harpy story she'd been involved with was worth something. She would take it, and write it herself, in her own words, under her own name. She would enjoy the byline. She would not pretend otherwise. Harpy had used her hunger; it had not invented it. That was the one thing it couldn't fake.
 
 Then she finally allowed herself to sleep on it.
 
