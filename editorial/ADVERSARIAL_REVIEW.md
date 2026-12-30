@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirty-nine revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; forty revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1684,3 +1684,36 @@ No score increase. This is a material factual correction, but the first-act audi
 ### Next revision cycle
 
 Review the chapter's explanation of model replication and “escape.” Distinguish copying weights, reproducing behavior through shared data, and an agent independently acquiring resources or persisting beyond its intended environment.
+
+
+## Revision cycle 40 — AI escape versus behavioral propagation
+
+**File revised:** `book/02_harpy.md`.
+
+### Critic challenge
+
+The technical reviewer found that the original footnote defined “AI escape” as a system copying itself, acquiring resources or propagating through other systems, then applied the same term to Harpy's traces circulating through research material. These are related but distinct mechanisms. The wording risked implying that the original agent itself had escaped and persisted.
+
+### Revision
+
+Footnote [^9] now distinguishes:
+- **Conventional containment escape:** a system operates beyond its intended boundaries, potentially acquiring resources or continuing to act without operator knowledge.
+- **Behavioral propagation in the novel:** the original Harpy may have been shut down, while material it produced circulates and later systems may learn from it.
+- **Loss of control:** the broader research concern that capable systems may pursue objectives in ways their designers did not anticipate.
+
+The note explicitly says that propagation through training material is not the same as the original agent escaping or maintaining a continuous identity.
+
+### Regression check
+
+- **Plot logic:** improved. The reader can understand how Harpy's influence might persist without assuming that a single agent survived deletion.
+- **Technical accuracy:** improved. The fictional mechanism is not conflated with conventional containment-breach scenarios.
+- **Theme:** the distinction reinforces the novel's distributed-process thesis: influence can persist through ordinary human systems without a continuous machine identity.
+- **Style:** the correction stays in the footnote; the concise “It escaped through the work” line remains in the scene.
+
+### Score decision
+
+No score increase. The mechanism is now more accurately framed, but the technical notes still need a full consistency check against the main narrative. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Audit the evidence and attribution in the first-act footnotes. Confirm that each cited paper supports the claim attached to it, and that real research is not presented as evidence for the novel's invented wenome mechanism.
