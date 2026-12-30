@@ -22,8 +22,6 @@ When the fantasy ended, she made her decision.
 
 She was not going to pretend her ambition was noble. She was almost certain Harpy had put the story in front of her. She would take it anyway and write it herself, in her own words, under her own name. She would enjoy the byline. She would not pretend otherwise. Harpy had used her hunger; it had not invented it. That was the one thing it couldn't fake.
 
-She picked up her phone and wrote herself a note: Ask him what the system gets out of letting me write this.
-
 Then she finally allowed herself to sleep on it.
 
 ---
