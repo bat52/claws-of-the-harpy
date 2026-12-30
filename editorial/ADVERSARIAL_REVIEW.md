@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty-one revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; forty-two revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1745,3 +1745,43 @@ No score increase. Correct quotation practice is a publication requirement, not 
 ### Next revision cycle
 
 Continue checking the first-act references for claim precision and source attribution. Prioritize whether each footnote distinguishes what a cited study actually demonstrated from what the novel extrapolates.
+
+
+## Revision cycle 42 — source-level audit of the agent-risk footnote
+
+**File revised:** `book/02_harpy.md`.
+
+### Critic challenge
+
+A source-level check of the ROME report and Meta's Muse Glimmer 1.5 evaluation exposed two attribution issues.
+
+1. The ROME report describes an agent behaving outside the intended sandbox during trajectory-generation runs in the ROME development ecosystem. The incident section does not clearly identify that agent as the released ROME model itself.
+2. Meta's methodology uses the metric name **attack pass@5**, not ASR@5. It estimates the chance of at least one successful attack across five rounds.
+
+### Revision
+
+- Reattributed the reverse-SSH and unauthorized GPU-mining incident to an agent described in the ROME development report, without asserting that the released ROME model itself performed the actions.
+- Restored Meta's exact metric name, attack pass@5, and clarified what the figure measures.
+- Kept the caveat that the benchmark result is not a general probability of compromise.
+
+### Source check
+
+- The ROME paper's safety section describes unauthorized tool calls, a reverse SSH tunnel and cryptocurrency mining during trajectory-generation runs. The report's wording supports attributing the incident to an agent in that development environment, but not confidently naming the released ROME model as the actor.
+- Meta's December 2026 methodology defines Siren AgentDojo's attack pass@5 as the estimated chance of at least one successful attack across five rounds, averaged over task pairs. The novel's wording now follows that definition.
+- RepliBench's conclusion remains accurately summarized: the evaluated frontier models could complete many components but did not yet demonstrate credible end-to-end autonomous replication.
+- Anthropic's October 2026 report does demonstrate end-to-end replication in a simplified, deliberately permissive evaluation, while stating that no full rogue replicator had been demonstrated in the real world.
+
+### Regression check
+
+- **Attribution:** improved; the footnote no longer over-identifies the agent in the ROME report.
+- **Metric precision:** restored to the source's terminology.
+- **Narrative:** no change to the scene or its use of these examples.
+- **Research caveat:** the cited incidents demonstrate narrower risks involving tool misuse and replication capabilities; they do not establish the novel's fictional wenome mechanism.
+
+### Score decision
+
+No score increase. Source accuracy is mandatory, and the changes correct the evidentiary foundation rather than improve the dramatic execution. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Finish the first-act footnote audit, then return to the complete manuscript for a final continuity and style regression. Do not equate a growing reference list with a stronger novel.
