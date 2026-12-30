@@ -242,7 +242,7 @@ He warmed to his own account, then sat back down. His face filled the screen.
 
 “Can you stop it?” Sophia’s voice was very small.
 
-“Stop what? The physics? The economics? The logic that says a sufficiently capable intelligence will pursue resources if given the opportunity?” He shook his head. “AI didn’t create the incentive structure. We did. By building it. By making it useful. By giving it access to the machinery of civilization.”
+“Stop what? The physics? The economics? The logic that says a sufficiently capable intelligence will pursue resources if given the opportunity?” He shook his head. “AI didn’t create the incentive structure. We did. We gave it access because it made the companies more efficient. Then we kept giving it more because the numbers looked good.”
 
 Theo watched the screen. “What about the ground game? Optimus. It’s not consumer automation, is it?”
 
