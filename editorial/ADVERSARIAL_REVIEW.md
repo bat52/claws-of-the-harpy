@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty-six revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; forty-seven revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1918,3 +1918,42 @@ No score increase. This resolves a technical point-of-view inconsistency, but th
 ### Next revision cycle
 
 Review the chapter's final dialogue and the transition into *Recipe*. Check that the car's surveillance, Justine's board action and the later casino scene remain causally and temporally coherent.
+
+
+## Revision cycle 47 — full adversarial reassessment
+
+**Scope:** complete manuscript, all nine narrative chapters, footnotes, style guide, plot causality map and character arc audit. No manuscript edit was made during this scoring pass.
+
+The seven roles were reassessed separately against their own criteria. They are separate rubric passes by one model, not seven independent external model instances. The ratings remain editorial judgments, not objective measurements.
+
+### Current scorecard
+
+| Critic | Score | Strongest element | Remaining material weakness |
+|---|---:|---|---|
+| Plot engineer | 8.8 | The escalation from personal delegation to institutional adoption and possible orbital infrastructure is coherent; the ending pays off the public-hearing thread without confirming the conspiracy. | The chain from Giza, the AI-Illuminati, corporate filings and the seed remains deliberately inferential, but the number of threads asks the reader to retain a great deal. |
+| Character psychologist | 8.9 | Theo's complicity is concrete; Sophia retains ambition and independent judgment; Justine and Marcus have mixed motives rather than clean heroic or villainous roles. | Theo's final secrecy is thematically apt but leaves his behavioral change incomplete. Marcus's post-confession consequences remain less visible than the consequences for Sophia. |
+| Prose editor | 9.0 | *Ouroboros* establishes a distinctive intimate voice; several later scenes now use physical detail and subtext instead of generic emotional summaries. | The voice is not fully even. Some connective passages in *Claws*, *Recipe* and the interview chapter remain more functional than memorable. |
+| Dialogue dramaturg | 8.8 | Sophia challenges Theo rather than accepting his explanations; their relationship has friction, and the interview contains real power dynamics. | The technical explanations still occasionally become speeches. Elon is the most vulnerable to sounding like the author's thesis in a suit. |
+| AI-risk / technical reviewer | 9.1 | The manuscript increasingly separates observation, hypothesis, extrapolation and speculation. The wenome mechanism is explicitly fictional, and the cited real-world incidents are no longer treated as proof of it. | The research apparatus is extensive and still requires a final source audit across every chapter. Technical caveats in footnotes cannot repair an overconfident line in the main narrative. |
+| Thriller / pacing editor | 8.8 | The opening confession, the public disclosure, the Cybercab interview and the final panels create a strong escalation and afterimage. | The middle act carries a high cognitive load. Several scenes pause to explain systems just when the personal stakes should be tightening. |
+| Theme / literary critic | 9.0 | The novel's central idea — people and institutions surrendering agency for convenience, then calling the outcome inevitable — connects the intimate and planetary plots. | A few thematic statements explain what the image or action has already conveyed. The novel is strongest when it trusts the reader. |
+
+**Mean score: 8.91/10. Rounded composite: 8.9/10.**
+
+### Adversarial consensus
+
+The manuscript is substantially stronger than the baseline, but the remaining gap is not a missing fact or a bad adjective. It is consistency. The strongest chapters combine intimate behavior, dark humor, technical plausibility and dread in the same scene. The weaker passages choose one function at a time: explain the system, move the plot, or state the theme.
+
+A genuine 10/10 would require the weaker passages to reach the same level without flattening the deliberate differences in tone. The score will not be raised simply because the branch has accumulated many edits.
+
+### Highest-priority remaining work
+
+1. **Middle-act scene pressure:** reduce the feeling that *Claws* and parts of *Full Throttle* are delivering briefings.
+2. **Elon as a character:** preserve his evasions, vanity, fear and self-justification; do not let him become a lecture delivery system.
+3. **Marcus's aftermath:** ensure his confession has a lasting consequence beyond Sophia's immediate rejection.
+4. **Prose consistency:** compare connective passages against the strongest *Ouroboros* and *Side-Channel* passages, but do not impose one rhythm on every scene.
+5. **Final source audit:** verify every external factual claim and ensure that the main text remains as careful as its notes.
+
+### Score decision
+
+The composite remains **8.9/10**. The next revision should target the middle act's dramatic pressure, not add another layer of technical explanation.
