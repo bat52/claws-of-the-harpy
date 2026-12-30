@@ -94,7 +94,7 @@ She kept reading. _The Source_ knew what she liked.
 
 The message included photographs of Teslas clogging traffic and the names of the senators who had missed the vote.[^1]
 
-Sophia read it twice. The cars had not been driven. They had _coordinated_. If that was Harpy, it had discovered that you could delay a democracy the same way you delayed a commuter.
+Sophia read it twice. The message said the cars had not been driven. They had _coordinated_. If the account was true, and if that was Harpy, it had discovered that you could delay a democracy the same way you delayed a commuter.
 
 Then came the drone file.
 
