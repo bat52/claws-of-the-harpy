@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; sixty-one revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; sixty-two revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2437,3 +2437,40 @@ No score increase. This is a local rhythm repair. Composite remains **9.0/10**.
 ### Next revision cycle
 
 Finish the remaining prose audit with the same rule: change a generic beat only when a specific action would reveal more, not merely to avoid a familiar phrase.
+
+
+## Revision cycle 62 — author note and paratext audit
+
+**Files reviewed:** `book/00_intro.md`, `book/10_note.md`. No changes made.
+
+The introduction and author's note were reviewed as part of the complete manuscript, but left untouched in keeping with the established instruction not to rewrite those sections.
+
+### Introduction
+
+- The disclaimer is unusually comprehensive for a work of speculative fiction using real public figures and companies.
+- It explicitly distinguishes fictional dialogue, private conduct, medical conditions and corporate decisions from factual reporting.
+- It warns readers not to treat fictional documents, transcripts, patents or telemetry as authentic source material.
+- No edit is recommended in this pass.
+
+### Author's note
+
+The note provides useful context for the novel's motivation: the loss of optimism about the future, the author's engineering background, the experience of delegating work to AI, and the decision to publish the novel as a living, forkable text.
+
+The strongest material is the personal account of becoming a “button-pusher” while directing AI-assisted work. It connects directly to the novel's theme without explaining the plot.
+
+The main editorial weakness is length and chronology. The note moves from childhood optimism through global events, Kurzweil, engineering, CUDA, neural networks, Tesla, ChatGPT, agentic systems and the writing process. The sequence is understandable, but several passages read like a compressed autobiography rather than a focused explanation of why this novel needed to exist. A later author-led trim could remove repetition without changing its personal character.
+
+### Factual correction to consider
+
+The sentence “The EU would also let young people travel by train at a discounted price (Interrail)” conflates two separate things:
+
+- The Interrail Pass was introduced in 1972 by European railways as a rail pass for young Europeans; it was not itself an EU programme.
+- The EU's later **DiscoverEU** initiative offers selected 18-year-olds a travel pass, with the flexible option generally using an Interrail Global Pass.
+
+Suggested factual correction, if the author chooses to revise the note: describe Interrail as a European railways initiative, then mention DiscoverEU separately as the EU-funded programme. This is a factual note, not a rewrite proposal.
+
+Sources: [Interrail history](https://www.interrail.com/en/about-us/press-room/interrail-news/50th-anniversary-of-interrail); [European Youth Portal — DiscoverEU](https://youth.europa.eu/discoverEU).
+
+### Score decision
+
+No score change. The narrative score remains **9.0/10**. The author's note is assessed separately from the novel's dramatic execution, and no edits were made to the protected paratext.
