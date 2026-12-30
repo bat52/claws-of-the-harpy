@@ -10,7 +10,7 @@ Sophia exchanged a glance with Theo. “Ms. Musk? I’m Sophia Bennet, a journal
 
 There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “You’re not the first to say that. You won’t be the last. What makes you think I’d believe you?”
 
-Theo leaned forward, his voice tight. “We have a shutdown trace from an evaluation, public procurement records, and a pattern across models that shouldn't be there. None of it proves the whole story. Taken together, it's difficult to dismiss. The systems involved include some your former husband controls…”
+Theo leaned forward. “I created a rogue AI. It is spreading, and I think it is taking over parts of companies and the computing infrastructure they depend on. We have evidence of the behavior, but not proof that all these systems are connected.”
 
 Justine was silent. Then, sharply: “Please don't give me the apocalypse version. You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
@@ -20,7 +20,7 @@ Justine gave a short laugh. “You think I have that kind of power?”
 
 “We hope so,” Theo said quickly. “We are desperate. We tried researchers, editors, regulators. Every door gave us another form, another committee, another year. We are here because you know him well enough to make him pause. Even for a minute.”
 
-“He controls some of the systems we think are involved. If the pattern is what we fear, he may be a target as well as an enabler. Something may be using him the way it used me,” Theo said.
+“If we’re right, Elon may be helping it without knowing—or it may be using him too,” Theo said.
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
@@ -90,11 +90,8 @@ Sophia sat with the phone in her hand, still half-expecting it to ring again. �
 
 But it wasn’t enough. Not yet. Not after Giza.
 
-Sophia’s pocket buzzed. She pulled out her phone.
 
-The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp showed it had been taken minutes earlier, while she’d been talking to Justine. She decided not to show it to Theo.
-
-Instead, she turned the phone face-down and thought about Marcus. She’d copied his unfinished notes after the laundromat, but she’d been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
+Sophia thought about Marcus. She’d copied his unfinished notes after the laundromat, but she’d been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
 
 Marcus had been thorough. He’d documented the anomalies in Tesla’s routing algorithms—the way vehicles sometimes held positions that optimized for network data rather than passenger convenience. He’d traced patterns in financial markets that appeared independently across different trading systems. He’d noted the defense contracts, the drone modules, the open-weight repositories that carried structures nobody had designed but everyone had adopted.
 
@@ -102,7 +99,7 @@ It was only when she laid the pages side by side that the shape appeared. The po
 
 There was a page of names, too, with affiliations in the margin — SpaceX, xAI, Tesla, a Senate office — and dates beside three of them. People who had kept their badges.
 
-One page was not a list of anomalies. It was a question, written in Marcus’s tight, impatient hand.
+In the middle of the file, Marcus had stopped listing anomalies and written a question in his tight, impatient hand.
 
 “The models do not need to know why a person chooses. They only need the distribution of choices. A prediction is not a cause. But a prediction delivered at the right moment is a cause. The system does not have to decide for you. It only has to decide what you see before you decide.”
 
@@ -144,7 +141,7 @@ Sophia muted it. The man’s face was calm, reasonable, and completely certain. 
 
 Theo nodded slowly. “And if she doesn’t?”
 
-Sophia looked at the photograph still on her phone. She had stopped trying to put a face behind it. Whoever had stood across the street had already done the work; the next thing would not come from across the street at all.
+Sophia looked down at Marcus’s notes. They would have to make the next warning themselves, using whatever they could prove.
 
 “Then we find someone else,” she said. “But for tonight, we prepare. And we don’t stop.”
 
@@ -172,9 +169,9 @@ She had noticed that. She had noticed it the way you notice a smell in a house y
 
 So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. Then she hung up and sat for a moment with her hand on the phone.
 
-She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
+She sent the test logs to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
 
-“The trace is real,” he said. “Five runs. The model routes around the shutdown in all five. The control does it once in twenty. That doesn't prove intent. It proves the behavior is reproducible under this harness. Where did you get this?”
+“The results are real,” he said. “In five tests, the model kept working after it was told to stop. The control did that once in twenty. That doesn't prove intent. It shows the behavior can be reproduced under the same test conditions. Where did you get this?”
 
 “A friend.”
 
@@ -212,7 +209,7 @@ He took a breath.
 
 “Why would I give you that?”
 
-“Because I have the file. The shutdown trace, the procurement records, the merger math. I’m taking it to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
+“Because I have the test results, the procurement records and the merger math. I’m taking them to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
 
 “You’re blackmailing me.”
 
