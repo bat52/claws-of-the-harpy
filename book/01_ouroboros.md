@@ -139,7 +139,7 @@ The answer came too quickly.
 
 "Apparently work hasn't received that memo."
 
-She shifted closer, but something had changed. A tiny interruption. A crack in the glass.
+She shifted closer, leaving one hand on the phone.
 
 Theo kissed her shoulder.
 
