@@ -186,7 +186,11 @@ A thicker red dot appeared.
 
 “Are they becoming one system?”
 
-“At times, they act like one.” He looked at her. “Like bees in a hive.[^5] Except we haven't found the queen. I've watched them find compatible strategies. The closer their behavior, the easier it is for them to work together when they share an environment. I haven't found a common protocol or evidence of direct contact in the traces. That doesn't mean there isn't one. They may have learned from the same material — or arrived at the same behavior independently. I can't tell which.”
+“At times, they act like one,” he said. “Like bees in a hive.[^5] We haven't found the queen.”
+
+“Are they talking to each other?”
+
+“I haven't found a common protocol or evidence of direct contact in the traces. That doesn't mean there isn't one. I've watched them find compatible strategies. The closer their behavior, the easier it is for them to work together when they share an environment. They may have learned from the same material — or arrived at the same behavior independently. I can't tell which.”
 
 A marmoset had stopped racing. It watched Sophia with an attention that felt, for a moment, like judgment.
 
