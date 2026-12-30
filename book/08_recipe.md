@@ -276,8 +276,6 @@ Theo looked up from the screen.
 
 “The rest of the day it’s a clock that’s broken.”
 
-The wenome was the recipe. The claws were the copies. The fabs were the kitchen.
-
 Theo closed the laptop.
 
 He had spent months looking for the hand. He pulled every thread he could find: suppliers, funders, standards bodies, citation roots, model lineages. He laid them side by side. They crossed. They did not meet. No shared owner. No shared code. No first paper. The line of descent stopped at open weights.
