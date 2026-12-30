@@ -27,7 +27,21 @@
     .article .footnotes{font:14px/1.65 "DM Sans",sans-serif;color:var(--muted);border-top:1px solid var(--line);margin-top:3em;padding-top:1em}.article .footnotes li{padding-left:.25em;margin:.65em 0;scroll-margin-top:90px}.article a.footnote-ref,.article a.footnote-backref{font: .75em "DM Mono",monospace;text-decoration:none}.article a.footnote-ref{vertical-align:super;padding:0 .12em}.article a.footnote-backref{display:inline-block;margin-left:.5em;color:var(--accent);font-size:1em}.article a.footnote-ref:focus,.article a.footnote-backref:focus{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
     .pager{max-width:760px;margin:60px auto 0;border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:12px}.pager button{max-width:48%;text-align:left}.pager small{display:block;color:var(--muted);font:10px "DM Mono",monospace;text-transform:uppercase;margin-bottom:5px}.status{max-width:760px;margin:30px auto;color:var(--muted);font:12px "DM Mono",monospace}.error{color:#d77d6e}.mobile-menu{display:none}.loading{min-height:40vh;display:grid;place-items:center;color:var(--muted);font:12px "DM Mono",monospace}
 
-    .comment-toolbar{position:fixed;z-index:20;right:22px;bottom:22px;display:none;align-items:center;gap:10px;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);font:12px "DM Sans",sans-serif}
+
+    .editor-panel{max-width:1100px;margin:0 auto 28px;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:16px}
+    .editor-panel[hidden],.editor-controls[hidden]{display:none}
+    .editor-auth{display:flex;flex-wrap:wrap;align-items:end;gap:10px}
+    .editor-auth label,.editor-controls label{display:grid;gap:5px;font:10px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
+    .editor-auth input,.editor-controls input{min-width:220px;padding:9px 10px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--text)}
+    .editor-hint{flex-basis:100%;font-size:12px;line-height:1.5;color:var(--muted)}
+    .editor-controls{display:flex;flex-wrap:wrap;align-items:end;gap:10px}
+    .editor-controls input{min-width:min(360px,60vw)}
+    .editor-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:14px}
+    #markdownEditor{width:100%;min-height:65vh;resize:vertical;padding:14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:13px/1.65 "DM Mono",monospace;tab-size:2}
+    #editorPreview{min-width:0;max-height:75vh;overflow:auto;padding:0 12px;font-size:15px}
+    #editModeToggle[aria-pressed="true"]{background:var(--accent);color:#171714;border-color:var(--accent)}
+    @media(max-width:850px){.editor-grid{grid-template-columns:1fr}#markdownEditor{min-height:45vh}#editorPreview{max-height:none;border-top:1px solid var(--line);padding-top:12px}}
+\n    .comment-toolbar{position:fixed;z-index:20;right:22px;bottom:22px;display:none;align-items:center;gap:10px;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);font:12px "DM Sans",sans-serif}
     .comment-toolbar.visible{display:flex}.comment-toolbar span{color:var(--muted);max-width:42vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
     .comment-panel{position:fixed;z-index:21;right:22px;bottom:78px;width:min(440px,calc(100vw - 32px));display:none;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
     .comment-panel.visible{display:block}.comment-panel h2{font:500 18px Literata,serif;margin:0 0 12px}.comment-panel label{display:block;font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:12px 0 6px}
@@ -59,7 +73,24 @@
       <ul id="chapterList" aria-label="Book chapters"></ul>
     </aside>
     <main>
-      <div class="reading-head"><div><div class="chapter-kicker" id="chapterKicker">MANUSCRIPT</div><h1 id="chapterTitle">Loading the book…</h1></div><button id="commentModeToggle" type="button" aria-pressed="false">Comment</button></div>
+      <div class="reading-head"><div><div class="chapter-kicker" id="chapterKicker">MANUSCRIPT</div><h1 id="chapterTitle">Loading the book…</h1></div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button id="editModeToggle" type="button" aria-pressed="false">Edit</button><button id="commentModeToggle" type="button" aria-pressed="false">Comment</button></div></div>
+      <section class="editor-panel" id="editorPanel" hidden aria-label="Manuscript editor">
+        <div class="editor-auth" id="editorAuth">
+          <label>Fine-grained GitHub token<input id="editorToken" type="password" autocomplete="off" placeholder="github_pat_…" spellcheck="false"></label>
+          <button id="connectEditor" type="button">Connect</button>
+          <div class="editor-hint">Create a fine-grained token restricted to this repository with Contents: Read and write. The token stays in this page’s memory and is not saved. Do not use a broadly scoped classic token.</div>
+        </div>
+        <div class="editor-controls" id="editorControls" hidden>
+          <label>Commit message<input id="commitMessage" type="text"></label>
+          <button id="commitChapter" type="button">Commit chapter</button>
+          <button id="cancelEdit" type="button">Cancel</button>
+          <span class="editor-hint">Only the latest commit of the selected branch can be edited. Each chapter is committed separately.</span>
+        </div>
+        <div class="editor-grid" id="editorGrid" hidden>
+          <textarea id="markdownEditor" aria-label="Markdown source editor" spellcheck="false"></textarea>
+          <div id="editorPreview" class="article" aria-label="Live Markdown preview"></div>
+        </div>
+      </section>
       <article class="article" id="article"><div class="loading">FETCHING MANUSCRIPT</div></article>
 
       <div class="comment-toolbar" id="commentToolbar" role="region" aria-label="Comment on manuscript passage">
@@ -102,6 +133,10 @@
       };
       const els = Object.fromEntries(["branchSelect","commitSelect","themeToggle","chapterList","chapterCount","chapterKicker","chapterTitle","article","status","pager","cover"].map(id=>[id,document.getElementById(id)]));
       let branches=[], commits=[], chapters=[], currentIndex=0, currentBranch="main", currentRef="main", currentMarkdown="", commentTarget=null, commentMode=false;
+      let editorToken="", editing=false, editorDirty=false, currentFileSha="", editBaseHead="";
+      const editorPanel=document.getElementById("editorPanel"), editorAuth=document.getElementById("editorAuth"), editorControls=document.getElementById("editorControls"), editorGrid=document.getElementById("editorGrid");
+      const editorTokenInput=document.getElementById("editorToken"), markdownEditor=document.getElementById("markdownEditor"), editorPreview=document.getElementById("editorPreview"), commitMessage=document.getElementById("commitMessage");
+      const editModeToggle=document.getElementById("editModeToggle"), commitChapterButton=document.getElementById("commitChapter");
       const params = new URLSearchParams(location.search);
       const initialBranch = params.get("branch");
       const initialChapter = params.get("chapter");
@@ -171,7 +206,7 @@
         chapters.forEach((chapter,index)=>{
           const li=document.createElement("li"),button=document.createElement("button");
           button.textContent=titleFor(chapter.name);button.className=index===currentIndex?"active":"";
-          button.addEventListener("click",()=>loadChapter(index));
+          button.addEventListener("click",()=>{if(closeEditor())loadChapter(index);});
           li.append(button);els.chapterList.append(li);
         });
       }
@@ -266,7 +301,84 @@
         });
       }
 
-      const commentModeToggle=document.getElementById("commentModeToggle");
+
+      function isBranchHead(){return commits.length>0 && commits[0].sha===currentRef;}
+      function closeEditor(force=false){
+        if(editorDirty&&!force&&!confirm("Discard the unsaved chapter changes?")) return false;
+        editing=false;editorDirty=false;editorPanel.hidden=true;editorGrid.hidden=true;editorControls.hidden=true;
+        editModeToggle.setAttribute("aria-pressed","false");editModeToggle.textContent="Edit";
+        els.article.hidden=false;return true;
+      }
+      async function beginEditing(){
+        if(!isBranchHead()){setStatus("Editing is available only at the latest commit of the selected branch.",true);return;}
+        editorPanel.hidden=false;els.article.hidden=true;
+        if(!editorToken){editorAuth.hidden=false;editorControls.hidden=true;editorGrid.hidden=true;editorTokenInput.focus();return;}
+        await loadEditorSource();
+      }
+      async function loadEditorSource(){
+        const chapter=chapters[currentIndex];if(!chapter)return;
+        setStatus("Loading editable Markdown…");
+        const response=await fetch(API+"/contents/book/"+encodeURIComponent(chapter.name)+"?ref="+encodeURIComponent(currentBranch),{headers:{Accept:"application/vnd.github+json"}});
+        if(!response.ok) throw new Error("Could not load editable source ("+response.status+").");
+        const data=await response.json();
+        if(!data.sha||!data.content) throw new Error("GitHub did not return the chapter source.");
+        currentFileSha=data.sha;
+        currentMarkdown=decodeURIComponent(escape(atob(data.content.replace(/\\s/g,""))));
+        editBaseHead=currentRef;
+        markdownEditor.value=currentMarkdown;editorDirty=false;editing=true;
+        commitMessage.value="Edit: "+titleFor(chapter.name);
+        editorAuth.hidden=true;editorControls.hidden=false;editorGrid.hidden=false;
+        editModeToggle.setAttribute("aria-pressed","true");editModeToggle.textContent="Editing";
+        renderEditorPreview();setStatus("Editing "+chapter.name+" on "+currentBranch+".");
+      }
+      function renderEditorPreview(){
+        const source=markdownEditor.value;
+        editorPreview.innerHTML=DOMPurify.sanitize(marked.parse(renderFootnotes(source),{gfm:true,breaks:false}));
+      }
+      editModeToggle.addEventListener("click",async()=>{
+        if(editing){closeEditor();return;}
+        try{await beginEditing();}catch(error){setStatus(error.message,true);}
+      });
+      document.getElementById("connectEditor").addEventListener("click",async()=>{
+        const candidate=editorTokenInput.value.trim();if(!candidate){editorTokenInput.focus();return;}
+        const response=await fetch(API+"/contents?ref="+encodeURIComponent(currentBranch),{headers:{Authorization:"Bearer "+candidate,Accept:"application/vnd.github+json"}});
+        if(!response.ok){setStatus("GitHub rejected the token or repository access ("+response.status+").",true);return;}
+        editorToken=candidate;editorTokenInput.value="";
+        try{await loadEditorSource();}catch(error){editorToken="";setStatus(error.message,true);}
+      });
+      markdownEditor.addEventListener("input",()=>{
+        editorDirty=true;renderEditorPreview();
+      });
+      document.getElementById("cancelEdit").addEventListener("click",()=>closeEditor());
+      commitChapterButton.addEventListener("click",async()=>{
+        if(!editing||!editorToken)return;
+        const message=commitMessage.value.trim();if(!message){commitMessage.focus();return;}
+        commitChapterButton.disabled=true;setStatus("Checking branch head before commit…");
+        try{
+          const headResponse=await fetch(API+"/branches/"+encodeURIComponent(currentBranch),{headers:{Authorization:"Bearer "+editorToken,Accept:"application/vnd.github+json"}});
+          if(!headResponse.ok)throw new Error("Could not verify branch head ("+headResponse.status+").");
+          const headData=await headResponse.json();
+          if(headData.commit?.sha!==editBaseHead)throw new Error("The branch has moved since editing began. Your text is preserved; cancel and reload the chapter before committing.");
+          const chapter=chapters[currentIndex];
+          const content=btoa(unescape(encodeURIComponent(markdownEditor.value)));
+          const putResponse=await fetch(API+"/contents/book/"+encodeURIComponent(chapter.name),{
+            method:"PUT",headers:{Authorization:"Bearer "+editorToken,Accept:"application/vnd.github+json","Content-Type":"application/json"},
+            body:JSON.stringify({message,content,sha:currentFileSha,branch:currentBranch})
+          });
+          const result=await putResponse.json();
+          if(!putResponse.ok)throw new Error(result.message||("GitHub commit failed ("+putResponse.status+")."));
+          const newHead=result.commit?.sha;
+          if(!newHead)throw new Error("GitHub accepted the update but did not return a commit SHA. Refresh the branch before continuing.");
+          currentMarkdown=markdownEditor.value;currentFileSha=result.content?.sha||"";
+          currentRef=newHead;editorDirty=false;editing=false;editorPanel.hidden=true;els.article.hidden=false;
+          editModeToggle.setAttribute("aria-pressed","false");editModeToggle.textContent="Edit";
+          await loadCommits();currentRef=newHead;els.commitSelect.value=newHead;
+          await loadChapter(currentIndex);
+          setStatus("Committed "+chapter.name+" to "+currentBranch+" · "+newHead.slice(0,7)+".");
+        }catch(error){setStatus(error.message,true);}
+        finally{commitChapterButton.disabled=false;}
+      });
+\n      const commentModeToggle=document.getElementById("commentModeToggle");
       const commentToolbar=document.getElementById("commentToolbar");
       const commentPanel=document.getElementById("commentPanel");
       const commentTargetLabel=document.getElementById("commentTargetLabel");
