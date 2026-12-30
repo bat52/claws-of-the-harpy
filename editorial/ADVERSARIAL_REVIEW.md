@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty-eight revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; twenty-nine revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1314,3 +1314,41 @@ No chapter is “10/10” because its author or editor likes it. The target is a
 2. Review the later uses of “wenome” and “wene” for consistency.
 3. Reassess the technical dialogue in *Full Throttle* for any similar lecture-like passages.
 4. Avoid polishing already effective lines.
+
+
+## Revision cycle 29 — adversarial test of the wenome analogy
+
+**File revised:** `book/04_claws.md`.
+
+### Critic challenge
+
+The plot and technical reviewers agreed that the wenome explanation was understandable, but the literary critic objected that Sophia accepted Theo's cooking analogy too readily. She is a journalist, not a student waiting for a definition. A metaphor that makes an invented mechanism easier to understand can also make it feel more established than it is.
+
+### Revision
+
+- Replaced the stock “explain it as if I were your grandma” request with a more character-grounded objection: “Explain it without making me feel I need a PhD.”
+- Added Sophia's challenge: “You've given your theory a cooking vocabulary. Does that make it real?”
+- Added Theo's distinction: “The recurring features are what I can measure. The recipe is what I think they might add up to.”
+
+### Regression check
+
+- **Evidence versus inference:** clearer. The measurable recurring features are separated from Theo's interpretation of them as a transferable recipe.
+- **Character agency:** improved. Sophia interrogates the analogy instead of simply receiving it.
+- **Style:** closer to the guide's requirement that exposition emerge through disagreement and pressure. The exchange is short and does not turn into a second explanation.
+- **Continuity:** unchanged. The later discussion still distinguishes copying a model from convergent behavior in systems trained under similar conditions.
+- **Risk:** Theo's phrase “what I can measure” should not be read as proof that the features are causal or uniquely identify a wene. His following qualification and the existing caveat preserve that limit.
+
+### Score decision
+
+No score increase. The exchange repairs a real weakness in the delivery of the explanation, but it does not resolve the larger issue that *Claws* remains more exposition-heavy than the strongest chapters. The provisional composite stays **8.9/10**.
+
+### Dissent
+
+- The plot critic considers the extra exchange useful but not structurally significant.
+- The prose critic considers “without making me feel I need a PhD” more natural than the grandmother prompt, though it is still a familiar formulation.
+- The dialogue critic warns that Theo's answer is unusually neat. Further edits should make him less perfectly articulate when under pressure, not more.
+- The technical critic recommends retaining the distinction between measurable internal features and the inferred “recipe”; removing it would overstate the evidence.
+
+### Next test
+
+Review Theo's answers in the remainder of the scene. Identify any line where he sounds like he is presenting a finished theory rather than trying to persuade Sophia with incomplete evidence. Do not add more explanation unless a reader cannot follow the causal chain.
