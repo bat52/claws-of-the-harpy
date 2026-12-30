@@ -41,7 +41,8 @@
     #editorPreview{min-width:0;max-height:75vh;overflow:auto;padding:0 12px;font-size:15px}
     #editModeToggle[aria-pressed="true"]{background:var(--accent);color:#171714;border-color:var(--accent)}
     @media(max-width:850px){.editor-grid{grid-template-columns:1fr}#markdownEditor{min-height:45vh}#editorPreview{max-height:none;border-top:1px solid var(--line);padding-top:12px}}
-\n    .comment-toolbar{position:fixed;z-index:20;right:22px;bottom:22px;display:none;align-items:center;gap:10px;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);font:12px "DM Sans",sans-serif}
+
+    .comment-toolbar{position:fixed;z-index:20;right:22px;bottom:22px;display:none;align-items:center;gap:10px;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);font:12px "DM Sans",sans-serif}
     .comment-toolbar.visible{display:flex}.comment-toolbar span{color:var(--muted);max-width:42vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
     .comment-panel{position:fixed;z-index:21;right:22px;bottom:78px;width:min(440px,calc(100vw - 32px));display:none;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
     .comment-panel.visible{display:block}.comment-panel h2{font:500 18px Literata,serif;margin:0 0 12px}.comment-panel label{display:block;font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:12px 0 6px}
@@ -113,8 +114,6 @@
       <nav class="pager" id="pager" aria-label="Chapter navigation"></nav>
     </main>
   </div>
-  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
   <script>
     (() => {
       const owner = "bat52", repo = "claws-of-the-harpy";
@@ -269,6 +268,11 @@
       function slug(value) {
         return value.toLowerCase().replace(/[^a-z0-9_-]+/g,"-").replace(/^-|-$/g,"")||"note";
       }
+      async function ensureMarkdownLibraries(){
+        const load=src=>new Promise((resolve,reject)=>{const s=document.createElement("script");s.src=src;s.onload=resolve;s.onerror=()=>reject(new Error("Could not load reader rendering library"));document.head.append(s);});
+        if(!window.marked) await load("https://cdn.jsdelivr.net/npm/marked/marked.min.js");
+        if(!window.DOMPurify) await load("https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js");
+      }
       async function loadChapter(index) {
         currentIndex=index;
         const chapter=chapters[index];
@@ -278,6 +282,7 @@
         els.article.innerHTML='<div class="loading">LOADING CHAPTER</div>';
         renderChapterList();renderPager();updateUrl();setStatus("Reading "+currentBranch+" @ "+currentRef.slice(0,7)+" · "+chapter.name);
         try {
+          await ensureMarkdownLibraries();
           const response=await fetch(API+"/contents/book/"+encodeURIComponent(chapter.name)+"?ref="+encodeURIComponent(currentRef),{headers:{Accept:"application/vnd.github.raw+json"}});
           if(!response.ok) throw new Error("GitHub returned "+response.status);
           const markdown=await response.text();
@@ -341,7 +346,7 @@
       });
       document.getElementById("connectEditor").addEventListener("click",async()=>{
         const candidate=editorTokenInput.value.trim();if(!candidate){editorTokenInput.focus();return;}
-        const response=await fetch(API+"/contents?ref="+encodeURIComponent(currentBranch),{headers:{Authorization:"Bearer "+candidate,Accept:"application/vnd.github+json"}});
+        const response=await fetch(API,{headers:{Authorization:"Bearer "+candidate,Accept:"application/vnd.github+json"}});
         if(!response.ok){setStatus("GitHub rejected the token or repository access ("+response.status+").",true);return;}
         editorToken=candidate;editorTokenInput.value="";
         try{await loadEditorSource();}catch(error){editorToken="";setStatus(error.message,true);}
