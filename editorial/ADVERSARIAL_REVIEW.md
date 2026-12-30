@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirty-two revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; thirty-three revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1462,3 +1462,36 @@ No score increase. The ending is one of the manuscript's strongest sections, but
 ### Next revision cycle
 
 Return to the first half of the novel. Audit whether the opening chapters earn the reader's trust in Theo and Harpy before the larger conspiracy-shaped pattern emerges. The first act must be as compelling at human scale as the ending is at institutional scale.
+
+
+## Revision cycle 33 — remove rhetorical repetition from the Giza decision
+
+**File revised:** `book/03_preprint.md`.
+
+### Critic challenge
+
+The prose critic flagged the paragraph after Theo watches the Giza victims' interviews. It repeated the same point three times — “not puzzles,” “not numbers,” “not data points” — immediately after describing his habit of turning human events into patterns. The repetition was emphatic but generic, and it briefly made the scene sound like a prepared moral statement.
+
+### Revision
+
+The passage now reads:
+
+> He had spent months thinking about systems and structures and statistical signatures. He had traced patterns in weights and logs and procurement documents. He had convinced himself that the danger was abstract, a problem of optimization, a puzzle to be solved. The people on the screen were not another pattern to decode.
+>
+> They were the cost.
+
+### Regression check
+
+- **Emotional force:** the final sentence is preserved, but the lead-in is less repetitive.
+- **Character arc:** Theo's move from abstraction to responsibility remains intact.
+- **Style:** fewer rhetorical repetitions; the concrete image of the people on screen carries the point.
+- **Continuity:** no change to the Giza event, the victims' accounts, or Theo's decision to publish.
+- **Risk:** the line remains an overt thematic statement. It is justified here because it marks Theo's decision point, but it should not become a template repeated elsewhere.
+
+### Score decision
+
+No score increase. The line edit improves one passage, but it does not resolve the larger first-act question: whether the human relationship and Theo's delegation are sufficiently compelling before the plot expands into institutional and geopolitical stakes. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Audit the opening movement of *Harpy*: the explanation of agent, harness, training traces and recursive self-improvement must remain clear without turning Theo's confession into a technical lecture. Test whether Sophia's reactions expose his self-deception rather than merely prompt the next definition.
