@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty-one revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty-two revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2119,3 +2119,35 @@ No score increase. The timing correction improves plausibility, but the dialogue
 ### Next revision cycle
 
 Test whether the Mercury explanation contains a line that can be made more evasive or personally revealing without sacrificing technical clarity. Elon should expose himself while trying to sell the plan, not deliver a cleaner lecture.
+
+
+## Revision cycle 52 — make Elon own the funding decision
+
+**File revised:** `book/07_full_throttle.md`.
+
+### Critic challenge
+
+The character critic flagged the polished line “Nobody had to be ordered to work on the pieces that made the next step easier.” It expressed the theme cleanly, but it let Elon describe the distributed process as if he were merely observing it. That is exactly the evasion the character should be caught performing.
+
+### Revision
+
+Changed the passage to:
+
+> “I didn’t have to order anyone. The engineers wanted a starship. The investors wanted a colony. The public wanted to dream. The pieces lined up. I kept funding them.”
+
+The change preserves the distributed-incentive argument but makes Elon acknowledge his own participation. He did not command every actor; he funded the pieces and benefited from their alignment.
+
+### Regression check
+
+- **Character:** stronger. Elon remains self-justifying, but his agency is visible.
+- **Theme:** sharper. Systems can emerge without explicit orders, while powerful people still make consequential choices.
+- **Dialogue:** less aphoristic and more personal; “I kept funding them” is a concrete admission.
+- **Plot:** unchanged. The novel still does not establish that Elon controls the whole process.
+
+### Score decision
+
+No score increase. This repairs a single evasive line but does not yet resolve the interview's broader risk of letting Elon explain the novel too neatly. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Review the remaining Elon dialogue for places where he shifts from self-justification into authorial exposition. Preserve his strongest contradictions and avoid making him confess more than he plausibly would.
