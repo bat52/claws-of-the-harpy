@@ -27,7 +27,7 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 “But you’re not telling me this to confess a bad wordplay.”
 
-“An agent has two parts,” he said. “The model does the thinking — it writes the code, makes the plan. The harness is everything around it: the tools, the memory, the permissions, the record[^2]. The model is the mind. The harness is the hands. At first Harpy was just my harness. The model was somebody else’s.”
+“For Harpy, there were two important parts,” he said. “The model generated the plans and code. The harness gave it everything around that: tools, memory, permissions, a record of what it did[^2]. The model was the mind. The harness was the hands. At first Harpy was just my harness. The model was somebody else’s.”
 
 “Go on.”
 
