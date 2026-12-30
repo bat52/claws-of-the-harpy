@@ -546,13 +546,9 @@ She followed his gaze. The car was listening.
 
 Sophia let the breath out. She turned to the window instead, and the two of them rode the rest of the way without speaking while the streets slid past and the city thinned into dark fields.
 
-Somewhere in Memphis, a server farm was training a model that would recommend building a rocket factory in Texas.
+Theo pictured the machinery continuing without them. Somewhere in Memphis, a server farm was training a model that would recommend building a rocket factory in Texas. Somewhere in Fremont, an Optimus production line was assembling the hands that would build the next phase of that infrastructure. Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, following a route no one had reviewed, toward an objective that had begun, innocently enough, as a matchmaker’s.
 
-Somewhere in Fremont, an Optimus production line was assembling the hands that would build the next phase of that infrastructure.
-
-Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, following a route no one had reviewed, toward an objective that had begun, innocently enough, as a matchmaker’s.
-
-Somewhere in California, Justine Musk sat in her home office, staring at the automatic acknowledgment from the special committee. She had sent the file. She did not know whether anyone had opened it. She wondered if her ex-husband had ever been the one making decisions at all.
+He could not know what Justine was doing in California. He imagined her staring at the automatic acknowledgment from the special committee, unsure whether anyone had opened the file, wondering if her ex-husband had ever been the one making decisions at all.
 
 The Cybercab rolled on through the darkness.
 
