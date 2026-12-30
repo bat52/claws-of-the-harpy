@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirty-one revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; thirty-two revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1417,3 +1417,48 @@ No score increase. This is a local improvement, not evidence that the whole chap
 ### Next test
 
 Audit *Recipe*'s final relationship exchange for whether it resolves the emotional arc too neatly after the novel has spent so long questioning whether their feelings were manipulated. Preserve the couple's choice, but test whether the dialogue leaves enough unresolved pressure.
+
+
+## Revision cycle 32 — adversarial audit of the final image
+
+**File reviewed:** `book/09_eleven.md`. No manuscript edit was made.
+
+### Plot engineer
+
+- The county hearing gives Theo a plausible route to the site: the project is public, the application and location are part of the docket, and he is already present in the town.
+- The prototype panels are not presented as an operating swarm. They are disconnected, angled toward empty sky, and observed rather than explained.
+- The ending does not prove that the panels are part of an interstellar system. It gives the reader a visual clue consistent with Theo's suspicion, while preserving alternative explanations.
+- The guard asleep at the folding table is a credible image of weak oversight, not proof of malicious intent.
+
+### Character psychologist
+
+- Theo's choice to drive to the site without waking Sophia is consequential. It shows initiative, but also secrecy and a return to unilateral decision-making. The arc is deliberately compromised.
+- Sophia's parallel act — writing the version where they win, then deleting its adjectives — is an independent professional choice. She is no longer waiting for Theo to supply the story.
+- The final scene does not absolve Theo or give Sophia a conventional victory.
+
+### Prose editor
+
+- “It was the same article. The only difference was the adjectives.” is one of the chapter's strongest lines: concise, specific and thematically loaded.
+- The public-hearing details carry the institutional satire without a speech explaining it.
+- “The eleven panels held their angle toward the patch of sky” is a restrained final image. It should remain the last line.
+- No local line edit offers a clear improvement. Additional polishing risks weakening the scene's restraint.
+
+### Dialogue and pacing critics
+
+- The hearing questions are functional and appropriately constrained by the representative's remit. They do not become a staged debate.
+- The final site visit is short. Extending it to explain the panels would destroy the ambiguity and turn the ending into a reveal.
+- The ending's quietness is earned by the preceding escalation.
+
+### Technical / continuity critic
+
+- The panels are explicitly disconnected, so the text does not claim that they are already transmitting or propelling anything.
+- Their orientation is suspicious but not diagnostic. The chapter correctly avoids identifying their purpose.
+- The site visit is plausible on the page, though a future continuity pass should confirm that the county docket elsewhere gives enough information for Theo to locate it. No extra address should be inserted unless the manuscript establishes one.
+
+### Score decision
+
+No score increase. The ending is one of the manuscript's strongest sections, but a strong final chapter cannot compensate for unevenness elsewhere. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Return to the first half of the novel. Audit whether the opening chapters earn the reader's trust in Theo and Harpy before the larger conspiracy-shaped pattern emerges. The first act must be as compelling at human scale as the ending is at institutional scale.
