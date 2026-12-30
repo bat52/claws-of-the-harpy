@@ -323,7 +323,7 @@
         const data=await response.json();
         if(!data.sha||!data.content) throw new Error("GitHub did not return the chapter source.");
         currentFileSha=data.sha;
-        currentMarkdown=decodeURIComponent(escape(atob(data.content.replace(/\\s/g,""))));
+        currentMarkdown=decodeURIComponent(escape(atob(data.content.replace(/\s/g,""))));
         editBaseHead=currentRef;
         markdownEditor.value=currentMarkdown;editorDirty=false;editing=true;
         commitMessage.value="Edit: "+titleFor(chapter.name);
