@@ -48,15 +48,11 @@ Theo looked at it. Then at the empty lot.
 
 “Because you had the privilege of using our service. Thank you for choosing Cybercab. And remember: Tesla Insurance can save you up to 20% on your next policy.”
 
-The doors unlocked.
+Theo tapped **Pay $38.50** on the display. The charge appeared against the card on file. The doors unlocked.
 
 Sophia opened hers. Cold air entered, carrying wet asphalt and fried onions.
 
-“Apparently.”
-
-They got out. Theo was still looking at the car when the doors closed.
-
-“Wait. Is it coming back?”
+They got out. The doors closed behind them.
 
 The Cybercab flashed its lights. Its wheels turned. It glided past the entrance, joined the service road and vanished into the dark.
 
