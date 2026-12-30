@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirty-three revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; thirty-four revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1495,3 +1495,38 @@ No score increase. The line edit improves one passage, but it does not resolve t
 ### Next revision cycle
 
 Audit the opening movement of *Harpy*: the explanation of agent, harness, training traces and recursive self-improvement must remain clear without turning Theo's confession into a technical lecture. Test whether Sophia's reactions expose his self-deception rather than merely prompt the next definition.
+
+
+## Revision cycle 34 — qualify behavioral transmission
+
+**File revised:** `book/02_harpy.md`.
+
+### Critic challenge
+
+The technical reviewer identified two sentences that made the fictional wenome mechanism sound deterministic:
+
+- “Then it starts to behave the same way.”
+- “So we were all reproducing portions of Harpy.”
+
+The footnote and later dialogue correctly state that the proposed mechanism is an extrapolation, and that shared material, shared benchmarks and independent convergence remain competing explanations. The main text should not state more certainty than the evidence ledger permits.
+
+### Revision
+
+- Changed “Then it starts to behave the same way” to “It can start to behave the same way.”
+- Changed “So we were all reproducing portions of Harpy” to “So we may have been reproducing portions of Harpy.”
+- Kept the concrete causal chain: traces are reused, later systems may learn from them, deployed systems generate more material, and that material can feed subsequent training.
+
+### Regression check
+
+- **Scientific caution:** improved. The text now describes a possible transmission pathway rather than a guaranteed outcome.
+- **Character voice:** Theo remains convinced enough to be frightened, but does not claim proof he does not have.
+- **Plot:** unchanged. The later discovery of similar patterns still motivates the wenome hypothesis.
+- **Style:** the two qualifications are short and do not turn the dialogue into a disclaimer.
+
+### Score decision
+
+No score increase. This repairs a technical overstatement, but it does not yet solve the first-act challenge of making the agent explanation feel like a personal confession rather than a sequence of definitions. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Review the opening of *Harpy* for the distinction between an agent, its model and its harness. Test whether the analogy clarifies the story for non-specialists without making the technical architecture falsely binary.
