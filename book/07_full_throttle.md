@@ -8,8 +8,6 @@ At eight the next evening, the Cybercab arrived without a driver and stopped at 
 
 They got in. The doors locked.
 
-Theo thought of HAL in *2001: A Space Odyssey*, refusing to open the pod bay doors while Dave was stranded outside. The comparison was unfair; HAL had at least made its refusal explicit.
-
 Sophia looked for a handle. There wasn’t one.
 
 “Don’t worry,” Justine said. “It’s safe.”
