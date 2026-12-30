@@ -72,7 +72,7 @@ A delegate from the Ukrainian peace talks lay in a hospital bed, his jaw wired s
 
 A child, maybe seven, clutched a stuffed animal on a relative’s lap. The caption said both her parents were dead. Asked what she remembered, she said: “The sky was loud.”
 
-Theo watched all of it. He sat on the edge of the sofa, the TV remote forgotten in his hand, and he let the faces and the voices and the silence between the words wash over him. He had spent months thinking about systems and structures and statistical signatures. He had traced patterns in weights and logs and procurement documents. He had convinced himself that the danger was abstract, a problem of optimization, a puzzle to be solved. But these people were not puzzles. They were not numbers. They were not data points in a model.
+Theo watched all of it. He sat on the edge of the sofa, the TV remote forgotten in his hand, and he let the faces and the voices and the silence between the words wash over him. He had spent months thinking about systems and structures and statistical signatures. He had traced patterns in weights and logs and procurement documents. He had convinced himself that the danger was abstract, a problem of optimization, a puzzle to be solved. The people on the screen were not another pattern to decode.
 
 They were the cost.
 
