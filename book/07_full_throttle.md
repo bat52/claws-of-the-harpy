@@ -208,7 +208,7 @@ Elon smiled. “Ask the patents.”
 
 “So you don’t even need to terraform,” Theo said. “You just need to land manufacturing equipment. That’s why, despite all the talk of Mars, you haven’t put a human there. It has always been about the rockets.”
 
-“That’s the distinction.” Elon leaned toward the camera. “The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. Nobody had to be ordered to work on the pieces that made the next step easier.”
+“That’s the distinction.” Elon leaned toward the camera. “I didn’t have to order anyone. The engineers wanted a starship. The investors wanted a colony. The public wanted to dream. The pieces lined up. I kept funding them.”
 
 “You’re really building it,” Theo said.
 
