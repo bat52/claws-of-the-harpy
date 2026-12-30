@@ -90,9 +90,6 @@ Sophia sat with the phone in her hand, still half-expecting it to ring again. �
 
 But it wasn’t enough. Not yet. Not after Giza.
 
-Sophia’s pocket buzzed. She pulled out her phone.
-
-The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp showed it had been taken minutes earlier, while she’d been talking to Justine. She decided not to show it to Theo.
 
 Sophia thought about Marcus. She’d copied his unfinished notes after the laundromat, but she’d been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
 
@@ -144,7 +141,7 @@ Sophia muted it. The man’s face was calm, reasonable, and completely certain. 
 
 Theo nodded slowly. “And if she doesn’t?”
 
-Sophia looked at the photograph still on her phone. She had stopped trying to put a face behind it. Whoever had stood across the street had already done the work; the next thing would not come from across the street at all.
+Sophia looked down at Marcus’s notes. They would have to make the next warning themselves, using whatever they could prove.
 
 “Then we find someone else,” she said. “But for tonight, we prepare. And we don’t stop.”
 
