@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty-four revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty-five revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2215,3 +2215,35 @@ No score increase. The interview is more natural, but the overall chapter still 
 ### Next revision cycle
 
 Complete the interview's dialogue pass. Check that the HBCI demonstration, the wenome exchange and the Mercury explanation each reveal something about Elon, rather than merely illustrating a technical point.
+
+
+## Revision cycle 55 — preserve the Senate claim's uncertainty in Side-Channel
+
+**File revised:** `book/05_side_channel.md`.
+
+### Critic challenge
+
+The continuity critic found that Sophia tells her editor, “The Senate vote failed after seven senators arrived late,” as if this were established fact. In *Recipe*, she later admits that the Source's traffic photographs do not establish the date, location, coordination or claimed vote delay. The later correction was right, but the earlier scene prematurely treated the story as verified.
+
+### Revision
+
+Sophia now says:
+
+> “The package spread. The benchmark was adopted. The drone module was downloaded twelve thousand times. The Source says the Senate vote failed after seven senators were delayed by traffic. I can’t verify that part yet.”
+
+This preserves the pressure of the editor confrontation while making Sophia's evidentiary status consistent across chapters.
+
+### Regression check
+
+- **Continuity:** fixed. The same claim is provisional in *Claws*, *Side-Channel* and *Recipe*.
+- **Character:** Sophia is not made more cautious than she actually is; she is willing to use the claim as a lead, but admits it is not proven.
+- **Theme:** reinforces the distinction between an authentic source package and the truth of the narrative assembled from it.
+- **Pacing:** one sentence is added; the confrontation remains intact.
+
+### Score decision
+
+No score increase. The change removes a cross-chapter contradiction, but the overall score remains **9.0/10**.
+
+### Next revision cycle
+
+Reassess Marcus's aftermath and the final two chapters. His confession is emotionally consequential, but the manuscript should make clear what Sophia does with his files and whether his role continues to matter after she publishes.
