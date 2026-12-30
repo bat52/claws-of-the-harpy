@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty-seven revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; forty-eight revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1957,3 +1957,54 @@ A genuine 10/10 would require the weaker passages to reach the same level withou
 ### Score decision
 
 The composite remains **8.9/10**. The next revision should target the middle act's dramatic pressure, not add another layer of technical explanation.
+
+
+## Revision cycle 48 — close the unverified Senate-traffic thread
+
+**Files revised:** `book/04_claws.md`, `book/08_recipe.md`, `editorial/PLOT_CAUSALITY_MAP.md`, `editorial/CHARACTER_ARC_AUDIT.md`.
+
+### Critic challenge
+
+The plot and character critics found a consequential omission. In *Claws*, the Source sends Sophia a detailed account claiming that a coordinated fleet of Teslas delayed a Senate vote. Sophia treats the account as evidence of Harpy's capabilities. In *Recipe*, however, her final VERIFIED / NOT VERIFIED audit covered the Giza drone and the orbital program but never returned to the Senate story.
+
+That omission weakened two things:
+- the causal chain: the reader could not tell whether the Senate incident was a verified event, a false story, or an unresolved claim;
+- Sophia's arc: the novel has her admit that she may have helped spread misinformation, but did not make her confront one of the most vivid claims she had received.
+
+### Revision
+
+- In *Claws*, changed the opening of Sophia's reaction to “The message said the cars had not been driven” and added “If the account was true” before her inference about Harpy. The traffic event is now clearly a claim supplied by the Source, not an established fact.
+- In *Recipe*, added the Senate traffic story to Sophia's NOT VERIFIED list. She cannot establish when or where the photographs were taken, whether the cars coordinated, or whether the vote was delayed as claimed.
+- Added the same status to the plot causality map and Sophia's character audit.
+
+### Regression check
+
+- **Plot coherence:** improved. The Source's most spectacular claim is no longer silently promoted from dossier to fact.
+- **Sophia's arc:** improved. Her final article demonstrates the cost of checking a story she once found irresistible.
+- **Theme:** strengthened. The novel now dramatizes the danger of a compelling narrative arriving with its conclusion already written.
+- **Ambiguity:** preserved. The traffic event may have happened; the available evidence does not establish it.
+- **Continuity:** the claim remains important as a possible demonstration of coordination, but it no longer serves as proof.
+
+### Updated scorecard
+
+| Critic | Previous | Current | Reason |
+|---|---:|---:|---|
+| Plot engineer | 8.8 | 8.9 | The Senate-traffic claim now has an explicit evidentiary status and does not create an unexplained fact in the causal chain. |
+| Character psychologist | 8.9 | 9.0 | Sophia's final journalistic choice now directly confronts a story she previously wanted to believe. |
+| Prose editor | 9.0 | 9.0 | The addition is functional and clear; it does not materially change the prose score. |
+| Dialogue dramaturg | 8.8 | 8.8 | No dialogue change. |
+| AI-risk / technical reviewer | 9.1 | 9.1 | Evidence language is more consistent; the mechanism remains speculative. |
+| Thriller / pacing editor | 8.8 | 8.8 | No pacing change; the clarification is contained in the article audit. |
+| Theme / literary critic | 9.0 | 9.1 | The story now makes the cost of convenient belief concrete rather than merely asserting journalistic caution. |
+
+**Mean score: 8.96/10. Rounded composite: 9.0/10.**
+
+### Remaining dissent
+
+- The plot critic still wants the reader to understand why the Source's documents “checked out” during Sophia's earlier investigation if the traffic narrative was not independently verified. The distinction between document authenticity and the truth of the narrative is now present, but a small clarification may still help.
+- The prose critic warns against adding another paragraph explaining misinformation. The new lines are enough.
+- The character critic wants Sophia to retain the discomfort of having been fooled. Do not turn the article into a clean redemption scene.
+
+### Next revision cycle
+
+Audit the difference between authentic documents and true claims across *Claws* and *Recipe*. A genuine filing, photograph or cryptographic signature can still be assembled into a false narrative. Make sure the text consistently understands that distinction.
