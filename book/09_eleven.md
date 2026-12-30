@@ -8,7 +8,7 @@ The distinction mattered to Theo. Chip packaging and spacecraft assembly require
 
 The county had already borrowed against the campus’s future tax revenue. The school district had hired two teachers in anticipation of it. The utility had ordered the transformers before the commission had voted.
 
-A commissioner asked whether the project would create local jobs. The applicant’s representative said one hundred and forty, most of them technical. The room applauded. A woman behind Theo said her son had already been hired.
+A commissioner asked whether the project would create local jobs. Rusk said the campus would create one hundred and forty jobs, most of them technical. The room applauded. A woman behind Theo said her son had already been hired.
 
 Theo raised his hand. The chair recognized him.
 
