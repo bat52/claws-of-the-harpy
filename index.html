@@ -23,7 +23,7 @@
     .book-title{font:600 23px/1.12 Literata,serif;margin:0 0 8px}.book-sub{font-size:12px;color:var(--muted);margin:0 0 25px}
     .nav-heading{display:flex;justify-content:space-between;align-items:center;margin:24px 0 10px}.nav-heading span{font:11px "DM Mono",monospace;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
     #chapterList{list-style:none;padding:0;margin:0;display:grid;gap:3px}#chapterList button{width:100%;text-align:left;border:0;background:transparent;padding:10px 11px;color:var(--muted);font-size:13px;border-radius:6px}#chapterList button:hover{background:var(--panel);color:var(--text)}#chapterList button.active{background:var(--panel2);color:var(--text);box-shadow:inset 2px 0 var(--accent)}
-    main{min-width:0;padding:64px clamp(22px,7vw,112px) 100px}.reading-head{max-width:760px;margin:0 auto 34px;border-bottom:1px solid var(--line);padding-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:15px}.chapter-kicker{color:var(--accent)}.reading-head h1{font:500 clamp(26px,4vw,40px)/1.12 Literata,serif;margin:9px 0 0}.article{max-width:760px;margin:auto;font:18px/1.86 Literata,serif;overflow-wrap:anywhere}.article h1,.article h2,.article h3,.article h4{font-family:Literata,serif;line-height:1.25;font-weight:500;scroll-margin-top:90px}.article h1{font-size:2.1em;margin:1.6em 0 .7em}.article h2{font-size:1.55em;margin:1.8em 0 .65em}.article h3{font-size:1.2em;margin:1.5em 0 .5em}.article p{margin:0 0 1.25em}.article blockquote{border-left:2px solid var(--accent);margin:1.8em 0;padding:.1em 0 .1em 1.3em;color:var(--quote)}.article img{max-width:100%;height:auto}.article hr{border:0;border-top:1px solid var(--line);margin:2.5em 0}.article ul,.article ol{padding-left:1.5em}.article li{margin:.35em 0}.article code{font: .8em "DM Mono",monospace;background:var(--panel2);padding:.15em .35em;border-radius:4px}.article pre{overflow:auto;background:var(--panel);padding:18px;border:1px solid var(--line);border-radius:8px;font-size:14px}.article pre code{padding:0;background:none}.article table{border-collapse:collapse;display:block;overflow:auto;font:14px "DM Sans",sans-serif}.article th,.article td{border:1px solid var(--line);padding:8px 12px;text-align:left}.article th{background:var(--panel)}
+    main{min-width:0;padding:64px clamp(22px,7vw,112px) 100px}.reading-head{max-width:760px;margin:0 auto 34px;border-bottom:1px solid var(--line);padding-bottom:18px;display:flex;justify-content:space-between;align-items:center;gap:15px}.chapter-kicker{color:var(--accent)}.reading-head h1{font:500 clamp(26px,4vw,40px)/1.12 Literata,serif;margin:9px 0 0}.reading-head #commentModeToggle{flex:0 0 auto}.reading-head #commentModeToggle[aria-pressed="true"]{background:var(--accent);color:#171714;border-color:var(--accent)}.article{max-width:760px;margin:auto;font:18px/1.86 Literata,serif;overflow-wrap:anywhere}.article h1,.article h2,.article h3,.article h4{font-family:Literata,serif;line-height:1.25;font-weight:500;scroll-margin-top:90px}.article h1{font-size:2.1em;margin:1.6em 0 .7em}.article h2{font-size:1.55em;margin:1.8em 0 .65em}.article h3{font-size:1.2em;margin:1.5em 0 .5em}.article p{margin:0 0 1.25em}.article blockquote{border-left:2px solid var(--accent);margin:1.8em 0;padding:.1em 0 .1em 1.3em;color:var(--quote)}.article img{max-width:100%;height:auto}.article hr{border:0;border-top:1px solid var(--line);margin:2.5em 0}.article ul,.article ol{padding-left:1.5em}.article li{margin:.35em 0}.article code{font: .8em "DM Mono",monospace;background:var(--panel2);padding:.15em .35em;border-radius:4px}.article pre{overflow:auto;background:var(--panel);padding:18px;border:1px solid var(--line);border-radius:8px;font-size:14px}.article pre code{padding:0;background:none}.article table{border-collapse:collapse;display:block;overflow:auto;font:14px "DM Sans",sans-serif}.article th,.article td{border:1px solid var(--line);padding:8px 12px;text-align:left}.article th{background:var(--panel)}
     .article .footnotes{font:14px/1.65 "DM Sans",sans-serif;color:var(--muted);border-top:1px solid var(--line);margin-top:3em;padding-top:1em}.article .footnotes li{padding-left:.25em;margin:.65em 0;scroll-margin-top:90px}.article a.footnote-ref,.article a.footnote-backref{font: .75em "DM Mono",monospace;text-decoration:none}.article a.footnote-ref{vertical-align:super;padding:0 .12em}.article a.footnote-backref{display:inline-block;margin-left:.5em;color:var(--accent);font-size:1em}.article a.footnote-ref:focus,.article a.footnote-backref:focus{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
     .pager{max-width:760px;margin:60px auto 0;border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;gap:12px}.pager button{max-width:48%;text-align:left}.pager small{display:block;color:var(--muted);font:10px "DM Mono",monospace;text-transform:uppercase;margin-bottom:5px}.status{max-width:760px;margin:30px auto;color:var(--muted);font:12px "DM Mono",monospace}.error{color:#d77d6e}.mobile-menu{display:none}.loading{min-height:40vh;display:grid;place-items:center;color:var(--muted);font:12px "DM Mono",monospace}
 
@@ -32,7 +32,7 @@
     .comment-panel{position:fixed;z-index:21;right:22px;bottom:78px;width:min(440px,calc(100vw - 32px));display:none;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
     .comment-panel.visible{display:block}.comment-panel h2{font:500 18px Literata,serif;margin:0 0 12px}.comment-panel label{display:block;font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:12px 0 6px}
     .comment-panel textarea{width:100%;min-height:110px;resize:vertical;padding:10px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--text);font:14px/1.5 "DM Sans",sans-serif}
-    .comment-quote{max-height:100px;overflow:auto;padding:9px 11px;background:var(--panel2);border-left:2px solid var(--accent);font:13px/1.5 Literata,serif;white-space:pre-wrap}
+    .comment-quote{width:100%;min-height:84px;max-height:150px;overflow:auto;resize:vertical;padding:9px 11px;background:var(--panel2);border:1px solid var(--line);border-left:2px solid var(--accent);border-radius:5px;color:var(--text);font:13px/1.5 Literata,serif;white-space:pre-wrap}
     .comment-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:12px}.comment-hint{font-size:11px;color:var(--muted);line-height:1.45;margin-top:8px}
     @media(max-width:600px){.comment-toolbar{right:12px;bottom:12px;left:12px;justify-content:space-between}.comment-toolbar span{max-width:48vw}.comment-panel{right:12px;bottom:68px}}
     @media(max-width:800px){.layout{grid-template-columns:1fr}aside{position:relative;top:auto;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:18px 20px}.cover{display:none}.book-title{font-size:19px}.book-sub{margin-bottom:14px}.nav-heading{margin-top:12px}#chapterList{display:flex;overflow-x:auto;padding-bottom:5px}#chapterList li{flex:0 0 auto}#chapterList button{white-space:nowrap}main{padding:35px 22px 70px}.topbar{padding:0 16px}.brand{font-size:13px}.top-actions label{display:none}.article{font-size:17px}.reading-head{margin-bottom:24px}}
@@ -59,7 +59,7 @@
       <ul id="chapterList" aria-label="Book chapters"></ul>
     </aside>
     <main>
-      <div class="reading-head"><div><div class="chapter-kicker" id="chapterKicker">MANUSCRIPT</div><h1 id="chapterTitle">Loading the book…</h1></div></div>
+      <div class="reading-head"><div><div class="chapter-kicker" id="chapterKicker">MANUSCRIPT</div><h1 id="chapterTitle">Loading the book…</h1></div><button id="commentModeToggle" type="button" aria-pressed="false">Comment</button></div>
       <article class="article" id="article"><div class="loading">FETCHING MANUSCRIPT</div></article>
 
       <div class="comment-toolbar" id="commentToolbar" role="region" aria-label="Comment on manuscript passage">
@@ -68,7 +68,7 @@
       </div>
       <section class="comment-panel" id="commentPanel" aria-label="New manuscript comment">
         <h2>Comment on this passage</h2>
-        <div class="comment-quote" id="commentQuote"></div>
+        <label for="commentQuote">Passage (editable)</label><textarea id="commentQuote" class="comment-quote" aria-label="Quoted manuscript passage"></textarea>
         <label for="commentText">Your comment</label>
         <textarea id="commentText" placeholder="Describe the issue or suggest a revision…"></textarea>
         <div class="comment-hint">This opens a prefilled GitHub Issue for the selected branch and exact commit. Review it and submit on GitHub.</div>
@@ -101,7 +101,7 @@
         "09_note.md":"Author’s Note"
       };
       const els = Object.fromEntries(["branchSelect","commitSelect","themeToggle","chapterList","chapterCount","chapterKicker","chapterTitle","article","status","pager","cover"].map(id=>[id,document.getElementById(id)]));
-      let branches=[], commits=[], chapters=[], currentIndex=0, currentBranch="main", currentRef="main", currentMarkdown="", commentTarget=null;
+      let branches=[], commits=[], chapters=[], currentIndex=0, currentBranch="main", currentRef="main", currentMarkdown="", commentTarget=null, commentMode=false;
       const params = new URLSearchParams(location.search);
       const initialBranch = params.get("branch");
       const initialChapter = params.get("chapter");
@@ -266,6 +266,7 @@
         });
       }
 
+      const commentModeToggle=document.getElementById("commentModeToggle");
       const commentToolbar=document.getElementById("commentToolbar");
       const commentPanel=document.getElementById("commentPanel");
       const commentTargetLabel=document.getElementById("commentTargetLabel");
@@ -275,6 +276,9 @@
         commentToolbar.classList.remove("visible");
         commentPanel.classList.remove("visible");
         commentTarget=null;
+        commentMode=false;
+        commentModeToggle.setAttribute("aria-pressed","false");
+        commentModeToggle.textContent="Comment";
       }
       function normaliseText(value) {
         return value.replace(/\s+/g," ").trim().toLowerCase();
@@ -311,7 +315,6 @@
         }
         return null;
       }
-      els.article.addEventListener("mousedown",()=>hideCommentUI());
       els.article.addEventListener("mouseup",()=> {
         const selected=selectedPassage();
         if(selected) showCommentTarget(selected.quote,selected.block);
@@ -320,16 +323,30 @@
         const selected=selectedPassage();
         if(selected) showCommentTarget(selected.quote,selected.block);
       });
+      commentModeToggle.addEventListener("click",()=> {
+        commentMode=!commentMode;
+        commentModeToggle.setAttribute("aria-pressed",String(commentMode));
+        commentModeToggle.textContent=commentMode?"Tap a paragraph…":"Comment";
+        commentToolbar.classList.remove("visible");
+        commentPanel.classList.remove("visible");
+      });
       els.article.addEventListener("click",event=> {
-        if(event.target.closest("a,button") || commentTarget) return;
+        if(event.target.closest("a,button")) return;
         const selected=selectedPassage();
-        if(selected) {showCommentTarget(selected.quote,selected.block);return;}
+        if(selected && !selected.quote.trim()) return;
+        if(selected && !commentMode) {showCommentTarget(selected.quote,selected.block);return;}
+        if(!commentMode) return;
         const block=event.target.closest("p,blockquote,li,h1,h2,h3,h4");
-        if(block && els.article.contains(block)) showCommentTarget(block.innerText,block);
+        if(block && els.article.contains(block)) {
+          showCommentTarget(block.innerText,block);
+          commentMode=false;
+          commentModeToggle.setAttribute("aria-pressed","false");
+          commentModeToggle.textContent="Comment";
+        }
       });
       document.getElementById("openCommentPanel").addEventListener("click",()=> {
         if(!commentTarget)return;
-        commentQuote.textContent=commentTarget.quote;
+        commentQuote.value=commentTarget.quote;
         commentText.value="";
         commentPanel.classList.add("visible");
         commentText.focus();
@@ -340,7 +357,8 @@
         const comment=commentText.value.trim();
         if(!comment) {commentText.focus();return;}
         const chapter=chapters[currentIndex];
-        const range=sourceLineRange(commentTarget.quote);
+        const quote=commentQuote.value.trim()||commentTarget.quote;
+        const range=sourceLineRange(quote);
         const filePath="book/"+chapter.name;
         const baseUrl="https://github.com/"+owner+"/"+repo+"/blob/"+currentRef+"/"+filePath;
         const permalink=baseUrl+(range?"#L"+range.start+"-L"+range.end:"");
