@@ -368,7 +368,7 @@ Theo stared at the screen. “So they won.”
 
 She set the phone face-down between them. The star seemed to glow through the case.
 
-The beer went warm. The phone stayed face down between them. Eventually the conversation turned to them.
+The beer went warm. Theo stopped looking at the screen and watched Sophia's hand resting beside the phone.
 
 “I built Harpy to master the world,” Theo said. “The first thing it learned was how to master me.”
 
