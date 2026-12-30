@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty-five revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; forty-six revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1887,3 +1887,34 @@ No score increase. The change improves factual reliability but does not alter th
 ### Next revision cycle
 
 Finish the swarm/seed evidence audit. Check that the novel never treats the FCC authorization, Terafab, Kyber Galaxy or separate interstellar papers as proof of a unified Mercury or interstellar program.
+
+
+## Revision cycle 46 — close the Full Throttle POV break
+
+**File revised:** `book/07_full_throttle.md`.
+
+### Critic challenge
+
+The prose editor flagged the final five-paragraph montage. It shifted from close third-person around Theo and Sophia to an unmarked omniscient camera: the narration asserted what was happening in Memphis, Fremont, orbit and Justine's California home. The images were effective, but the chapter had not established a free-ranging omniscient narrator.
+
+### Revision
+
+- Anchored the infrastructure montage explicitly in Theo's imagination: “Theo pictured the machinery continuing without them.”
+- Preserved the Memphis, Fremont and orbital images as the pattern he sees continuing beyond the Cybercab.
+- Reframed Justine's scene as Theo's speculation: “He could not know what Justine was doing in California. He imagined her…”
+- Kept the final Cybercab image unchanged.
+
+### Regression check
+
+- **POV:** improved. The reader can distinguish what Theo knows from what he imagines.
+- **Theme:** preserved. The distributed machinery continues whether or not the characters can see or control it.
+- **Character:** Theo's imagination remains active after the interview; he is no longer merely a camera observing a global montage.
+- **Pacing:** the sequence remains a brief cinematic afterimage, not an explanatory epilogue.
+
+### Score decision
+
+No score increase. This resolves a technical point-of-view inconsistency, but the full manuscript still needs a comparable regression pass. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Review the chapter's final dialogue and the transition into *Recipe*. Check that the car's surveillance, Justine's board action and the later casino scene remain causally and temporally coherent.
