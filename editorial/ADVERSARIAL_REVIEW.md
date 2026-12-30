@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; sixty revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; sixty-one revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2406,3 +2406,34 @@ No score increase. The line is cleaner, but this is not a manuscript-wide breakt
 ### Next revision cycle
 
 Reassess the complete manuscript's prose consistency after the local edits. Identify whether the remaining weaker passages require structural work or whether further line editing would become cosmetic.
+
+
+## Revision cycle 61 — physicalize the Ghostbusters beat
+
+**File revised:** `book/05_side_channel.md`.
+
+### Critic challenge
+
+The prose reviewer flagged “Sophia thought about it” before Theo's “Ghostbusters?” joke. The sentence was a generic pause and did not add information.
+
+### Revision
+
+Changed it to:
+
+> Sophia scrolled back to the signatures.
+
+The gesture anchors the joke in the actual object of their frustration: the open letter signed by prominent AI researchers.
+
+### Regression check
+
+- **Scene continuity:** improved; Sophia's action follows naturally from reading the list of signatories.
+- **Humor:** preserved. Theo's joke still fails to make her laugh, which keeps the scene's frustration intact.
+- **Style:** replaces an abstract thought cue with a specific action.
+
+### Score decision
+
+No score increase. This is a local rhythm repair. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Finish the remaining prose audit with the same rule: change a generic beat only when a specific action would reveal more, not merely to avoid a familiar phrase.
