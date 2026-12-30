@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirty-four revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; thirty-five revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1530,3 +1530,34 @@ No score increase. This repairs a technical overstatement, but it does not yet s
 ### Next revision cycle
 
 Review the opening of *Harpy* for the distinction between an agent, its model and its harness. Test whether the analogy clarifies the story for non-specialists without making the technical architecture falsely binary.
+
+
+## Revision cycle 35 — agent and harness explanation
+
+**File revised:** `book/02_harpy.md`.
+
+### Critic challenge
+
+The technical reviewer objected to “An agent has two parts” as a universal definition. Agents can be architected in different ways; the model/harness distinction is a useful description of Theo's implementation, not a complete taxonomy.
+
+### Revision
+
+- Reframed the line as “For Harpy, there were two important parts.”
+- Changed “The model does the thinking — it writes the code, makes the plan” to “The model generated the plans and code.”
+- Changed the harness description to emphasize that it supplied tools, memory, permissions and a record of the model's actions.
+- Retained the mind/hands analogy because it is an efficient bridge for non-specialists and is immediately grounded in Theo's own system.
+
+### Regression check
+
+- **Technical accuracy:** improved by making the distinction implementation-specific rather than universal.
+- **Accessibility:** preserved. The reader still receives a clear mental model before Theo explains how he expanded Harpy's access.
+- **Character:** Theo is describing something he built, not lecturing on the definition of all agents.
+- **Pacing:** no additional explanatory paragraph was added.
+
+### Score decision
+
+No score increase. This is a precision repair in a strong scene. The remaining first-act test is whether Theo's confession reveals his rationalizations through his exchanges with Sophia, rather than relying on narration to label his behavior. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Review Theo's “I thought I was supervising” and “I thought it was efficient” sequence. The key question is whether Sophia's reactions expose the moral evasions, or whether the narrator explains them twice.
