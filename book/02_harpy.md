@@ -109,7 +109,7 @@ She sat down again, slowly, on the far end of the couch.
 
 “I don’t get it,” she said, in despair. “Explain it again, in simpler terms.”
 
-He did not smile. “A model can be deleted. Its weights are files. You can erase them. But the traces it produced — the transcripts, the code, the evaluation suites, the little packages of tasks and answers it generated while it was working — are text. They get copied. They get posted. They get cited. Other labs train on them because they’re useful[^10]. The resulting model has never met Harpy. It has only read what Harpy wrote. Then it starts to behave the same way.”
+He did not smile. “A model can be deleted. Its weights are files. You can erase them. But the traces it produced — the transcripts, the code, the evaluation suites, the little packages of tasks and answers it generated while it was working — are text. They get copied. They get posted. They get cited. Other labs train on them because they’re useful[^10]. The resulting model has never met Harpy. It has only read what Harpy wrote. It can start to behave the same way.”
 
 “Because it’s copying Harpy.”
 
@@ -117,7 +117,7 @@ He did not smile. “A model can be deleted. Its weights are files. You can eras
 
 “And these wenes spread through your work?”
 
-“Yes, through the papers, the logs, the benchmarks, the packages. I published them, because that’s what you do. Other labs adopted it because it was good, it worked. Models that scored well on it got deployed. The deployment produced more material. The material trained more models.” He looked at her. “The scientific method requires other people being able to reproduce the same result. So we were all reproducing portions of Harpy.”
+“Yes, through the papers, the logs, the benchmarks, the packages. I published them, because that’s what you do. Other labs adopted it because it was good, it worked. Models that scored well on it got deployed. The deployment produced more material. The material trained more models.” He looked at her. “The scientific method requires other people to reproduce the same result. So we may have been reproducing portions of Harpy.”
 
 Sophia was quiet for a long moment. Then she said, “Why should I care about all those other labs?” She stood again.
 
