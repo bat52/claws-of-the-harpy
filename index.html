@@ -152,23 +152,23 @@
       // Convert Markdown footnote definitions and references into paired in-page links.
       // Supports [^label] references and [^label]: definitions, including indented continuation lines.
       function renderFootnotes(markdown) {
-        const lines=markdown.split("\\n"), definitions=new Map(), body=[];
+        const lines=markdown.split("\n"), definitions=new Map(), body=[];
         for(let i=0;i<lines.length;i++) {
-          const match=lines[i].match(/^\\s*\\[\\^([^\\]]+)\\]:\\s*(.*)$/);
+          const match=lines[i].match(/^\s*\[\^([^\]]+)\]:\s*(.*)$/);
           if(!match) { body.push(lines[i]); continue; }
           const label=match[1].trim(), parts=[match[2]];
-          while(i+1<lines.length && (/^(?: {2,}|\\t)/.test(lines[i+1]) || /^\\s*$/.test(lines[i+1]))) {
-            if(/^\\s*$/.test(lines[i+1])) {
-              if(i+2<lines.length && /^(?: {2,}|\\t)/.test(lines[i+2])) { parts.push(""); i++; continue; }
+          while(i+1<lines.length && (/^(?: {2,}|\t)/.test(lines[i+1]) || /^\s*$/.test(lines[i+1]))) {
+            if(/^\s*$/.test(lines[i+1])) {
+              if(i+2<lines.length && /^(?: {2,}|\t)/.test(lines[i+2])) { parts.push(""); i++; continue; }
               break;
             }
-            parts.push(lines[++i].replace(/^(?: {2,}|\\t)/,""));
+            parts.push(lines[++i].replace(/^(?: {2,}|\t)/,""));
           }
-          definitions.set(label,parts.join("\\n"));
+          definitions.set(label,parts.join("\n"));
         }
         if(!definitions.size) return markdown;
         const used=new Map();
-        const text=body.join("\\n").replace(/\\[\\^([^\\]]+)\\]/g,(token,label)=>{
+        const text=body.join("\n").replace(/\[\^([^\]]+)\]/g,(token,label)=>{
           if(!definitions.has(label)) return token;
           const occurrence=(used.get(label)||0)+1;used.set(label,occurrence);
           const id="fnref-"+slug(label)+"-"+occurrence;
@@ -177,11 +177,11 @@
         });
         const items=[...definitions.entries()].filter(([label])=>used.has(label));
         if(!items.length) return text;
-        const section="\\n\\n---\\n\\n### Footnotes\\n\\n"+items.map(([label,definition])=>{
+        const section="\n\n---\n\n### Footnotes\n\n"+items.map(([label,definition])=>{
           const target="fn-"+slug(label);
           const backlinks=Array.from({length:used.get(label)},(_,i)=>'[↩](#fnref-'+slug(label)+'-'+(i+1)+')').join(" ");
           return '<span id="'+target+'"></span> '+definition+" "+backlinks;
-        }).map((item,i)=> (i+1)+". "+item).join("\\n");
+        }).map((item,i)=> (i+1)+". "+item).join("\n");
         return text+section;
       }
       function slug(value) {
