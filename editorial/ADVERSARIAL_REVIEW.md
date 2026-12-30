@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty-one revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2079,3 +2079,43 @@ No score increase. The movement passes this audit. Composite remains **9.0/10**.
 ### Next revision cycle
 
 Audit Elon as a character rather than as a bundle of public statements. Test whether the interview exposes fear, vanity, self-justification and genuine conviction through behavior and contradiction, or whether he merely delivers the novel's technological thesis.
+
+
+## Revision cycle 51 — Full Throttle interview timing
+
+**File revised:** `book/07_full_throttle.md`.
+
+### Critic challenge
+
+A dialogue-volume check found approximately 3,156 spoken words between the timer appearing and reaching zero. The original fifteen-minute countdown required an average of roughly 210 spoken words per minute, before allowing for pauses, interruptions and the actions described between lines. That made the scene's clock implausibly fast.
+
+### Revision
+
+Changed the unilaterally imposed timer from fifteen to twenty-five minutes. With two minutes remaining at the final exchange, the interview now has approximately twenty-three minutes for its dialogue, a much more credible pace for the amount of speech.
+
+### Regression check
+
+- **Timing:** corrected without deleting any of the scene's technical or character material.
+- **Pressure:** preserved. The timer is still imposed without agreement and still visibly runs down.
+- **Character:** Elon retains control of the meeting by setting the time limit; the longer slot does not make him more accommodating.
+- **Pacing:** the scene remains intense, but no longer requires implausibly rapid speech.
+
+### Elon character audit — interim verdict
+
+Elon is not simply a mouthpiece. The scene gives him:
+- vanity (“I’m essentially a philanthropist”);
+- a genuine fear of losing influence in the race;
+- a private rationalization that his decisions are still his own;
+- a visible contradiction between claiming control and admitting that he mostly signs off on recommendations;
+- loneliness when he describes being “right all the time”;
+- an existential motive for merging with Deep Thought, which he admits may only create an imitation.
+
+The strongest moment is his admission that he wants to provide a human perspective but cannot prove that the result would preserve him. The weakest stretch remains the extended Mercury explanation, where he sometimes sounds like an unusually polished narrator of the novel's thesis. The interview's questions and interruptions help, but another speech-heavy expansion would make the problem worse.
+
+### Score decision
+
+No score increase. The timing correction improves plausibility, but the dialogue's remaining issue is character texture, not duration. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Test whether the Mercury explanation contains a line that can be made more evasive or personally revealing without sacrificing technical clarity. Elon should expose himself while trying to sell the plan, not deliver a cleaner lecture.
