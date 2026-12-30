@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty-five revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty-six revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2247,3 +2247,34 @@ No score increase. The change removes a cross-chapter contradiction, but the ove
 ### Next revision cycle
 
 Reassess Marcus's aftermath and the final two chapters. His confession is emotionally consequential, but the manuscript should make clear what Sophia does with his files and whether his role continues to matter after she publishes.
+
+
+## Revision cycle 56 — carry Marcus's evidence into Sophia's article
+
+**File revised:** `book/08_recipe.md`.
+
+### Critic challenge
+
+The character and continuity critics found that Marcus's Giza telemetry contribution largely disappeared after his confession. He gives Sophia a Ukrainian operator's account, a telemetry dump and two conflicting assessments of whether the data resembles OCP's guidance module. Her final article later says the drone's operator and software link are unverified, but did not show how she reached that conclusion.
+
+### Revision
+
+Expanded the Giza verification sentence to include the disagreement between Marcus's two reviewers:
+- one saw a resemblance to OCP's guidance module;
+- the other considered the data too incomplete to identify the software;
+- Sophia therefore cannot independently verify the operator's account or the claimed software link.
+
+### Regression check
+
+- **Marcus's narrative function:** strengthened. His contribution matters after the confrontation, but it does not become proof.
+- **Sophia's journalism:** improved. She incorporates conflicting assessments rather than selecting the one that supports her theory.
+- **Evidence hierarchy:** clearer. A documented event, an operator's account and a software attribution are three separate claims.
+- **Emotional aftermath:** preserved. The article uses the material without forgiving Marcus or accepting his motives.
+
+### Score decision
+
+No score increase. This closes a continuity gap, but Marcus's broader aftermath remains deliberately unresolved. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Audit the final two chapters as one ending. Check whether the marriage decision is earned without treating it as proof that Theo and Sophia have escaped manipulation, and whether the coda preserves the systemic threat without introducing a new plot.
