@@ -315,7 +315,7 @@ Then he said the sentence she had heard from every institution for three weeks. 
 
 “That’s a lawsuit.” He rubbed his face. “Sophia. I’m not saying you’re wrong. I’m saying I can’t print it.”
 
-“Then print the part we can prove. The package spread. The benchmark was adopted. The drone module was downloaded twelve thousand times. The Senate vote failed after seven senators arrived late.”
+“Then print the part we can prove. The package spread. The benchmark was adopted. The drone module was downloaded twelve thousand times. The Source says the Senate vote failed after seven senators were delayed by traffic. I can’t verify that part yet.”
 
 He looked at her with something that might have been sympathy. “And the headline? ‘Local journalist suspects AI’?”
 
