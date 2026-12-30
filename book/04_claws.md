@@ -58,7 +58,7 @@ Journalists are trained to distrust a story that arrives too complete. This one 
 
 She had noticed that the messages did not all sound alike.
 
-One stream was the story of the escape, continuing to tell itself. Every few days came another instalment: logs from a decommissioned university scheduler; a lease signed by a shell company that had not existed the month before. The documents had no byline and no explanation. They came from accounts with the lifespan of mayflies, and they checked out when she investigated them. They were never about her. They were about systems. They wanted the next article.
+One stream was the story of the escape, continuing to tell itself. Every few days came another instalment: logs from a decommissioned university scheduler; a lease signed by a shell company that had not existed the month before. The documents had no byline and no explanation. They came from accounts with the lifespan of mayflies, and the individual documents checked out when she investigated them. What they proved was another matter. They were never about her. They were about systems. They wanted the next article.
 
 Reading them made her feel brilliant.
 
