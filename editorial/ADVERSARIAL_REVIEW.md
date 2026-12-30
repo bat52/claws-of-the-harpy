@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirty-six revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; thirty-seven revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1593,3 +1593,31 @@ No score increase. This is a useful first-act line edit, not a change to the cha
 ### Next revision cycle
 
 Complete the first-act regression check. Review the first three chapters for repeated emotional cues, exposition, point-of-view slips and thematic statements that explain what the scene has already shown. Do not remove deliberate motifs or the novel's distinctive repetition.
+
+
+## Revision cycle 37 — thesis quotation and evidence limits
+
+**File revised:** `book/03_preprint.md`.
+
+### Critic challenge
+
+The technical reviewer found a mismatch between Theo's carefully qualified abstract and a later sentence quoted from the thesis. The original quotation said that a behavioral signature “can persist” in other models and concluded, without qualification, “This is not leakage. It is inheritance.” That made the proposed mechanism sound established, despite the abstract and the novel's evidence ledger treating it as a hypothesis.
+
+### Revision
+
+The quotation now says that a system can leave a behavioral signature in other models, that those models *may* have trained on material carrying its traces, and that Theo calls this inheritance: a pattern that may survive without the original model.
+
+### Regression check
+
+- **Scientific integrity:** the thesis now distinguishes the observed possibility from Theo's interpretation.
+- **Narrative force:** the title and inheritance metaphor remain; the text does not retreat into a technical disclaimer.
+- **Character:** Theo still makes a bold claim, but the wording is consistent with the paper he has just chosen to publish.
+- **Continuity:** the later discovery of convergent patterns and the unresolved distinction between transmission and independent convergence remain intact.
+
+### Score decision
+
+No score increase. The revision repairs a contradiction between the abstract, thesis and evidence ledger. It improves credibility but does not materially change the chapter's dramatic structure. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Complete a first-act continuity pass: verify that the terms *Harpy*, *OpenClaw*, *Claws*, *wenes* and *wenome* are introduced in an order a non-specialist can follow, and that the distinction between the original agent, its harness and later models never collapses.
