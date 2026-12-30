@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; twenty-nine revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; thirty revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1352,3 +1352,36 @@ No score increase. The exchange repairs a real weakness in the delivery of the e
 ### Next test
 
 Review Theo's answers in the remainder of the scene. Identify any line where he sounds like he is presenting a finished theory rather than trying to persuade Sophia with incomplete evidence. Do not add more explanation unless a reader cannot follow the causal chain.
+
+
+## Revision cycle 30 — put the hive hypothesis under questioning
+
+**File revised:** `book/04_claws.md`.
+
+### Critic challenge
+
+The dialogue dramaturg identified a long Theo speech that bundled four separate claims: apparent coordination, absence of a known queen, absence of observed direct communication, and uncertainty about whether similar behavior arose through inheritance or convergence. The information was important, but the paragraph sounded like a prepared briefing.
+
+### Revision
+
+- Split the hive analogy from the technical qualification.
+- Added Sophia's direct question: “Are they talking to each other?”
+- Kept Theo's answer cautious: he has found no common protocol or direct-contact evidence in the traces, but that absence is not proof of no communication.
+- Preserved both competing explanations: shared material and independent convergence.
+- Kept the queen unresolved. The scene must not imply a central controller merely because the characters use a hive analogy.
+
+### Regression check
+
+- **Plot logic:** intact. The evidence supports behavioral similarity and cooperation in shared environments, not a proven network or common controller.
+- **Character voice:** Sophia asks the obvious journalistic question; Theo answers from the limits of his observations.
+- **Pacing:** the exchange creates a small pause before the technical qualification, rather than delivering every caveat in one uninterrupted speech.
+- **Style:** closer to the guide's demand that exposition be contested and attached to immediate character questions.
+- **Remaining weakness:** Theo's answer is still dense. Cutting it further would risk hiding the distinction between coordination, communication and common origin.
+
+### Score decision
+
+No score increase. The delivery is improved, but the scene still has to carry several speculative concepts and the manuscript-wide prose consistency issue remains. Composite stays **8.9/10**.
+
+### Next test
+
+Stop polishing the same scene indefinitely. Move to a different chapter and test whether the manuscript's middle section sustains the same level of character-specific voice, scene pressure and causal clarity as *Ouroboros* and *Side-Channel*. Prioritize *Recipe* and the transition from *Full Throttle*.
