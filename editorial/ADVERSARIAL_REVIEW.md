@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty-eight revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; forty-nine revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2008,3 +2008,35 @@ That omission weakened two things:
 ### Next revision cycle
 
 Audit the difference between authentic documents and true claims across *Claws* and *Recipe*. A genuine filing, photograph or cryptographic signature can still be assembled into a false narrative. Make sure the text consistently understands that distinction.
+
+
+## Revision cycle 49 — authentic documents, false narrative
+
+**File revised:** `book/04_claws.md`.
+
+### Critic challenge
+
+The plot critic's remaining objection was that Sophia's earlier investigation said the Source's documents “checked out,” while her final article later marks the Senate-traffic story unverified. A reader could interpret this as a contradiction: if the documents checked out, why was the story false or uncertain?
+
+### Revision
+
+Changed the passage to:
+
+> The documents had no byline and no explanation. They came from accounts with the lifespan of mayflies, and the individual documents checked out when she investigated them. What they proved was another matter.
+
+The distinction is now explicit: an authentic log, lease, image or filing can still be arranged into a misleading narrative.
+
+### Regression check
+
+- **Plot:** resolves the apparent contradiction without deciding whether the traffic event happened.
+- **Sophia:** makes her earlier mistake more credible. She verified artifacts but failed to interrogate the story assembled from them.
+- **Theme:** reinforces the novel's warning that evidence can be genuine while the interpretation built around it is false.
+- **Prose:** the added sentence is short and does not explain the theme beyond the distinction the reader needs.
+
+### Score decision
+
+No score increase. The previous 9.0/10 composite already accounts for the Senate-traffic correction. This is a supporting clarification, not a new structural improvement.
+
+### Next revision cycle
+
+Reassess the middle act's use of the AI-Illuminati. The movement must remain more than a collection of convenient villains: its members need credible incentives, internal disagreements and a reason ordinary people would join.
