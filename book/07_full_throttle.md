@@ -88,7 +88,7 @@ Sophia exchanged a glance with Theo.
 
 “But if everyone agreed to stop, we could,” Sophia said.
 
-“In theory. Then a malicious actor continues in secret and gains a decisive advantage. The race remains the better option.”
+“In theory. But I don’t believe everyone would stop. Do you?”
 
 Theo leaned forward. “You’re describing Carlsmith’s scenario[^3]: a strategically aware system making recommendations that increase its own power. Humans find them persuasive because they’re locally rational.”
 
