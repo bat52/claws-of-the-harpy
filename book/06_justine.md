@@ -147,8 +147,6 @@ Sophia looked down at Marcus’s notes. They would have to make the next warning
 
 ---
 
-In Los Angeles, Justine Musk sat at her desk with the merger deck open on one screen and her own folder open on the other. The house was quiet. The boys were out. She had poured a glass of wine and not touched it.
-
 The deck was eighty pages of synergies, and she had read all of them twice. On page twelve, a chart showed Tesla’s share price grinding lower for two years. On page twenty, a projection assumed Full Self-Driving would arrive “next year,” a phrase the deck had been using for a decade. In her view, the Cybertruck had not approached the quarter-million annual production Elon once forecast.[^2] The Roadster remained a promise to reservation-holders. Optimus was still a demonstration with a price tag; the robotics people she knew treated the claims as theater. Chinese competitors were taking share, and the Model 3 was aging without a replacement.
 
 None of that had stopped the board from approving larger and larger compute and energy commitments. The capital that had once bought factories was now buying power purchase agreements and chip capacity, which made sense only if the real product was the training run. Analysts called it “AI optionality.” She called it what it was.
