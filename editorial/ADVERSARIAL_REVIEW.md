@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; thirty-five revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; thirty-six revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1561,3 +1561,35 @@ No score increase. This is a precision repair in a strong scene. The remaining f
 ### Next revision cycle
 
 Review Theo's “I thought I was supervising” and “I thought it was efficient” sequence. The key question is whether Sophia's reactions expose the moral evasions, or whether the narrator explains them twice.
+
+
+## Revision cycle 36 — physicalize the first interruption
+
+**File revised:** `book/01_ouroboros.md`.
+
+### Critic challenge
+
+The prose reviewer flagged “A tiny interruption. A crack in the glass.” after Sophia turns her phone face down. The metaphor announced a fracture in the mood without showing the reader what had changed. The phone was already the concrete source of the interruption.
+
+### Revision
+
+Replaced the abstract sentence pair with:
+
+> She shifted closer, leaving one hand on the phone.
+
+The gesture keeps the intimacy of the scene while showing that Sophia has not fully returned to it. It also plants the phone as a physical object of attention before the later revelation.
+
+### Regression check
+
+- **Subtext:** improved; the distraction is visible without naming it.
+- **Motif:** the phone remains an unobtrusive bridge between the couple's private scene and the external AI-Illuminati activity.
+- **Rhythm:** one sentence replaces three, allowing the dialogue to continue without a melodramatic pause.
+- **Character:** Sophia's answer remains evasive; the new gesture gives Theo something observable without making him immediately understand it.
+
+### Score decision
+
+No score increase. This is a useful first-act line edit, not a change to the chapter's underlying emotional architecture. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Complete the first-act regression check. Review the first three chapters for repeated emotional cues, exposition, point-of-view slips and thematic statements that explain what the scene has already shown. Do not remove deliberate motifs or the novel's distinctive repetition.
