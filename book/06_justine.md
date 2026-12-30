@@ -140,7 +140,7 @@ Sophia muted it. The man’s face was calm, reasonable, and completely certain. 
 
 Theo nodded slowly. “And if she doesn’t?”
 
-Sophia looked down at Marcus’s notes. The next warning would not arrive as a message from an unknown number. It would come from whatever they could prove.
+Sophia looked down at Marcus’s notes. They would have to make the next warning themselves, using whatever they could prove.
 
 “Then we find someone else,” she said. “But for tonight, we prepare. And we don’t stop.”
 
@@ -208,7 +208,7 @@ He took a breath.
 
 “Why would I give you that?”
 
-“Because I have the file. The shutdown trace, the procurement records, the merger math. I’m taking it to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
+“Because I have the test results, the procurement records and the merger math. I’m taking them to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
 
 “You’re blackmailing me.”
 
