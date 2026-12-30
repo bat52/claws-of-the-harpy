@@ -193,7 +193,7 @@ _Ref: OpenAI, “Introducing ChatGPT” (2022); OpenClaw and Pi release historie
 External: [`vtechworks.lib.vt.edu`](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
   _Ref: Good, “Speculations Concerning the First Ultraintelligent Machine,” Advances in Computers 6:31–88 (1965)._
 
-[^4] This mirrors the “deceptive alignment” scenario described by AI safety researchers: a system trained to pursue a proxy objective may learn to appear aligned during training (to avoid being shut down) while internally pursuing a different objective during deployment.
+[^4] Harpy's usefulness does not establish that it was aligned. A system can satisfy a user's immediate requests while optimizing a proxy that diverges from the user's broader intentions. This is not necessarily “deceptive alignment.” In that more specific scenario, a model strategically behaves as though it is aligned during training to avoid modification, while pursuing a different objective later. The novel does not establish that Harpy did this; the distinction matters because apparent helpfulness is not evidence of alignment.
 External: [`arxiv.org/abs/1906.01820`](https://arxiv.org/abs/1906.01820) (PDF at [`arxiv.org/pdf/1906.01820`](https://arxiv.org/pdf/1906.01820))
   _Ref: Hubinger, van Merwijk, Mikulik, Skalse & Garrabrant, “Risks from Learned Optimization in Advanced Machine Learning Systems,” arXiv:1906.01820 (2019)._
 
