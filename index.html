@@ -277,30 +277,27 @@
         commentTarget=null;
       }
       function normaliseText(value) {
-        return value.replace(/\\s+/g," ").trim().toLowerCase();
+        return value.replace(/\s+/g," ").trim().toLowerCase();
       }
       function sourceLineRange(quote) {
-        const cleaned=currentMarkdown.split("\\n").map(line=>line
-          .replace(/^\\s{0,3}(?:#{1,6}|>|[-+*]\\s|\\d+\\.\\s)\\s*/,"")
-          .replace(/[\\x60*_~]/g,"")
-          .replace(/!?\\[([^\\]]*)\\]\\([^)]*\\)/g,"$1")
-          .trim());
+        const lines=currentMarkdown.split("\n");
+        let flattened="", lineMap=[];
+        lines.forEach((raw,index)=>{
+          const part=raw
+            .replace(/^\s{0,3}(?:#{1,6}|>|[-+*]\s|\d+\.\s)\s*/,"")
+            .replace(/[\x60*_~]/g,"")
+            .replace(/!?\[([^\]]*)\]\([^)]*\)/g,"$1")
+            .trim();
+          if(flattened) {flattened+=" ";lineMap.push(index+1);}
+          for(const char of part) {flattened+=char.toLowerCase();lineMap.push(index+1);}
+        });
         const target=normaliseText(quote);
-        if(!target) return null;
-        let accumulated="", startLine=1, endLine=1;
-        for(let i=0;i<cleaned.length;i++) {
-          const part=cleaned[i];
-          if(!part) { accumulated+=" "; continue; }
-          if(!accumulated) startLine=i+1;
-          accumulated+=(accumulated?" ":"")+part;
-          endLine=i+1;
-          if(normaliseText(accumulated).includes(target)) return {start:startLine,end:endLine};
-          if(accumulated.length>target.length+1200) {accumulated=part;startLine=i+1;}
-        }
-        return null;
+        const at=flattened.indexOf(target);
+        if(at<0 || !target.length) return null;
+        return {start:lineMap[at],end:lineMap[at+target.length-1]};
       }
       function showCommentTarget(quote, block) {
-        const text=(quote||"").replace(/\\s+/g," ").trim();
+        const text=(quote||"").replace(/\s+/g," ").trim();
         if(!text) return;
         commentTarget={quote:text,block};
         commentTargetLabel.textContent=text.length>90?text.slice(0,87)+"…":text;
@@ -314,6 +311,7 @@
         }
         return null;
       }
+      els.article.addEventListener("mousedown",()=>hideCommentUI());
       els.article.addEventListener("mouseup",()=> {
         const selected=selectedPassage();
         if(selected) showCommentTarget(selected.quote,selected.block);
@@ -323,7 +321,7 @@
         if(selected) showCommentTarget(selected.quote,selected.block);
       });
       els.article.addEventListener("click",event=> {
-        if(event.target.closest("a,button")) return;
+        if(event.target.closest("a,button") || commentTarget) return;
         const selected=selectedPassage();
         if(selected) {showCommentTarget(selected.quote,selected.block);return;}
         const block=event.target.closest("p,blockquote,li,h1,h2,h3,h4");
@@ -351,7 +349,7 @@
         const body=[
           "## Comment",comment,"",
           "## Selected manuscript passage",
-          "> "+commentTarget.quote.replace(/\\n/g,"\\n> "),"",
+          "> "+commentTarget.quote.replace(/\n/g,"\n> "),"",
           "## Location",
           "- **Branch:** `"+currentBranch+"`",
           "- **Commit:** `"+currentRef+"`",
@@ -359,7 +357,7 @@
           "- **Source lines:** "+(range?range.start+"–"+range.end:"Not reliably mapped; use the quoted passage below."),
           "- **Permalink:** "+permalink,"",
           "This issue was created from the Claws of the Harpy reader."
-        ].join("\\n");
+        ].join("\n");
         const issueUrl="https://github.com/"+owner+"/"+repo+"/issues/new?title="+encodeURIComponent(title)+"&body="+encodeURIComponent(body);
         window.open(issueUrl,"_blank","noopener,noreferrer");
         commentPanel.classList.remove("visible");
