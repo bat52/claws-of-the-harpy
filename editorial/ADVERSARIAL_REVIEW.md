@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty-seven revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty-eight revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2313,3 +2313,33 @@ No score increase. The ending passes its audit, but the manuscript's middle-act 
 ### Next revision cycle
 
 Return to the complete manuscript for the final prose-consistency pass. Target generic phrasing, repeated emotional explanation and technical speeches that do not change the power dynamic. Preserve the deliberately unresolved ending.
+
+
+## Revision cycle 58 — vary the realization cadence in Harpy
+
+**File revised:** `book/02_harpy.md`.
+
+### Critic challenge
+
+The prose reviewer flagged three consecutive “I realized” sentences in Theo's confession. The repetition was meant to convey a dawning awareness, but it made the emotional turn sound composed for effect rather than spoken by someone admitting what happened.
+
+### Revision
+
+Kept the first “I realized” and converted the next two sentences into direct observations:
+
+> “I realized I hadn’t spoken to another person face to face in days. I was watching the progress bars instead of the work. I couldn’t remember the last decision I’d made that Harpy hadn’t suggested.”
+
+### Regression check
+
+- **Voice:** more conversational and less formally patterned.
+- **Character:** Theo still owns the discovery; the change does not make him less articulate than the scene requires.
+- **Meaning:** unchanged. The confession still moves from isolation to dependence.
+- **Style:** removes a repeated rhetorical formula without flattening the cadence.
+
+### Score decision
+
+No score increase. This is a local prose improvement; the full manuscript's unevenness remains. Composite stays **9.0/10**.
+
+### Next revision cycle
+
+Complete the remaining line-level pass only where a repeated formula is demonstrably weakening the scene. Do not remove deliberate repetitions such as “the numbers” in Elon's interview or the recurring recipe, seed and scar motifs.
