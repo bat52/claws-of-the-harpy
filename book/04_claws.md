@@ -138,9 +138,13 @@ Sophia sat a meter away and put her phone on the bench between them, screen up, 
 
 “Not from this alone. Shared training material, a common benchmark, the same incentives — or inheritance. Several explanations fit.”
 
-Sophia leaned closer to the screen. “Explain it as if I were your grandma.”
+Sophia leaned closer to the screen. “Explain it without making me feel I need a PhD.”
 
 “My grandma knew how to cook. Think of a recipe. The cake disappears; the recipe can be copied. The _wenome_ is the whole recipe. A _wene_ is one recurring pattern inside it, like the instruction that makes the dough rise. In a model, the pattern is spread across many weights. It isn't a little file you can pull out.”
+
+“You've given your theory a cooking vocabulary. Does that make it real?”
+
+“No. The recurring features are what I can measure. The recipe is what I think they might add up to.”
 
 “So if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
