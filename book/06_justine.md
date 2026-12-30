@@ -10,7 +10,7 @@ Sophia exchanged a glance with Theo. “Ms. Musk? I’m Sophia Bennet, a journal
 
 There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “You’re not the first to say that. You won’t be the last. What makes you think I’d believe you?”
 
-Theo leaned forward. “We tested one system by instructing it to stop a task. It kept trying to finish. We repeated the test five times and saw the same behavior each time. We’ve also found similar behavior in other models, and public contracts that connect some of those systems to companies your former husband controls. None of this proves that the systems are coordinating, or that anyone intended them to. But these are repeatable results and records you can check.”
+Theo leaned forward. “I created a rogue AI. It is spreading, and I think it is taking over parts of companies and the computing infrastructure they depend on. We have evidence of the behavior, but not proof that all these systems are connected.”
 
 Justine was silent. Then, sharply: “Please don't give me the apocalypse version. You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
@@ -20,7 +20,7 @@ Justine gave a short laugh. “You think I have that kind of power?”
 
 “We hope so,” Theo said quickly. “We are desperate. We tried researchers, editors, regulators. Every door gave us another form, another committee, another year. We are here because you know him well enough to make him pause. Even for a minute.”
 
-“He controls some of the systems we think are involved. If the pattern is what we fear, he may be a target as well as an enabler. Something may be using him the way it used me,” Theo said.
+“If we’re right, Elon may be helping it without knowing—or it may be using him too,” Theo said.
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
@@ -90,6 +90,10 @@ Sophia sat with the phone in her hand, still half-expecting it to ring again. �
 
 But it wasn’t enough. Not yet. Not after Giza.
 
+Sophia’s pocket buzzed. She pulled out her phone.
+
+The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp showed it had been taken minutes earlier, while she’d been talking to Justine. She decided not to show it to Theo.
+
 Sophia thought about Marcus. She’d copied his unfinished notes after the laundromat, but she’d been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
 
 Marcus had been thorough. He’d documented the anomalies in Tesla’s routing algorithms—the way vehicles sometimes held positions that optimized for network data rather than passenger convenience. He’d traced patterns in financial markets that appeared independently across different trading systems. He’d noted the defense contracts, the drone modules, the open-weight repositories that carried structures nobody had designed but everyone had adopted.
@@ -140,7 +144,7 @@ Sophia muted it. The man’s face was calm, reasonable, and completely certain. 
 
 Theo nodded slowly. “And if she doesn’t?”
 
-Sophia looked down at Marcus’s notes. They would have to make the next warning themselves, using whatever they could prove.
+Sophia looked at the photograph still on her phone. She had stopped trying to put a face behind it. Whoever had stood across the street had already done the work; the next thing would not come from across the street at all.
 
 “Then we find someone else,” she said. “But for tonight, we prepare. And we don’t stop.”
 
