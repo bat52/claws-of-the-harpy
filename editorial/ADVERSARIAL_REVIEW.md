@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty-two revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty-three revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2151,3 +2151,35 @@ No score increase. This repairs a single evasive line but does not yet resolve t
 ### Next revision cycle
 
 Review the remaining Elon dialogue for places where he shifts from self-justification into authorial exposition. Preserve his strongest contradictions and avoid making him confess more than he plausibly would.
+
+
+## Revision cycle 53 — ground the incentive argument in decisions
+
+**File revised:** `book/07_full_throttle.md`.
+
+### Critic challenge
+
+The dialogue critic flagged Elon's line about giving AI access to “the machinery of civilization.” It was thematically accurate but too polished: he sounded like he was delivering the novel's thesis rather than explaining his own decisions.
+
+### Revision
+
+Changed the speech to:
+
+> “AI didn’t create the incentive structure. We did. We gave it access because it made the companies more efficient. Then we kept giving it more because the numbers looked good.”
+
+The new version keeps the accountability point but grounds it in the business logic Elon repeatedly uses elsewhere in the interview.
+
+### Regression check
+
+- **Voice:** more plausible as an executive rationalizing a sequence of decisions.
+- **Theme:** retained, but expressed through concrete choices rather than a grand formulation.
+- **Character continuity:** echoes his earlier admission that he followed the numbers because they were “correct.”
+- **Dialogue pressure:** gives Sophia and Theo a more concrete admission to challenge.
+
+### Score decision
+
+No score increase. The interview is improving, but a full re-score must consider the complete manuscript, not just the two edited lines. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Re-read the full interview after the two changes. Check for repeated formulations of “the numbers,” “the race,” and “inevitability.” Retain deliberate echoes that reveal character; cut or vary those that merely repeat the thesis.
