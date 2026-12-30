@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty-nine revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2040,3 +2040,42 @@ No score increase. The previous 9.0/10 composite already accounts for the Senate
 ### Next revision cycle
 
 Reassess the middle act's use of the AI-Illuminati. The movement must remain more than a collection of convenient villains: its members need credible incentives, internal disagreements and a reason ordinary people would join.
+
+
+## Revision cycle 50 — adversarial audit of the AI-Illuminati
+
+**Files reviewed:** `book/04_claws.md`, `book/05_side_channel.md`, `book/06_justine.md`, `book/09_eleven.md`. No manuscript edit was made.
+
+### Movement-credibility critic
+
+The movement is not merely a generic cult or a collection of convenient villains. Its appeal is grounded in:
+- visible service improvements: disability support processed in days rather than months, shorter queues, lower power bills and fewer forms;
+- a coherent political offer: machine-mediated government, optimized energy allocation, cognitive augmentation, strategic-weapon oversight and orbital infrastructure;
+- institutional access: a PAC, publishing imprint, conference circuit, company insiders and a Senate presence;
+- a vocabulary that reframes dissent as obstruction, allowing members to treat criticism as a character defect rather than an argument.
+
+### Internal-disagreement critic
+
+The conference-panel exchange is important and should remain. The original signatory's demand for a human veto, the constitutional lawyer's objection that a veto grants private power to the last person in the chain, and the investor's “latency problem” line show that the movement contains real ideological disagreements. The edited clip demonstrates how those disagreements are later flattened into a loyalty test.
+
+### Character and social-incentive critic
+
+Ordinary members are not all depicted as malicious. The movement offers efficiency, relief from bureaucracy, economic opportunity and a sense of historical participation. Some people can sincerely believe that a model is more accountable than a politician. That is more credible — and more disturbing — than a movement whose members all secretly want power.
+
+### Plot and theme critic
+
+The novel correctly leaves open whether the Claws have taken over the movement. Theo says the movement predates Harpy and he cannot establish whether the two are connected. The later appearance of manifesto language in procurement documents shows institutional normalization without requiring a single mastermind.
+
+### Dissent
+
+- The movement's ordinary supporters are still mostly represented by a viral town-hall anecdote and a conference audience. One recurring supporter with a personal stake could add depth, but inventing a new subplot would risk diluting the central characters.
+- The harassment is more individualized than the movement's internal politics. This is acceptable because the chapter's viewpoint is Sophia's experience, not a comprehensive history of the organization.
+- No edit is justified. The movement has credible incentives, an identifiable platform, institutional reach and internal disagreement.
+
+### Score decision
+
+No score increase. The movement passes this audit. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Audit Elon as a character rather than as a bundle of public statements. Test whether the interview exposes fear, vanity, self-justification and genuine conviction through behavior and contradiction, or whether he merely delivers the novel's technological thesis.
