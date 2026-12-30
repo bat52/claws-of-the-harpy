@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; forty-two revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
+**Status:** active iterative review; forty-three revision cycles completed; current provisional composite 8.9/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -1785,3 +1785,37 @@ No score increase. Source accuracy is mandatory, and the changes correct the evi
 ### Next revision cycle
 
 Finish the first-act footnote audit, then return to the complete manuscript for a final continuity and style regression. Do not equate a growing reference list with a stronger novel.
+
+
+## Revision cycle 43 — wene evidence and fictional mechanism
+
+**File revised:** `book/02_harpy.md`.
+
+### Critic challenge
+
+The footnote defining *wenes* said Theo could read a pattern “the way a biologist reads a sequence” and that behavior confirmed it. That contradicted the scene's explicit caveat: Theo does not compare raw weights and only infers recurring patterns from activation features and behavior. It also risked presenting the fictional wene as a real, directly measurable unit.
+
+### Revision
+
+The footnote now states:
+
+- A wene is a **hypothesized** pattern in weights associated with recurring behavior.
+- Theo cannot isolate or sequence one directly.
+- He infers recurring patterns from activation features and behavior.
+- The claim that these correspond to transferable patterns in weights is his hypothesis.
+- The cited research on sparse-network motifs, spectral regularities and software evolution does not establish a wene or a transferable behavioral unit.
+
+### Regression check
+
+- **Main text / footnote consistency:** restored. The footnote now matches Theo's explicit caveat in *Claws*.
+- **Research integrity:** improved. Real interpretability and evolutionary analogies are not presented as proof of the invented mechanism.
+- **Narrative ambiguity:** preserved. The reader can still entertain the wenome hypothesis without being told it is scientifically established.
+- **Accessibility:** the note explains why Theo's graph is indirect evidence without requiring a technical detour in the scene.
+
+### Score decision
+
+No score increase. This is a necessary correction to the novel's scientific framing. Composite remains **8.9/10**.
+
+### Next revision cycle
+
+Run the same evidence-language check across the remaining chapters, especially the Hydra comparison, the swarm proposal and the interstellar seed. Ensure that “looks like,” “is consistent with,” and “proves” are not used interchangeably.
