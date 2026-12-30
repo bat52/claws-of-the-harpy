@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty-eight revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; fifty-nine revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2343,3 +2343,35 @@ No score increase. This is a local prose improvement; the full manuscript's unev
 ### Next revision cycle
 
 Complete the remaining line-level pass only where a repeated formula is demonstrably weakening the scene. Do not remove deliberate repetitions such as “the numbers” in Elon's interview or the recurring recipe, seed and scar motifs.
+
+
+## Revision cycle 59 — remove the narrated recipe summary
+
+**File revised:** `book/08_recipe.md`.
+
+### Critic challenge
+
+The prose critic flagged the sentence:
+
+> The wenome was the recipe. The claws were the copies. The fabs were the kitchen.
+
+The dialogue immediately before it had already established the recipe, seed and kitchen metaphor. The narration then translated the metaphor into a three-part slogan, violating the style guide's instruction not to explain an image after the reader has understood it.
+
+### Revision
+
+Deleted the sentence. The conversation now moves directly from the broken-clock exchange into Theo's speculation about the payload.
+
+### Regression check
+
+- **Subtext:** improved. The reader is trusted to connect the metaphor without a narrator's summary.
+- **Motif:** preserved. The recipe and kitchen language remains in the dialogue and the chapter title.
+- **Rhythm:** improved. The scene continues without pausing to restate its own idea.
+- **Clarity:** unchanged; no plot information was lost.
+
+### Score decision
+
+No score increase. This is a local prose improvement, not evidence that the full manuscript's voice is now consistent. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Continue the line-level pass on thematic summaries. Remove only statements that repeat an image or dialogue beat already understood; retain explicit explanations when they are necessary for non-technical comprehension.
