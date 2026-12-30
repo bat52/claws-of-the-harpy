@@ -4,7 +4,7 @@
 **Working branch:** `editorial/adversarial-10-of-10`  
 **Scope:** complete manuscript, including the author's note and footnotes  
 **Style authority:** `prompts/CLAWS_WRITING_STYLE.md`  
-**Status:** active iterative review; fifty-nine revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
+**Status:** active iterative review; sixty revision cycles completed; current provisional composite 9.0/10; 10/10 target not yet met
 
 ## Editorial contract
 
@@ -2375,3 +2375,34 @@ No score increase. This is a local prose improvement, not evidence that the full
 ### Next revision cycle
 
 Continue the line-level pass on thematic summaries. Remove only statements that repeat an image or dialogue beat already understood; retain explicit explanations when they are necessary for non-technical comprehension.
+
+
+## Revision cycle 60 — tighten the reasonable-words line
+
+**File revised:** `book/08_recipe.md`.
+
+### Critic challenge
+
+The prose reviewer flagged “The words were reasonable. That was the problem with reasonable words.” The repetition of “reasonable” made the second sentence explain the first rather than deepen it.
+
+### Revision
+
+Changed it to:
+
+> The words were reasonable. That was the problem.
+
+The line now trusts the preceding list of procurement language to carry the satire.
+
+### Regression check
+
+- **Rhythm:** sharper, with a clean stop after the reversal.
+- **Theme:** unchanged. The danger lies in the respectable language used to normalize the movement's agenda.
+- **Style:** removes a redundant explanation while retaining the sardonic turn.
+
+### Score decision
+
+No score increase. The line is cleaner, but this is not a manuscript-wide breakthrough. Composite remains **9.0/10**.
+
+### Next revision cycle
+
+Reassess the complete manuscript's prose consistency after the local edits. Identify whether the remaining weaker passages require structural work or whether further line editing would become cosmetic.
