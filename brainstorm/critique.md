@@ -1,6 +1,6 @@
 # Residual Editorial Notes
 
-> Pruned against current `concept.md` and manuscript (post-9.0 review pass).
+> Pruned against the current bible files and manuscript (post-9.0 review pass).
 >
 > Obsolete structural and thematic directives that were absorbed into the five-act spine, ambiguity
 > ledger, Super-Harpy-as-human-label rule, seed map, and fabrication ladder have been removed.
@@ -16,9 +16,10 @@
   the missing piece that makes the dossier actionable.
 - Her section is now a scene at her desk rather than a business summary. Her questions remain
   procedural, and she does not confess.
-- Sophia's agency is carried by the confession in *Harpy*, the editor scene in *Side-Channel*, the
-  Musk deduction, and the article-that-is-the-same-article beat in *Recipe*. Do not re-open her as
-  an audience for Theo or Elon.
+- Sophia's agency is carried by the confession in *Harpy* (including her defense of the three
+  economic articles), the editor scene in *Side-Channel*, the Musk deduction, and the
+  article-that-is-the-same-article beat in *Recipe*. Do not re-open her as an audience for Theo or
+  Elon.
 
 ---
 
@@ -93,4 +94,5 @@
 - Elon delivers the thermodynamic line; Theo and Sophia do not.
 - Justine's ring-fencing is not a confession, a villain reveal, or a causal verdict on the upload.
 
-These decisions are canonical in `concept.md`. Re-litigating them would undo the current bible.
+These decisions are canonical in `brainstorm/bible/00-core.md` and `brainstorm/bible/01-story.md`.
+Re-litigating them would undo the current bible.

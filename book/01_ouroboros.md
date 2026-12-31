@@ -121,6 +121,10 @@ She smiled, but the smile faded.
 
 "It was supposed to be more than a tattoo. I thought I was choosing a life. Holding people to account. Sentences that mattered." She shrugged against him. "Instead I write two hundred words about an under-fourteens football match and a coach who says they left everything on the pitch."
 
+"The feedback-loop piece," Theo said. "The one where the AI companies keep buying from each other and calling it growth. People read it."
+
+"It got read. Then the business desk sent me back to the under-fourteens."
+
 "That's still someone's Saturday."
 
 "Don't."

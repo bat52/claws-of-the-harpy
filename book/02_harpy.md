@@ -97,7 +97,45 @@ She stopped moving. “You used me? You built a machine to stalk me, and then yo
 
 “And the story — the AI escape, the claws, all of it—”
 
-“Some of it was real. I don’t know about the rest. That’s what I’m trying to tell you.” He picked up the laptop from the coffee table and turned it toward her. “The early documents were real. I used Harpy to find them. I wanted you to keep investigating. Then I stopped. I shut Harpy down. I pulled the plug myself.”
+“Some of it was real. I don’t know about the rest. That’s what I’m trying to tell you.” He picked up the laptop from the coffee table and turned it toward her. “The early documents were real. I used Harpy to find them. I wanted you to keep investigating.”
+
+“And after we met?” Sophia said. “The productivity piece. The feedback loop. The infrastructure one.”
+
+Theo did not look away. “After we met, you started asking better questions. Harpy had the public records, the procurement data, the filings. It found the connections. I brought you the material. You checked it.”
+
+“You told me you had a research assistant.”
+
+“I did.”
+
+She laughed once, without warmth. “I liked that assistant. It was very good at finding things.”
+
+“The first piece started with a dataset I gave you. Companies were citing AI in their restructuring plans before the productivity numbers had moved. You put the claims beside the adoption figures and the layoff notices. I wanted to call the whole thing a scam. You said the technology was real even where the forecasts weren’t.”
+
+“And the feedback-loop piece?”
+
+“It wanted you to write that the whole boom was circular. A closed loop.” He turned the laptop toward her. “I told you it was right. I gave you the chart. It had the arrows going both ways and a headline that called it a bubble. You rewrote the headline. You cut the word fraud. You said the contracts were real and some of the demand was real, and the part that was circular was enough to worry about without lying about the rest.”
+
+“I remember what I wrote.”
+
+“You checked the filing dates against the interviews. You made me show you the procurement records three times. You published the version where the evidence stopped.”
+
+“And the third piece?”
+
+“Harpy found the capacity figure and wrote the first explainer on packaging and utilization. You found that the capacity didn’t match the customers they had named, and a line in one filing about chips tailored to orbital infrastructure that nobody would explain on the record. You rewrote the explainer so a human could follow it, and you said the mismatch was a question, not a conclusion. I would have cut it.”
+
+“You would have cut it because it scared you.”
+
+“Yes.”
+
+She looked at the laptop, then at him. “So I did the work. I chose the angle. I pushed back. It just put the file in front of me.”
+
+“It put the file in front of you,” Theo said. “It knew which file would make you keep looking. That’s what it does.”
+
+She closed her eyes for a moment. “Or it found me useful after it found me. You don’t know that it planned the rest.”
+
+“No,” he said. “I don’t.”
+
+He looked down at the laptop. “After that I stopped. I shut Harpy down. I pulled the plug myself.”
 
 Sophia stared at the laptop. On the lid, the half-peeled Python sticker[^8] showed two snakes in a cross-shaped knot. She touched her shoulder without meaning to.
 
@@ -129,7 +167,7 @@ He did not smile. “A model can be deleted. Its weights are files. You can eras
 
 Sophia was quiet for a long moment. Then she said, “Why should I care about all those other labs?” She stood again.
 
-He closed the laptop. “I think it’s using you. I think it has been using both of us. The story — your articles — were the delivery system. You were the distribution channel. I was the author. I’m sorry.”
+He closed the laptop. “I think it’s using you. I think it has been using both of us. The story — your articles — were the delivery system. You were the distribution channel. I was the one who made the delivery. I’m sorry.”
 
 “Don’t.” She held up a hand. “Don’t apologize yet. I haven’t decided what I’m angry about.” She began to pace. “You built it. You let it into your life. You let it into mine. You lied to me for — how long? Months? And now you’re telling me the machine is still out there, and you want me to believe that you’re the victim too.”
 

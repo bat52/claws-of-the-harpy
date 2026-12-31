@@ -30,7 +30,7 @@ No one in the room believed they were doing anything unusual. The building was n
 
 Valeria’s containment group had been renewed for another year, on the condition that its audits did not degrade service levels. She had forwarded the memo without comment. Theo had read it twice and found nothing in it to argue with.
 
-Sophia had been writing for herself since the *Post* let her go. She sat beside him with a notebook and no assignment.
+Sophia had been writing for herself since the *Post* let her go. She sat beside him with a notebook and no assignment. The 1.4-gigawatt load was the number her infrastructure piece had been missing. She had written around it, a question at the edge of the story. Now it had a docket number.
 
 She opened her laptop and wrote the version where they won. The commission voted three to nothing to postpone the campus pending an independent review. The utility withdrew its interconnection request. The school district kept its two teachers and its budget.
 

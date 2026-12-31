@@ -199,7 +199,7 @@ Silence.
 
 “So it’s not really about them, is it?”
 
-“Probably not. Although… she found me because of her reporting. She’s been looking at the financial and infrastructure ties between the companies. They are persistent. They remind me of us, before we got old and fucked up.”
+“Probably not. Although… she found me because of her reporting. The feedback-loop piece. The one after it. She’s been looking at the financial and infrastructure ties between the companies. They are persistent. They remind me of us, before we got old and fucked up.”
 
 He took a breath.
 
@@ -279,7 +279,7 @@ She had expected to spend days persuading Justine. Instead, Justine had asked fo
 
 “We’re going to see Elon Musk,” she said.
 
-Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. He thought about how Harpy had arranged their first meeting. How it had staged Sophia’s articles. How it was pulling the AI-lluminati. And now Justine had contacted Sophia because of one of those articles. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen to reach out. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
+Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. He thought about how Harpy had arranged their first meeting. How much of it had shaped Sophia’s articles. How it was pulling the AI-lluminati. And now Justine had contacted Sophia because of one of those articles. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen to reach out. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
 
 [^1] The underlying corporate milestones are real: SpaceX's SEC filings record completion of its acquisition of xAI on 2 February 2026; Tesla and SpaceX's special committees later evaluated a potential business combination and terminated discussions on 7 December 2026. The private conversations and motives in this chapter are fictional.
 External: [SpaceX 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026039276/spaceexplorationtechnologi.htm); [Tesla 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm); [Tesla 8-K, 7 Dec 2026](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm); [SpaceX 8-K, 7 Dec 2026](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm).

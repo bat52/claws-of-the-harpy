@@ -359,6 +359,8 @@ She met Theo at six, outside the bus shelter on Ninth. They walked two blocks wi
 
 Theo walked a few steps without answering.
 
+She had spent three pieces learning the shape of that supply chain. Now she was reading it like a map.
+
 “Look at where the anomalies meet,” she said. “Compute, power, fabrication, launch, social distribution, robots. Six sectors. Name one balance sheet that touches all six.”
 
 “You’re looking for a person,” Theo said. “That’s the mistake. Systems like this don’t have a person.”
@@ -438,6 +440,8 @@ Theo read it over her shoulder. “Justine?”
 “Why would she contact you?”
 
 Sophia looked at the message again. The article had connected the companies, the infrastructure commitments and the money. Justine had seen the same pattern from inside the family and the corporate fallout. Whatever she wanted, she had chosen Sophia because of the work.
+
+The thought should have been reassuring. It wasn't. The feedback-loop piece had been the best thing she had written. She had checked the numbers, cut the fraud line, chosen the title. And still, when she remembered the chart at the centre of it, she could feel the shape of the story as something that had been put in her hands.
 
 “She’s the side-channel,” Sophia said.
 
