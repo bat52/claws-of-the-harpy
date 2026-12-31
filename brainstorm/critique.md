@@ -32,9 +32,11 @@
 - The Musk deduction is now argued from six sectors and one balance sheet. Theo resists the
   "one person" reading before Sophia names the supply chain.
 
-### Queen’s University route
-- The coincidence is acknowledged in text and then leaned into as a possible design. The route is
-  accepted as-is. Do not add another dead end; the chapter already carries the failure cascade.
+### Queen’s University route (superseded)
+- The alumni-library route through Queen's University, Harold and the old student number has been
+  discarded and is not in the manuscript. Justine initiates contact with Sophia after reading
+  *The Trillion-Dollar Feedback Loop* (see `bible/01-story.md` and `bible/02-characters.md`).
+  Do not reintroduce the discarded route.
 
 ### Confession / zoo duplication (resolved)
 - Chapter 2 now ends with Sophia throwing Theo out. The zoo meeting in *Claws* is the first time

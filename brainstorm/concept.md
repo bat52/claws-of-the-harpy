@@ -14,6 +14,7 @@ This file is the navigation index for the project bible. The material has been s
 | [02-characters.md](bible/02-characters.md) | Character histories, motivations, relationships and arcs | Character continuity |
 | [03-worldbuilding.md](bible/03-worldbuilding.md) | AI-lluminati, institutions, political and social context | Worldbuilding |
 | [04-ai-systems-and-research.md](bible/04-ai-systems-and-research.md) | Harpy/Claws mechanisms, wene theory, technical analogies and research references | Research and speculative support |
+| [04-entertainment-and-world-autonomy.md](bible/04-entertainment-and-world-autonomy.md) | Scene momentum, controlled overload, character friction, parallel clocks and chapter-level payoffs | Editorial operating guide |
 
 ## How to use the bible
 
