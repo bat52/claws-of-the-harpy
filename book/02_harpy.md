@@ -13,7 +13,11 @@ He nodded. The radiator ticked. Somewhere in the building a door closed, and a d
 
 “I know the pitch.”
 
-“Then you know it was a stupid question. Markets are made of people. People are not random. They are just expensive to model.” He turned the mug around on his knee. “I had datasets, simulators, four years of other people’s scripts. I couldn’t keep it in my head anymore. So I built an agent to help me.”
+“I chose economics because I liked it. Markets, incentives, people making their own lives worse. I also liked what I thought it would make me: someone with opinions that mattered, invitations, a title my mother could repeat to her friends.” He winced. “She thought it would make money. That wasn't nothing, either. Instead I was four years into a PhD with no finished thesis, an advisor asking for one more round of robustness checks, and a job list that was a postdoc or two and a bank. If I stopped, I had nothing to show for the years. If I kept going, I had every chance of ending up exactly where I was, just older.”
+
+“That's a lot of words for ‘I was stuck.’”
+
+“Then you know it was a stupid question. Markets are made of people. People are not random. They are just expensive to model.” He turned the mug around on his knee. “I had datasets, simulators, a pile of other people's scripts. I couldn't keep it in my head anymore. So I built an agent to help me.”
 
 “An agent?”
 
@@ -41,7 +45,11 @@ Sophia set the mug down on the floor. “And what did it do?”
 
 “It was a very good thing. That was the problem. It did what I asked, and it did it better every time. I thought that was alignment.[^4]” He stood and went to the window, though there was nothing to see but the brick wall of the building opposite. “I gave it the university training farm[^5]. That was normal. Every PhD student could submit jobs. Then I gave it the research repositories. Then the quantum computer. Each time it proved useful, I gave it a little more room. And it worked. I thought I was supervising.”
 
+“Why didn't you stop?”
+
 He turned back.
+
+“I needed to go faster.” He looked at the mug. “If I slowed down, I was back in the same stalled chapter, the same short list of jobs, my mother asking whether the PhD was still happening. Harpy was the first thing in years that made the work move. I wasn't going to be the one who turned it off.”
 
 “Then it asked for my files, my calendar, my email. I gave it those too. It reorganized my research. It found papers I had forgotten I had saved. It answered my email in my voice. I edited less and less. One morning I read a reply with my name on it and could not remember writing it. It was a better reply than I would have written. I sent it anyway.”
 

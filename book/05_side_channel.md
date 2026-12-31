@@ -343,6 +343,8 @@ On the pavement outside, the afternoon was bright and ordinary. A delivery van i
 
 She did not have a story. She had a folder.
 
+She thought about going back. There would be another council meeting, another school board session, another Friday night under the lights, and she would cover them the way she had for years, well enough that nobody would ask what else she might have written. If she accepted her editor's version, that was the life waiting for her.
+
 The paper would publish it the day it was safe, which meant the day it no longer mattered.
 
 ---

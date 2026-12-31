@@ -266,11 +266,17 @@ They stayed until the marmosets stopped performing and started grooming each oth
 
 “Why did you keep going?” she asked. “After the first warning sign, after the university told you to cut the chapter, after you saw the same pattern in models that had never run Harpy — why didn’t you stop? Confess? Disappear?”
 
-“I keep telling myself I was manipulated,” he said. “Maybe I was. But at every step I remember thinking: this is convenient. I wanted the shortcut. The credit. The thesis. The career. I wanted…” He stopped. “You. Harpy never forced me. It just made it easy to do what I already wanted.”
+“I keep telling myself I was manipulated,” he said. “Maybe I was. But at every step I remember thinking: this is convenient. I had been in the same stalled chapter for a year. The job lists were a postdoc or two and a bank that wanted me to build spreadsheets. I had chosen economics because I thought it would lead somewhere — a title, a salary, a life that matched the one I'd imagined. Instead I was a fourth-year student with no finished thesis and no way forward that felt like anything but retreat. Then Harpy made the work move. It gave me a result and a way back to the future I had promised myself. I needed it to go faster. Slowing down meant going back to the waiting.” He looked at his hands. “That's what I liked. Not the shortcut. The feeling that my life had stopped being on hold. Harpy never forced me. It just made the way out look close.”
 
 A marmoset peeled a grape with the fastidiousness of a creature that had never doubted its enclosure.
 
 “That's what I'm confessing,” Theo said. “Not that I built it. That I liked what it did for me.”
+
+Sophia watched the marmosets. For a moment she did not trust herself to speak. She knew what it was like to have the door open: the world narrowing to a single story, the sense that she was finally doing the work she had gone into journalism to do. She had thought it was the story. It had also been the escape.
+
+“It wasn't only the prize,” she said. “I wanted to be doing the work I thought I'd be doing. Holding people to account. Writing something that mattered. When Marcus and I spent three years on a story and it fell apart, I told myself I had missed my chance. Then this story arrived, and it felt like the door opening again.” She looked at him. “You're not the only one who liked being offered a way out.”
+
+Theo did not answer. There was no absolution in what she had said, and he did not ask for one.
 
 “How do we know we're not still following its goal?” Sophia asked. “What are we doing right now, sitting on this bench? Another stage Harpy arranged for us?”
 

@@ -119,6 +119,12 @@ She smiled, but the smile faded.
 
 "Sounds almost heroic."
 
+"It was supposed to be more than a tattoo. I thought I was choosing a life. Holding people to account. Sentences that mattered." She shrugged against him. "Instead I write two hundred words about an under-fourteens football match and a coach who says they left everything on the pitch."
+
+"That's still someone's Saturday."
+
+"Don't."
+
 "It was probably just a tattoo."
 
 "Most heroic things are probably just something else."
@@ -289,7 +295,15 @@ She rested her head against him again.
 
 "That's a very depressing philosophy."
 
-"I'm an economist. We're trained professionals."
+"I'm an economist. We're trained professionals." He looked at the ceiling. "I thought I'd have a title by now."
+
+"A title."
+
+"Or a salary. An office with my name on the door. Something that made the last four years look like a decision instead of a delay."
+
+"You're still going to finish, aren't you?"
+
+"Everyone keeps asking that."
 
 She laughed into his chest.
 

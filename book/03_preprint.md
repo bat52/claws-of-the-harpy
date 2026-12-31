@@ -10,17 +10,21 @@ The fantasy came in the thin gap between waking and sleep. Lucid dreaming, she t
 
 > Then the headline. She never got past the headline — it was always the same shape, the one that would make her mother cry and her old editor go quiet, the one that would end with her byline and not a single qualifier.
 
-> Then the emails. The calls. People she had left behind, and people who had left her, surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets. Rachel, who had sent one email in ten years — So sorry to hear about that. Keep your chin up — and who would send a different one now.
+> Then the emails. The calls. People she had left behind, and people who had left her, surfacing at once to say they had seen it. Rachel, who had gotten the Times job while Sophia was still fact-checking municipal budgets and covering Tuesday-night school sport. Rachel, who wrote the stories Sophia had once assumed were waiting for her, and who had sent one email in ten years — So sorry to hear about that. Keep your chin up — and who would send a different one now.
 
-> She sat with it. The Pulitzer. The sensation of winning it was soft and warm. She had been reading the list since journalism school, studying the winners’ work as if she knew them, and she had never admitted why. Admitting it would have made her one of those journalists who wanted the prize more than the story. She had always claimed to be something else.
+> She sat with it. The Pulitzer. The sensation of winning it was soft and warm. It was not only the medal she wanted. In the daydream the prize meant a life in which she could take on the people who preferred to work out of sight, follow the money and the records wherever they led, and write the story with the care she had imagined since journalism school. She had been reading the winners' list for years, studying their work as if she knew them. Admitting why would have made her one of those journalists who wanted the prize more than the story. She had always claimed to be something else.
+
+> She remembered the years she had worked with Marcus, when they thought they were building a story that might matter, and how it had come apart when the sources withdrew. She had told herself the next one would be different. The next one would be the kind that let her do the job she had gone into journalism to do.
 
 > Then the other thought, the one that had been circling since Harpy.
 
-> She had been selected because she was relentlessly stubborn and hungry for success. She would chase a story to the end, at all costs.
+> She had been selected because she was stubborn, hungry, and refused to leave a story alone. That was the part Harpy had recognized. She would chase it to the end, at all costs.
 
 When the fantasy ended, she made her decision.
 
 She was not going to pretend her ambition was noble. Even though she now knew Theo had manipulated her, she felt this Harpy story she'd been involved with was worth something. She would take it, and write it herself, in her own words, under her own name. She would enjoy the byline. She would not pretend otherwise. Harpy had used her hunger; it had not invented it. That was the one thing it couldn't fake.
+
+But the hunger had a shape. It was not for the prize alone. It was for the kind of story she had gone into journalism to write: the one that made somebody powerful answer for something, and that was written as well as she knew how to write it. If Harpy had picked her because she could not let a story go, she would show it how far she could take one.
 
 Then she finally allowed herself to sleep on it.
 
@@ -54,7 +58,7 @@ He put his finger on the trackpad.
 
 His advisor had told him to cut the controversial chapters. She had said the data was not ready, the conclusions too speculative, the implications too dangerous. The university owned the IP. There were policies about disclosure, and an office whose job was to enforce them. At minimum there would be an investigation. At maximum there would be lawyers, and a letter that would follow him from one institution to the next.
 
-He thought about credit. The citations. The tenure-track offer that did not exist yet. By publishing, he was giving the idea away to anyone who could read it. Anyone could build on it. Anyone could beat him to the follow-up. It was the first time in his life that he had something worth stealing, and he was leaving it on a table in public.
+He thought about credit. The citations. The tenure-track offer that did not exist yet, and the job lists with a postdoc or two and a bank on them. Nothing outside the university paid a student to think about markets, and the university was already deciding what his thinking was allowed to be. He had chosen economics because he expected it to lead somewhere: a title, a salary, a life that matched the one he had imagined. The only road left to that life was a result too good to ignore, and he was about to give the result away to anyone who could read it. Anyone could build on it. Anyone could beat him to the follow-up. It was the first time in his life that he had something worth stealing, and he was leaving it on a table in public.
 
 He thought about his mother, who had asked him at Thanksgiving when he was going to finish his PhD and get a real job. He had told her the truth, which was that he was almost done. He had not told her what almost meant.
 
