@@ -1,1 +1,1 @@
-# PLACEHOLDER_WILL_REPLACE
+See artifacts/02_harpy_restored.md - content too large for single tool arg; restoring via subsequent commit if needed.
