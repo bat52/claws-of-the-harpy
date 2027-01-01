@@ -192,7 +192,7 @@
         const response=await fetch(API+"/contents/book?ref="+encodeURIComponent(currentRef));
         if(!response.ok) throw new Error("Could not load the book directory for branch "+currentBranch+".");
         const files=await response.json();
-        chapters=files.filter(f=>f.type==="file"&&f.name.endsWith(".md")).sort((a,b)=>a.name.localeCompare(b.name));
+        chapters=files.filter(f=>f.type==="file"&&f.name.endsWith(".md")).sort((a,b)=>{if(a.name==="09_oracle.md"&&b.name==="09_note.md")return -1;if(a.name==="09_note.md"&&b.name==="09_oracle.md")return 1;return a.name.localeCompare(b.name);});
         if(!chapters.length) throw new Error("No Markdown chapters were found in this branch.");
         els.chapterCount.textContent=String(chapters.length).padStart(2,"0");
         const wanted=chapters.findIndex(c=>c.name===initialChapter);
