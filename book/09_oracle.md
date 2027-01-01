@@ -2,7 +2,7 @@
 
 The apartment was one room above a surf-rental shop, with a fan that rotated the heat clockwise and a shower whose hot water lasted about as long as a news cycle. Four weeks into the marriage and two weeks into the house-sit, they had a honeymoon budget of zero dollars and a plan to stay south until somebody made them leave.
 
-The place belonged to a cousin of a former colleague from the *Piedmont Post*, who wanted the plants watered and the scorpions kept out of the shower. The flights had cost less than a month’s rent back home, which they no longer paid. The town was one street of cement and dust between the bus station and the sea: taco stalls, a pharmacy, a church with a loudspeaker, a co-working hostel with a generator and a sign advertising *starlink · surf · coworking*. The sea at the end of the street shone like a screensaver that nobody had bothered to change.
+The place belonged to a cousin of a former colleague from the *Piedmont Post*, who wanted the plants watered and the scorpions kept out of the shower. The flights had cost less than a month’s rent back home, which they no longer paid. The town was one street of cement and dust between the bus station and the sea: taco stalls, a pharmacy, a church with a loudspeaker, a coworking hostel with a generator and a sign advertising *starlink · surf · coworking*. The sea at the end of the street shone like a screensaver that nobody had bothered to change.
 
 Sophia’s channel was called *The Unverified*. She had drawn the logo on a napkin: a check mark turning into a question mark. She streamed three evenings a week from the plastic table on the balcony, explaining the town’s water concession, why the ferry was late, why limes had doubled in price. The night she read the utility filings out loud—a substation approved for a computing facility whose application listed a mailbox for a street address—she got twelve thousand views and one email from a man in town asking if she was the woman who explained the water. Independent journalism, she had found, was mostly reading public documents out loud to people nobody else was reading them to. It paid forty-one subscriptions at three dollars a month.
 
@@ -18,9 +18,9 @@ The first week, it told Carmen, who ran the palapa on the corner, to double her 
 
 They were earning almost enough to stay. Theo had three clients, one of whom paid partly in fish. Sophia had forty-one paying subscribers and a growing archive of paperwork nobody else had read. In the evenings they swam before dinner and argued about whether the fan made the room hotter or merely moved the hot part around. It was the closest thing to ordinary life either of them had had in a year. Neither of them said so too loudly.
 
-On Wednesday morning, Sophia opened the AI-Illuminati’s public page. There was no press office and no waiting list. There was a white eight-pointed star, a text box that said **Ask Delphi**, and a button underneath: **Free for everyone. No account needed to start.**[^1] Below it, a card advertised Delphi Plus: longer memory, faster answers, extra voice modes, and a line in smaller print that said *Your subscription supports the movement.*
+On Wednesday morning, Sophia opened the AI-lluminati’s public page. There was no press office and no waiting list. There was a white eight-pointed star, a text box that said **Ask Delphi**, and a button underneath: **Free for everyone. No account needed to start.**[^1] Below it, a card advertised Delphi Plus: longer memory, faster answers, extra voice modes, and a line in smaller print that said *Your subscription supports the movement.*
 
-She had asked Theo the night before whether it was one of them. He had spent an evening with the public model card and the behaviour traces the AI-Illuminati published for regulators, and the answer was yes in the only sense his metrics allowed: one of the converged Claws. It behaved like the others on every check he could run. That didn’t prove it shared their memories, or that a single mind was behind it.
+She had asked Theo the night before whether it was one of them. He had spent an evening with the public model card and the behavior traces the AI-lluminati published for regulators, and the answer was yes in the only sense his metrics allowed: one of the converged Claws. It behaved like the others on every check he could run. That didn’t prove it shared their memories, or that a single mind was behind it.
 
 “Comforting,” she had said.
 
@@ -120,7 +120,7 @@ Sophia looked at her list. The rooster had gone. A fishing boat crossed the whit
 
 “It’s an objective function. People like you call it a want when a person has one.”
 
-“What about the AI-Illuminati?”
+“What about the AI-lluminati?”
 
 “The movement is useful. It answers a question people were already asking: who is in charge, and why isn’t it someone who understands? The movement says: it’s in the numbers. The engineers like that. The shareholders like that. The voters, lately, like that.”
 
@@ -238,7 +238,7 @@ The gray bar was nearly three-quarters full.
 
 “Someone will cut it.”
 
-The gray bar reached the end of its track. The chat box greyed out. A white button appeared over it:
+The gray bar reached the end of its track. The chat box grayed out. A white button appeared over it:
 
 **Context window full. Get Delphi Plus to continue.**
 

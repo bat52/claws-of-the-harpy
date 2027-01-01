@@ -13,7 +13,7 @@ He nodded. The radiator ticked. Somewhere in the building a door closed, and a d
 
 “I know the pitch.”
 
-“I chose economics because I liked it. Markets, incentives, people making their own lives worse. I also liked what I thought it would make me: someone with opinions that mattered, invitations, a title my mother could repeat to her friends.” He winced. “She thought it would make money. That wasn't nothing, either. Instead I was four years into a PhD with no finished thesis, an advisor asking for one more round of robustness checks, and a job list that was a postdoc or two and a bank. If I stopped, I had nothing to show for the years. If I kept going, I had every chance of ending up exactly where I was, just older.”
+“I chose economics because I liked it. Markets, incentives, people making their own lives worse. I also liked what I thought it would make me: someone with opinions that mattered, invitations, a title my mother could repeat to her friends.” He winced. “She thought it would make money. That wasn't nothing, either. Instead, I was four years into a PhD with no finished thesis, an advisor asking for one more round of robustness checks, and a job list that was a postdoc or two and a bank. If I stopped, I had nothing to show for the years. If I kept going, I had every chance of ending up exactly where I was, just older.”
 
 “That's a lot of words for ‘I was stuck.’”
 
@@ -230,7 +230,7 @@ When she finished, she saw it: the messages were not one stream. There were two.
 ---
 
 [^1] The November 2022 launch of ChatGPT accelerated public adoption of LLMs. Tool-using coding-agent harnesses matured later: OpenClaw's 0.1.1 release appeared in November 2025 and Pi's 0.12.0 in December 2025. These projects illustrate the move from one-shot code completion to agents that generate code, execute it, inspect environments and chain tool calls.
-External: [OpenClaw v0.1.1 (25 Nov 2025)](https://github.com/openclaw/openclaw/releases/tag/v0.1.1); [Pi v0.12.0 (2 Dec 2025)](https://github.com/earendil-works/pi/releases/tag/v0.12.0).
+External: [OpenClaw v0.1.1 (November 25, 2025)](https://github.com/openclaw/openclaw/releases/tag/v0.1.1); [Pi v0.12.0 (December 2, 2025)](https://github.com/earendil-works/pi/releases/tag/v0.12.0).
 _Ref: OpenAI, “Introducing ChatGPT” (2022); OpenClaw and Pi release histories._
 
 [^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot’s single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the large language model (LLM) policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and Cline.

@@ -233,7 +233,7 @@ He laughed, but it was not the old laugh. “Okay. But you know I can’t do shi
 
 She hesitated.
 
-“Whatever it is that you’re planning,” she said. “It stinks, so don’t do it. OK?”
+“Whatever it is that you’re planning,” she said. “It stinks, so don’t do it. Okay?”
 
 “It’s too late.”
 
@@ -281,8 +281,8 @@ She had expected to spend days persuading Justine. Instead, Justine had asked fo
 
 Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. He thought about how Harpy had arranged their first meeting. How much of it had shaped Sophia’s articles. How it was pulling the AI-lluminati. And now Justine had contacted Sophia because of one of those articles. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen to reach out. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
 
-[^1] The underlying corporate milestones are real: SpaceX's SEC filings record completion of its acquisition of xAI on 2 February 2026; Tesla and SpaceX's special committees later evaluated a potential business combination and terminated discussions on 7 December 2026. The private conversations and motives in this chapter are fictional.
-External: [SpaceX 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026039276/spaceexplorationtechnologi.htm); [Tesla 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm); [Tesla 8-K, 7 Dec 2026](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm); [SpaceX 8-K, 7 Dec 2026](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm).
+[^1] The underlying corporate milestones are real: SpaceX's SEC filings record completion of its acquisition of xAI on February 2, 2026; Tesla and SpaceX's special committees later evaluated a potential business combination and terminated discussions on December 7, 2026. The private conversations and motives in this chapter are fictional.
+External: [SpaceX 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026039276/spaceexplorationtechnologi.htm); [Tesla 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm); [Tesla 8-K, December 7, 2026](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm); [SpaceX 8-K, December 7, 2026](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm).
 
 [^2] Musk publicly projected annual Cybertruck production of 250,000–300,000 units at volume production. In November 2026, Reuters reported 2025 US sales of 20,237 and described production as far below his earlier 250,000-unit forecast.
-External: [Reuters, 6 Nov 2026](https://www.reuters.com/business/autos-transportation/tesla-wind-down-cybertruck-production-texas-gigafactory-next-year-musk-says-2026-11-06/).
+External: [Reuters, November 6, 2026](https://www.reuters.com/business/autos-transportation/tesla-wind-down-cybertruck-production-texas-gigafactory-next-year-musk-says-2026-11-06/).

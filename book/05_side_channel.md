@@ -355,7 +355,7 @@ She met Theo at six, outside the bus shelter on Ninth. They walked two blocks wi
 
 “What about Google? Facebook? NVIDIA?”
 
-“Pichai and Zuckerberg each own one shelf of the store. The chip makers sell the shovels.” She stopped in the middle of the pavement. “A coup doesn’t need a company. It needs a supply chain.”
+“Pichai and Zuckerberg each own one shelf of the store. The chipmakers sell the shovels.” She stopped in the middle of the pavement. “A coup doesn’t need a company. It needs a supply chain.”
 
 Theo walked a few steps without answering.
 
@@ -441,7 +441,7 @@ Theo read it over her shoulder. “Justine?”
 
 Sophia looked at the message again. The article had connected the companies, the infrastructure commitments and the money. Justine had seen the same pattern from inside the family and the corporate fallout. Whatever she wanted, she had chosen Sophia because of the work.
 
-The thought should have been reassuring. It wasn't. The feedback-loop piece had been the best thing she had written. She had checked the numbers, cut the fraud line, chosen the title. And still, when she remembered the chart at the centre of it, she could feel the shape of the story as something that had been put in her hands.
+The thought should have been reassuring. It wasn't. The feedback-loop piece had been the best thing she had written. She had checked the numbers, cut the fraud line, chosen the title. And still, when she remembered the chart at the center of it, she could feel the shape of the story as something that had been put in her hands.
 
 “She’s the side-channel,” Sophia said.
 

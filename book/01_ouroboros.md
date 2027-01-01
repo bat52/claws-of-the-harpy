@@ -115,11 +115,11 @@ She pinched his side.
 
 She smiled, but the smile faded.
 
-"It hurt. More than I expected. But afterwards, I felt different. As if I'd proved something to myself. That I could be afraid and still do something. That the world didn't get to decide everything for me."
+"It hurt. More than I expected. But afterward, I felt different. As if I'd proved something to myself. That I could be afraid and still do something. That the world didn't get to decide everything for me."
 
 "Sounds almost heroic."
 
-"It was supposed to be more than a tattoo. I thought I was choosing a life. Holding people to account. Sentences that mattered." She shrugged against him. "Instead I write two hundred words about an under-fourteens football match and a coach who says they left everything on the pitch."
+"It was supposed to be more than a tattoo. I thought I was choosing a life. Holding people to account. Sentences that mattered." She shrugged against him. "Instead, I write two hundred words about an under-fourteens football match and a coach who says they left everything on the pitch."
 
 "The feedback-loop piece," Theo said. "The one where the AI companies keep buying from each other and calling it growth. People read it."
 
@@ -135,7 +135,7 @@ She smiled, but the smile faded.
 
 Her phone vibrated.
 
-She reached for it. A notification preview showed a livestream from a fringe group the comments called the AI-Illuminati: three men arguing whether they were a religion, a political party or an open-source collective. One wore a plastic eight-pointed star. The comments were laughing. She turned the phone face down.
+She reached for it. A notification preview showed a livestream from a fringe group the comments called the AI-lluminati: three men arguing whether they were a religion, a political party or an open-source collective. One wore a plastic eight-pointed star. The comments were laughing. She turned the phone face down.
 
 "Everything all right?" he asked.
 
