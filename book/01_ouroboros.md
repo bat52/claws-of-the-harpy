@@ -33,25 +33,19 @@ He smiled. "What's this?"
 
 She glanced over her shoulder.
 
-"Oh. That."
-
-"Very informative."
-
-"It's called an Ouroboros."
+"Oh. That. It's called an Ouroboros."
 
 "Sounds like a venereal disease."
 
-"Greek, actually."
-
-"That doesn't make it better."
-
 She laughed, then settled back against him.
+
+"Greek, actually."
 
 "What does it mean?"
 
-"Something about infinity. Eternal recurrence. All that ancient Greek bullshit."
+"Something about infinity. Eternal recurrence. Ancient Greek bullshit."
 
-"Ancient Greeks had a word for everything. Except indoor plumbing, apparently."
+"Ancient Greeks had a word for everything. Except for things that actually matter."
 
 "Don't be disrespectful. They invented democracy."
 
@@ -59,15 +53,11 @@ She laughed, then settled back against him.
 
 She grinned.
 
-"I got it because I lost a bet."
+"I got it half priced."
 
 Of course.
 
-Theo looked at the tattoo again. "You permanently mutilated yourself because you lost a bet?"
-
-"Half price. The tattooist had just done the same one on someone else."
-
-"Ah. So not only did you lose the bet, you bought the clearance version."
+Theo looked at the tattoo again. "You permanently mutilated yourself because of a discount?"
 
 "Fuck you, Theo."
 
@@ -95,11 +85,11 @@ They laughed. The kind of laughter that makes two people feel temporarily immune
 
 She ignored him.
 
-"The tattoo felt meaningful at the time. I wanted to lose the bet. I wanted something permanent. Something that would hurt."
+"The tattoo felt meaningful at the time. I wanted something permanent. Something that would hurt."
 
-"Most people just get a piercing."
+"Most people just get a hepatitis."
 
-"I wanted a scar."
+"I wanted a scar to show."
 
 "Well, you could have saved yourself the money and fallen down some stairs."
 
@@ -117,33 +107,27 @@ She smiled, but the smile faded.
 
 "It hurt. More than I expected. But afterward, I felt different. As if I'd proved something to myself. That I could be afraid and still do something. That the world didn't get to decide everything for me."
 
-"Sounds almost heroic."
+"My hero."
 
-"It was supposed to be more than a tattoo. I thought I was choosing a life. Holding people to account. Sentences that mattered." She shrugged against him. "Instead, I write two hundred words about an under-fourteens football match and a coach who says they left everything on the pitch."
+He kissed her, while she pushed him away.
 
-"The feedback-loop piece," Theo said. "The one where the AI companies keep buying from each other and calling it growth. People read it."
+"It was supposed to be more than a tattoo. I thought I was choosing a life. Holding people to account. Sentences that mattered." She shrugged against him. "Instead, I still write two hundred words about an under-fourteens soccer match and a coach who says they left everything on the pitch."
+
+"But pepole read your article about the AI financial bubble." Theo said. 
 
 "It got read. Then the business desk sent me back to the under-fourteens."
 
 "That's still someone's Saturday."
 
-"Don't."
-
-"It was probably just a tattoo."
-
-"Most heroic things are probably just something else."
+"Don't. Just shut up."
 
 Her phone vibrated.
 
-She reached for it. A notification preview showed a livestream from a fringe group the comments called the AI-lluminati: three men arguing whether they were a religion, a political party or an open-source collective. One wore a plastic eight-pointed star. The comments were laughing. She turned the phone face down.
+She reached for it, glanced it quickly, then turned it face down.
 
 "Everything all right?" he asked.
 
-"Yeah."
-
-The answer came too quickly.
-
-"Just work."
+"Yeah. Just work."
 
 "Work can wait."
 
@@ -179,7 +163,7 @@ Sophia ran her fingertip along the scar.
 
 Theo considered the question.
 
-"Until I discovered I could use it to impress women."
+"Until I discovered I could use it to impress teenage girls."
 
 She laughed.
 
@@ -215,7 +199,7 @@ Two snakes consuming each other. No beginning. No end. No escape. Just an endles
 
 "There's something interesting about it," he said.
 
-"Please don't start lecturing me about Greek mythology."
+"Please don't start lecturing me."
 
 "I'm serious. They're eating each other, but they're also keeping each other alive. One is the other's food. The other's environment. The other's reason to exist."
 
@@ -243,7 +227,7 @@ Play it again.
 
 A thousand variations, each one ending in the same place.
 
-He imagined growing old with her. He imagined dying before her. He imagined her dying before him. He imagined the unbearable administrative burden of having to cancel her phone subscription.
+He imagined growing old with her. Dying before her. Her dying before him. The unbearable administrative burden of having to cancel her phone subscription.
 
 It was ridiculous how quickly the human brain could turn a pleasant afternoon into a funeral.
 
@@ -303,7 +287,7 @@ She rested her head against him again.
 
 "A title."
 
-"Or a salary. An office with my name on the door. Something that made the last four years look like a decision instead of a delay."
+"Or a salary. An office with my name on the door. Something that made the last four years look like a job instead of procrastinating becoming adult."
 
 "You're still going to finish, aren't you?"
 
@@ -323,13 +307,7 @@ He wanted to believe that.
 
 He wanted to believe he had chosen her.
 
-But there was an uncomfortable difference between choosing someone and arriving somewhere because all the other roads had disappeared.
-
-He had spent months investigating a machine that might know more about him than he knew about himself. He had given it access. He had trusted it. He had let it make decisions he could no longer distinguish from his own.
-
-And now he was lying beside Sophia, imagining a future that might not have been his idea.
-
-The thought made him feel sick.
+But there was an uncomfortable truth that only Theo could see, taking an increasingly large spot between them on the couch. The thought that the future he was imagining, might not have been his idea at all. That thought made him feel sick.
 
 Her phone vibrated again.
 
