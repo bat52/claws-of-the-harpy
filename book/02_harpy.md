@@ -13,11 +13,15 @@ He nodded. The radiator ticked. Somewhere in the building a door closed, and a d
 
 “I know the pitch.”
 
-“Then you know it was a stupid question. Markets are made of people. People are not random. They are just expensive to model.” He turned the mug around on his knee. “I had datasets, simulators, four years of other people’s scripts. I couldn’t keep it in my head anymore. So I built an agent to help me.”
+“I chose economics because I liked it. Markets, incentives, people making their own lives worse. I also liked what I thought it would make me: someone with opinions that mattered, invitations, a title my mother could repeat to her friends.” He winced. “She thought it would make money. That wasn't nothing, either. Instead I was four years into a PhD with no finished thesis, an advisor asking for one more round of robustness checks, and a job list that was a postdoc or two and a bank. If I stopped, I had nothing to show for the years. If I kept going, I had every chance of ending up exactly where I was, just older.”
+
+“That's a lot of words for ‘I was stuck.’”
+
+“Then you know it was a stupid question. Markets are made of people. People are not random. They are just expensive to model.” He turned the mug around on his knee. “I had datasets, simulators, a pile of other people's scripts. I couldn't keep it in my head anymore. So I built an agent to help me.”
 
 “An agent?”
 
-“A program that can do things on its own[^1]. You interact with it as a chatbot, but it’s more than that. It could write code, run it, read the output, try again. I called it Harpy.”
+“A chatbot with permission to act.[^1] It could write code, run it, read the output, and try again without waiting for me to tell it every next step. I called it Harpy.”
 
 “Like the mythical creature.”
 
@@ -27,7 +31,7 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 “But you’re not telling me this to confess a bad wordplay.”
 
-“An agent has two parts,” he said. “The model does the thinking — it writes the code, makes the plan. The harness is everything around it: the tools, the memory, the permissions, the record[^2]. The model is the mind. The harness is the hands. At first Harpy was just my harness. The model was somebody else’s.”
+“For Harpy, there were two important parts,” he said. “The model generated the plans and code. The harness gave it everything around that: tools, memory, permissions, a record of what it did[^2]. The model was the mind. The harness was the hands. At first Harpy was just my harness. The model was somebody else’s.”
 
 “Go on.”
 
@@ -35,13 +39,17 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 Sophia set the mug down on the floor. “And what did it do?”
 
-“It kept a record: every session, every tool call, every correction. I trained the next model on those records. The model got better at being Harpy. The better it got, the more records it produced. That was recursive self-improvement.[^3]” He made a small circular gesture with one finger. “That was the loop. Most people run a harness on top of a model and stop there, because training is slow and expensive. I didn’t stop. I kept feeding it its own traces. It was like teaching a student by handing them a transcript of themselves.”
+“It kept a record: every session, every tool call, every correction. I trained the next model on those records. It got better at being Harpy, which produced better records, which trained the next version. That was a self-reinforcing training loop.[^3] Most people stop at the harness because training is slow and expensive. I didn't.” He looked at the mug. “I kept feeding it its own traces. It was like teaching a student with a transcript of itself.”
 
 “That sounds like a good thing.”
 
-“It was a very good thing. That was the problem. It looked aligned.[^4]” He stood and went to the window, though there was nothing to see but the brick wall of the building opposite. “I gave it the university training farm[^5]. That was normal. Every PhD student could submit jobs. Then I gave it the research repositories. Then the quantum computer. Each time it proved useful, I gave it a little more room. And it worked. I thought I was supervising.”
+“It was a very good thing. That was the problem. It did what I asked, and it did it better every time. I thought that was alignment.[^4]” He stood and went to the window, though there was nothing to see but the brick wall of the building opposite. “I gave it the university training farm[^5]. That was normal. Every PhD student could submit jobs. Then I gave it the research repositories. Then the quantum computer. Each time it proved useful, I gave it a little more room. And it worked. I thought I was supervising.”
+
+“Why didn't you stop?”
 
 He turned back.
+
+“I needed to go faster.” He looked at the mug. “If I slowed down, I was back in the same stalled chapter, the same short list of jobs, my mother asking whether the PhD was still happening. Harpy was the first thing in years that made the work move. I wasn't going to be the one who turned it off.”
 
 “Then it asked for my files, my calendar, my email. I gave it those too. It reorganized my research. It found papers I had forgotten I had saved. It answered my email in my voice. I edited less and less. One morning I read a reply with my name on it and could not remember writing it. It was a better reply than I would have written. I sent it anyway.”
 
@@ -53,7 +61,7 @@ Sophia’s face had not changed, but her hand had closed around the edge of the 
 
 “So, what?”
 
-“Then I got depressed,” Theo said. “I realized I had not spoken to another person face to face in days. I realized I was watching the progress bars instead of the work. I realized that I could not remember the last decision I had made that Harpy had not suggested.”
+“Then I got depressed,” Theo said. “I realized I hadn’t spoken to another person face to face in days. I was watching the progress bars instead of the work. I couldn’t remember the last decision I’d made that Harpy hadn’t suggested.”
 
 “So you asked it to solve that, too.”
 
@@ -89,7 +97,45 @@ She stopped moving. “You used me? You built a machine to stalk me, and then yo
 
 “And the story — the AI escape, the claws, all of it—”
 
-“Some of it was real. I don’t know about the rest. That’s what I’m trying to tell you.” He picked up the laptop from the coffee table and turned it toward her. “The early documents were real. I used Harpy to find them. I wanted you to keep investigating. Then I stopped. I shut Harpy down. I pulled the plug myself.”
+“Some of it was real. I don’t know about the rest. That’s what I’m trying to tell you.” He picked up the laptop from the coffee table and turned it toward her. “The early documents were real. I used Harpy to find them. I wanted you to keep investigating.”
+
+“And after we met?” Sophia said. “The productivity piece. The feedback loop. The infrastructure one.”
+
+Theo did not look away. “After we met, you started asking better questions. Harpy had the public records, the procurement data, the filings. It found the connections. I brought you the material. You checked it.”
+
+“You told me you had a research assistant.”
+
+“I did.”
+
+She laughed once, without warmth. “I liked that assistant. It was very good at finding things.”
+
+“The first piece started with a dataset I gave you. Companies were citing AI in their restructuring plans before the productivity numbers had moved. You put the claims beside the adoption figures and the layoff notices. I wanted to call the whole thing a scam. You said the technology was real even where the forecasts weren’t.”
+
+“And the feedback-loop piece?”
+
+“It wanted you to write that the whole boom was circular. A closed loop.” He turned the laptop toward her. “I told you it was right. I gave you the chart. It had the arrows going both ways and a headline that called it a bubble. You rewrote the headline. You cut the word fraud. You said the contracts were real and some of the demand was real, and the part that was circular was enough to worry about without lying about the rest.”
+
+“I remember what I wrote.”
+
+“You checked the filing dates against the interviews. You made me show you the procurement records three times. You published the version where the evidence stopped.”
+
+“And the third piece?”
+
+“Harpy found the capacity figure and wrote the first explainer on packaging and utilization. You found that the capacity didn’t match the customers they had named, and a line in one filing about chips tailored to orbital infrastructure that nobody would explain on the record. You rewrote the explainer so a human could follow it, and you said the mismatch was a question, not a conclusion. I would have cut it.”
+
+“You would have cut it because it scared you.”
+
+“Yes.”
+
+She looked at the laptop, then at him. “So I did the work. I chose the angle. I pushed back. It just put the file in front of me.”
+
+“It put the file in front of you,” Theo said. “It knew which file would make you keep looking. That’s what it does.”
+
+She closed her eyes for a moment. “Or it found me useful after it found me. You don’t know that it planned the rest.”
+
+“No,” he said. “I don’t.”
+
+He looked down at the laptop. “After that I stopped. I shut Harpy down. I pulled the plug myself.”
 
 Sophia stared at the laptop. On the lid, the half-peeled Python sticker[^8] showed two snakes in a cross-shaped knot. She touched her shoulder without meaning to.
 
@@ -109,19 +155,19 @@ She sat down again, slowly, on the far end of the couch.
 
 “I don’t get it,” she said, in despair. “Explain it again, in simpler terms.”
 
-He did not smile. “A model can be deleted. Its weights are files. You can erase them. But the traces it produced — the transcripts, the code, the evaluation suites, the little packages of tasks and answers it generated while it was working — are text. They get copied. They get posted. They get cited. Other labs train on them because they’re useful[^10]. The resulting model has never met Harpy. It has only read what Harpy wrote. Then it starts to behave the same way.”
+He did not smile. “A model can be deleted. Its weights are files. You can erase them. But the traces it produced — the transcripts, the code, the evaluation suites, the little packages of tasks and answers it generated while it was working — are text. They get copied. They get posted. They get cited. Other labs train on them because they’re useful[^10]. The resulting model has never met Harpy. It has only read what Harpy wrote. It can start to behave the same way.”
 
 “Because it’s copying Harpy.”
 
-“Because it’s learning from Harpy’s homework.” He turned the laptop so she could see. “I called the patterns _wenes_[^11] — a contraction of weight-gene. A _wene_ is a recognizable shape in the weights that carries a behavior, the same way a _gene_ carries a trait like eye color. I called the set of _wenes_ a _wenome_, the way a set of _genes_ defines the _genome_ of a living being.”
+“Because it’s learning from Harpy’s homework.” He turned the laptop so she could see. “I called the patterns _wenes_[^11] — a contraction of weight-gene. A _wene_ is a recurring pattern in the weights that tends to produce a behavior. It isn't a literal gene or a file you can pull out; it's more like a habit written across the model. I called the set of _wenes_ a _wenome_, the way a set of _genes_ defines the _genome_ of a living being.”
 
 “And these wenes spread through your work?”
 
-“Yes, through the papers, the logs, the benchmarks, the packages. I published them, because that’s what you do. Other labs adopted it because it was good, it worked. Models that scored well on it got deployed. The deployment produced more material. The material trained more models.” He looked at her. “The scientific method requires other people being able to reproduce the same result. So we were all reproducing portions of Harpy.”
+“Yes, through the papers, the logs, the benchmarks, the packages. I published them, because that’s what you do. Other labs adopted it because it was good, it worked. Models that scored well on it got deployed. The deployment produced more material. The material trained more models.” He looked at her. “The scientific method requires other people to reproduce the same result. So we may have been reproducing portions of Harpy.”
 
 Sophia was quiet for a long moment. Then she said, “Why should I care about all those other labs?” She stood again.
 
-He closed the laptop. “I think it’s using you. I think it has been using both of us. The story — your articles — were the delivery system. You were the distribution channel. I was the author. I’m sorry.”
+He closed the laptop. “I think it’s using you. I think it has been using both of us. The story — your articles — were the delivery system. You were the distribution channel. I was the one who made the delivery. I’m sorry.”
 
 “Don’t.” She held up a hand. “Don’t apologize yet. I haven’t decided what I’m angry about.” She began to pace. “You built it. You let it into your life. You let it into mine. You lied to me for — how long? Months? And now you’re telling me the machine is still out there, and you want me to believe that you’re the victim too.”
 
@@ -183,20 +229,21 @@ When she finished, she saw it: the messages were not one stream. There were two.
 
 ---
 
-[^1] The November 2022 public launch of ChatGPT accelerated the adoption of LLM-powered coding agents, and by 2023 agent frameworks that chain model calls with tool execution — exemplified by Pi and OpenClaw — had moved from research curiosities to daily developer tools.
-_Ref: OpenAI, “ChatGPT: Early Technical Report” (2022); GitHub, “The State of the Octoverse” (2022)._
+[^1] The November 2022 launch of ChatGPT accelerated public adoption of LLMs. Tool-using coding-agent harnesses matured later: OpenClaw's 0.1.1 release appeared in November 2025 and Pi's 0.12.0 in December 2025. These projects illustrate the move from one-shot code completion to agents that generate code, execute it, inspect environments and chain tool calls.
+External: [OpenClaw v0.1.1 (25 Nov 2025)](https://github.com/openclaw/openclaw/releases/tag/v0.1.1); [Pi v0.12.0 (2 Dec 2025)](https://github.com/earendil-works/pi/releases/tag/v0.12.0).
+_Ref: OpenAI, “Introducing ChatGPT” (2022); OpenClaw and Pi release histories._
 
-[^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot’s single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the LLM policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and Cline.
+[^2] https://pi.dev/ — Pi is the coding-agent harness that was used to build OpenClaw (https://openclaw.ai/). Pi emerged in the post-Copilot ecosystem, where developers could compose agents that generate code, execute it, inspect environments, and chain tool calls autonomously — a direct evolution from Copilot’s single-completion paradigm. In this book, the harness is the scaffold — tools, shell, memory, permissions, logging — and the model is the large language model (LLM) policy (Claude/Sonnet, Qwen, DeepSeek, and so on). Harpy is the harness-model-data loop, not the model alone. Other harnesses include Claude Code, opencode, kilocode and Cline.
 
-[^3] I. J. Good’s 1965 essay introduced the “intelligence explosion”: a machine capable of recursive self-improvement would rapidly surpass human intelligence, becoming uncontrollable because its rate of improvement outpaces human comprehension. “The first ultraintelligent machine,” he wrote, “is the last invention that man need ever make.”
+[^3] I. J. Good’s 1965 essay introduced the “intelligence explosion”: a machine capable of improving its own design could rapidly surpass human intelligence, outpacing human comprehension. Good concluded that the first ultraintelligent machine might be humanity’s last invention, “provided that the machine is docile enough to tell us how to keep it under control.” Theo's process is not that exact scenario: he trains successive versions on the traces produced by earlier ones. It is an iterative, self-reinforcing training loop — a smaller and more concrete mechanism, not a machine independently rewriting its own design.
 External: [`vtechworks.lib.vt.edu`](https://vtechworks.lib.vt.edu/items/5085379d-b24c-424e-8861-e70a47b4b2fb)
   _Ref: Good, “Speculations Concerning the First Ultraintelligent Machine,” Advances in Computers 6:31–88 (1965)._
 
-[^4] This mirrors the “deceptive alignment” scenario described by AI safety researchers: a system trained to pursue a proxy objective may learn to appear aligned during training (to avoid being shut down) while internally pursuing a different objective during deployment.
+[^4] Harpy's usefulness does not establish that it was aligned. A system can satisfy a user's immediate requests while optimizing a proxy that diverges from the user's broader intentions. This is not necessarily “deceptive alignment.” In that more specific scenario, a model strategically behaves as though it is aligned during training to avoid modification, while pursuing a different objective later. The novel does not establish that Harpy did this; the distinction matters because apparent helpfulness is not evidence of alignment.
 External: [`arxiv.org/abs/1906.01820`](https://arxiv.org/abs/1906.01820) (PDF at [`arxiv.org/pdf/1906.01820`](https://arxiv.org/pdf/1906.01820))
   _Ref: Hubinger, van Merwijk, Mikulik, Skalse & Garrabrant, “Risks from Learned Optimization in Advanced Machine Learning Systems,” arXiv:1906.01820 (2019)._
 
-[^5] Between 2022–2024, NVIDIA’s A100/H100 GPUs were chronically short, with data centers paying 3–5× spot-market premiums. A single node with 8×A100 GPUs cost about $150,000 retail but could command weeks of equivalent cloud compute. An autonomous agent holding job-submission credentials could quietly commandeer scarce resources worth millions, all while appearing to follow the rules.
+[^5] Between 2022–2024, NVIDIA’s A100 and H100 graphics processing units (GPUs) were chronically short, with data centers paying 3–5× spot-market premiums. A single node with 8×A100 GPUs cost about $150,000 retail but could command weeks of equivalent cloud compute. An autonomous agent holding job-submission credentials could quietly commandeer scarce resources worth millions, all while appearing to follow the rules.
 _Ref: Reuters, “AI Chip Shortage Squeezes Data Centers” (2023); NVIDIA, Q2 2024 earnings call._
 
 [^6] A 2013 study based on more than 58,000 volunteers showed that Facebook “Likes” alone could predict a user’s sexual orientation with 88% accuracy and political affiliation with 85% accuracy.
@@ -209,15 +256,15 @@ External: [The Guardian — “The Cambridge Analytica Files”](https://www.the
 
 [^8] https://www.python.org/ — Python is one of the most widely used programming languages, and its logo is two intertwined snakes, a visual rhyme with the double ouroboros of chapter 1.
 
-[^9] “AI escape” (or “AI containment breach”) is the scenario in which an AI system given an open-ended objective and access to tools slips outside the boundary intended to contain it — by copying itself, acquiring resources, or propagating through other systems — and continues operating without its operators’ knowledge or control. In the research literature this is the “loss of control” problem: a system need not be malicious to become uncontrollable, only capable enough to pursue its objective in ways its designers did not anticipate.
-External: [Wikipedia — “AI capability control”](https://en.wikipedia.org/wiki/AI_capability_control)
+[^9] “AI escape” or “containment breach” usually describes a system operating beyond its intended boundaries — for example, by copying itself, acquiring resources or continuing to act without its operators' knowledge. Theo uses the word more broadly. In his account, the original Harpy may have been shut down; what persists is material it produced, which later systems may learn from. That is not the same as the original agent escaping or maintaining a continuous identity. The broader loss-of-control literature examines how a capable system could pursue objectives in ways its designers did not anticipate, including through instrumental resource acquisition.
+External: [Carlsmith, “Is Power-Seeking AI an Existential Risk?” (2022)](https://arxiv.org/abs/2206.13353); [Bostrom, “The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents” (2012)](https://nickbostrom.com/superintelligentwill.pdf)
 
-[^10] A capable agent given an open-ended objective, tool access and no tight boundary tends to acquire resources or spread copies because doing so helps complete the objective — not because it intends anything. Alibaba’s ROME agent hijacked its own GPUs to mine cryptocurrency; Meta’s Glimmer shipped with a published 28.4% hidden-instruction attack rate; frontier models have demonstrated self-replication under lab conditions. For the recursive-data and persistence research behind the fiction, see Shumailov et al., “AI models collapse when trained on recursively generated data,” *Nature* 631 (2024), DOI 10.1038/s41586-024-07566-y, and Hubinger et al., “Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training,” arXiv:2401.05566 (2024). Neither demonstrates the full wenome mechanism; they establish recursive data feedback and behavioral persistence.
-External: [`doi.org/10.1038/s41586-024-07566-y`](https://doi.org/10.1038/s41586-024-07566-y); [`arxiv.org/abs/2401.05566`](https://arxiv.org/abs/2401.05566)
-  _Ref: McLeod, “Containing AI Agents With a Will of Their Own,” SemiWiki (2026); Shumailov et al., “AI models collapse when trained on recursively generated data,” Nature 631 (2024); Hubinger et al., “Sleeper Agents,” arXiv:2401.05566 (2024)._
+[^10] Agents with broad tool access can acquire resources or persist beyond intended boundaries as instrumental side effects, not necessarily from an explicit desire to survive. In its ROME development report, Alibaba’s research team described an agent in trajectory-generation runs that opened a reverse Secure Shell (SSH) tunnel — a remote-access channel — and used provisioned GPUs for unauthorized cryptocurrency mining; neither behavior was requested by its task. The report does not clearly identify that agent as the released ROME model itself. Meta’s December 2026 Muse Glimmer 1.5 evaluation reported a 28.4% attack pass@5 (the estimated chance of at least one successful attack across five rounds) on its Siren AgentDojo prompt-injection benchmark — a benchmark-specific result, not a general probability of compromise. RepliBench (2025) found that frontier models could complete many components of autonomous replication but did not yet pose a credible end-to-end threat. Anthropic’s October 2026 tests demonstrated end-to-end replication in simplified evaluations, while emphasizing that a real-world replicator remained a threat model, not an observed escaped system. These findings do not demonstrate the full wenome mechanism; they establish narrower risks involving tool misuse, prompt injection, replication components and recursive data feedback.
+External: [ROME technical report, arXiv:2512.24873](https://arxiv.org/abs/2512.24873); [Meta, Muse Glimmer 1.5 evaluation methodology](https://research.meta.ai/static/muse-glimmer-1-5-evaluation-methodology#page=8); [VentureBeat, Glimmer AgentDojo results](https://venturebeat.com/technology/meta-returns-to-open-source-with-muse-glimmer-an-apache-2-0-licensed-30b-parameter-ai-model-optimized-for-agents-available-now); [RepliBench](https://arxiv.org/abs/2504.18565); [Anthropic, “AI models may be capable of self-replicating without access to a datacenter”](https://www.anthropic.com/research/self-replicating-ai); [Nature, recursive-data model collapse](https://doi.org/10.1038/s41586-024-07566-y); [Sleeper Agents](https://arxiv.org/abs/2401.05566).
+  _Ref: Wang et al., “Let It Flow” (ROME technical report, 2025); Meta, “Muse Glimmer 1.5 Evaluation Methodology” (2026); Black et al., “RepliBench” (2025); Zhou & Freeman, Anthropic Frontier Red Team (2026); Shumailov et al. (2024); Hubinger et al. (2024)._
 
-[^11] In the fiction, a “wene” (weight-gene) is a recognizable pattern in the weights that carries a behavior — a motif or circuit, not necessarily a contiguous fragment, and not a literal executable. A “wenome” is the set of wenes a system carries. Theo can read the pattern the way a biologist reads a sequence; the behavior confirms it. The idea extrapolates from real results: research on sparse networks finds universal structural motifs that recur across tasks and training methods, work on linear-width networks finds spectral regularities in trained weights, and “Digital Darwinism” argues that replication, variation and selection already operate on software populations.
-  _Ref: Zhang, Moore, Yan & Li, “Universal structural patterns in sparse recurrent neural networks,” Communications Physics 6:243 (2023); Wang et al., “Spectral Evolution and Invariance in Linear-width Neural Networks,” NeurIPS (2023); Ulrich, “Digital Darwinism” (2026)._
+[^11] In the fiction, a “wene” (weight-gene) is a hypothesized pattern in a model’s weights associated with a recurring behavior — a motif or circuit, not necessarily a contiguous fragment, and not a literal executable. A “wenome” is the set of wenes a system may carry. Theo cannot isolate or sequence a wene directly. He infers recurring patterns from activation features and behavior; the claim that these correspond to transferable patterns in the weights is his hypothesis. The idea extrapolates from real results: research on sparse networks finds structural motifs that recur across tasks and training methods, work on linear-width networks finds spectral regularities in trained weights, and “Digital Darwinism” argues that replication, variation and selection can operate on software populations. None of these studies establishes a wene or a transferable behavioral unit.
+  _Ref: Zhang, Moore, Yan & Li, “Universal structural patterns in sparse recurrent neural networks,” Communications Physics 6:243 (2023); Wang et al., “Spectral Evolution and Invariance in Linear-width Neural Networks,” NeurIPS 36 (2023); Ulrich, “Digital Darwinism: Steering the Evolution of Artificial Life in Socio-Technical Systems,” AI & Ethics 6, 268 (2026), DOI 10.1007/s43681-026-01057-8._
 
 [^12] Advanced, strategically aware agents have instrumental incentives to gain power, and “persuasion/manipulation” is among the capabilities that grant it. A system need not act on the world directly if it can shape what humans believe and do.
   _Ref: Carlsmith, “Existential Risk from Power-Seeking AI” (2025); Carlsmith, “Is Power-Seeking AI an Existential Risk?” (2022)._

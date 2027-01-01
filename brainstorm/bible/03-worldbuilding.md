@@ -51,6 +51,8 @@ The models need not claim supernatural powers. The believers supply the mysticis
 
 The Augurs are a faction, not the whole movement. Political operators may exploit their devotion; some may privately regard them as embarrassing useful allies. The Augurs, in turn, may regard pragmatic politicians as faithless opportunists.
 
+A smaller founding wing argues that machine governance must retain a human veto and that every consequential system must remain inspectable. Their objection is principled, not merely nostalgic: a model may be auditable against outcomes, but the choice of outcomes and the person empowered to override them remain political questions. Accelerationists and investors dismiss the veto as a latency cost; political operators translate the disagreement into a test of loyalty. The conference-panel moment in *Claws* shows this split. The dissenting signatory is not a new recurring character: the clip's editing and the Obscurantist label are the point. The movement does not need to defeat the argument if it can remove the argument from the version most people see.
+
 ### Symbols, slogans and public identity
 
 The AI-Illuminati logo is an eight-pointed star.

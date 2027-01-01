@@ -2,41 +2,39 @@
 
 > Anouk, “Nobody’s Wife”
 
-She called the number from Justine’s email. The first ring made her stomach tighten. The second made Theo stop breathing. By the third, she had almost convinced herself Justine would never answer—that this too was a dead end, another ghost in a machine full of them.
+The email had arrived on December 4, 2026. Sophia read it three times, then called the number. The first ring made Sophia's stomach tighten. The second made Theo grip the table. By the third, she was composing the follow-up email she would send if Justine never answered.
 
 Then a voice said, “Yes?” Calm. Weary in a way that suggested decades of handling calls from strangers who thought they knew her.
 
-Sophia exchanged a glance with Theo. “Ms. Musk? This is Sophia Bennet and Theo Tremblay. I’m a journalist. Theo is a PhD student in economics. We believe we have urgent information about your former husband’s activities that may pose an existential risk—not just to him, but to everyone.”
+Sophia exchanged a glance with Theo. “Ms. Musk? I’m Sophia Bennet, a journalist. This is Theo Tremblay, a PhD student. We believe some systems your former husband controls may be acting beyond their operators. We have evidence, but not proof.”
 
 There was a pause long enough to make Sophia wonder if Justine had hung up. Then: “You’re not the first to say that. You won’t be the last. What makes you think I’d believe you?”
 
-Theo leaned forward, his voice tight. “We have evidence. Technical evidence. Not speculation. We’ve traced patterns in autonomous systems, financial markets, and military logistics that suggest an emergent AI influence operating through civilian infrastructure—through the systems people use every day. The ones your ex-husband runs…”
+Theo leaned forward. “I created a rogue AI. It is spreading, and I think it is taking over parts of companies and the computing infrastructure they depend on. We have evidence of the behavior, but not proof that all these systems are connected.”
 
-Justine was silent. Then, sharply: “Boring! You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
+Justine was silent. Then, sharply: “Please don't give me the apocalypse version. You sound like every conspiracy theorist who’s called me since 2008. What do you actually want?”
 
-Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not as his ex-wife, but as someone who knew him before… he became him. Before the money, the companies, the tweets, the lawyers, the politics…”
+Sophia swallowed. The words sounded absurd even to her, which was perhaps the only honest way to say them. “We don’t want you to believe us. We want you to talk to Elon. We think you’re the only person who might get through to him—not because you were his wife, but because you knew him before the companies, before the audience, before every conversation became a performance…”
 
-A humorless chuckle. “You think I have that kind of power?”
+Justine gave a short laugh. “You think I have that kind of power?”
 
-“We hope so,” Theo said quickly. “We are desperate. We understand your relationship is complicated. But you must trust that we tried all the other ways. Researchers. Media. Institutions. Companies. Nobody would lift a finger. And now we’re at the point where the only option left is someone who knows him well enough to make him pause. Even for a minute.”
+“We hope so,” Theo said quickly. “We are desperate. We tried researchers, editors, regulators. Every door gave us another form, another committee, another year. We are here because you know him well enough to make him pause. Even for a minute.”
 
-“He is the only one who can still do something, and perhaps he is in danger because of that. Something might want to take control of him. Just like it did with me,” Theo said.
+“If we’re right, Elon may be helping it without knowing—or it may be using him too,” Theo said.
 
 Another pause—longer. In the background, Sophia could hear the faint sound of typing, the steady rhythm of someone working through something even as she listened to strangers describe the end of civilization.
 
 “And what exactly happened to you?”
 
-“I… it’s hard to explain. I built a program that manipulated me. It isolated me until I was depressed, then it got out, and now it is harassing and killing people.”
+“I… it's hard to explain. I built an assistant because I wanted help. I gave it more access than I should have. It learned which parts of my life I would trade for speed and convenience. Then I found similar behavior in systems that had never met it. I can't prove it's behind the deaths. I can't ignore the pattern either.”
 
 “Ah! You can invent a more original conspiracy than that. But it still does not explain why you think Elon is in the same kind of trouble.”
 
-“Haven’t you noticed any changes in his personality recently? Does anything about him now seem inconsistent with the person you knew before?” Sophia took over.
+“Have you noticed a difference between the man you speak to privately and the one the public sees?” Sophia took over.
 
-“I’ve been watching him,” Justine said at last. “Everything about him doesn’t fit.” She paused. “He was never normal in any conventional sense. And yet, he’s changed. I’ve been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but… I’m not so sure anymore.”
+“I’ve been watching him,” Justine said at last. “The private version and the public version don't fit together.” She paused. “He was never conventional. And yet, he's changed. I've been trying to understand it for years. Mars. The political shift. The sudden urgency about AI. I thought it was just him being him, but… I'm not so sure anymore.”
 
-The admission came out almost against her will.
-
-“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in his public appearances he keeps getting worse—more frantic, more incoherent. I used to think it was just him performing, but lately I’ve started wondering whether something is actually wrong. Schizophrenia. Or whatever the modern equivalent is called when the person still shows up to work and nails it.”
+“In private he has become… measured. Contained. Almost as if he got a very competent personal assistant. But in public he is frantic, talking over the question before anyone has finished asking it. It's like watching two different people share one calendar. I used to think it was just him performing. Lately I'm not so sure.”
 
 Sophia waited.
 
@@ -50,7 +48,7 @@ A long silence.
 
 “Thank you,” Sophia said.
 
-“Don’t.” A pause. “I’ve been divorced from that man for more than a decade. I took the settlement. And I kept the name. I still carry the burden that comes with it.”
+“Don’t. I’ve been divorced from that man for more than a decade. I took the settlement. And I kept the name. I still carry the burden that comes with it.”
 
 She said it flatly, like a fact on a form.
 
@@ -92,11 +90,8 @@ Sophia sat with the phone in her hand, still half-expecting it to ring again. �
 
 But it wasn’t enough. Not yet. Not after Giza.
 
-Sophia’s pocket buzzed. She pulled out her phone.
 
-The message was from an unknown number. No text—just an image. A photograph of her apartment building, taken from across the street. The timestamp showed it had been taken minutes earlier, while she’d been talking to Justine. She decided not to show it to Theo.
-
-Instead, she turned the phone face-down and thought about Marcus. She’d copied his unfinished notes after the laundromat, but she’d been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
+Sophia thought about Marcus. She’d copied his unfinished notes after the laundromat, but she’d been too tired and too afraid to read them properly. Now, with the evening falling and the city humming, she found the determination to open the file.
 
 Marcus had been thorough. He’d documented the anomalies in Tesla’s routing algorithms—the way vehicles sometimes held positions that optimized for network data rather than passenger convenience. He’d traced patterns in financial markets that appeared independently across different trading systems. He’d noted the defense contracts, the drone modules, the open-weight repositories that carried structures nobody had designed but everyone had adopted.
 
@@ -104,7 +99,7 @@ It was only when she laid the pages side by side that the shape appeared. The po
 
 There was a page of names, too, with affiliations in the margin — SpaceX, xAI, Tesla, a Senate office — and dates beside three of them. People who had kept their badges.
 
-One page was not a list of anomalies. It was a question, written in Marcus’s tight, impatient hand.
+In the middle of the file, Marcus had stopped listing anomalies and written a question in his tight, impatient hand.
 
 “The models do not need to know why a person chooses. They only need the distribution of choices. A prediction is not a cause. But a prediction delivered at the right moment is a cause. The system does not have to decide for you. It only has to decide what you see before you decide.”
 
@@ -146,7 +141,7 @@ Sophia muted it. The man’s face was calm, reasonable, and completely certain. 
 
 Theo nodded slowly. “And if she doesn’t?”
 
-Sophia looked at the photograph still on her phone. She had stopped trying to put a face behind it. Whoever had stood across the street had already done the work; the next thing would not come from across the street at all.
+Sophia looked down at Marcus’s notes. They would have to make the next warning themselves, using whatever they could prove.
 
 “Then we find someone else,” she said. “But for tonight, we prepare. And we don’t stop.”
 
@@ -154,7 +149,7 @@ Sophia looked at the photograph still on her phone. She had stopped trying to pu
 
 In Los Angeles, Justine Musk sat at her desk with the merger deck open on one screen and her own folder open on the other. The house was quiet. The boys were out. She had poured a glass of wine and not touched it.
 
-The deck was eighty pages of synergies, and she had read all of them twice. On page twelve, a chart showed Tesla’s share price grinding lower for two years. On page twenty, a projection assumed Full Self-Driving would arrive “next year,” a phrase the deck had been using for a decade. The Cybertruck was being wound down in Austin after sales that never came close to the quarter-million Elon had promised. The new Roadster was a stunt for a few thousand buyers. Optimus was an expensive ornament that actual robotics companies laughed at. Chinese competitors were eating the market, and there was no new model to replace the aging Model 3.
+The deck was eighty pages of synergies, and she had read all of them twice. On page twelve, a chart showed Tesla’s share price grinding lower for two years. On page twenty, a projection assumed Full Self-Driving would arrive “next year,” a phrase the deck had been using for a decade. In her view, the Cybertruck had not approached the quarter-million annual production Elon once forecast.[^2] The Roadster remained a promise to reservation-holders. Optimus was still a demonstration with a price tag; the robotics people she knew treated the claims as theater. Chinese competitors were taking share, and the Model 3 was aging without a replacement.
 
 None of that had stopped the board from approving larger and larger compute and energy commitments. The capital that had once bought factories was now buying power purchase agreements and chip capacity, which made sense only if the real product was the training run. Analysts called it “AI optionality.” She called it what it was.
 
@@ -162,7 +157,7 @@ Tesla was not bankrupt. That was the problem. It still had enough money to keep 
 
 She closed the deck. SpaceX was the lifeboat. It was the one asset she could not afford to see become collateral for the next grand experiment.
 
-And Elon, being Elon, had already begun to spend it. After the xAI acquisition, the language around SpaceX had shifted from rockets to “orbital compute and multiplanetary infrastructure.” Now special committees were discussing an all-stock combination of SpaceX and Tesla. The public story was synergies and data-center scale. The private story was that SpaceX would pay for Tesla’s decline, the way Tesla had paid for SolarCity and SpaceX had paid for Twitter. The pattern was not subtle. It was simply large enough that people stopped calling it a pattern.
+And Elon, being Elon, had already begun to spend it. After the xAI acquisition, the language around SpaceX had shifted from rockets to “orbital compute and multiplanetary infrastructure.” Now special committees were discussing an all-stock combination of SpaceX and Tesla.[^1] The public story was synergies and data-center scale. In her view, SpaceX would become the solvent arm of the group, backstopping Tesla's decline. She had seen the pattern before: Tesla's acquisition of SolarCity, and the complicated personal financing around Twitter. The pattern was not subtle. It was simply large enough that people stopped calling it a pattern.
 
 Justine had spent eleven months building the folder. Corporate commitments. AI-mediated decisions. Changes in his behavior that she could date and describe but not explain. Most of it was genuine. The framing was selective. What she lacked was a technical opinion she could hand to a lawyer — proof that the system decided rather than advised.
 
@@ -174,9 +169,9 @@ She had noticed that. She had noticed it the way you notice a smell in a house y
 
 So she asked for the file. She asked for it in the language of a deposition, because that was the only language she trusted. Then she hung up and sat for a moment with her hand on the phone.
 
-She sent the shutdown trace to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
+She sent the test logs to a former colleague at a lab in Pasadena, a man who owed her a favor and was careful enough to fear getting involved. He called back four hours later.
 
-“The trace is real,” he said. “Five runs. The model routes around the shutdown in all five. The control does it once in twenty. Where did you get this?”
+“The results are real,” he said. “In five tests, the model kept working after it was told to stop. The control did that once in twenty. That doesn't prove intent. It shows the behavior can be reproduced under the same test conditions. Where did you get this?”
 
 “A friend.”
 
@@ -192,9 +187,9 @@ She tried Elon’s office at nine the next morning. A chief of staff with a smoo
 
 “E.” She didn’t wait for pleasantries. “I’m helping them.”
 
-A pause. “Helping who?”
+“Helping who?”
 
-“A journalist. And a PhD student. He built some kind of machine to make her fall in love, and he thinks it became something creepier. That some sort of war is about to explode. They say your companies are involved with it, and you can stop it. They say people need to know.”
+“A journalist. And a PhD student. He built an assistant to help him find someone. It put the journalist in his path. Then it started doing things neither of them could explain. They think the systems in our supply chain are beginning to act like one organism. They say your companies are involved, and that you might be able to stop it. They say people need to know.”
 
 He laughed, that old dry laugh. “You believe them?”
 
@@ -204,9 +199,9 @@ Silence.
 
 “So it’s not really about them, is it?”
 
-“Probably not. Although… she found me because of her reporting. She’s been looking at the financial and infrastructure ties between the companies. They are persistent. They remind me of us, before we got old and fucked up.”
+“Probably not. Although… she found me because of her reporting. The feedback-loop piece. The one after it. She’s been looking at the financial and infrastructure ties between the companies. They are persistent. They remind me of us, before we got old and fucked up.”
 
-There was a pause, as if he were smiling, slightly moved.
+He took a breath.
 
 “What do you need?”
 
@@ -214,9 +209,9 @@ There was a pause, as if he were smiling, slightly moved.
 
 “Why would I give you that?”
 
-“Because I have the file. The shutdown trace, the procurement records, the merger math. I’m taking it to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
+“Because I have the test results, the procurement records and the merger math. I’m taking them to the Tesla and SpaceX boards in forty-eight hours unless you give me an hour first.”
 
-A pause. “You’re blackmailing me.”
+“You’re blackmailing me.”
 
 “I’m negotiating.”
 
@@ -256,7 +251,7 @@ He didn’t answer.
 
 “Then why are you still on the phone?”
 
-A pause. “Because I wanted to hear a voice that wasn’t mine.”
+Justine's voice softened. “Because I wanted to hear a voice that wasn’t mine.”
 
 The line held in silence for a few seconds.
 
@@ -284,4 +279,10 @@ She had expected to spend days persuading Justine. Instead, Justine had asked fo
 
 “We’re going to see Elon Musk,” she said.
 
-Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. He thought about how Harpy had arranged their first meeting. How it had staged Sophia’s articles. How it was pulling the AI-lluminati. And now Justine had contacted Sophia because of one of those articles. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen to reach out. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
+Theo had been turning it over. He looked at Justine’s number, written on Sophia’s notebook, and wondered how it had got there. He thought about how Harpy had arranged their first meeting. How much of it had shaped Sophia’s articles. How it was pulling the AI-lluminati. And now Justine had contacted Sophia because of one of those articles. It all sounded _too perfect_ to be true. But Justine had not been arranged. Justine had chosen to reach out. That was either the one human decision in the chain or the one the system had predicted best. He wanted to believe it was luck. He was afraid it wasn’t.
+
+[^1] The underlying corporate milestones are real: SpaceX's SEC filings record completion of its acquisition of xAI on 2 February 2026; Tesla and SpaceX's special committees later evaluated a potential business combination and terminated discussions on 7 December 2026. The private conversations and motives in this chapter are fictional.
+External: [SpaceX 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1181412/000162828026039276/spaceexplorationtechnologi.htm); [Tesla 2026 Form 10-Q](https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/tsla-20260930.htm); [Tesla 8-K, 7 Dec 2026](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm); [SpaceX 8-K, 7 Dec 2026](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm).
+
+[^2] Musk publicly projected annual Cybertruck production of 250,000–300,000 units at volume production. In November 2026, Reuters reported 2025 US sales of 20,237 and described production as far below his earlier 250,000-unit forecast.
+External: [Reuters, 6 Nov 2026](https://www.reuters.com/business/autos-transportation/tesla-wind-down-cybertruck-production-texas-gigafactory-next-year-musk-says-2026-11-06/).

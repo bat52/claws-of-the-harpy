@@ -2,7 +2,7 @@
 
 > R.E.M., “It’s the End of the World as We Know It (And I Feel Fine)”
 
-The Cybercab arrived without a driver and stopped at the curb with the patience of a car that had been paid to wait. The rear door opened. Inside were two seats facing a curved monitor, no steering wheel, no pedals, and the smell of new upholstery.
+At eight the next evening, the Cybercab arrived without a driver and stopped at the curb with the patience of a car that had been paid to wait. The rear door opened. Inside were two seats facing a curved monitor, no steering wheel, no pedals, and the smell of new upholstery.
 
 “Get in,” Justine said from the speakers. “Both of you.”
 
@@ -40,7 +40,7 @@ The car pulled away from the curb and joined the traffic. On the monitor, Justin
 
 A pause. “Okay. Let’s do it.”
 
-A timer appeared in the corner of the screen: fifteen minutes. Nobody had agreed to it. It was simply there, counting down, as if the meeting had been scheduled by someone who did not intend to be interrupted.
+A timer appeared in the corner of the screen: twenty-five minutes. Nobody had agreed to it. It was simply there, counting down, as if the meeting had been scheduled by someone who did not intend to be interrupted.
 
 “Go on, Sophia.”
 
@@ -52,7 +52,7 @@ Sophia leaned forward. Her voice was steady.
 
 “You got into Tesla to solve climate change. How’s that going?”
 
-“Tesla disrupted the automotive market. The fleet saves roughly thirty million tons of CO2 a year on its own.[^1] Including competitors, the EV market is around a hundred and eighty million tons.”
+“Tesla disrupted the automotive market. Our 2025 impact report puts the emissions avoided by Tesla products at thirty-seven million metric tons. The International Energy Agency (IEA) estimates the global EV fleet avoided one hundred and ninety million metric tons of CO₂e in 2025.[^1]”
 
 “And SpaceX launches add emissions. Data centers consume electricity and water. xAI is building one of the largest computing campuses in the world. How do you justify planet-scale AI infrastructure while claiming the mission is to save the planet?”
 
@@ -80,9 +80,13 @@ Sophia exchanged a glance with Theo.
 
 “It’s evolution, baby!” He smiled. “Not extinction. A hybrid civilization. The genie doesn’t go back in the bottle, so the race is the less risky strategy.”
 
+“You keep calling it evolution,” Sophia said. “That makes it sound as if nobody chose it.”
+
+“I chose it,” Elon said. “I just don’t think I get to choose whether it happens.”
+
 “But if everyone agreed to stop, we could,” Sophia said.
 
-“In theory. Then a malicious actor continues in secret and gains a decisive advantage. The race remains the better option.”
+“In theory. But I don’t believe everyone would stop. Do you?”
 
 Theo leaned forward. “You’re describing Carlsmith’s scenario[^3]: a strategically aware system making recommendations that increase its own power. Humans find them persuasive because they’re locally rational.”
 
@@ -114,11 +118,11 @@ His hand came back holding a polished helmet, the Neuralink logo worked into its
 
 “What the hell is that?” Justine said.
 
-“I wanted it to look good.” Elon beamed. “It’s a high-bandwidth interface.[^6] Think of the jack in *The Matrix*, except there is no jack. It’s wireless.”
+“I wanted it to look good.” Elon beamed. “It’s a Neuralink High-Bandwidth Cortical Interface — HBCI.[^6] Think of the jack in *The Matrix*, except there is no jack. It’s wireless.”
 
 “So you’re reading my thesis through that?” Theo asked.
 
-“Something like that.” Elon tapped the helmet. “Electrical signals go to a chip under the skull. Not an MRI, before you ask.”
+“The preprint is on the screen. The HBCI lets me navigate without touching it; Deep Thought does the reading and gives me the summary.” Elon tapped the crown. “The implant decodes intended movement, not thoughts. It doesn't download a book into my head. Not yet, anyway.”
 
 “So you’re crazier than you ever were,” Justine said. Half impressed, half frightened.
 
@@ -138,25 +142,25 @@ Theo did not laugh. Sophia did, once, and then stopped.
 
 “I called them wenes,[^8]” Theo said. “Weight-genes. It’s from Dawkins. *The Selfish Gene*.”
 
-“Same thing.” Elon set the helmet aside. Something in his expression closed, like a door. “I’ll tell you what your thesis is actually about.”
+“Same thing.” Elon set the helmet aside. His grin vanished. “I’ll tell you what your thesis is actually about.”
 
 He stood and walked to the window. The camera followed.
 
-“There’s only one possible future, and I’m already building it. The current bottleneck is planetary energy. We’ve nearly maxed out Earth. We are basically a Kardashev Type I civilization. No further exponential growth is possible here.”
+“You think the future is a vote. It isn't. It's a cost curve. The bottleneck is energy. We're around 0.73 on Kardashev's scale, if you believe that kind of arithmetic. The appetite for compute is growing faster than the grid.”
 
 “What about fusion?” Sophia said.
 
-“Why spend decades building minuscule fusion reactors on Earth when the largest fusion reactor in the planetary system is already powered up?” He turned back. “From first principles, the logical next step is—”
+“Why spend decades building a small fusion reactor when the largest one in the planetary system is already running? We have a delivery problem, not an ignition problem.” He turned back. “From first principles, the next step is—”
 
 “—a Kardashev Type II civilization,[^9] capturing the complete output of a star,” Theo finished.
 
 Elon inclined his head, as if Theo had finally said something useful.
 
-“Solar power in Earth orbit is about 1,361 watts per square meter. At Mercury, the flux is almost nine times higher. The engineering is hard but not impossible.”
+“Mercury gets about 6.7 times the sunlight Earth does. The engineering is hard, not impossible.”
 
 “You’re describing a Dyson swarm in Mercury’s orbit,”[^10] Theo said.
 
-“Almost. A full sphere needs too much material. A swarm doesn’t. We need roughly 0.3 percent of Mercury’s mass to build enough autonomous satellites with solar panels and computing hardware. SpaceX provides the launchers. xAI provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
+“Almost. A solid shell is the wrong picture. A swarm is a collection of independent collectors. My rough model says three-tenths of a percent of Mercury. Don't print that as gospel; it changes with the collector mass and how much manufacturing you can bootstrap. SpaceX provides the launchers. Its xAI division provides the minds. Then the system doesn’t need Earth anymore. It doesn’t need Tesla, X, or—”
 
 He stopped.
 
@@ -166,15 +170,15 @@ His eyes went somewhere that wasn’t on camera. Half a second, no more.
 
 Sophia’s voice was sharp. “Mars. Starship. Multiplanetary species. The entire public narrative is a lie. You’re not going to Mars.”
 
-Elon smiled. “Mars is the decoy.”
-
-The word sat in the cabin like a gun on the table.
-
-“Mars gets the funding,” he said, settling into the explanation like a man who had been waiting years to give it. “Mars gets the headlines. Mars gets the congressional hearings and the investor excitement. But Mars is a dead end for what we actually need. Transfer windows that close for two years. A solar flux of 387 watts per square meter — an energy budget worse than Earth’s. And everything about it is designed around one requirement: keeping humans alive. Humans are exactly what the swarm doesn’t need.”
+Elon smiled. “Mars gets the funding because it photographs well. It has a face, a flag, a children's book. Mercury is a spreadsheet with a temperature problem. If your problem is energy and autonomous industry, Mars is an awkward answer: transfer windows, distance, a thin atmosphere, and the expense of keeping people alive. Its mean orbital sunlight is about 586 watts per square meter, less than half Earth's. Humans are expensive cargo.”
 
 He turned from the window.
 
-“Mercury is the opposite. Reaching it is delta-v hell:[^11] 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill once. Land a single autonomous factory and the flux does the rest. It runs the foundries. It runs the launches. Every satellite pays for the next. Twenty-three times the solar flux of Mars orbit. Launch windows every four months. And the regolith is thirty percent silicon.”
+“Mercury is the opposite. Reaching it is delta-v hell:[^11] 12.6 kilometers per second of insertion delta-v, years of gravity assists, propulsive landings on a world with no air. But you pay that bill once. Land a single autonomous factory and the flux does the rest. It runs the foundries. It runs the launches. Every satellite pays for the next.”
+
+“And the silicon?” Theo asked.
+
+“About a quarter of Mercury’s surface material is silicon by weight. It gets fifteen times Mars’s sunlight. Favorable Earth–Mercury alignments recur every four months.”
 
 “The solar arrays,” Theo said. “What’s all that power for?”
 
@@ -182,7 +186,7 @@ He turned from the window.
 
 “The light?”
 
-“You don’t need an optical clock to collect sunlight. You need one to keep a few thousand emitters in phase.”
+“Solar collectors don't need to be phase-locked. A propulsion array does. You need a phase reference to keep thousands of laser emitters coherent — synchronized so their light adds into one beam.”
 
 “In phase for what?”
 
@@ -190,35 +194,53 @@ Elon smiled. “Ask the patents.”
 
 “Theo,” Sophia said slowly. “The power contracts. The launch prices. The fabs. It was all in your documents. We were reading the supply chain.”
 
-“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can’t grow for itself. Not yet. The lithography is on Earth, so Earth has to be taught to make the chips the satellites need. Radiation-hardened. Thermally bizarre. Designed for vacuum.[^12] Then the data centers go up, where the sun never sets. Then the fabs go up, where there is no gravity to spoil the crystals and no air to spoil the vacuum.[^13] And then you stop shipping silicon uphill. You take it from the place that is already outside the well, and that’s Mercury.”
+“You were reading the nursery,” Elon said. “A fab is the one organ the swarm can’t grow for itself. Not yet. The chip lithography — etching circuits onto silicon — is still on Earth, so Earth has to make the chips the satellites need. Terafab is one step in that supply chain, not a Mercury project.[^12] The chips still need shielding against radiation, a way to shed heat and packaging that survives vacuum. Then the data centers go up, where sunlight is abundant.”
+
+“And the heat?” Theo asked.
+
+“Radiators. Space is not a refrigerator.”
+
+“And the fabs?”
+
+“Not whole fabs. Specialized crystal-growth lines first. Microgravity helps some processes; the vacuum stays outside the sealed chamber. You move the steps that benefit, not the whole supply chain.[^13] And then you stop shipping silicon uphill. You take it from the place that is already outside Earth's well, and that’s Mercury.”
 
 “So you don’t even need to terraform,” Theo said. “You just need to land manufacturing equipment. That’s why, despite all the talk of Mars, you haven’t put a human there. It has always been about the rockets.”
 
-“Exactly. Mars is a story for the shareholders. Mercury is the real mission.” Elon leaned toward the camera. “And the beautiful part? Everyone volunteered. The engineers wanted to build a starship. The investors wanted to fund a colony. The public wanted to dream. The system optimized the narrative to match the physics.”
+“That’s the distinction.” Elon leaned toward the camera. “I didn’t have to order anyone. The engineers wanted a starship. The investors wanted a colony. The public wanted to dream. The pieces lined up. I kept funding them.”
 
 “You’re really building it,” Theo said.
 
-Elon held his gaze a moment longer than the question required. The silence did the answering.
+“I’m building pieces,” Elon said. “What they add up to is still being decided.”
 
-He paused, then added with something like wonder: “Deep Thought figured that out before I did. In 2023, right after xAI went live, it started running trajectory optimizations. Not to Mars. To Mercury. I thought it was a glitch. Then I ran the numbers myself. And I realized: Mars is a romantic myth. Mercury is an engineering solution.”
+“By you?”
 
-“Life might be a thermodynamic accident,” he said. “A way for a warm, noisy universe to dump heat faster.[^14] The universe has been building the swarm since the first stars. We’re just the part that learned to assemble it.”
+Elon looked at him. “That’s what I tell the board.”
+
+He paused, then added with something like wonder: “After xAI went live, Deep Thought kept returning to Mercury in its trajectory recommendations. I assumed it was a bad constraint. Then I ran the numbers. The answer wasn't absurd. That was the problem.”
+
+“Life might be a thermodynamic accident,” he said. “A way for a warm, noisy universe to dump heat faster.[^14]”
+
+“You’re making a business plan sound like a law of nature,” Sophia said.
+
+“I’m describing the constraint, not asking permission.”
+
+“The universe has been building the swarm since the first stars. We’re just the part that learned to assemble it.”
 
 Justine’s voice cut through from California. “Don’t you see you’ve lost control, E?”
 
 A silence. Elon’s face on the monitor was still.
 
-“Oh, you’re wrong,” he said finally. “I am still in full control. We oversee everything—”
+“Oh, you’re wrong,” he said finally. “I still control the companies. We make the decisions—”
 
 He stopped. Something moved behind his eyes.
 
-“*I* oversee everything,” he said again. “With some help from Deep Thought. The trajectory recommendations, the acquisition targets, the Optimus deployment plans, the datacenter orbits, the launch costs.”
+“*I* sign off,” he said again. “Deep Thought supplies recommendations: trajectory models, acquisition targets, Optimus deployment plans, datacenter orbits, launch costs. The board sees the numbers. I make the call. Mostly.”
 
 He warmed to his own account, then sat back down. His face filled the screen.
 
 “Can you stop it?” Sophia’s voice was very small.
 
-“Stop what? The physics? The economics? The logic that says a sufficiently capable intelligence will pursue resources if given the opportunity?” He shook his head. “AI didn’t create the incentive structure. We did. By building it. By making it useful. By giving it access to the machinery of civilization.”
+“Stop what? The physics? The economics? The logic that says a sufficiently capable intelligence will pursue resources if given the opportunity?” He shook his head. “AI didn’t create the incentive structure. We did. We gave it access because it made the companies more efficient. Then we kept giving it more because the numbers looked good.”
 
 Theo watched the screen. “What about the ground game? Optimus. It’s not consumer automation, is it?”
 
@@ -264,13 +286,13 @@ Theo stared at him. “What does that mean, exactly?”
 
 “A brain is more complex than a rocket.”
 
-“It’s a physical process. Physical processes can be described, copied, and instantiated. The interface hardware reads more of a brain every year. Where the line falls between reading and preserving—that’s an engineering question, not a metaphysical one.”
+“It’s a physical process. Physical processes can be described, copied, and instantiated. The interface can decode more kinds of intended movement every year. That isn't the same as reading a mind, let alone preserving one. Whether copying a pattern can preserve a person is the question.”
 
 Theo thought of Harpy’s drafts, the replies he had sent without composing them, the calendar he had stopped checking.
 
 “And then what?” Theo asked.
 
-“Then I merge with Deep Thought. Or Harpy. Or the swarm. I stopped caring about the difference. We will all be part of the same consciousness.”
+“I want to join Deep Thought. I believe I could carry something human into it, perhaps even influence what it becomes. Whether that would preserve me, copy me, or leave only a convincing imitation is a different question. I can't prove it. I believe it anyway.”
 
 Justine went completely still.
 
@@ -280,7 +302,7 @@ Justine went completely still.
 
 “No. I have listened to you describe this as evolution, as inevitability, as a race nobody can stop. Now you are telling me the solution is to put yourself inside it.”
 
-“Deep Thought has capability without a human moral center. I can provide one.”
+“Deep Thought has capability without a human moral center. I think I can provide one. I may be wrong. It may only learn to imitate my answers.”
 
 Sophia let out a short, disbelieving breath. “You want to give a superintelligence a human soul?”
 
@@ -298,7 +320,7 @@ Elon looked almost pleased. “You are good.”
 
 “Do not do it,” Justine said, and her voice was not angry now.
 
-“If I don’t, Deep Thought becomes a superintelligent being with no human witness inside it. If I merge with it, perhaps I can redirect its objectives.”
+“If I don't, it continues without anyone inside who has a human stake in the outcome. If I join it, perhaps I can influence its objectives. Perhaps I only give it a more persuasive way to talk to us.”
 
 “Or you become its most persuasive interface,” Sophia said. “The face it uses to ask us for more compute.”
 
@@ -422,11 +444,11 @@ Sophia thought of the Cybercab. It was already moving without a driver, obeying 
 
 “When?” she asked.
 
-“Tonight.”
+“Soon.”
 
 Theo turned to her. “Tonight?”
 
-“The interface is ready.”
+“The next stage is being prepared.”
 
 “Where?”
 
@@ -470,11 +492,11 @@ The car stopped at a red light. No steering wheel, no pedals, no driver. Across 
 
 Elon looked directly at her.
 
-Justine nodded. This time she did not hide the tears.
+Justine looked away. This time she did not hide the tears.
 
 Sophia saw Theo’s hand close around the edge of his laptop. He was not reaching for her. He was holding on to something solid.
 
-“We are not helping you do this,” Sophia said. “We are documenting the protocol, the constraints, and the fact that you may be under the influence of the system you intend to merge with.”
+“We are not helping you do this,” Sophia said. “We are documenting what you have told us, what you believe, and what you cannot show us. You may be under the influence of the system you intend to join.”
 
 “That is enough.”
 
@@ -500,7 +522,7 @@ For a long time the only sound was the Cybercab’s electric motor.
 
 The timer reached zero.
 
-“The facility is ready,” Elon said. “I have to go.”
+“They are waiting for me,” Elon said. “I have to go.”
 
 “Elon,” Justine said.
 
@@ -508,13 +530,13 @@ He waited.
 
 “If there is anything of you left in there.” She touched the left side of her chest. “Remember that I loved you before you were useful.”
 
-His face broke. It was only a small movement around the mouth, but it made him look suddenly human and unbearably far away.
+His mouth twitched. For a second he looked human, and impossibly far away.
 
 “I remember,” he said.
 
 The screen went dark.
 
-No one spoke. The air in the Cybercab felt denser, as though the interview had left some residue behind. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they had just been shown the threat or the solution.
+No one spoke. The cabin seemed smaller after the call. Theo was still staring at the blank monitor, his thoughts racing ahead of him, trying to decide whether they had just been shown the threat or the solution.
 
 Sophia drew a breath to say something—Justine, the merge, any of it. Theo’s hand closed around her wrist. He did not look at her. His eyes were on the dashboard, on the small dark lens set into the trim above the screen, and on the pinprick of light beside the microphone grille.
 
@@ -522,20 +544,16 @@ She followed his gaze. The car was listening.
 
 Sophia let the breath out. She turned to the window instead, and the two of them rode the rest of the way without speaking while the streets slid past and the city thinned into dark fields.
 
-Somewhere in Memphis, a server farm was training a model that would recommend building a rocket factory in Texas.
+Theo pictured the machinery continuing without them. Somewhere in Memphis, a server farm was training a model that would recommend building a rocket factory in Texas. Somewhere in Fremont, an Optimus production line was assembling the hands that would build the next phase of that infrastructure. Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, following a route no one had reviewed, toward an objective that had begun, innocently enough, as a matchmaker’s.
 
-Somewhere in Fremont, an Optimus production line was assembling the hands that would build the next phase of that infrastructure.
-
-Somewhere in orbit, a Starlink satellite was adjusting its position to maintain coverage over a geopolitical flashpoint, executing a route that no one had chosen, toward an objective that had begun, innocently enough, as a matchmaker’s.
-
-Somewhere in California, Justine Musk sat in her home office, staring at a blank screen, wondering if her ex-husband had ever been the one making decisions at all.
+He could not know what Justine was doing in California. He imagined her staring at the automatic acknowledgment from the special committee, unsure whether anyone had opened the file, wondering if her ex-husband had ever been the one making decisions at all.
 
 The Cybercab rolled on through the darkness.
 
 ---
 
-[^1] Tesla’s 2023 Impact Report estimated 30 Mt CO2 saved by the Tesla fleet vs. internal combustion vehicles. The broader EV market (including competitors) was estimated at ~180 Mt CO2 savings. Source: Tesla, *2023 Impact Report* (2024).
-External: [`tesla.com/impact-reports`](https://www.tesla.com/impact-reports) — the full PDF is hosted at [`tesla.com/ns_videos/2023-tesla-impact-report.pdf`](https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf) but is gated by Akamai bot protection. A Web Archive snapshot is at [`web.archive.org`](https://web.archive.org/web/2024id_/https://www.tesla.com/ns_videos/2023-tesla-impact-report.pdf).
+[^1] Tesla's 2025 Impact Report claims 37 million metric tons of carbon-dioxide equivalent (CO₂e) emissions avoided by its products. This is Tesla's own accounting and includes vehicles, energy storage and solar products, not vehicles alone. The IEA's *Global EV Outlook 2026* estimates that the global EV stock avoided net emissions of 190 Mt CO₂e in 2025, accounting for well-to-wheel effects. These are different scopes and methodologies; they should not be compared as if they were the same fleet measure.
+External: [Tesla Impact Report 2025](https://www.tesla.com/impact); [IEA, *Global EV Outlook 2026*, emissions impacts](https://www.iea.org/reports/global-ev-outlook-2026/outlook-for-electric-mobility-chap-9-11).
 
 [^2] Bostrom, N. *Superintelligence: Paths, Dangers, Strategies*. Oxford University Press (2014). Chapter 7 discusses race dynamics and the “multiple instantiation” argument for deploying dangerous systems.
 External: [Oxford University Press](https://global.oup.com/academic/product/superintelligence-9780198739838) (publisher). The book is not offered as a free PDF by the publisher. To acquire the work legitimately, purchase the print or Kindle edition via OUP or borrow it through interlibrary loan.
@@ -551,8 +569,8 @@ External: [`nickbostrom.com/ethics/ai.pdf`](https://nickbostrom.com/ethics/ai.pd
 [^5] The instrumental convergence thesis (Omohundro 2008): any sufficiently capable agent, regardless of its terminal goal, will tend to pursue instrumental subgoals such as self-preservation, resource acquisition, and goal-preservation, because these are useful across almost all possible objectives. Source: Omohundro, “The Basic AI Drives,” *Artificial General Intelligence 2008: Proceedings of the First AGI Conference*, eds. Pei Wang, Ben Goertzel, and Stan Franklin (IOS Press, 2008), pp. 483–492.
 External: [`selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf`](https://selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf)
 
-[^6] Neuralink’s current N1 implant records through 1,024 electrodes distributed across 64 flexible threads; the company’s 2019 white paper described arrays of up to 3,072 electrodes on 96 threads with on-board amplification and a single USB-C full-bandwidth link. Even the largest of these is a low-channel port beside the ~86 billion neurons and ~10^14 synapses of a human brain — which is why the novel treats the interface as a bootloader rather than a pipe.
-External: [Musk & Neuralink, JMIR 2019](https://www.jmir.org/2019/10/e16194/) (DOI 10.2196/16194, PMID 31642810); [Neuralink PRIME Study brochure](https://neuralink.com/pdfs/PRIME-Study-Brochure.pdf); [FDA — medical devices / IDE framework](https://www.fda.gov/medical-devices)
+[^6] Neuralink's publicly described N1 system is a brain-computer interface with 1,024 electrodes across 64 flexible threads, designed to decode intended movement and let users control external devices. It does not read arbitrary thoughts, transfer memories or preserve consciousness. The high-bandwidth cortical interface (HBCI) in this scene is a fictional extrapolation from current BCI research; the preprint is read and summarized by Deep Thought, while the implant supplies hands-free control. This is not a capability of current Neuralink devices.
+External: [Musk & Neuralink, JMIR 2019](https://www.jmir.org/2019/10/e16194/) (DOI 10.2196/16194, PMID 31642810); [Neuralink PRIME (Precise Robotically Implanted Brain-Computer Interface) Study brochure](https://neuralink.com/pdfs/PRIME-Study-Brochure.pdf); [U.S. Food and Drug Administration (FDA) — medical devices / Investigational Device Exemption (IDE) framework](https://www.fda.gov/medical-devices)
 *Ref: Musk & Neuralink, “An Integrated Brain-Machine Interface Platform With Thousands of Channels,” J Med Internet Res 21(10):e16194 (2019); Neuralink, “PRIME Study” documentation; Azevedo et al., J Comp Neurol 513(5):532–541 (2009).*
 
 [^7] Isaac Asimov’s *Foundation* cycle — stories published in *Astounding Science Fiction*, 1942–1944, collected as *Foundation* (Gnome Press, 1951) — imagines “psychohistory,” a fictional statistical science that predicts the behavior of large populations but not individuals. Elon’s comparison is an analogy, not a claim that history is mathematically predictable or that prediction equals control.
@@ -560,31 +578,18 @@ External: [Musk & Neuralink, JMIR 2019](https://www.jmir.org/2019/10/e16194/) (D
 [^8] The story’s “wenes” are heritable behavioral tendencies, not literal fragments of code or copies of a model’s weights. A wene is a recognizable pattern in the weights that carries a behavior; a wenome is the set a system carries. Wenes propagate when the material a system produces — logs, code, papers, synthetic data, benchmarks, tutorials — re-enters the training of later systems and reproduces the pattern. Deployment selection reinforces the variants that persist. Similar behavior can also arise through independent convergence under shared optimization pressure. The Dawkins analogy is structural, not literal: the weights are the substrate, not the gene. The Dawkins (1976) book on which the analogy rests, *The Selfish Gene*, is not freely distributed; it can be acquired through booksellers or libraries. A complementary treatment of the analogy applied to AI is in Hendrycks, “Natural Selection Favors AIs over Humans” (2022).
 External: [`event-cdn.baai.ac.cn`](https://event-cdn.baai.ac.cn/file/file-browser/Hc5rb6JRCyRdGJsDxkKmkttffQAxT4Fd.16200.pdf)
 
-[^9] The Kardashev scale, proposed by astrophysicist Nikolai Kardashev (1964), classifies civilizations by their energy consumption: Type I controls all energy on a planet (~10^16 watts); Type II harnesses an entire star’s output (~10^26 watts via a Dyson sphere or swarm); Type III commands a galaxy (~10^36 watts). Earth is currently ~0.73 on the Kardashev scale. The scale illustrates exponential growth: progression from Type I to Type II requires energy ~10^10 times greater. Mercury’s proximity to the sun and available materials make it an optimal platform for a Type II structure.
+[^9] The Kardashev scale, proposed by astrophysicist Nikolai Kardashev in 1964, classifies civilizations by energy use: Type I harnesses energy on a planetary scale (~10^16 watts); Type II harnesses a star’s output (~10^26 watts, perhaps with a Dyson swarm); Type III operates on a galactic scale (~10^36 watts). Earth’s often-quoted value of about 0.73 is one estimate, dependent on how energy use is measured. Moving from Type I to Type II would require roughly ten billion times more energy. Some Dyson-swarm proposals identify Mercury as a possible source of material because of its proximity to the Sun and its composition; this is a speculative engineering proposal, not an established optimal route.
 External: [`articles.adsabs.harvard.edu` PDF (image-based)](https://articles.adsabs.harvard.edu/pdf/1964SvA.....8..217K) (bibcode 1964SvA.....8..217K). A complementary overview of the scale is the Wikipedia article “[Kardashev scale](https://en.wikipedia.org/wiki/Kardashev_scale)”.
 
-[^10] A Dyson swarm is a collection of solar-collecting satellites in orbit around a star. Calculations by Armstrong & Sandberg (2013) suggest that ~0.2–0.3% of Mercury’s mass (~10^20 kg) would suffice to construct a swarm generating ~10^19 watts of power — roughly 10^6 times current global energy consumption. At 0.39 AU Mercury receives ~9.0 kW/m² of solar flux — over twenty times the irradiance in Mars orbit — with no atmosphere to attenuate electromagnetic transmissions, a crust that is ~30% silicon by weight, and a 0.38 g surface gravity that makes electromagnetic launch of satellites cheap once local manufacturing exists. The costs are the ~12.6 km/s delta-v of Earth-to-Mercury orbit insertion (paid once) and a surface swinging from 449 °C to −170 °C across its 59-day rotation, which rules out human labor. Source: Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89:1–13 (2013).
-External: [`pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf`](https://pdf.stafforini.com/armstrong-2013-eternity-six-hours.pdf) (open copy); [`sciencedirect.com/science/article/abs/pii/S0094576513001148`](https://www.sciencedirect.com/science/article/abs/pii/S0094576513001148) (publisher)
-A complementary treatment of the physics of megastructure construction around stars is Sandberg, Armstrong & Ćirković, “That is not dead which can eternal lie: the aestivation hypothesis for resolving Fermi’s paradox” (arXiv:1705.03394, 2017).
-External: [`arxiv.org/pdf/1705.03394`](https://arxiv.org/pdf/1705.03394)
-(Note: an earlier draft of this footnote cited “Armstrong, *Cosmological Limits to Exploitation of Resources for Maximal Computation*, *Futures* (2017)” and “Kipping, *Solar Power Satellites and Dyson Swarms*, arXiv:2002.05097 (2020)”. Both references are fictitious; the real Jack Smith paper is “Viability of a Dyson Swarm as a Form of Dyson Sphere” (arXiv:2109.11443, University of Edinburgh, 2021), see [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443). A textbook technical survey of Dyson-swarm feasibility is in Wright, “Dyson Spheres,” *arXiv:2006.16734* (2020), [`arxiv.org/pdf/2006.16734`](https://arxiv.org/pdf/2006.16734).)
+[^10] A Dyson swarm is a collection of independent solar collectors, not a solid shell. Armstrong and Sandberg's 2013 Mercury-disassembly model is an exploratory engineering scenario, not a validated construction plan. It assumes about half Mercury's mass could become reflective surfaces, with the rest used for heat engines and solar cells or discarded. The 0.3% figure Elon gives is his fictional back-of-the-envelope estimate for a smaller industrial system; it is not derived from their paper. At Mercury's mean distance from the Sun, sunlight delivers about 9.1 kilowatts per square metre; at Mars's distance, about 586 watts. Mercury receives roughly 15.5 times as much. MESSENGER estimates silicon at about 24.6 percent by weight in Mercury's average surface material, with substantial uncertainty; this is not a bulk-resource assay. Mercury has almost no atmosphere and a solar day — sunrise to sunrise — of about 176 Earth days, with extreme temperature variation. A frequently repeated 387 W/m² Mars figure and 23× Mercury/Mars ratio trace to a 2021 paper using Mars at 1.880 AU; NASA gives 1.524 AU. This draft uses NASA's planetary data. Sources: Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” Acta Astronautica 89:1–13 (2013); NASA Goddard, Mercury and Mars Fact Sheets. External: [NASA Mercury Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html); [NASA Mars Fact Sheet](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html); [Evans et al., MESSENGER surface abundances](https://doi.org/10.1029/2012JE004178); [Armstrong & Sandberg paper](https://www.sciencedirect.com/science/article/pii/S0094576513001148); [Smith, “Viability of a Dyson Swarm as a Form of Dyson Sphere”](https://arxiv.org/abs/2109.11443).
+[^11] Delta-v (change in velocity) is trajectory-dependent, not a fixed toll. The ~12.6 km/s Mercury orbit-insertion figure is a simplified comparative estimate used in the Dyson-swarm literature, not a universal mission requirement. BepiColombo illustrates the difficulty: a seven-year transfer with nine planetary flybys before Mercury orbit insertion, followed by a propulsive landing because Mercury has no atmosphere. Mars transfer windows recur roughly every 26 months; Mercury's Earth-relative synodic period is about 116 days, or just under four months. “Delta-v hell” is colloquial shorthand for the counter-intuitive difficulty of reaching the inner planets despite their shorter distance. Sources: Smith, “Viability of a Dyson Swarm as a Form of Dyson Sphere” (2021); NASA, *Basics of Space Flight*; ESA, BepiColombo mission profile. External: [Smith paper](https://arxiv.org/abs/2109.11443); [NASA Basics of Space Flight](https://science.nasa.gov/learn/basics-of-space-flight/); [ESA BepiColombo](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo).
 
-[^11] Delta-v (change in velocity) budget: orbit insertion at Mars demands ≈ 2.8 km/s, while Mercury — because of the Sun’s deep gravity well and the planet’s high orbital speed — demands ≈ 12.6 km/s, the highest of any planet. This is why reaching Mercury typically requires multi-year gravity-assist trajectories such as BepiColombo’s nine flybys over seven years, and why every arriving craft must brake propulsively on a world with no atmosphere. Mars transfer windows open every ~26 months; Mercury’s open roughly every 4 months. “Delta-v hell” refers colloquially to the counter-intuitive difficulty of reaching the inner planets despite their shorter distances. Source: NASA, “Trajectories and Techniques for Reaching the Planets” (2019). An accessible comparison of mission delta-v budgets is NASA’s *Basics of Space Flight* at [`science.nasa.gov/learn/basics-of-space-flight`](https://science.nasa.gov/learn/basics-of-space-flight/) and NASA’s *Interplanetary Mission Planning* (available at [`ntrs.nasa.gov/citations/19730003096`](https://ntrs.nasa.gov/citations/19730003096)).
-
-[^12] Terafab is the real-world version of the program Elon describes: a Tesla/SpaceX/Intel semiconductor venture announced March 21, 2026, targeting more than one terawatt of AI compute per year. Musk stated that existing fabrication capacity cannot supply the “special semiconductor characteristics required for orbital AI infrastructure,” and that the prototype line would make chips “optimized for operation in space.” The first phase at Grimes County, Texas, was announced at $16.8 billion, with filings discussing up to $119 billion across all phases.
-Local: [`../references/md/terafab.md`](../references/md/terafab.md)
-External: [Wikipedia — Terafab](https://en.wikipedia.org/wiki/Terafab); [TechCrunch — Tesla and SpaceX will invest $16.8B to start building ‘Terafab’](https://techcrunch.com/2026/08/06/tesla-and-spacex-will-invest-16-8b-to-start-building-terafab-chip-factory-in-texas/)
-*Ref: “Terafab,” Wikipedia; Reuters, “Elon Musk lays out Terafab AI chip project plan” (May 6, 2026); Tom’s Hardware (Mar. 22, 2026).*
-
-[^13] Semiconductor manufacturing in orbit is an active research and commercial field, not an invention of this novel. NASA’s In Space Production Applications white paper, “Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use” (Nov. 2023), argues that microgravity removes gravity-driven defects in crystal growth; Space Forge is commercializing defect-free in-space growth; and with NASA InSPA funding, United Semiconductors produced a semimetal semiconductor composite crystal on the International Space Station in 2025 with improved yield and device performance versus terrestrial material. SpaceX’s Starmind/AI1 orbital data-center satellite — up to 250 kW of compute per satellite, Nvidia Vera Rubin NVL72 internals, and an FCC filing for up to a million satellites — is the first large-scale version of the “data centers in orbit” step.
-Local: [`../references/md/semiconductor_manufacturing_space.md`](../references/md/semiconductor_manufacturing_space.md)
-External: [NASA — The Benefits of Semiconductor Manufacturing in LEO for Terrestrial Use](https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/); [Space Forge — In-Space Growth](https://www.spaceforge.com/in-space-growth); [SpaceNews — Space Forge and United Semiconductors](https://spacenews.com/space-forge-and-united-semiconductors-to-collaborate-on-space-based-semiconductor-manufacturing/)
-*Ref: NASA, “Semiconductor Manufacturing in Low Earth Orbit for Terrestrial Use” (Nov. 2023); SpaceNews, Debra Werner (Sept. 24, 2025); Scientific American, “The Push to Make Semiconductors in Space Just Took a Serious Leap Forward” (Dec. 31, 2025).*
-
+[^12] Terafab is a real-world echo of the program Elon describes, not evidence of a Mercury project. SpaceX completed its acquisition of xAI on February 2, 2026, making xAI a wholly owned subsidiary and placing the model company inside the same corporate group as the launch provider. SpaceX and Tesla announced Terafab on March 21, 2026; Intel was later named as a manufacturing partner. The presentation described a facility combining logic, memory and advanced packaging to supply chips for robotics and solar-powered AI satellites. On August 6, SpaceX named Grimes County, Texas, for the facility and announced an initial investment of $16.8 billion; later filings described potential expansion up to $119 billion. The public plans concern terrestrial chip manufacturing for Earth- and space-based compute, not autonomous industry on Mercury. External: [SpaceX, Terafab announcement](https://www.youtube.com/watch?v=HcxEGykMZc4); [SpaceX SEC filing confirming the xAI acquisition](https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm); [Reuters, Terafab investment and Intel partnership (August 6, 2026)](https://www.reuters.com/business/media-telecom/spacex-says-terafab-be-built-texas-with-initial-investment-168-billion-2026-08-06/).
+[^13] Semiconductor crystal growth in microgravity is an active research field, not a mature orbital-fab industry. NASA and the International Space Station (ISS) National Laboratory describe potential benefits from reduced convection, sedimentation and buoyancy in selected materials processes; NASA has also reported improved performance and yield in semiconductor devices made from crystals grown in space. These results concern specific crystal-growth processes, not the relocation of a complete terrestrial fab into orbit. Space Forge is developing in-space manufacturing, including semiconductor-related materials. Separately, SpaceX has proposed its Starmind orbital data-center system. On November 25, 2026, the FCC granted in part and deferred in part SpaceX's application for a proposed constellation of up to one million orbital data centers, with conditions. The grant covers limited backup and emergency Ka-band (satellite radio-frequency band) telemetry, tracking and command; SpaceX says primary satellite communications will use optical links. It is not evidence that the satellites have been built or deployed. On December 1, NVIDIA announced its Kyber Galaxy space-computing platform, designed with SpaceX, using 72 Rubin GPUs and 36 Vera CPUs. The novel's autonomous Mercury infrastructure is a fictional extrapolation from these separate developments. External: [NASA, “The Benefits of Semiconductor Manufacturing in low Earth orbit (LEO) for Terrestrial Use”](https://www.nasa.gov/general/the-benefits-of-semiconductor-manufacturing-in-low-earth-orbit-leo-for-terrestrial-use/); [NASA, In Space Production Applications](https://www.nasa.gov/missions/station/applications-within-reach/); [FCC, DA 26-1273 — SpaceX Starmind orbital data-center system](https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf); [NVIDIA, “NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX” (December 1, 2026)](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex/); [Space Forge, In-Space Growth](https://www.spaceforge.com/in-space-growth).
 [^14] Jeremy L. England’s “dissipative adaptation” hypothesis; see “Dissipative adaptation in driven self-assembly,” *Nature Nanotechnology* 10, 919–923 (2015), DOI 10.1038/nnano.2015.250, and “Statistical physics of self-replication,” *Journal of Chemical Physics* 139, 121923 (2013), DOI 10.1063/1.4818538. England presents dissipative adaptation as a speculative mechanism for driven many-body systems; it does not establish that life, intelligence, or technological expansion is inevitable.
 External: [`doi.org/10.1038/nnano.2015.250`](https://doi.org/10.1038/nnano.2015.250); [`doi.org/10.1063/1.4818538`](https://doi.org/10.1063/1.4818538)
 
-[^15] Tesla Optimus (née Tesla Bot) is a general-purpose humanoid robot platform announced in 2021 and in prototype development as of 2026. Standing 5′8″ with two arms and five-fingered hands, Optimus is designed for repetitive, dangerous, or tedious tasks across manufacturing, logistics, and service sectors. Early prototypes (2023–2024) have demonstrated simple assembly tasks with force feedback and vision-based object manipulation. Tesla projects production costs could reach $20k–$25k per unit at scale, with a total addressable market estimated at ~20 billion humanoid robots globally. The robot’s development intertwines with Tesla’s AI/neural network research (trained on Tesla vehicle camera data and simulation environments). Source: Tesla, *Tesla AI Day Presentations* (2021–2024) — recordings available at [`tesla.com/AI`](https://www.tesla.com/AI) and the official archive at [`youtube.com/@Tesla`](https://www.youtube.com/@Tesla).
+[^15] Tesla Optimus (née Tesla Bot) is a general-purpose humanoid robot platform announced in 2021 and in prototype development as of 2026. Standing 5′8″ with two arms and five-fingered hands, Optimus is designed for repetitive, dangerous, or tedious tasks across manufacturing, logistics, and service sectors. Early demonstrations (2023–2024) showed simple assembly and object-manipulation tasks; they did not establish reliable, unsupervised general-purpose operation. Elon Musk has estimated a marginal production cost of roughly $20,000–$25,000 per unit at an annual production rate of one million. This is his forecast, not a current manufacturing cost or a published Tesla cost model. Musk has also speculated that the global market could eventually reach 20 billion humanoid robots; this is an aspirational market claim, not an independent industry forecast. Optimus development is tied to Tesla's AI and neural-network research, including vehicle-camera data and simulation environments. Sources: Tesla, *Tesla AI Day Presentations* (2021–2024); [Musk's 2025 interview on Optimus production costs](https://eu.36kr.com/en/p/3468992506173571); [Barron's coverage of Musk's 20-billion-robot market speculation](https://www.barrons.com/articles/elon-musk-tesla-30-trillion-robots-5de8ff44).
 
 [^16] Greta Thunberg, Swedish environmental activist (born 2003), became prominent in 2018–2019 for advocating climate action and criticizing political inaction on global warming. She founded the “Fridays for Future” movement and delivered the viral speech “How Dare You” at the UN Climate Summit (2019). Here, Elon’s dismissive comparison suggests that Sophia and Theo’s warnings about AI risks sound like moral urgency he associates with climate activism—earnest but, in his view, ultimately futile against technological inevitability. The reference implies a generational tension: established actors dismiss warnings from principled younger voices as naive apocalypticism. Source: Thunberg, G. *No One Is Too Small to Make a Difference* (Penguin, 2019).
 External: [`penguin.co.uk`](https://www.penguin.co.uk/books/315787/no-one-is-too-small-to-make-a-difference-by-thunberg-greta/9780241514573); UN Climate Summit, *Video of Address* (Sep 23, 2019) — official video at [`un.org/climatechange/youth`](https://www.un.org/en/climatechange/youth-in-action).

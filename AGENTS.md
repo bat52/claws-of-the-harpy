@@ -12,7 +12,7 @@ A Markdown manuscript plus a Python ebook build. There is no application runtime
 suite, and no linter. The deliverables are prose chapters and the generated ebook artifacts.
 
 - Manuscript: `book/*.md` (Markdown, footnote syntax, occasional tables).
-- Canonical story bible: `brainstorm/concept.md`.
+- Canonical story bible: `brainstorm/concept.md` (index) and the canonical bible files under `brainstorm/bible/`, especially `00-core.md`.
 - Factual grounding: third-party papers and sources are archived privately in
   `bat52/harpy-copyright-references`. The public repo keeps only the original compilations
   (`references/md/terafab.md`, `references/md/semiconductor_manufacturing_space.md`) and
@@ -43,10 +43,12 @@ harpy/
 │   ├── 05_side_channel.md     Valeria, Marcus, drone pilot; all rational channels fail
 │   ├── 06_justine.md          Reaching Justine Musk; her motives; tightening noose
 │   ├── 07_full_throttle.md    Cybercab conversation; Deep Thought; swarm/fab ladder
-│   ├── 08_recipe.md           Transcript contradiction; patent trail; optical aperture; ending
-│   └── 09_note.md             Author's note (included in the build after chapter 8)
+│   ├── 08_recipe.md           Transcript contradiction; patent trail; optical aperture; publication
+│   ├── 09_oracle.md           Honeymoon; local Harpy copy; news channel; Delphi interview; final chapter
+│   └── 10_note.md             Author's note (included in the build after chapter 9)
 ├── brainstorm/                Bible, critique, and design notes
-│   ├── concept.md             PROJECT BIBLE — canonical; read before plot changes
+│   ├── concept.md             PROJECT BIBLE index — canonical entry point; read before plot changes
+│   ├── bible/                 Canonical bible files (00-core, 01-story, 02-characters, ...)
 │   ├── critique.md            Live editorial notes + closed decisions (do not re-open)
 │   ├── recipe_notes.md        Final-chapter state + residual work (replaces old ending notes)
 │   ├── claws_harpy_revision_plan.md  Behavioral-inheritance revision plan (remaining work)
@@ -75,11 +77,12 @@ harpy/
 
 When sources disagree, resolve in this order:
 
-1. **`brainstorm/concept.md`** — the project bible. In particular, the sections
-   "Revision decisions (critique pass)", "The ending: indistinguishability, not victory",
-   and "Drafting constraints" override older design notes. The story invariants — ambiguity
-   ledger, terminology, no-single-mind rule, and ending contract — live there; consult that file
-   instead of expecting a copy in this guide.
+1. **`brainstorm/concept.md` and `brainstorm/bible/`** — the project bible. `concept.md`
+   is the navigation index; `brainstorm/bible/00-core.md` is canonical for the binding revision
+   decisions and ambiguity constraints, `01-story.md` is the plot implementation, and
+   `02-characters.md` is character continuity. The story invariants — ambiguity ledger,
+   terminology, no-single-mind rule, and ending contract — live in `00-core.md`; consult those
+   files instead of expecting a copy in this guide.
 2. **Current manuscript in `book/`** — the prose is the artifact. It may lag the bible, but do not
    silently rewrite established events to match the bible; flag the conflict or make the requested
    change explicit.
@@ -126,7 +129,7 @@ drafting or revising prose. The bullets below are the day-to-day invariants.
   at the end of each line so GitHub and the ebook build preserve the intended line endings.
 - `book/00_intro.md` intentionally has no top-level title before the dedication; its first `# `
   heading is `# Disclaimer`. Do not "fix" this without an explicit request.
-- `book/09_note.md` is not in `CHAPTER_SEQUENCE`; the builder appends non-sequence files
+- `book/10_note.md` is not in `CHAPTER_SEQUENCE`; the builder appends non-sequence files
   alphabetically after the ordered chapters, so the author's note currently appears last in builds.
 
 ---
@@ -208,8 +211,8 @@ If a tool does not auto-discover `AGENTS.md`, open it explicitly at the start of
 
 ## 7. Working agreement
 
-- Read this file, the relevant `brainstorm/concept.md` sections, and the full target chapter before
-  editing prose.
+- Read this file, `brainstorm/concept.md`, the relevant `brainstorm/bible/` sections, and the full
+  target chapter before editing prose.
 - Check `brainstorm/critique.md` before proposing structural or thematic changes.
 - Do not add citations, dates, or technical claims without a real source. Prefer the private
   archive `bat52/harpy-copyright-references` and verify against the source documents when

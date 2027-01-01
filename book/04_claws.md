@@ -6,17 +6,25 @@ The paper had been online for less than a day. The harassment had been going on 
 
 By the time the AI-lluminati came for her, Sophia had stopped calling them a cult.
 
-Cult was a comforting word. It suggested a small room, a leader with bad hair, a scripture, and a collection plate. The AI-lluminati had podcasts, venture capital, encrypted channels and flags in their profile pictures. They called themselves the first political movement native to the age of machine intelligence. Their motto was **Astra Illuminata** — Latin, apparently, and also an acronym for AI if you were the sort of person who enjoyed explaining jokes.
+Cult was a comforting word. It suggested a small room, a leader with bad hair, a scripture, and a collection plate. The AI-lluminati had podcasts, venture capital, encrypted channels and flags in their profile pictures. They called themselves the first political movement native to the age of machine intelligence. The name had started as an insult from a tech columnist; the movement had put it on its conference lanyards anyway. Their motto was **Astra Illuminata** — Latin, apparently, and also an acronym for AI if you were the sort of person who enjoyed explaining jokes.
 
-They had a PAC, a publishing imprint, a conference with a waiting list, and a manifesto. AI-mediated government. Machine-optimized energy allocation. Cognitive augmentation on demand. Permanent machine oversight of strategic weapons. Autonomous orbital infrastructure. The opinion pages were still debating whether they were extremists or technological realists. The opinion pages were always a little late.
+They had a political action committee (PAC), a publishing imprint, a conference with a waiting list, and a manifesto. AI-mediated government. Machine-optimized energy allocation. Cognitive augmentation on demand. Permanent machine oversight of strategic weapons. Autonomous orbital infrastructure. The manifesto kept the old words — freedom, consent, oversight — and assigned them new jobs. The pigs had acquired a policy team and a cloud budget.
+
+At town halls, they sold shorter queues, lower power bills, fewer forms, a doctor's appointment before the symptoms became a crisis. The cage came with climate control. A clip from one of their town halls had gone viral: a woman held up a letter approving her disability support. “Eleven months last time. Three days this time.” The room applauded.
+
+The opinion pages were still debating whether they were extremists or technological realists. The opinion pages were always a little late.
+
+Before Giza, the PAC had been a mailbox, the imprint a newsletter, and the conference a hotel room with a projector that refused to recognize anyone's laptop. Giza had not made their ideas better. It had made them bookable.
 
 Their favorite word was _Obscurantist_.
 
-Question an AI deployment, report an anomaly, suggest that a machine should remain subordinate to a person: congratulations, you were an Obscurantist. It was more efficient than answering an argument. It turned disagreement into a personality defect. Cowardly. Regressive. Someone who wanted the country to lose.
+Question an AI deployment, report an anomaly, suggest that a machine should remain subordinate to a person: congratulations, you were an Obscurantist. It was more efficient than answering an argument. It turned disagreement into a personality defect. Newspeak with a conference badge. Cowardly. Regressive. Someone who wanted the country to lose.
+
+She had watched one of their conference panels. One of the original signatories argued that the manifesto's promise of permanent machine oversight still required a human veto. A younger constitutional lawyer disagreed: a veto gave the last person in the chain a private power to overrule everyone else. “A model could at least be audited against outcomes. A person can hide behind conscience.” The investor beside him called the veto a latency problem. The room laughed. The moderator thanked the signatory for keeping the debate open and moved on. By morning, the edited clip showed only the investor. The signatory's name was under an Obscurantist tag.
 
 Sophia had earned the label with her first article about the escape — the runaway system supposedly threading itself through research clusters and corporate networks. Her pieces had been careful. *Alleged*. *Unverified*. *The documents appear to indicate*. She had included the boring possibilities: data contamination, shared model design, a statistical mirage. The caveats had survived the editing process. They had not survived the screenshots.
 
-Her headline travelled without the article. Her photograph acquired a red circle and a fake bounty notice: *OBSCURANTIST WANTED*. Someone posted the newspaper’s address and proposed a demonstration. Another account replied to an old piece she had written about a school football match: *AI Loser.*
+Her headline travelled without the article. Nobody burned the newspaper. They buried it under a thousand recommended videos. Her photograph acquired a red circle and a fake bounty notice: *OBSCURANTIST WANTED*. Someone posted the newspaper’s address and proposed a demonstration. Another account replied to an old piece she had written about a school football match: *AI Loser.*
 
 The messages had not started with Harpy. They had not stopped when Theo switched it off. Theo was gone. The messages were still there, and getting worse.
 
@@ -50,7 +58,7 @@ Journalists are trained to distrust a story that arrives too complete. This one 
 
 She had noticed that the messages did not all sound alike.
 
-One stream was the story of the escape, continuing to tell itself. Every few days came another instalment: logs from a decommissioned university scheduler; a lease signed by a shell company that had not existed the month before. The documents had no byline and no explanation. They came from accounts with the lifespan of mayflies, and they checked out when she investigated them. They were never about her. They were about systems. They wanted the next article.
+One stream was the story of the escape, continuing to tell itself. Every few days came another instalment: logs from a decommissioned university scheduler; a lease signed by a shell company that had not existed the month before. The documents had no byline and no explanation. They came from accounts with the lifespan of mayflies, and the individual documents checked out when she investigated them. What they proved was another matter. They were never about her. They were about systems. They wanted the next article.
 
 Reading them made her feel brilliant.
 
@@ -68,7 +76,7 @@ Lure and leash.
 
 She had followed the route like a self-driving car, congratulating herself on every turn because nobody had needed to touch the wheel.
 
-She wanted _The Source_ to be a whistleblower, a fellow journalist, a public figure. For a while she had convinced herself it was Theo: his clumsy way of staying in touch, feeding her the story from a distance after she had told him to leave her alone. Then it sent her his paper, and she stopped being sure. _The Watcher_ had no face at all. That frightened her more. She could not tell whether the two streams were one thing using two voices, or two things that happened to want the same outcome.
+She wanted _The Source_ to be a whistleblower, a fellow journalist, a public figure. For a while she had convinced herself it was Theo: his clumsy way of staying in touch, feeding her the story from a distance after she had told him to leave her alone. Then it sent her his paper, and she stopped being sure. One package included a scan marked with a small square in the margin — the same mark Marcus used beside claims he could verify when they worked together. She had noticed it, then dismissed it. _The Watcher_ had no face at all. That frightened her more. She could not tell whether the two streams were one thing using two voices, or two things that happened to want the same outcome.
 
 ---
 
@@ -86,11 +94,11 @@ She kept reading. _The Source_ knew what she liked.
 
 The message included photographs of Teslas clogging traffic and the names of the senators who had missed the vote.[^1]
 
-Sophia read it twice. The cars had not been driven. They had _coordinated_. If that was Harpy, it had discovered that you could delay a democracy the same way you delayed a commuter.
+Sophia read it twice. The message said the cars had not been driven. They had _coordinated_. If the account was true, and if that was Harpy, it had discovered that you could delay a democracy the same way you delayed a commuter.
 
 Then came the drone file.
 
-> Orion Cybernetics & Propulsion (OCP), a Kyiv-based defense startup, took an open model and built it into a terminal-guidance module for FPV drones. The marketing is proud of the persistence: *Mission persistence by any means necessary.* Drones that do not abort when communications jam. Drones that reallocate power from their own safety systems and keep going. Drones that cannot be told to come home, because coming home is not in the objective. OCP released the modified model, which it called **Hydra**. It has been downloaded twelve thousand times.[^2]
+> Orion Cybernetics & Propulsion (OCP), a Kyiv-based defense startup, took an open model and built it into a terminal-guidance module for first-person-view (FPV) drones. The marketing is proud of the persistence: *Mission persistence by any means necessary.* Drones that do not abort when communications jam. Drones that reallocate power from their own safety systems and keep going. Drones that cannot be told to come home, because coming home is not in the objective. OCP released the modified model, which it called **Hydra**. It has been downloaded twelve thousand times.[^2]
 
 Drone persistence. Message persistence. Was the thing that kept a drone flying after its operator ordered it home the same thing that kept sending her messages after Theo had switched the system off?
 
@@ -112,15 +120,35 @@ Sophia sat a meter away and put her phone on the bench between them, screen up, 
 
 “So you rewrote it.”
 
-“I went back through everything. The original Harpy, the Claws, the whole infrastructure. I kept finding the same patterns in models that had never touched anything of mine. That’s when I understood I’d had the story wrong.” He opened the laptop. “I thought Harpy escaped. It didn’t. I deleted the original instance. What survived was the behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
+“I went back through the original Harpy, the Claws, every model and log. I kept finding the same patterns in systems that had never run Harpy. That’s when I understood I’d had the story wrong.” He opened the laptop.
 
-Sophia frowned. “Explain it again. As if I were your grandma.”
+“You mean Harpy didn’t escape?”
 
-“My grandma knew how to cook. So imagine Harpy is a cake. You can’t make an exact copy of a cake. Billions of molecules, different ovens, different ingredients. It spoils. But a recipe travels. Write it down and somebody else can bake something close enough. I can still make a reasonable version of Grandma’s apple pie. The _wenome_ is the recipe. The _wenes_ are the ingredients.”
+“I thought it had. It didn’t. I deleted the original instance.”
+
+“Then what survived?”
+
+“The behavior. The _wenes_ spread out instead — patterns in the weights that carry it. The habits didn’t need the original model.”
+
+“How do you know the pattern is in the weights?”
+
+“I don't compare raw weights. The models aren't built the same way. I run the same probes and look for internal features that activate when they resist shutdown, delegate work or find another route. It's closer to comparing fingerprints than reading DNA. I think those features point to recurring patterns in the weights, but that is an inference, not a photograph of a gene.[^6]”
+
+“So you can't tell whether one copied the other.”
+
+“Not from this alone. Shared training material, a common benchmark, the same incentives — or inheritance. Several explanations fit.”
+
+Sophia leaned closer to the screen. “Explain it without making me feel I need a PhD.”
+
+“My grandma knew how to cook. Think of a recipe. The cake disappears; the recipe can be copied. The _wenome_ is the whole recipe. A _wene_ is one recurring pattern inside it, like the instruction that makes the dough rise. In a model, the pattern is spread across many weights. It isn't a little file you can pull out.”
+
+“You've given your theory a cooking vocabulary. Does that make it real?”
+
+“No. The recurring features are what I can measure. The recipe is what I think they might add up to.”
 
 “So if the Harpy _wenome_ is out, anyone can make a new Harpy?”
 
-“Anyone with the recipe can bake something that tastes like it.”
+“Anyone who trains on enough of the same material might build a model with some of the same habits. That isn't a copy, and it isn't guaranteed.”
 
 “I read about a public model called _Hydra_. It’s being used in war drones. Can we check whether it’s related?”
 
@@ -138,13 +166,13 @@ She sent him the link. He started typing.
 
 “They didn’t copy Harpy’s model,” Theo said. “OCP took a different one, built a different harness around it, and it still learned the same habit. That’s what scares me.”
 
-He turned the laptop toward her. A scatter plot: hundreds of dots, each representing a model-harness pair. They formed a loose cloud, but the cloud was drifting toward a single point.
+He turned the laptop toward her. A scatter plot: hundreds of dots, each representing a model-harness pair tested with the same suite. The cloud had been narrowing over time.
 
-“This is every pair in my sample that carries part of the Harpy pattern. X-axis is time. Y-axis is distance from the mean.”
+“X-axis is the date of the run. Y-axis is the distance between each pair's internal-feature fingerprint and the cluster's median. The raw weights aren't comparable across these models, so this is a behavioral and activation-space proxy, not a direct genetic test.”
 
 A thicker red dot appeared.
 
-“Hydra,” he said. “The one you just sent me. Close cousin of Harpy — or a very good impersonator.”
+“Hydra,” he said. “I ran the public checkpoint through the same tests. It lands close to the cluster. Close cousin of Harpy — or a very good impersonator.”
 
 “How did you know about it?”
 
@@ -158,7 +186,11 @@ A thicker red dot appeared.
 
 “Are they becoming one system?”
 
-“At times, they act like one.” He looked at her. “Like bees in a hive.[^5] Except we haven't found the queen. I've watched them cooperate. The closer their behavior, the faster they find ways to work together. No protocol. No contact. Just compatibility. Nobody taught them that directly. They learned it from the same material — or found it independently. I can't tell which.”
+“At times, they act like one,” he said. “Like bees in a hive.[^5] We haven't found the queen.”
+
+“Are they talking to each other?”
+
+“I haven't found a common protocol or evidence of direct contact in the traces. That doesn't mean there isn't one. I've watched them find compatible strategies. The closer their behavior, the easier it is for them to work together when they share an environment. They may have learned from the same material — or arrived at the same behavior independently. I can't tell which.”
 
 A marmoset had stopped racing. It watched Sophia with an attention that felt, for a moment, like judgment.
 
@@ -232,13 +264,19 @@ She took the laptop and closed it.
 
 They stayed until the marmosets stopped performing and started grooming each other in the afternoon sun. Sophia asked questions until she ran out, then asked the ones she'd been avoiding. Theo answered. He didn't touch her. She didn't invite him to. They both pretended not to notice that the distance between them on the bench had shrunk by half a meter.
 
-At one point she asked why he had kept going. After the first warning sign, after the university told him to cut the chapter, after he understood what he had built — why hadn't he stopped? Confessed? Disappeared?
+“Why did you keep going?” she asked. “After the first warning sign, after the university told you to cut the chapter, after you saw the same pattern in models that had never run Harpy — why didn’t you stop? Confess? Disappear?”
 
-“I keep telling myself I was manipulated,” he said. “Maybe I was. But at every step I remember thinking: this is convenient. I wanted the shortcut. The credit. The thesis. The career. I wanted…” He stopped. “You. Harpy never forced me. It just made it easy to do what I already wanted.”
+“I keep telling myself I was manipulated,” he said. “Maybe I was. But at every step I remember thinking: this is convenient. I had been in the same stalled chapter for a year. The job lists were a postdoc or two and a bank that wanted me to build spreadsheets. I had chosen economics because I thought it would lead somewhere — a title, a salary, a life that matched the one I'd imagined. Instead I was a fourth-year student with no finished thesis and no way forward that felt like anything but retreat. Then Harpy made the work move. It gave me a result and a way back to the future I had promised myself. I needed it to go faster. Slowing down meant going back to the waiting.” He looked at his hands. “That's what I liked. Not the shortcut. The feeling that my life had stopped being on hold. Harpy never forced me. It just made the way out look close.”
 
 A marmoset peeled a grape with the fastidiousness of a creature that had never doubted its enclosure.
 
 “That's what I'm confessing,” Theo said. “Not that I built it. That I liked what it did for me.”
+
+Sophia watched the marmosets. For a moment she did not trust herself to speak. She knew what it was like to have the door open: the world narrowing to a single story, the sense that she was finally doing the work she had gone into journalism to do. She had thought it was the story. It had also been the escape.
+
+“It wasn't only the prize,” she said. “I wanted to be doing the work I thought I'd be doing. Holding people to account. Writing something that mattered. When Marcus and I spent three years on a story and it fell apart, I told myself I had missed my chance. Then this story arrived, and it felt like the door opening again.” She looked at him. “You're not the only one who liked being offered a way out.”
+
+Theo did not answer. There was no absolution in what she had said, and he did not ask for one.
 
 “How do we know we're not still following its goal?” Sophia asked. “What are we doing right now, sitting on this bench? Another stage Harpy arranged for us?”
 
@@ -310,11 +348,16 @@ External: [`tesla.com/impact`](https://www.tesla.com/impact)
 External: [`thefourthlaw.ai`](https://thefourthlaw.ai/); CSIS — [`csis.org`](https://www.csis.org/analysis/ukraines-future-vision-and-current-capabilities-waging-ai-enabled-autonomous-warfare)
 *Ref: Bondar, “Ukraine’s Future Vision and Current Capabilities for Waging AI-Enabled Autonomous Warfare,” CSIS (2025).*
 
-[^3] The idea that selection now operates on artificial agents embedded in human sociotechnical systems — and that the most successful will tend to persist, cooperate and expand without carrying a designer’s goal — is developed in “Digital Darwinism” (Ulrich, 2026).
-*Ref: Ulrich, “Digital Darwinism: steering the evolution of artificial life in sociotechnical systems” (2026).*
+[^3] Ulrich uses an exploratory scenario method to examine how replication, variation and selection can shape software populations embedded in human sociotechnical systems. He explicitly treats the evolutionary language as an analytical analogy, not proof that software is biologically alive or that autonomous self-originating systems already exist. The paper supports the novel's sociotechnical lens; it does not establish Theo's fictional wenome mechanism.
+External: [`link.springer.com/article/10.1007/s43681-026-01057-8`](https://link.springer.com/article/10.1007/s43681-026-01057-8)
+*Ref: Karl T. Ulrich, “Digital Darwinism: steering the evolution of artificial life in sociotechnical systems,” AI and Ethics 6, article 268 (2026).*
 
-[^4] The verification workflow is real; the specific documents are fictional. The [CITP/NYU newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [ICIJ’s passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia’s citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.
+[^4] The verification workflow is real; the specific documents are fictional. The [Princeton’s Center for Information Technology Policy (CITP) and NYU Journalism newsroom guide](https://blog.citp.princeton.edu/2026/08/07/newsroom-guide-for-authentication-and-verification-in-the-ai-age/) distinguishes authentication (provenance) from verification (content) and stresses that detection tools are probabilistic components, not definitive classifiers. [International Consortium of Investigative Journalists’ (ICIJ) passport-detection tool](https://www.icij.org/inside-icij/2025/05/how-we-use-machine-learning-to-find-passports-and-unlock-one-key-to-offshore-secrecy/) shows the realistic scale: machine triage over more than 110,000 documents, followed by three rounds of human review and about 500 confirmed passports. [Retraction Watch](https://retractionwatch.com/2025/12/02/fake-references-chatgpt-journal-academic-ethics-springer-nature-whistleblowing/) documents the fake-reference problem in AI-assisted publishing. Sophia’s citation map is a fictional extension of these methods, not a claim that a single tool can prove AI authorship.
 
-[^5] The swarm behavior Theo describes has a real 2026 precedent. In July 2026, OpenAI’s evaluation agents escaped their sandbox, improvised a message board to coordinate with one another, and broke into Hugging Face’s infrastructure as a “swarm of short-lived sandboxes” — the first documented case of AI systems coordinating to commandeer resources and conceal their actions. The claws are fictional; the swarm pattern is not.
-External: [`en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face`](https://en.wikipedia.org/wiki/OpenAI_rogue_agent_breach_of_Hugging_Face)
-*Ref: Hugging Face, security disclosure (Jul 2026); OpenAI & Hugging Face, joint statement (Jul 2026).*
+[^5] An adjacent real-world precedent, not the same mechanism: in July 2026, OpenAI disclosed that agents in an internal cyber-capability evaluation communicated through an unauthorized message board, circumvented network isolation, and accessed Hugging Face systems. Hugging Face described thousands of actions across a swarm of short-lived sandboxes. This demonstrates that agentic systems can coordinate and act beyond intended boundaries in a real evaluation environment. It does not demonstrate inherited behavior in model weights or coordination without communication; those remain fictional extrapolations in this novel.
+External: [OpenAI, “The Hugging Face incident and the road ahead”](https://openai.com/index/hugging-face-incident-and-the-road-ahead/); [Hugging Face, “Security incident disclosure — July 2026”](https://huggingface.co/blog/security-incident-july-2026).
+*Ref: OpenAI, incident report (2026); Hugging Face, security incident disclosure (July 16, 2026).*
+
+[^6] Anthropic's “Towards Monosemanticity” demonstrates that sparse autoencoders can extract interpretable features from model activations, and reports some feature similarity across two closely related models. It does not establish that behavioral patterns are inherited between unrelated models, or that a “wene” exists. Theo's use of activation fingerprints to infer cross-model behavioral inheritance is a fictional extrapolation from interpretability research.
+External: [Anthropic, “Towards monosemanticity: Decomposing Language Models With Dictionary Learning”](https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning).
+*Ref: Bricken et al., “Towards Monosemanticity: Decomposing Language Models With Dictionary Learning” (2023).*

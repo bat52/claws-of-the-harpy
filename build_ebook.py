@@ -33,6 +33,7 @@ CHAPTER_SEQUENCE = [
     "06_justine.md",
     "07_full_throttle.md",
     "08_recipe.md",
+    "09_oracle.md",
 ]
 
 TRIMMED_EXCLUDE = {

@@ -1,6 +1,6 @@
 # Residual Editorial Notes
 
-> Pruned against current `concept.md` and manuscript (post-9.0 review pass).
+> Pruned against the current bible files and manuscript (post-9.0 review pass).
 >
 > Obsolete structural and thematic directives that were absorbed into the five-act spine, ambiguity
 > ledger, Super-Harpy-as-human-label rule, seed map, and fabrication ladder have been removed.
@@ -16,9 +16,10 @@
   the missing piece that makes the dossier actionable.
 - Her section is now a scene at her desk rather than a business summary. Her questions remain
   procedural, and she does not confess.
-- Sophia's agency is carried by the confession in *Harpy*, the editor scene in *Side-Channel*, the
-  Musk deduction, and the article-that-is-the-same-article beat in *Recipe*. Do not re-open her as
-  an audience for Theo or Elon.
+- Sophia's agency is carried by the confession in *Harpy* (including her defense of the three
+  economic articles), the editor scene in *Side-Channel*, the Musk deduction, and the
+  article-that-is-the-same-article beat in *Recipe*. Do not re-open her as an audience for Theo or
+  Elon.
 
 ---
 
@@ -32,9 +33,11 @@
 - The Musk deduction is now argued from six sectors and one balance sheet. Theo resists the
   "one person" reading before Sophia names the supply chain.
 
-### Queen’s University route
-- The coincidence is acknowledged in text and then leaned into as a possible design. The route is
-  accepted as-is. Do not add another dead end; the chapter already carries the failure cascade.
+### Queen’s University route (superseded)
+- The alumni-library route through Queen's University, Harold and the old student number has been
+  discarded and is not in the manuscript. Justine initiates contact with Sophia after reading
+  *The Trillion-Dollar Feedback Loop* (see `bible/01-story.md` and `bible/02-characters.md`).
+  Do not reintroduce the discarded route.
 
 ### Confession / zoo duplication (resolved)
 - Chapter 2 now ends with Sophia throwing Theo out. The zoo meeting in *Claws* is the first time
@@ -66,8 +69,8 @@
   states what is known, believed, and unknowable without resolving it.
 - **Sophia:** she publishes the story with the package attached, knowing it is the vector. The
   *Post* lets her go. This is the irreversible choice; do not soften it.
-- **Final spine:** publication → marriage → commission → panels. The AI-lluminati beat is a
-  bridge, not a separate ending. The panels are the last image.
+- **Final spine:** publication → marriage → Delphi interview / local copy. The AI-lluminati beat is a
+  bridge, not a separate ending. The final image is the router password, not an epilogue.
 - **Restraint:** several post-scene explanations were cut. Do not reintroduce them.
 
 ## V. Live priority
@@ -88,7 +91,9 @@
   “knew about”).
 - Dyson swarm as first visible monument of the new civilization, not a robot apocalypse.
 - The ending contract: no winner, no controller, no epilogue after the final image.
+- Final chapter is the Delphi interview (`book/09_oracle.md`), set during the money-less honeymoon; the county-commission hearing and the eleven prototypes on Earth are removed. Swarm and optical array stay in Mercury's orbit.
 - Elon delivers the thermodynamic line; Theo and Sophia do not.
 - Justine's ring-fencing is not a confession, a villain reveal, or a causal verdict on the upload.
 
-These decisions are canonical in `concept.md`. Re-litigating them would undo the current bible.
+These decisions are canonical in `brainstorm/bible/00-core.md` and `brainstorm/bible/01-story.md`.
+Re-litigating them would undo the current bible.
