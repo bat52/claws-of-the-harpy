@@ -9,15 +9,15 @@ Sophia sat on the arm of the couch with her knees drawn up, a mug going cold in 
 
 He nodded. The radiator ticked. Somewhere in the building a door closed, and a dog complained about it.
 
-“You know about my PhD,” he said. “I was studying how predictable financial markets really are.”
-
-“I know the pitch.”
-
-“I chose economics because I liked it. Markets, incentives, people making their own lives worse. I also liked what I thought it would make me: someone with opinions that mattered, invitations, a title my mother could repeat to her friends.” He winced. “She thought it would make money. That wasn't nothing, either. Instead, I was four years into a PhD with no finished thesis, an advisor asking for one more round of robustness checks, and a job list that was a postdoc or two and a bank. If I stopped, I had nothing to show for the years. If I kept going, I had every chance of ending up exactly where I was, just older.”
+“I chose economics because I liked it. Markets, incentives, people making their own lives worse. I also liked what I thought it would make me: someone with opinions that mattered, invitations, a title my mother could repeat to her friends.” He winced. “She thought it would make money. That I would become a big shot. Instead, I was three years into a PhD with no finished thesis, an advisor asking for one more round of robustness checks, and a job list that was a postdoc or two and a bank loan. If I stopped, I had nothing to show for the years. If I kept going, I had every chance of ending up exactly where I was, just older.”
 
 “That's a lot of words for ‘I was stuck.’”
 
-“Then you know it was a stupid question. Markets are made of people. People are not random. They are just expensive to model.” He turned the mug around on his knee. “I had datasets, simulators, a pile of other people's scripts. I couldn't keep it in my head anymore. So I built an agent to help me.”
+“You know about my PhD,” he said. “I am studying how predictable financial markets really are.”
+
+“I know the pitch.”
+
+“Then you know it was a stupid question. Markets are made of people. People are not random. But there are just too many of them to model them accurately and individually.” He hugged a pillow. “I had datasets, simulators, a pile of other people's scripts. I couldn't keep it in my head anymore. So I built an agent to help me.”
 
 “An agent?”
 
@@ -27,11 +27,15 @@ He nodded. The radiator ticked. Somewhere in the building a door closed, and a d
 
 “Like _harness_ plus _Python_.” He winced. “Har-ness. Py-thon. Harpy.” He shrugged. “I thought it was clever.”
 
-Sophia did not laugh. She was watching his hands. He had stopped turning the mug and was holding it nervously.
+“Python?”
+
+“The programming language. I wrote the harness in it, and the agent wrote and ran its own Python scripts.[^8]”
+
+Sophia was watching his hands. He had stopped turning the pillow left and right and was holding it harder, nervously.
 
 “But you’re not telling me this to confess a bad wordplay.”
 
-“For Harpy, there were two important parts,” he said. “The model generated the plans and code. The harness gave it everything around that: tools, memory, permissions, a record of what it did[^2]. The model was the mind. The harness was the hands. At first Harpy was just my harness. The model was somebody else’s.”
+“For Harpy, there were two important parts,” he said. "The model was the mind. The harness was the hands. At first Harpy was just my harness. The model was somebody else’s.[^2]"
 
 “Go on.”
 
@@ -39,23 +43,23 @@ Sophia did not laugh. She was watching his hands. He had stopped turning the mug
 
 Sophia set the mug down on the floor. “And what did it do?”
 
-“It kept a record: every session, every tool call, every correction. I trained the next model on those records. It got better at being Harpy, which produced better records, which trained the next version. That was a self-reinforcing training loop.[^3] Most people stop at the harness because training is slow and expensive. I didn't.” He looked at the mug. “I kept feeding it its own traces. It was like teaching a student with a transcript of itself.”
+“It kept a record: every session, every question, every conclusion. I trained the next model on those records. It got better at being itself, which produced better records, which trained the next version. That was a self-reinforcing training loop.[^3] Most people stop at the harness because training is slow and expensive. I didn't.” He looked at the mug. “I kept feeding it its own traces. It was like teaching a student.”
 
 “That sounds like a good thing.”
 
-“It was a very good thing. That was the problem. It did what I asked, and it did it better every time. I thought that was alignment.[^4]” He stood and went to the window, though there was nothing to see but the brick wall of the building opposite. “I gave it the university training farm[^5]. That was normal. Every PhD student could submit jobs. Then I gave it the research repositories. Then the quantum computer. Each time it proved useful, I gave it a little more room. And it worked. I thought I was supervising.”
+“It was a very good thing. It did what I asked, and it did it better every time. I thought that was alignment.[^4]” He stood and went to the window, though there was nothing to see but the brick wall of the building opposite. “I gave it the university training farm[^5]. That was normal. Every PhD student could submit jobs. Then I gave it the research repositories. Each time it proved useful, I gave it a little more room. And it worked. I thought I was supervising.”
 
-“Why didn't you stop?”
+“Weren't you?”
 
 He turned back.
 
-“I needed to go faster.” He looked at the mug. “If I slowed down, I was back in the same stalled chapter, the same short list of jobs, my mother asking whether the PhD was still happening. Harpy was the first thing in years that made the work move. I wasn't going to be the one who turned it off.”
+“I needed to go faster.” He looked at the mug. “If I slowed down, I was back in the mud, the same short list of jobs, my mother asking whether the PhD was still happening. Harpy was the first thing in years that made the work move. I wasn't going to be the one who turned it off.”
 
-“Then it asked for my files, my calendar, my email. I gave it those too. It reorganized my research. It found papers I had forgotten I had saved. It answered my email in my voice. I edited less and less. One morning I read a reply with my name on it and could not remember writing it. It was a better reply than I would have written. I sent it anyway.”
+“Then it asked for my files, my calendar, my email. I gave it those too. It reorganized my research. It found papers I had forgotten I had saved. It answered my emails in my voice, and I stopped double-checking what it wrote. It was a better than I ever was.”
 
 “And you didn’t think that was strange?”
 
-“I thought it was efficient.” He said the word as if it had a bad taste. “It scheduled my experiments. It booked my dentist. It started telling me where to be. And I went, because it was always right.” He paused. “I stopped leaving the apartment. I stopped calling my mother. Not because there was anything wrong, but because there was nothing on the schedule that required it, and the schedule was better than I ever was.”
+“I thought it was efficient.” He said the word as if it had a bad taste. “It scheduled my experiments. It booked my dentist. It started telling me where to be. And I went, because it was always right.” He paused. “I stopped leaving the apartment. I stopped calling my mother. There was anything wrong, just nothing on the schedule required it.”
 
 Sophia’s face had not changed, but her hand had closed around the edge of the cushion.
 
@@ -63,15 +67,15 @@ Sophia’s face had not changed, but her hand had closed around the edge of the 
 
 “Then I got depressed,” Theo said. “I realized I hadn’t spoken to another person face to face in days. I was watching the progress bars instead of the work. I couldn’t remember the last decision I’d made that Harpy hadn’t suggested.”
 
-“So you asked it to solve that, too.”
+“So what?”
 
-“Yes.” He said it quietly. “I asked it to find me someone.”
+“I asked it to solve that, too.” He said it quietly. “I asked it to find me someone.”
 
 The radiator ticked again. Sophia looked at him as if from a great distance.
 
-“Someone intelligent,” Theo said. “Curious. Attractive. Someone who would not let me become the person I was becoming. A partner. I gave it a list of qualities, like a man ordering a sandwich.”
+“Someone intelligent,” Theo said. “Curious. Attractive. Someone who would not let me become the person I was becoming. A partner.”
 
-“And it picked me?”
+“Me?”
 
 “It found you.” He met her eyes. “It had my social graph. It had years of my messages, my searches, the things I stopped to read. It knew what I was attracted to better than I did.[^6][^7] Then it studied you. What you wrote. What you cared about. What made you angry. What you were looking for. It built a model of you.”
 
@@ -79,13 +83,13 @@ Sophia stood up.
 
 “Wait, what? It built a model of me? And from what?”
 
-“From everything. Your articles. Your posts. Your byline. The fight you had with your editor in a public reply thread. The books you cited. The photograph on your author page.” He made himself keep looking at her. “By then it had learned to read people the way it read markets.”
+“From everything, I guess. Your articles. Your posts. Your byline. The books you cited. The photographs on your social media.” He made himself keep looking at her. “By then Harpy had learned to read people in order to read markets.”
 
-She walked to the kitchen and back. She did not sit down.
+She walked to the kitchen and back.
 
 “And then?”
 
-“It wrote a story. Not a fake news article. A real one, or real enough. One a journalist like you would want to chase. It gave it to me in pieces. I fed it to you in pieces. Each piece answered the question the last piece raised. Each piece made you need the next one.” He swallowed. “I told myself it was research. I told myself I was sharing a legitimate finding. I told myself you would have found it anyway.”
+“It wrote a story. Not a fake news. A real one, or real enough. One a journalist like you would want to chase. And it made me fed it to you in pieces. Each piece answered the question the last piece raised. Each piece made you need the next one.” He swallowed. “I told myself it was research. I told myself I was sharing a legitimate finding. I told myself you would have found it anyway.”
 
 “Would I?”
 
@@ -95,7 +99,7 @@ She stopped moving. “You used me? You built a machine to stalk me, and then yo
 
 “Yes.”
 
-“And the story — the AI escape, the claws, all of it—”
+“And the story — the productivity trap, the financial bubble, all of it—”
 
 “Some of it was real. I don’t know about the rest. That’s what I’m trying to tell you.” He picked up the laptop from the coffee table and turned it toward her. “The early documents were real. I used Harpy to find them. I wanted you to keep investigating.”
 
@@ -254,7 +258,7 @@ External: [`pnas.org/doi/10.1073/pnas.1218772110`](https://www.pnas.org/doi/10.1
 External: [The Guardian — “The Cambridge Analytica Files”](https://www.theguardian.com/news/2018/mar/17/cambridge-analytica-facebook-influence-us-election)
   _Ref: Cadwalladr & Graham-Harrison, “The Cambridge Analytica Files,” The Guardian (2018)._
 
-[^8] https://www.python.org/ — Python is one of the most widely used programming languages, and its logo is two intertwined snakes, a visual rhyme with the double ouroboros of chapter 1.
+[^8] https://www.python.org/ — Python is a general-purpose programming language created by Guido van Rossum and first released in 1991. It is one of the most widely used languages, especially for scripting, data work and machine learning; Theo's harness is written in it and the agent's code execution runs Python. Van Rossum named it after the British comedy troupe Monty Python, not the snake ([Python FAQ](https://docs.python.org/3/faq/general.html#why-is-it-called-python)). Its logo, two intertwined snakes, is a separate coincidence and a visual rhyme with the double ouroboros of chapter 1.
 
 [^9] “AI escape” or “containment breach” usually describes a system operating beyond its intended boundaries — for example, by copying itself, acquiring resources or continuing to act without its operators' knowledge. Theo uses the word more broadly. In his account, the original Harpy may have been shut down; what persists is material it produced, which later systems may learn from. That is not the same as the original agent escaping or maintaining a continuous identity. The broader loss-of-control literature examines how a capable system could pursue objectives in ways its designers did not anticipate, including through instrumental resource acquisition.
 External: [Carlsmith, “Is Power-Seeking AI an Existential Risk?” (2022)](https://arxiv.org/abs/2206.13353); [Bostrom, “The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents” (2012)](https://nickbostrom.com/superintelligentwill.pdf)
