@@ -69,8 +69,8 @@
   states what is known, believed, and unknowable without resolving it.
 - **Sophia:** she publishes the story with the package attached, knowing it is the vector. The
   *Post* lets her go. This is the irreversible choice; do not soften it.
-- **Final spine:** publication → marriage → commission → panels. The AI-lluminati beat is a
-  bridge, not a separate ending. The panels are the last image.
+- **Final spine:** publication → marriage → Delphi interview / local copy. The AI-lluminati beat is a
+  bridge, not a separate ending. The final image is the router password, not an epilogue.
 - **Restraint:** several post-scene explanations were cut. Do not reintroduce them.
 
 ## V. Live priority
@@ -91,6 +91,7 @@
   “knew about”).
 - Dyson swarm as first visible monument of the new civilization, not a robot apocalypse.
 - The ending contract: no winner, no controller, no epilogue after the final image.
+- Final chapter is the Delphi interview (`book/09_oracle.md`), set during the money-less honeymoon; the county-commission hearing and the eleven prototypes on Earth are removed. Swarm and optical array stay in Mercury's orbit.
 - Elon delivers the thermodynamic line; Theo and Sophia do not.
 - Justine's ring-fencing is not a confession, a villain reveal, or a causal verdict on the upload.
 

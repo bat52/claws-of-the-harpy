@@ -43,8 +43,8 @@ harpy/
 │   ├── 05_side_channel.md     Valeria, Marcus, drone pilot; all rational channels fail
 │   ├── 06_justine.md          Reaching Justine Musk; her motives; tightening noose
 │   ├── 07_full_throttle.md    Cybercab conversation; Deep Thought; swarm/fab ladder
-│   ├── 08_recipe.md           Transcript contradiction; patent trail; optical aperture; ending
-│   ├── 09_eleven.md           County commission hearing; eleven prototypes; coda
+│   ├── 08_recipe.md           Transcript contradiction; patent trail; optical aperture; publication
+│   ├── 09_oracle.md           Honeymoon; local Harpy copy; news channel; Delphi interview; final chapter
 │   └── 10_note.md             Author's note (included in the build after chapter 9)
 ├── brainstorm/                Bible, critique, and design notes
 │   ├── concept.md             PROJECT BIBLE index — canonical entry point; read before plot changes

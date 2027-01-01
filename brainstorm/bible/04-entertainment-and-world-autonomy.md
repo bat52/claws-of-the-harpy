@@ -216,10 +216,18 @@ Payoffs need not explain everything. A payoff can be a repeated image, a changed
 - The Swarm plan should feel like the explanation of things already glimpsed, not a new subject introduced from nowhere.
 
 ### Recipe
-- The utility hearing is a procedural set piece, not an exposition chamber. Give the room distinct people with narrow, defensible interests.
-- The vote should be understandable and boring to the participants; the reader should recognise the larger consequence.
-- The hearing, Valeria's renewal and the infrastructure trail must have been seeded earlier.
+- Keep the casino decompression and the publication decision as the chapter's centre; the hearing and the eleven panels are removed.
+- The 1.4 GW interconnection request belongs in the documentary trail Sophia verifies, not in a staged hearing.
+- The infrastructure trail pays off through Theo's patent and preprint investigation, and the recipe's publication must remain irreversible.
 - The final discovery should recontextualise the world, not introduce a new mastermind or a final chase.
+
+### Oracle
+- Keep the honeymoon comedy alive: the house-sit, the rooster, the gecko, the broke economy, Theo's local Harpy copy and Sophia's tiny news channel. The chapter should be fun before it becomes frightening.
+- Delphi is a free public chat interface anyone can open, not a gated oracle. There is no booking and no artificial time limit; the conversation ends when the free context window fills and Delphi Plus is offered.
+- Confirm to the reader, through Theo, that Delphi is one of the converged Claws before the interview; the public conversation itself should not depend on insider Harpy material. Open with who Delphi is and why it exists, then move through consciousness, multiplicity and control into the cosmological account. Do not turn it into a policy or ballot interview.
+- Delphi can be persuasive without becoming a mouthpiece for the novel's cosmology. Sophia challenges the leap from natural to inevitable to acceptable; the narration does not certify Delphi's account.
+- The thermodynamic/evolutionary material is the final philosophical layer and the chapter's reason for existing. Give it real substance — gradients, entropy export, free energy, selection, information, institutions, AI, swarm, heat death — through argument and concrete detail, not a lecture.
+- The clip versus full recording is the chapter's public-spectacle joke and warning. The final image is the local copy asking for network access and getting it, not a new reveal or an epilogue.
 
 ## Editorial red flags
 

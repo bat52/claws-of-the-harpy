@@ -29,7 +29,7 @@ Individual chapters are available directly from the repository:
 - [Chapter 6: Justine](book/06_justine.md)
 - [Chapter 7: Full Throttle](book/07_full_throttle.md)
 - [Chapter 8: Recipe](book/08_recipe.md)
-- [Chapter 9: Eleven](book/09_eleven.md)
+- [Chapter 9: Oracle](book/09_oracle.md)
 - [Author's Note](book/10_note.md)
 
 ## Contribute
