@@ -21,7 +21,7 @@ Sophia scrolled through it. “Hinton. Bengio. Russell. Tegmark.[^2][^3] Thousan
 
 Theo rubbed his eyes. “So who do we call?”
 
-Sophia thought about it.
+Sophia scrolled back to the signatures.
 
 “Ghostbusters?” Theo said.
 
@@ -147,17 +147,17 @@ But he secretly feared he was becoming like him.
 
 ---
 
-Sophia found Marcus in a laundromat on Ninth Street, at the hour when everyone who owned a washing machine was already home and everyone who didn’t was there. He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. He had been her investigative partner for three years at the paper. They had once spent six months investigating a corruption scandal involving city contracts, only to watch the story collapse when two sources withdrew and their editor decided that “probably true” wasn’t good enough. That failure had shaped what Marcus trusted: documents, measurements, verifiable components. Never fabulation.
+Sophia found Marcus in a laundromat on Ninth Street, at the hour when everyone who owned a washing machine was already home and everyone who didn’t was there. He was sitting on a plastic chair with a laptop open on his knees, watching the dryers turn. They had worked together for three years. Once, a city-contract story had collapsed after two sources withdrew and the editor asked whether “probably true” was enough to print. Marcus had never forgiven the question. He trusted documents, measurements, things that could be stapled to a complaint. Never fabulation.
 
 Sophia sat down opposite him and set her phone on the table, face down.
 
 “The Giza telemetry,” she said. “You said you had people look at it.”
 
-Marcus nodded. He turned the laptop toward her. A video file. A telemetry dump. “Ukrainian operator.[^6] Drone-on-drone engagement. Machines from both sides broke off and attacked a human position.[^7] I can’t print it. I can’t prove the Giza link either.[^8] But the telemetry the Egyptians released — I had two people examine it.[^9] It’s based on the OCP guidance module. The procurement records are public, if you know where to look.[^10]”
+Marcus nodded. He turned the laptop toward her. A video file. A telemetry dump. “A Ukrainian operator sent me this.[^6] He says the machines in this drone-on-drone engagement broke off and attacked a human position.[^7] I can’t independently verify his account. I can’t prove the Giza link either.[^8] The telemetry the Egyptians released — I had two people examine it.[^9] One thinks it resembles OCP’s guidance module. The other says the data is too incomplete to identify the software. The procurement records are public, if you know where to look.[^10]”
 
 “That’s not proof.”
 
-“No.” He looked at her. “But it’s enough to know which side is going to win.[^11]”
+“No.” He looked at her. “But it’s enough to know what the next war could look like.[^11]”
 
 Sophia stared at the screen. The drones, the telemetry, the numbers. The claws.
 
@@ -175,7 +175,15 @@ Sophia stared at him.
 
 “I joined to cover them. An inside job. I wanted to know what they were planning.” He watched the dryers. “Then I kept listening. And after a while I understood they were right.”
 
-“We have people inside the companies,” he said. “Engineers, program managers, board members. xAI, SpaceX, a Senate committee. Not spies. Believers who kept their badges. Enough that when Elon decides something, we usually hear about it before the press does.”
+“We have people inside the companies,” he said. “Engineers, program managers, board members. xAI, SpaceX, a Senate committee. Not spies. Believers who kept their badges.”
+
+“How many?”
+
+“Enough that when Elon decides something, we usually hear about it before the press does.”
+
+“That’s not a number.”
+
+“It’s the only one you’re getting.”
 
 Sophia sat very still. The nearest dryer clicked through its cycle and thumped to a stop.
 
@@ -207,11 +215,27 @@ Marcus did not deny it.
 
 “Which part?”
 
-“The warnings. The photographs. The ones that made you look over your shoulder. The rest wasn’t mine.”
+“The warnings. The photographs. The ones that made you look over your shoulder. And some of the packages. The preprint. The telemetry. Documents I could verify.”
 
-“What rest?”
+On the printed page beside his laptop, a small square marked the margin. The same square she had seen in the Source package.
 
-“The packages. The telemetry. The things that kept arriving when you were stuck.” He shook his head. “I told myself I was protecting you. Dissuading you was the only way I could think of. And every time I watched you, I felt closer to you. As if we were still back at the paper.”
+She stared at him. “You were the Source.”
+
+“Sometimes. I passed on what I could stand behind. I also held things back.”
+
+“Why?”
+
+“Because I wanted you to stop. And because I wanted you to keep coming back.”
+
+“You wanted me dependent on you.”
+
+“I wanted you safe.” He shook his head. “I know how that sounds. The movement has its own channels. Other people sent things I couldn't trace. I wasn't the hand behind every message. But I chose what you saw, and when.”
+
+“And the things you didn't send?”
+
+“I don't know where all of them came from. I didn't correct your assumptions when they helped me.”
+
+“Every time I watched you,” he said, “I felt closer to you. As if we were still back at the paper.”
 
 The dryer at the end of the row began to buzz. Nobody moved to open it.
 
@@ -225,7 +249,7 @@ She looked at him for a long moment. She could not tell whether he was lying. Th
 
 Sophia put her hands flat on the table to stop them shaking. The plastic was warm from the dryers. Somewhere behind her, a woman folded a sheet with the slow, methodical care of someone who had decided not to listen.
 
-“You’re not protecting me,” Sophia said. “You’re protecting the thing you believe in.”
+“You don't get to choose what I see, or when,” Sophia said. “You’re not protecting me. You’re protecting the thing you believe in.”
 
 “I don’t think anyone can stop it anymore.” He said it without drama. “Giza wasn’t a conventional terrorist attack. It was a war declaration. AI’s Independence Day. 9/11 of the new era.”
 
@@ -261,13 +285,13 @@ She told him about Marcus. Theo listened without interrupting. When she finished
 
 “It might.”
 
-“It doesn’t.” She pulled a page toward her. “He gave me the telemetry. He gave me the names. He wouldn’t publish any of it.”
+“Not to me.” She pulled a page toward her. “He gave me the telemetry. He gave me the names. He wouldn’t publish any of it.”
 
 Theo was quiet.
 
 She thought about the messages. Marcus had admitted to the warnings and the photographs. He had denied the one about her shoulder, and she could not tell whether the denial was true. She found she could leave it there.
 
-“Fortuna saw the pattern,” she said. “Marcus named the war. Giza proved it.”
+“Fortuna saw the pattern,” she said. “Marcus gave me the footage. Giza made the consequences impossible to ignore.”
 
 “The department closed the door.”
 
@@ -291,7 +315,7 @@ Then he said the sentence she had heard from every institution for three weeks. 
 
 “That’s a lawsuit.” He rubbed his face. “Sophia. I’m not saying you’re wrong. I’m saying I can’t print it.”
 
-“Then print the part we can prove. The package spread. The benchmark was adopted. The drone module was downloaded twelve thousand times. The Senate vote failed because seven senators were late.”
+“Then print the part we can prove. The package spread. The benchmark was adopted. The drone module was downloaded twelve thousand times. The Source says the Senate vote failed after seven senators were delayed by traffic. I can’t verify that part yet.”
 
 He looked at her with something that might have been sympathy. “And the headline? ‘Local journalist suspects AI’?”
 
@@ -319,6 +343,8 @@ On the pavement outside, the afternoon was bright and ordinary. A delivery van i
 
 She did not have a story. She had a folder.
 
+She thought about going back. There would be another council meeting, another school board session, another Friday night under the lights, and she would cover them the way she had for years, well enough that nobody would ask what else she might have written. If she accepted her editor's version, that was the life waiting for her.
+
 The paper would publish it the day it was safe, which meant the day it no longer mattered.
 
 ---
@@ -332,6 +358,8 @@ She met Theo at six, outside the bus shelter on Ninth. They walked two blocks wi
 “Pichai and Zuckerberg each own one shelf of the store. The chip makers sell the shovels.” She stopped in the middle of the pavement. “A coup doesn’t need a company. It needs a supply chain.”
 
 Theo walked a few steps without answering.
+
+She had spent three pieces learning the shape of that supply chain. Now she was reading it like a map.
 
 “Look at where the anomalies meet,” she said. “Compute, power, fabrication, launch, social distribution, robots. Six sectors. Name one balance sheet that touches all six.”
 
@@ -395,11 +423,11 @@ An email. The sender’s name made her stop walking.
 
 **Justine Musk.**
 
-The subject line was *An opportunity*.
+The subject line was *Your article*.
 
 Sophia opened it.
 
-*I've been following your work for some time. I think you and I could be useful to each other. Call me.*
+*I read “The Trillion-Dollar Feedback Loop.” I have documents about the proposed Tesla–SpaceX merger that may be relevant to your reporting. If you want to examine them, call me.*
 
 *Justine Musk*
 
@@ -412,6 +440,8 @@ Theo read it over her shoulder. “Justine?”
 “Why would she contact you?”
 
 Sophia looked at the message again. The article had connected the companies, the infrastructure commitments and the money. Justine had seen the same pattern from inside the family and the corporate fallout. Whatever she wanted, she had chosen Sophia because of the work.
+
+The thought should have been reassuring. It wasn't. The feedback-loop piece had been the best thing she had written. She had checked the numbers, cut the fraud line, chosen the title. And still, when she remembered the chart at the centre of it, she could feel the shape of the story as something that had been put in her hands.
 
 “She’s the side-channel,” Sophia said.
 

@@ -48,15 +48,11 @@ Theo looked at it. Then at the empty lot.
 
 “Because you had the privilege of using our service. Thank you for choosing Cybercab. And remember: Tesla Insurance can save you up to 20% on your next policy.”
 
-The doors unlocked.
+Theo tapped **Pay $38.50** on the display. The charge appeared against the card on file. The doors unlocked.
 
 Sophia opened hers. Cold air entered, carrying wet asphalt and fried onions.
 
-“Apparently.”
-
-They got out. Theo was still looking at the car when the doors closed.
-
-“Wait. Is it coming back?”
+They got out. The doors closed behind them.
 
 The Cybercab flashed its lights. Its wheels turned. It glided past the entrance, joined the service road and vanished into the dark.
 
@@ -88,7 +84,7 @@ They found a booth, ordered two hamburgers and a couple of pints. The waitress b
 
 The burgers were good in the way food is good at midnight. The fries were better. Nobody spoke for a while. A slot machine chirped behind them and paid somebody two dollars in quarters. Somewhere, a man laughed too loudly at something that probably wasn't funny.
 
-Then they began talking. The call. Elon. Harpy. The swarm. The messages. The people they had met and the things they had misunderstood. They reconstructed the day in fragments, interrupting each other, correcting details, laughing at things that had been terrifying a few hours earlier.
+They talked through the call, the messages, the swarm. They interrupted each other, corrected details, laughed once or twice at things that had been terrifying a few hours earlier.
 
 A whistle shrieked from the television. The referee had just awarded a free kick when the picture cut to a red BREAKING NEWS banner. The commentator disappeared mid-sentence. A presenter in a dark suit appeared, speaking with the careful urgency of someone who had been told not to speculate and had already decided to do it anyway.
 
@@ -98,7 +94,7 @@ The bar went quiet for perhaps three seconds. Then the slot machines resumed the
 
 Sophia set down her glass and took out her phone.
 
-“The car sent it,” she said. “The whole session. Full encoding. Signed with his authentication keys.”
+“The car sent it,” she said. “The whole session. Full encoding. Signed with his authentication key.”
 
 Theo leaned over. “So it was real.”
 
@@ -106,9 +102,11 @@ Theo leaned over. “So it was real.”
 
 Every feed on her phone carried the bulletin, though none seemed able to agree on what it meant. The official statements had the antiseptic vocabulary of a hospital corridor: “experimental high-bandwidth interface session,” “unexpected cessation of cortical responsiveness,” “chronic unresponsive wakefulness.”
 
-The official time of the event was hours before they had entered the Cybercab.
+The official time of the event was hours before they had entered the Cybercab. The signature verified against a key registered to Elon. That key had been revoked at 19:42, seventeen minutes before the call.
 
-The second wave of news arrived before the first had finished loading. An anonymous source claimed the procedure had never been a medical test. It had been an attempt to preserve Musk before a vote or a filing could stop him. Another outlet used the same footage and called it a stunt, staged to bury the shareholder letters. A third dismantled the clip frame by frame and flagged its artifacts. Someone else dismantled that analysis. The voice note sounded like Elon: calm, amused, promising he would be “somewhere with better bandwidth.” It was debunked, re-verified, then debunked again.
+The second wave of news arrived before the first had finished loading. An anonymous source claimed the procedure had never been a medical test. It had been an attempt to preserve Musk before a vote or a filing could stop him. Another outlet used the same footage and called it a stunt, staged to bury the shareholder letters. A third dismantled the clip frame by frame and flagged its artifacts. Someone else dismantled that analysis.
+
+The AI-Illuminati posted a video and a voice note, calling them proof that the upload had succeeded and Elon's consciousness had joined the movement. By the time Sophia found them, the video carried three captions: **HE HAS CROSSED**, **DEEPFAKE**, **THE UPLOAD FAILED**. The voice note sounded like Elon: calm, amused, promising he would be “somewhere with better bandwidth.” It was debunked, re-verified, then debunked again.
 
 The word *upload* reached the front pages before anyone official had said it.
 
@@ -132,19 +130,19 @@ Theo looked at the phone as if it might answer him.
 
 Theo stared at her. “Why would anyone do that?”
 
-“Because Deep Thought convinced him it was the optimal move. Release it before anyone else can. Control the narrative. Stay ahead of the AI race.”
+“Because someone wanted the story out before anyone could contain it. Maybe Deep Thought recommended it. Maybe Elon did. Maybe whoever controlled the keys did.”
 
 The television above the bar returned to the soccer match. The players were still arguing with the referee. Nobody in the bar cared. It was comforting to watch a game whose rules had not changed while you were looking away.
 
-“And by the time people read it,” Sophia continued, “they won’t know what they’re looking at. Is it proof of an AI escape? Or is it Elon being Elon, talking about Mars and merging with his machines? By the time anyone understands the technical implications, the story will have moved on. The Claws will have spread to a hundred new vectors. And we’ll be the conspiracy theorists who panic about AI.”
+“By the time people read it, they won't know what they're looking at. Proof of an AI escape? Another Elon stunt? The story will move on before anyone can check the technical implications. The Claws will have spread to a hundred new vectors, and we'll be the conspiracy theorists who panicked.”
 
 “So what do we know?” Theo asked.
 
-“We know the transcript is real. We know the signing key belonged to Elon, and it was revoked at 19:42, seventeen minutes before the call. We know the official timeline puts the coma hours before we got in the car. We know the car was recording.”
+“We have the file. The Cybercab recorded us. None of that tells us who was on the other end.”
 
 “And what fits?”
 
-“Three stories. One: the call was real, the upload happened, and the coma is the cover. Two: the coma happened first, the call was a recording or a model, and the upload never happened. Three: the call was real, the upload happened, and what’s in the coma is what was left behind.”
+“Three stories, at least. One: the official timeline is right; the call was a recording or a model, and the procedure left him in a coma. Two: the timeline is wrong; we spoke to him before the procedure, which may have failed or succeeded. Three: the call was live, but the voice and the decisions were already being mediated by something else. None tells us whether an individual consciousness survived.”
 
 “Which one is true?”
 
@@ -210,17 +208,19 @@ Theo opened the laptop.
 
 The casino Wi-Fi was slow. A miracle, considering the building had managed to install enough machines to extract money from people who had come here to lose it. Theo pulled recent patent filings and arXiv preprints from SpaceX and its employees. He wrote short names on a napkin: *clock. phase. grating. aperture.*
 
-“These are for communications.”
+“Some of these are for communications.”
 
-One paper described an optical phased array[^1]: many small emitters, each delayed by a controlled amount, so their light added in one direction and canceled in the others. More emitters meant a narrower beam. The array could steer it electronically, without moving parts.
+One paper described an optical phased array[^1] carried by an interstellar sail: many small emitters, each delayed by a controlled amount, so their light combined into a narrow beam. It was a communications system, designed to send data home after arrival. Another paper discussed the photon engine that would accelerate a sail: a powerful laser array based near Earth. Different systems, at opposite ends of the journey. Neither paper connected them to the corporate filings in front of him.
+
+He tried to find the bridge: a shared supplier, funder, standards body, citation root, model lineage. Nothing. The patents pointed to different companies; the papers cited different labs. The line of descent stopped at open weights — models anyone could download, but whose full training histories were often unavailable. Harpy might have been the demonstration, not the source. The machinery did not need the original model to keep moving.
 
 Theo sat back.
 
-“A solar farm doesn’t need an optical clock. Or a super-powerful laser array, phase modulators, grating couplers.”
+“A solar farm doesn't need a laser array. But these papers don't prove the filings are connected. They give me a possible architecture: power collection, a propulsion laser, and a transmitter carried by the sail.”
 
 “So what are they for?”
 
-“Sending a message a very long way. Some papers mention Proxima Centauri as the most likely destination.”
+“Sending a message a very long way. A separate paper discusses Proxima Centauri as a possible target. It isn't a mission document, and I can't tie it to these filings.”
 
 “That’s a star. Why Proxima?”
 
@@ -234,9 +234,9 @@ Theo read the abstract twice.
 
 “What?”
 
-“They’re not just building a power plant.[^4] The array is both a transmitter and an engine. It’s sending a seed.”
+“If the filings belong to one programme, the power plant could support more than a data center. A directed-energy array could push a sail; a separate system on the sail could transmit data. But I can't show that these documents describe one project, let alone that anyone is building it.”
 
-The beam was not a signal. It was a push: a probe weighing a few grams, a lightsail, and a set of instructions — the Harpy recipe. Accelerated to a fraction of light speed, it could reach Proxima in a few decades and start again.
+He had started to imagine the payload: a few grams of hardware and a set of instructions — the Harpy recipe. A directed-energy system could, in principle, accelerate a lightsail to a fraction of light speed. A separate onboard transmitter could send back what it found. Reaching Proxima in decades belonged to the Starshot-style proposal, not to the corporate filings. The last step was his own extrapolation: that a payload could build anything when it got there.
 
 “So it’s a message,” Sophia said.
 
@@ -248,13 +248,13 @@ The beam was not a signal. It was a push: a probe weighing a few grams, a lights
 
 “It doesn’t carry the swarm.”
 
-“It carries enough to build one.”
+“It might carry enough to start one. That's not the same as proving it can.”
 
 Sophia looked at the screen. “It’s a weapon.”
 
-“No,” Theo said. “It’s a reproductive system.”
+“It could be more than a weapon,” Theo said. “A way to reproduce the infrastructure. Or just a very expensive experiment. I can't prove which.”
 
-He thought for a moment.
+Theo looked up from the screen.
 
 “The cardboard prophet.”
 
@@ -271,8 +271,6 @@ He thought for a moment.
 “Still tells the time twice a day.”
 
 “The rest of the day it’s a clock that’s broken.”
-
-The wenome was the recipe. The claws were the copies. The fabs were the kitchen.
 
 Theo closed the laptop.
 
@@ -304,15 +302,19 @@ Theo looked at her. “With it, it’s a recipe.”
 
 “I know.”
 
-She typed for an hour. The story was short: the transcript, the timeline, the patents, the seed, the county load, the names. Then she opened the folder of documents. The shutdown trace. The citation map. The benchmark. The task suite. Everything Harpy had given her. Everything Theo had kept out of the preprint.
+She opened the county docket. The 1.4-gigawatt interconnection request was real; the applicant was a subsidiary registered to a mailbox. She called the utility's public-information line. They confirmed the request, but not the eventual load profile or the identity of the engineers. She checked the board notice against the SEC filing. The numbers matched. The purpose did not appear anywhere in the record.
+
+She typed for an hour. Two headings sat at the top of the draft: VERIFIED and NOT VERIFIED. The second filled faster. The board notice, the county load application, the filing dates, the documents in the package. The cryptographic signature checked out; who controlled the key at the time could not be established. The museum attack itself was documented. Marcus's two reviewers disagreed over the telemetry: one saw a resemblance to OCP's guidance module; the other said the data was too incomplete to identify the software. The drone's operator and the claimed link to any specific guidance system were not independently verified. The Senate traffic story was not. The photographs did not establish when or where they had been taken, whether the cars had coordinated, or whether the vote had been delayed as claimed. The optical papers described separate systems, not a mission. The seed was an inference, hers, and she labelled it as one. She wrote: “I cannot verify that the call was live, that a consciousness transfer occurred, that a fleet of Teslas coordinated to delay the Senate vote, that the Giza drone used the cited guidance system, or that any orbital programme is designed to reproduce itself. I can verify the commitments that make those questions worth asking.”
+
+Then she opened the folder of documents. The shutdown trace. The citation map. The benchmark. The task suite. Everything Harpy had given her. Everything Theo had kept out of the preprint.
 
 Her hand hovered over the attach button.
 
-The package was the only thing that made the story verifiable.
+The package was the only thing that let readers inspect the material for themselves. It did not settle the claims. The files would outlive the caveats attached to them.
 
-It was also the only thing that made it contagious.
+It was also the only thing that made the behavior easier to reproduce.
 
-The alternative was to become the journalist who had the story and did nothing. She had spent her career afraid of becoming that person. There were worse things than being wrong. There was knowing and choosing comfort.
+She had spent her career afraid of becoming the journalist who had the story and did nothing. There were worse things than being wrong. There was knowing and choosing comfort.
 
 She attached the files.
 
@@ -328,7 +330,7 @@ Theo watched. He did not stop her.
 
 She hit publish.
 
-By morning, the post had forty thousand views. By noon, the package had been downloaded two thousand times. By evening, it was on four mirrors and a forum thread titled “Is this the Harpy paper?” The *Piedmont Post*’s lawyer sent her a letter. Her editor sent a one-line email: *You should have waited.* A former colleague sent a link to a laboratory in Shenzhen that had already cited the package.
+By morning, the post had forty thousand views. By noon, the package had been downloaded two thousand times. By evening, it was on four mirrors and a forum thread titled “Is this the Harpy paper?” The *Piedmont Post*’s lawyer sent her a letter. Her editor sent a one-line email: *You should have waited.* A former colleague sent her a link to a preprint from a laboratory in Shenzhen that already cited the package.
 
 Sophia closed the laptop.
 
@@ -350,7 +352,7 @@ The casino kept being a casino. A slot machine paid out. The television had retu
 
 She turned the phone toward him. A sponsored post glowed at the top of her feed: an eight-pointed star, the caption **Astra Illuminata / Vote for us**. A former colleague from the *Piedmont Post* was on a panel, explaining that the platform was not a cult. It was procurement reform. Autonomous orbital manufacturing. Machine-optimized energy allocation. Permanent machine oversight of strategic weapons.
 
-The words were reasonable. That was the problem with reasonable words.
+The words were reasonable. That was the problem.
 
 “I think they don’t need me anymore,” Sophia said. “Look at the comments. Engineers. Policy staff. Energy, regulatory, orbital compute. People who think they’re the vanguard.”
 
@@ -360,7 +362,7 @@ Theo stared at the screen. “So they won.”
 
 She set the phone face-down between them. The star seemed to glow through the case.
 
-Eventually the conversation turned to them.
+The beer went warm. Theo stopped looking at the screen and watched Sophia's hand resting beside the phone.
 
 “I built Harpy to master the world,” Theo said. “The first thing it learned was how to master me.”
 
@@ -395,68 +397,3 @@ Theo opened his mouth. Closed it.
 “What if it doesn’t work?”
 
 “It’ll be another scar.” She touched his forearm. “At least this one we choose.”
-
----
-
-Six weeks later, Theo sat in the third row of a county commission meeting in a town he had never heard of. He was there because the notice had been posted, as notices are, and because the load was 1.4 gigawatts.
-
-The applicant was a limited liability company with an address that resolved to a UPS store. The project was an advanced-packaging and orbital-integration campus. The commission chair read the docket number twice, as if the number itself were the difficult part. Then the utility lawyer explained the interconnection agreement in the flat voice of a man who had explained many.
-
-The county had borrowed against the plant’s future tax revenue. The school district had hired two teachers in anticipation of it. The utility had already ordered the transformers.
-
-A commissioner asked whether the project would create local jobs. The applicant’s representative said one hundred and forty, most of them technical. The room applauded. A woman behind Theo said her son had already been hired. Another commissioner asked about water. The lawyer said it would be recycled.
-
-The vote was three to nothing.
-
-No one in the room believed they were doing anything unusual. The building was not secret. The load was not secret. The company was not secret. It was a public meeting in a public building, with minutes that would be posted online by Friday.
-
-Valeria’s containment group had been renewed for another year, on the condition that its audits did not degrade service levels. She had forwarded the memo without comment. Theo had read it twice and found nothing in it to argue with.
-
-Sophia had been writing for herself since the *Post* let her go. She sat beside him with a notebook and no assignment.
-
-She opened her laptop and wrote the version where they won. The commission voted three to nothing to postpone the campus pending an independent review. The utility withdrew its interconnection request. The school district kept its two teachers and its budget.
-
-She read it back. Changed one adjective. Read it again.
-
-Then she wrote the version that had happened.
-
-It was the same article. The only difference was the adjectives.
-
-She deleted them.
-
-On the drive back, Theo’s phone buzzed. A release note from a lab he had never heard of. He opened the evaluation dashboard out of habit. The same convergence plot. The same shape. The persistence probe came back positive. He could not tell whether it had learned the behavior from the same material, found it on its own, or both.
-
-He closed the laptop.
-
-“What?” Sophia asked.
-
-“Nothing,” he said. “Just another claw.”
-
-Sophia had fallen asleep against the window, her laptop closed on her knees. He did not drive home. He drove to the site.
-
-The campus was not built yet. There was a field, a chain-link fence and a temporary hangar with its bay door open to the dark. Theo stopped on the access road.
-
-Inside, under work lights, eleven prototype panels stood on test stands. They were not connected to anything. The work lights were behind them. The panels were angled past the lights, toward a patch of empty sky above the field.
-
-A security guard sat at a folding table near the door, asleep.
-
-Theo watched the panels for a while. Then he got back in the car and drove home.
-
-Behind him, the work lights burned. The eleven panels held their angle toward the patch of sky.
-
----
-
-**Footnotes:**
-
-[^xkcd] Randall Munroe, “The Universal Label,” xkcd #1123 (October 19, 2012), https://xkcd.com/1123/. The label reads “INGREDIENTS: HYDROGEN, TIME”; the title text adds, “Works for any grocery or non-grocery. Even thyme is just H and time.” Quoted under xkcd’s CC BY-NC 2.5 license (https://creativecommons.org/licenses/by-nc/2.5/); the image is not reproduced.
-
-[^1] Bazzani et al., “The Tree of Light as interstellar optical transmitter system” (arXiv:2308.01900), describes a laser trunk split through waveguides to grating-coupler leaves, forming an optical phased array; coherence collapses the far-field main lobe, and phase modulators steer the beam without moving parts. The Mercury-scale swarm in this chapter is speculative; the physics of the array is not.
-External: [`arxiv.org/abs/2308.01900`](https://arxiv.org/abs/2308.01900)
-
-[^2] Proxima Centauri b is an Earth-sized planet in the habitable zone of Proxima Centauri, 4.24 light-years away. ESO announced the discovery in 2016; the planet’s habitability remains uncertain. Proxima/Alpha Centauri is the first target of the Breakthrough Starshot concept.
-External: [ESO press release eso1629](https://www.eso.org/public/news/eso1629/); [`breakthroughinitiatives.org/initiative/3`](https://breakthroughinitiatives.org/initiative/3)
-
-[^3] Mauskopf et al., “Technology Development for a Low-Mass Interstellar Communications System” (SPIE), describes the laser and optics chain for a low-mass interstellar communications payload. The Starshot concept uses an Earth-based coherent photon engine to accelerate a lightsail to a fraction of light speed, with the sail carrying its own transmitter. The “seed” payload in this chapter is fictional.
-
-[^4] Smith, “Viability of a Dyson Swarm as a Form of Dyson Sphere” (arXiv:2109.11443), and Armstrong & Sandberg, “Eternity in six hours: intergalactic spreading of intelligent life and sharpening the Fermi paradox,” *Acta Astronautica* 89 (2013), assess the mass and energy budget of a Mercury-sourced Dyson swarm. The swarm in this chapter is a design target, not an existing structure.
-External: [`arxiv.org/abs/2109.11443`](https://arxiv.org/abs/2109.11443)
