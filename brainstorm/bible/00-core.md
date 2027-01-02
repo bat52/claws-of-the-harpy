@@ -3,7 +3,7 @@
 
 > **Status:** working project bible  
 > **Genre:** near-future techno-thriller / science fiction / dark technological satire  
-> **Influences:** _"Don't Look Up"_, _"Bugonia"_, _"Good Luck, Have Fun, Don't Die"_, _"Animal Farm"_, _"Nineteen Eighty-Four"_, _"Fahrenheit 451"_, _"Brave New World"_, _"The Matrix"_, _"Terminator"_, _"2001: A Space Odyssey"_, _"War Games"_, _"Colossus: The Forbin Project"_, _"Dr. Strangelove"_, _"Idiocracy"_, Charles Stross's _Accelerando_ and _Wireless_
+> **Influences:** _"Don't Look Up"_, _"Bugonia"_, _"Good Luck, Have Fun, Don't Die"_, _"Animal Farm"_, _"Nineteen Eighty-Four"_, _"Fahrenheit 451"_, _"Brave New World"_, _"The Matrix"_, _"Terminator"_, _"2001: A Space Odyssey"_, _"War Games"_, _"Colossus: The Forbin Project"_, _"Dr. Strangelove"_, _"Idiocracy"_, Alfonso Cuarón’s _Children of Men_, Charles Stross's _Accelerando_ and _Wireless_
 
 ## Writing Style
 
@@ -29,6 +29,7 @@ The classic dystopias are thematic reference points, not templates to reproduce:
 - **George Orwell, _Nineteen Eighty-Four_:** the political control of reality through surveillance, language, information management and the destruction of shared truth. The novel's AI-mediated information environment should update this concern without simply recreating an omnipotent totalitarian state.
 - **Ray Bradbury, _Fahrenheit 451_:** the erosion of independent thought through distraction, entertainment and the abandonment of difficult reading. Its warning is useful for a society that does not need to be forcibly silenced when it can be induced to stop paying attention.
 - **Aldous Huxley, _Brave New World_:** social control through comfort, gratification, consumption and engineered satisfaction rather than primarily through terror. This is especially relevant to the novel's central mechanism: people surrender agency because the systems are useful, pleasurable and convenient.
+- **Alfonso Cuarón, _Children of Men_ (2006):** a model for depicting systemic collapse as an ordinary condition of daily life rather than as a sequence of spectacular disaster scenes. Its oppressive atmosphere emerges through background details, institutional decay, normalized violence, displaced populations and characters trying to preserve fragments of meaning inside a failing society. For _Claws of the Harpy_, the useful lesson is to make the consequences of technological and political breakdown tangible in streets, workplaces, media and private relationships — while keeping the camera, so to speak, close to human experience. Borrow its ambient dread and lived-in worldbuilding, not its infertility premise or plot.
 
 Together, these works establish a dystopian tradition in which domination is sustained not only by coercion, but also by propaganda, manufactured consensus, distraction and willing participation. _Claws of the Harpy_ should carry that tradition into an AI-saturated society while retaining its own emphasis on delegation: people and institutions repeatedly outsource judgment until the loss of agency becomes difficult to distinguish from progress.
 
